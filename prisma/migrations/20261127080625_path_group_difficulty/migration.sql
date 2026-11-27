@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "LearningPath" ADD COLUMN     "difficulty" INTEGER NOT NULL DEFAULT 1,
+ADD COLUMN     "group" TEXT NOT NULL DEFAULT 'LEVEL';

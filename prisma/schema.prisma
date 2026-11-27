@@ -142,6 +142,8 @@ model LearningPath {
   slug        String  @unique
   title       String
   exam        String
+  group       String  @default("LEVEL") // nhóm/tab trên trang Lộ trình: LEVEL | THPT | IELTS | TOEIC | WORK | SCHOOL
+  difficulty  Int     @default(1) // 1–5
   description String?
   levelFrom   String?
   levelTo     String?

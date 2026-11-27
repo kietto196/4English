@@ -75,6 +75,8 @@ export async function upsertPath(db: PrismaClient, path: PathFile) {
   const data = {
     title: path.title,
     exam: path.exam,
+    group: path.group,
+    difficulty: path.difficulty,
     description: path.description,
     levelFrom: path.levelFrom,
     levelTo: path.levelTo,

@@ -30,7 +30,17 @@ export function percent(p: DeckProgress | undefined, key: "learned" | "mastered"
 
 export type LibraryFilters = { category?: string; level?: string; topic?: string; q?: string };
 
-const CATEGORY_ORDER = ["TOEIC", "IELTS_ACADEMIC", "IELTS_GENERAL", "THPT", "COMMON_3000", "TOPIC"];
+const CATEGORY_ORDER = [
+  "COMMON_3000",
+  "GENERAL",
+  "THPT",
+  "IELTS_ACADEMIC",
+  "IELTS_GENERAL",
+  "TOEIC",
+  "PROFESSIONAL",
+  "SCHOOL",
+  "TOPIC",
+];
 
 /** Bộ từ hệ thống cho trang Thư viện (lọc + tìm theo tên). */
 export async function listSystemDecks(filters: LibraryFilters) {

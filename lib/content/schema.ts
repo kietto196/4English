@@ -7,6 +7,9 @@ export const DECK_CATEGORIES = [
   "IELTS_GENERAL",
   "THPT",
   "COMMON_3000",
+  "GENERAL",
+  "PROFESSIONAL",
+  "SCHOOL",
   "TOPIC",
   "CUSTOM",
 ] as const;
@@ -77,10 +80,15 @@ export const deckFileSchema = z
     });
   });
 
+export const PATH_GROUPS = ["LEVEL", "THPT", "IELTS", "TOEIC", "WORK", "SCHOOL"] as const;
+export type PathGroup = (typeof PATH_GROUPS)[number];
+
 export const pathFileSchema = z.object({
   slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   title: nonEmpty,
   exam: nonEmpty,
+  group: z.enum(PATH_GROUPS),
+  difficulty: z.number().int().min(1).max(5),
   description: nonEmpty,
   levelFrom: nonEmpty,
   levelTo: nonEmpty,
