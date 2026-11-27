@@ -1,6 +1,7 @@
 import {
   BookOpenText,
   ChartColumn,
+  Dumbbell,
   FolderHeart,
   Gamepad2,
   GraduationCap,
@@ -28,6 +29,7 @@ export type NavItem = {
 export const sidebarNav: NavItem[] = [
   { href: "/dashboard", label: vi.nav.dashboard, icon: House },
   { href: "/review", label: vi.nav.review, icon: RotateCcw, badgeKey: "due" },
+  { href: "/practice", label: vi.nav.practice, icon: Dumbbell },
   { href: "/paths", label: vi.nav.paths, icon: Route },
   { href: "/decks", label: vi.nav.library, icon: Library },
   { href: "/decks/mine", label: vi.nav.myDecks, icon: FolderHeart },
@@ -42,12 +44,12 @@ export const sidebarNav: NavItem[] = [
 export const mobileNav: (NavItem & { opensMenu?: boolean })[] = [
   { href: "/dashboard", label: vi.nav.dashboard, icon: House },
   { href: "/review", label: vi.nav.review, icon: RotateCcw, badgeKey: "due" },
-  { href: "/decks", label: vi.nav.learn, icon: GraduationCap },
+  { href: "/practice", label: vi.nav.learn, icon: GraduationCap },
   { href: "/grammar", label: vi.nav.grammar, icon: BookOpenText },
   { href: "#menu", label: vi.nav.me, icon: User, opensMenu: true },
 ];
 
-const mobileMainHrefs = new Set(["/dashboard", "/review", "/decks", "/grammar"]);
+const mobileMainHrefs = new Set(["/dashboard", "/review", "/practice", "/grammar"]);
 export const mobileMenuNav: NavItem[] = sidebarNav.filter((i) => !mobileMainHrefs.has(i.href));
 
 /** Mục đang active: khớp chính xác, hoặc là tiền tố — nhưng ưu tiên mục cụ thể hơn (vd. /decks/mine). */

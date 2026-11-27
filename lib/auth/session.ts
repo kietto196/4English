@@ -13,6 +13,9 @@ export type CurrentUser = {
   accent: string;
   speechRate: number;
   autoPlayAudio: boolean;
+  soundEffects: boolean;
+  dailyNewWords: number;
+  dailyReviewCap: number;
 };
 
 /** Người dùng hiện tại (đọc từ phiên + DB), hoặc null. Gọi nhiều lần trong 1 request chỉ truy vấn 1 lần. */
@@ -31,6 +34,9 @@ export const getCurrentUser = cache(async (): Promise<CurrentUser | null> => {
       accent: true,
       speechRate: true,
       autoPlayAudio: true,
+      soundEffects: true,
+      dailyNewWords: true,
+      dailyReviewCap: true,
     },
   });
 });

@@ -5,7 +5,6 @@ import { useTransition } from "react";
 import {
   BookmarkCheck,
   BookmarkPlus,
-  ChevronDown,
   Copy,
   Dumbbell,
   Gamepad2,
@@ -14,16 +13,8 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
 import { copyDeckToMine, toggleLibraryDeck } from "@/lib/actions/library";
 import { vi } from "@/lib/i18n/vi";
-
-const MODES = ["flashcard", "quiz", "match", "typing", "dictation", "cloze"] as const;
 
 export function DeckActions({
   deckId,
@@ -61,20 +52,11 @@ export function DeckActions({
         </Button>
       </div>
       <div className="flex flex-wrap gap-2">
-        <DropdownMenu>
-          <DropdownMenuTrigger asChild>
-            <Button variant="outline" className="h-11 rounded-xl px-4">
-              <Dumbbell /> {vi.deck.practice} <ChevronDown className="opacity-60" />
-            </Button>
-          </DropdownMenuTrigger>
-          <DropdownMenuContent align="start">
-            {MODES.map((m) => (
-              <DropdownMenuItem key={m} asChild className="h-10">
-                <Link href={`/practice/${deckId}?mode=${m}`}>{vi.deck.practiceModes[m]}</Link>
-              </DropdownMenuItem>
-            ))}
-          </DropdownMenuContent>
-        </DropdownMenu>
+        <Button asChild variant="outline" className="h-11 rounded-xl px-4">
+          <Link href={`/practice?deck=${deckId}`}>
+            <Dumbbell /> {vi.deck.practice}
+          </Link>
+        </Button>
         <Button asChild variant="outline" className="h-11 rounded-xl px-4">
           <Link href={`/games?deck=${deckId}`}>
             <Gamepad2 /> {vi.deck.play}

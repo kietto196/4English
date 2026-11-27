@@ -14,7 +14,12 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
   const streak = 0; // Tính từ DailyStat ở giai đoạn 7
 
   return (
-    <SpeechProvider accent={user.accent} rate={user.speechRate} autoPlay={user.autoPlayAudio}>
+    <SpeechProvider
+      accent={user.accent}
+      rate={user.speechRate}
+      autoPlay={user.autoPlayAudio}
+      soundEffects={user.soundEffects}
+    >
       <div className="flex min-h-dvh">
         <AppSidebar dueCount={dueCount} defaultCollapsed={collapsed} />
         <div className="flex min-w-0 flex-1 flex-col">
