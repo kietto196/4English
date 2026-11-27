@@ -265,6 +265,8 @@ model GrammarTopic {
   title     String
   titleEn   String?
   level     String // A1 | A2 | B1 | B2 | C1
+  stage     Int      @default(1) // cấp độ lộ trình 1–6 (Beginner → Mastery)
+  goals     String[] // TOEIC | IELTS | SPEAKING
   category  String
   order     Int
   summary   String

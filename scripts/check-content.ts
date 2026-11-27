@@ -11,7 +11,11 @@ const words = report.decks.reduce((n, d) => n + d.words.length, 0);
 
 for (const w of warnings) console.warn(`⚠️  ${w}`);
 for (const e of errors) console.error(`❌ ${e}`);
-console.log(`\n${report.decks.length} bộ từ · ${words} từ · ${report.paths.length} lộ trình`);
+const exercises = report.grammar.reduce((n, t) => n + t.exercises.length, 0);
+console.log(
+  `\n${report.decks.length} bộ từ · ${words} từ · ${report.paths.length} lộ trình · ` +
+    `${report.grammar.length} chủ đề ngữ pháp · ${exercises} bài tập`,
+);
 
 if (errors.length) {
   console.error(`\n${errors.length} lỗi.`);

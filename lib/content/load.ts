@@ -1,10 +1,12 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { loadGrammar, type GrammarTopicFile } from "@/lib/content/grammar";
 import { deckFileSchema, pathFileSchema, type DeckFile, type PathFile } from "@/lib/content/schema";
 
 export type ContentReport = {
   decks: DeckFile[];
   paths: PathFile[];
+  grammar: GrammarTopicFile[];
   errors: string[];
   warnings: string[];
 };
@@ -27,7 +29,7 @@ function readJsonDir(dir: string): { file: string; data: unknown; error?: string
 
 /** Đọc và kiểm tra toàn bộ content/. Không ném lỗi — trả về danh sách lỗi để in ra. */
 export function loadContent(root = join(process.cwd(), "content")): ContentReport {
-  const report: ContentReport = { decks: [], paths: [], errors: [], warnings: [] };
+  const report: ContentReport = { decks: [], paths: [], grammar: [], errors: [], warnings: [] };
 
   for (const { file, data, error } of readJsonDir(join(root, "decks"))) {
     if (error) {
@@ -66,6 +68,10 @@ export function loadContent(root = join(process.cwd(), "content")): ContentRepor
           report.errors.push(`paths/${file}: chặng "${s.title}" tham chiếu bộ từ không tồn tại "${slug}"`);
     report.paths.push(r.data);
   }
+
+  const g = loadGrammar(join(root, "grammar"));
+  report.grammar = g.topics;
+  report.errors.push(...g.errors);
 
   return report;
 }
