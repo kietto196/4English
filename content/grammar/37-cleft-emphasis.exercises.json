@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "It was my sister ___ broke the vase, not me.", "options": ["which", "who", "what", "whom she"], "answer": "who", "explanation": "Câu chẻ nhấn mạnh người: It was + người + who." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "___ I need right now is a cup of coffee.", "options": ["That", "Which", "What", "It"], "answer": "What", "explanation": "What + S + V + is…: điều tôi cần là…" },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "I ___ lock the door. I'm sure of it!", "options": ["did", "was", "had", "do"], "answer": "did", "explanation": "Nhấn mạnh hành động quá khứ: did + V nguyên mẫu." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "The reason why he quit ___ he wanted to start his own business.", "options": ["is because", "was that", "was why", "is for"], "answer": "was that", "explanation": "The reason why … is/was that … (không dùng 'because' lặp nghĩa)." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "It was in 2015 ___ we moved to Saigon.", "answer": ["that"], "explanation": "Nhấn mạnh thời gian: It was + thời gian + that." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "All you ___ to do is fill in this form.", "answer": ["have", "need"], "explanation": "All you have to do is… = Tất cả những gì bạn phải làm là…" },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "She ___ (do) look tired today, doesn't she?", "answer": ["does"], "explanation": "Nhấn mạnh động từ hiện tại với ngôi ba: does + V." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Điều làm tôi ngạc nhiên là giá cả.", "options": ["What", "surprised me", "was", "the price."], "answer": ["What surprised me was the price."], "explanation": "What + V + was + điều được nhấn mạnh." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[I] [did told] [you] [about the meeting yesterday].", "answer": { "index": 1, "fix": ["did tell"] }, "explanation": "Sau did nhấn mạnh dùng V nguyên mẫu: did tell." },
+  { "key": "tr-1", "type": "TRANSFORM", "prompt": "Minh designed the new logo.", "options": { "instruction": "Nhấn mạnh 'Minh' bằng câu chẻ", "start": "It was Minh" }, "answer": ["It was Minh who designed the new logo.", "It was Minh that designed the new logo."], "explanation": "It was + người + who + phần còn lại." },
+  { "key": "tr-2", "type": "TRANSFORM", "prompt": "I want a quiet place to work.", "options": { "instruction": "Viết lại bắt đầu bằng What", "start": "What I want" }, "answer": ["What I want is a quiet place to work."], "explanation": "What + S + V + is + danh từ." },
+  { "key": "match-1", "type": "MATCH", "prompt": "", "options": { "left": ["It was the noise", "What I like about her", "All we can do now", "The reason why I called"], "right": ["that kept me awake.", "is her honesty.", "is wait.", "is that I need your help."] }, "explanation": "Các mẫu câu chẻ và nhấn mạnh thường gặp." }
+]

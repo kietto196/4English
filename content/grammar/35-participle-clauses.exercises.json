@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "The documents ___ by the director must be kept confidential.", "options": ["signing", "signed", "to sign", "sign"], "answer": "signed", "explanation": "Tài liệu được ký (bị động) → rút gọn bằng V3: signed." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "Employees ___ to attend the workshop should email HR.", "options": ["wished", "wishing", "wish", "are wishing"], "answer": "wishing", "explanation": "Nhân viên muốn (chủ động) → V-ing: wishing." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "___ all the questions, she handed in her paper.", "options": ["Answered", "Having answered", "To answer", "Answer"], "answer": "Having answered", "explanation": "Hành động xảy ra trước → Having + V3." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "___ in 1887, the post office is one of the oldest buildings in the city.", "options": ["Building", "Built", "Having built", "To build"], "answer": "Built", "explanation": "Toà nhà được xây (bị động) → V3: Built." },
+  { "key": "mc-5", "type": "MULTIPLE_CHOICE", "prompt": "Neil Armstrong was the first person ___ on the moon.", "options": ["walking", "walked", "to walk", "walk"], "answer": "to walk", "explanation": "Sau 'the first person' → to V." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "The woman ___ (sit) next to me on the plane was a doctor.", "answer": ["sitting"], "explanation": "Chủ động → V-ing: sitting (= who was sitting)." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "Most of the goods ___ (produce) in this factory are exported.", "answer": ["produced"], "explanation": "Bị động → V3: produced (= which are produced)." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "___ (not / know) what to do, I called my brother.", "answer": ["Not knowing"], "explanation": "Phủ định của mệnh đề phân từ: Not + V-ing." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Sau khi đọc hợp đồng, anh ấy đã ký nó.", "options": ["After", "reading", "the contract,", "he", "signed it."], "answer": ["After reading the contract, he signed it."], "explanation": "Liên từ + V-ing khi cùng chủ ngữ." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[The report] [writing] [by the team] [was excellent].", "answer": { "index": 1, "fix": ["written"] }, "explanation": "Báo cáo được viết (bị động) → written." },
+  { "key": "tr-1", "type": "TRANSFORM", "prompt": "The people who live next door are very friendly.", "options": { "instruction": "Rút gọn mệnh đề quan hệ", "start": "The people" }, "answer": ["The people living next door are very friendly."], "explanation": "who live (chủ động) → living." },
+  { "key": "tr-2", "type": "TRANSFORM", "prompt": "Because she felt sick, she stayed at home.", "options": { "instruction": "Rút gọn mệnh đề trạng ngữ", "start": "Feeling" }, "answer": ["Feeling sick, she stayed at home."], "explanation": "Cùng chủ ngữ, chủ động → V-ing." }
+]
