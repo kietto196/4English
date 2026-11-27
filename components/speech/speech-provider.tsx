@@ -1,27 +1,53 @@
 "use client";
 
-import { createContext, useCallback, useContext, useMemo } from "react";
-import { speak, type Accent } from "@/lib/tts/speech";
+import { createContext, useCallback, useContext, useMemo, useSyncExternalStore } from "react";
+import { getSavedRate, setSavedRate, speak, subscribeRate, type Accent } from "@/lib/tts/speech";
 
-type SpeechSettings = { accent: Accent; rate: number; autoPlay: boolean };
+type SpeechSettings = {
+  accent: Accent;
+  rate: number;
+  autoPlay: boolean;
+  soundEffects: boolean;
+  setRate: (rate: number) => void;
+};
 
-const SpeechContext = createContext<SpeechSettings>({ accent: "en-US", rate: 1, autoPlay: true });
+const SpeechContext = createContext<SpeechSettings>({
+  accent: "en-US",
+  rate: 1,
+  autoPlay: true,
+  soundEffects: true,
+  setRate: () => {},
+});
 
-/** Truyền cài đặt phát âm của người dùng (giọng, tốc độ, tự phát) xuống các component client. */
+/**
+ * Cài đặt phát âm cho các component client. Tốc độ đọc có thể chỉnh nhanh ngay trong app
+ * (lưu trên thiết bị, ưu tiên hơn giá trị trong tài khoản).
+ */
 export function SpeechProvider({
   accent,
   rate,
   autoPlay,
+  soundEffects = true,
   children,
 }: {
   accent: string;
   rate: number;
   autoPlay: boolean;
+  soundEffects?: boolean;
   children: React.ReactNode;
 }) {
+  const localRate = useSyncExternalStore(subscribeRate, getSavedRate, () => null);
+  const setRate = useCallback((r: number) => setSavedRate(r), []);
+
   const value = useMemo<SpeechSettings>(
-    () => ({ accent: accent === "en-GB" ? "en-GB" : "en-US", rate, autoPlay }),
-    [accent, rate, autoPlay],
+    () => ({
+      accent: accent === "en-GB" ? "en-GB" : "en-US",
+      rate: localRate ?? rate,
+      autoPlay,
+      soundEffects,
+      setRate,
+    }),
+    [accent, rate, localRate, autoPlay, soundEffects, setRate],
   );
   return <SpeechContext value={value}>{children}</SpeechContext>;
 }
@@ -35,7 +61,7 @@ export function useSpeech() {
         rate: (opts?.rate ?? 1) * settings.rate,
         audioUrl: opts?.audioUrl,
       }),
-    [settings],
+    [settings.accent, settings.rate],
   );
   return { ...settings, say };
 }

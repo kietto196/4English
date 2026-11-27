@@ -4,13 +4,16 @@
 export type Accent = "en-US" | "en-GB";
 export type SpeakOptions = { accent?: Accent; rate?: number; audioUrl?: string | null };
 
+const VOICE_KEY = "4e.voice";
+const RATE_KEY = "4e.rate";
+
 let cachedVoices: SpeechSynthesisVoice[] = [];
 
 function hasSynth(): boolean {
   return typeof window !== "undefined" && "speechSynthesis" in window;
 }
 
-function loadVoices(): Promise<SpeechSynthesisVoice[]> {
+export function loadVoices(): Promise<SpeechSynthesisVoice[]> {
   if (!hasSynth()) return Promise.resolve([]);
   const now = window.speechSynthesis.getVoices();
   if (now.length) {
@@ -23,19 +26,107 @@ function loadVoices(): Promise<SpeechSynthesisVoice[]> {
       resolve(cachedVoices);
     };
     window.speechSynthesis.addEventListener("voiceschanged", done, { once: true });
-    setTimeout(done, 800); // một số trình duyệt không bắn sự kiện
+    setTimeout(done, 1000); // một số trình duyệt không bắn sự kiện
   });
 }
 
-/** Chọn giọng phù hợp nhất: đúng accent → giọng "chất lượng cao" → bất kỳ giọng tiếng Anh. */
+// Giọng nữ, rõ, dễ nghe trên các nền tảng phổ biến (xếp theo độ ưu tiên).
+const PREFERRED_FEMALE = [
+  "aria", // Microsoft Aria (Edge, Natural)
+  "jenny",
+  "ava",
+  "emma",
+  "michelle",
+  "google us english", // Chrome
+  "samantha", // macOS / iOS
+  "allison",
+  "susan",
+  "zoe",
+  "nicky",
+  "joanna",
+  "salli",
+  "kendra",
+  "libby", // en-GB (Edge)
+  "sonia",
+  "google uk english female",
+  "serena",
+  "kate",
+  "martha",
+];
+const MALE_HINTS =
+  /\b(male|alex|fred|daniel|tom|aaron|guy|davis|andrew|brian|christopher|eric|roger|steffan|ralph|junior|albert|bruce|arthur|oliver|ryan|thomas|george|reed|rocko|grandpa)\b/i;
+
+/** Điểm chất lượng của một giọng cho accent mong muốn (cao hơn = tốt hơn). */
+export function scoreVoice(v: SpeechSynthesisVoice, accent: Accent): number {
+  const lang = v.lang.replace("_", "-").toLowerCase();
+  const name = v.name.toLowerCase();
+  if (!lang.startsWith("en")) return -1;
+  let s = 0;
+  if (lang === accent.toLowerCase()) s += 100;
+  const idx = PREFERRED_FEMALE.findIndex((n) => name.includes(n));
+  if (idx >= 0) s += 60 - idx;
+  if (/natural|neural|online|premium|enhanced/.test(name)) s += 40;
+  if (/female/.test(name)) s += 20;
+  if (MALE_HINTS.test(name) && !/female/.test(name)) s -= 80;
+  if (/compact|eloquence|novelty|bad news|bells|bubbles|whisper|zarvox|trinoids|cellos|organ/.test(name))
+    s -= 200;
+  if (v.localService) s += 2;
+  return s;
+}
+
+export function rankVoices(voices: SpeechSynthesisVoice[], accent: Accent): SpeechSynthesisVoice[] {
+  return voices
+    .map((v) => ({ v, s: scoreVoice(v, accent) }))
+    .filter((x) => x.s >= 0)
+    .sort((a, b) => b.s - a.s)
+    .map((x) => x.v);
+}
+
+/** Giọng đã chọn trên thiết bị này (nếu còn), nếu không thì giọng tốt nhất. */
 export function pickVoice(voices: SpeechSynthesisVoice[], accent: Accent): SpeechSynthesisVoice | null {
-  const norm = (l: string) => l.replace("_", "-").toLowerCase();
-  const exact = voices.filter((v) => norm(v.lang) === accent.toLowerCase());
-  const preferred = (list: SpeechSynthesisVoice[]) =>
-    list.find((v) => /natural|neural|premium|enhanced|google|samantha|daniel/i.test(v.name)) ?? list[0];
-  if (exact.length) return preferred(exact);
-  const anyEn = voices.filter((v) => norm(v.lang).startsWith("en"));
-  return anyEn.length ? preferred(anyEn) : null;
+  const saved = getSavedVoiceName();
+  if (saved) {
+    const v = voices.find((x) => x.name === saved);
+    if (v) return v;
+  }
+  return rankVoices(voices, accent)[0] ?? null;
+}
+
+function safeGet(key: string): string | null {
+  try {
+    return window.localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+function safeSet(key: string, value: string | null) {
+  try {
+    if (value === null) window.localStorage.removeItem(key);
+    else window.localStorage.setItem(key, value);
+  } catch {
+    /* chế độ riêng tư: bỏ qua */
+  }
+}
+
+export const getSavedVoiceName = () => (typeof window === "undefined" ? null : safeGet(VOICE_KEY));
+export const setSavedVoiceName = (name: string | null) => safeSet(VOICE_KEY, name);
+export function getSavedRate(): number | null {
+  if (typeof window === "undefined") return null;
+  const v = Number(safeGet(RATE_KEY));
+  return Number.isFinite(v) && v >= 0.5 && v <= 1.5 ? v : null;
+}
+export function setSavedRate(rate: number | null) {
+  safeSet(RATE_KEY, rate === null ? null : String(rate));
+  window.dispatchEvent(new Event("4e:rate"));
+}
+/** Đăng ký nghe thay đổi tốc độ đọc (dùng với useSyncExternalStore). */
+export function subscribeRate(cb: () => void) {
+  window.addEventListener("4e:rate", cb);
+  window.addEventListener("storage", cb);
+  return () => {
+    window.removeEventListener("4e:rate", cb);
+    window.removeEventListener("storage", cb);
+  };
 }
 
 const audioCache = new Map<string, string | null>();
@@ -95,9 +186,10 @@ export async function speak(text: string, opts: SpeakOptions = {}): Promise<bool
     u.voice = voice;
     u.lang = voice.lang;
     u.rate = rate;
+    u.pitch = 1;
     return new Promise((resolve) => {
       u.onend = () => resolve(true);
-      u.onerror = () => resolve(false);
+      u.onerror = (e) => resolve(e.error === "interrupted" || e.error === "canceled");
       window.speechSynthesis.speak(u);
     });
   }
