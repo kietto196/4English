@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "I need to have my car ___ before the trip.", "options": ["service", "serviced", "servicing", "to service"], "answer": "serviced", "explanation": "have + vật + V3: have my car serviced." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "The manager had his secretary ___ the meeting.", "options": ["arrange", "arranged", "to arrange", "arranging"], "answer": "arrange", "explanation": "have + người + V nguyên mẫu." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "I finally got my roommate ___ the dishes.", "options": ["wash", "washed", "to wash", "washing"], "answer": "to wash", "explanation": "get + người + to V." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "She ___ her bag stolen at the market.", "options": ["had", "made", "let", "did"], "answer": "had", "explanation": "have + vật + V3 cho sự việc không may xảy ra với mình." },
+  { "key": "mc-5", "type": "MULTIPLE_CHOICE", "prompt": "My parents never ___ me stay out after 10 p.m.", "options": ["made", "let", "got", "had"], "answer": "let", "explanation": "let + người + V = cho phép." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "We're having our house ___ (paint) next week.", "answer": ["painted"], "explanation": "have + vật + V3: painted." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "Where do you usually get your hair ___ (cut)?", "answer": ["cut"], "explanation": "get + vật + V3; cut có V3 là cut." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "The teacher made the students ___ (rewrite) their essays.", "answer": ["rewrite"], "explanation": "make + người + V nguyên mẫu." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Tôi đã thuê người dịch bức thư.", "options": ["I", "had", "the letter", "translated."], "answer": ["I had the letter translated."], "explanation": "have + vật + V3." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[I'll] [have] [the technician] [checks] your computer.", "answer": { "index": 3, "fix": ["check"] }, "explanation": "have + người + V nguyên mẫu: check." },
+  { "key": "tr-1", "type": "TRANSFORM", "prompt": "A mechanic repaired my motorbike yesterday.", "options": { "instruction": "Viết lại dùng thể nhờ bảo với had", "start": "I had" }, "answer": ["I had my motorbike repaired yesterday.", "I had my motorbike repaired by a mechanic yesterday."], "explanation": "have + vật + V3." },
+  { "key": "match-1", "type": "MATCH", "prompt": "", "options": { "left": ["I had my teeth", "I'll have my assistant", "She got her friend", "They let their kids"], "right": ["checked by the dentist.", "send you the details.", "to lend her some money.", "play video games on weekends."] }, "explanation": "have + vật + V3; have + người + V; get + người + to V; let + người + V." }
+]

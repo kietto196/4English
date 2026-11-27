@@ -1,0 +1,155 @@
+[
+  {
+    "key": "mc-1",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "___ the heavy traffic, she arrived on time.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+    ],
+    "answer": "Despite",
+    "explanation": "Sau chỗ trống là cụm danh từ (the heavy traffic) và nghĩa nhượng bộ → Despite."
+  },
+  {
+    "key": "mc-2",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "The event was cancelled ___ the storm.",
+    "options": [
+      "because",
+      "due to",
+      "although",
+      "so that"
+    ],
+    "answer": "due to",
+    "explanation": "Nguyên nhân + danh từ → due to."
+  },
+  {
+    "key": "mc-3",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "The hotel was expensive. ___, the service was excellent.",
+    "options": [
+      "Therefore",
+      "However",
+      "Because",
+      "Despite"
+    ],
+    "answer": "However",
+    "explanation": "Nối hai câu độc lập mang nghĩa tương phản → However."
+  },
+  {
+    "key": "mc-4",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "He spoke slowly ___ everyone could understand him.",
+    "options": [
+      "so that",
+      "in order to",
+      "because of",
+      "although"
+    ],
+    "answer": "so that",
+    "explanation": "Mục đích + mệnh đề (everyone could…) → so that."
+  },
+  {
+    "key": "mc-5",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "Profits rose by 20%; ___, all staff received a bonus.",
+    "options": [
+      "however",
+      "as a result",
+      "although",
+      "despite"
+    ],
+    "answer": "as a result",
+    "explanation": "Quan hệ kết quả giữa hai câu → as a result."
+  },
+  {
+    "key": "fill-1",
+    "type": "FILL_BLANK",
+    "prompt": "___ she was tired, she kept working.",
+    "answer": [
+      "Although",
+      "Though",
+      "Even though"
+    ],
+    "explanation": "Nhượng bộ + mệnh đề → Although / Though / Even though."
+  },
+  {
+    "key": "fill-2",
+    "type": "FILL_BLANK",
+    "prompt": "We left early in ___ to avoid the traffic.",
+    "answer": [
+      "order"
+    ],
+    "explanation": "in order to + V: chỉ mục đích."
+  },
+  {
+    "key": "fill-3",
+    "type": "FILL_BLANK",
+    "prompt": "I stayed at home because ___ my cold.",
+    "answer": [
+      "of"
+    ],
+    "explanation": "because of + danh từ (my cold)."
+  },
+  {
+    "key": "wo-1",
+    "type": "WORD_ORDER",
+    "prompt": "Mặc dù đã cố gắng, anh ấy vẫn trượt kỳ thi.",
+    "options": [
+      "Despite",
+      "trying hard,",
+      "he",
+      "failed",
+      "the exam."
+    ],
+    "answer": [
+      "Despite trying hard, he failed the exam."
+    ],
+    "explanation": "Despite + V-ing."
+  },
+  {
+    "key": "err-1",
+    "type": "ERROR_CORRECTION",
+    "prompt": "[We arrived late] [because of] [the train] [was delayed].",
+    "answer": {
+      "index": 1,
+      "fix": [
+        "because",
+        "as",
+        "since"
+      ]
+    },
+    "explanation": "Sau đó là mệnh đề (the train was delayed) → because, không dùng because of."
+  },
+  {
+    "key": "err-2",
+    "type": "ERROR_CORRECTION",
+    "prompt": "[In spite of] [the price] [was high], [many people] bought it.",
+    "answer": {
+      "index": 0,
+      "fix": [
+        "Although",
+        "Though",
+        "Even though"
+      ]
+    },
+    "explanation": "Sau chỗ đó là mệnh đề (the price was high) → Although."
+  },
+  {
+    "key": "tr-1",
+    "type": "TRANSFORM",
+    "prompt": "Although he was ill, he went to work.",
+    "options": {
+      "instruction": "Viết lại dùng despite",
+      "start": "Despite"
+    },
+    "answer": [
+      "Despite being ill, he went to work.",
+      "Despite his illness, he went to work.",
+      "Despite the fact that he was ill, he went to work."
+    ],
+    "explanation": "Although + mệnh đề → Despite + V-ing / danh từ."
+  }
+]
