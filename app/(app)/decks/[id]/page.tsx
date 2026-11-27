@@ -91,7 +91,12 @@ export default async function DeckDetailPage({ params }: PageProps<"/decks/[id]"
         aria-label={`${vi.deck.learned} ${learned}/${total}`}
       />
 
-      <DeckActions deckId={deck.id} isSystem={isSystem} inLibrary={deck.userDecks.length > 0} />
+      <DeckActions
+        deckId={deck.id}
+        isSystem={isSystem}
+        isOwner={deck.ownerId === user.id}
+        inLibrary={deck.userDecks.length > 0}
+      />
 
       <section>
         <h2 className="mb-3 text-lg font-semibold">

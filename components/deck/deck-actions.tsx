@@ -6,9 +6,11 @@ import {
   BookmarkCheck,
   BookmarkPlus,
   Copy,
+  Download,
   Dumbbell,
   Gamepad2,
   GraduationCap,
+  Pencil,
   RotateCcw,
 } from "lucide-react";
 import { toast } from "sonner";
@@ -19,10 +21,12 @@ import { vi } from "@/lib/i18n/vi";
 export function DeckActions({
   deckId,
   isSystem,
+  isOwner,
   inLibrary,
 }: {
   deckId: string;
   isSystem: boolean;
+  isOwner: boolean;
   inLibrary: boolean;
 }) {
   const [pending, startTransition] = useTransition();
@@ -74,6 +78,18 @@ export function DeckActions({
             {inLibrary ? vi.deck.inLibrary : vi.deck.addToLibrary}
           </Button>
         )}
+        {isOwner && (
+          <Button asChild variant="outline" className="h-11 rounded-xl px-4">
+            <Link href={`/decks/${deckId}/edit`}>
+              <Pencil /> {vi.deck.edit}
+            </Link>
+          </Button>
+        )}
+        <Button asChild variant="outline" className="h-11 rounded-xl px-4">
+          <a href={`/decks/${deckId}/export`} download>
+            <Download /> {vi.deck.exportCsv}
+          </a>
+        </Button>
         <Button
           variant="outline"
           className="h-11 rounded-xl px-4"
