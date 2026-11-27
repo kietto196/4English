@@ -1,0 +1,237 @@
+{
+  "slug": "airline-airport",
+  "title": "Hàng không & sân bay",
+  "description": "Từ vựng tiếng Anh cho nhân viên sân bay và tiếp viên: làm thủ tục, an ninh, lên máy bay và trên chuyến bay.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Sân bay",
+  "emoji": "🛫",
+  "words": [
+    {
+      "term": "boarding pass",
+      "phonetic": "/ˈbɔːdɪŋ pɑːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thẻ lên máy bay",
+      "meaningEn": "a card or ticket that allows you to get on a plane",
+      "example": "Please show your boarding pass and passport at the gate.",
+      "exampleVi": "Vui lòng xuất trình thẻ lên máy bay và hộ chiếu tại cửa.",
+      "synonyms": []
+    },
+    {
+      "term": "terminal",
+      "phonetic": "/ˈtɜːmɪnl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà ga (sân bay)",
+      "meaningEn": "a building at an airport where passengers arrive and leave",
+      "example": "International flights leave from Terminal 2.",
+      "exampleVi": "Các chuyến bay quốc tế khởi hành từ Nhà ga 2.",
+      "synonyms": []
+    },
+    {
+      "term": "arrival",
+      "phonetic": "/əˈraɪvl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đến nơi, chuyến đến",
+      "meaningEn": "the act of reaching a place",
+      "example": "Our expected arrival time in Da Nang is 10:45.",
+      "exampleVi": "Giờ đến Đà Nẵng dự kiến của chúng ta là 10 giờ 45.",
+      "synonyms": []
+    },
+    {
+      "term": "gate",
+      "phonetic": "/ɡeɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa ra máy bay",
+      "meaningEn": "the place in an airport where passengers get on a plane",
+      "example": "Flight VN 213 is now boarding at gate 12.",
+      "exampleVi": "Chuyến bay VN 213 đang mời khách lên máy bay tại cửa số 12.",
+      "synonyms": []
+    },
+    {
+      "term": "connecting flight",
+      "phonetic": "/kəˌnektɪŋ ˈflaɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến bay nối chuyến",
+      "meaningEn": "a second flight you take to finish your journey",
+      "example": "Hurry, or you will miss your connecting flight to Bangkok.",
+      "exampleVi": "Nhanh lên, kẻo bạn lỡ chuyến bay nối chuyến đi Bangkok.",
+      "synonyms": [
+        "connection"
+      ]
+    },
+    {
+      "term": "baggage claim",
+      "phonetic": "/ˈbæɡɪdʒ kleɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khu nhận hành lý",
+      "meaningEn": "the area where passengers collect their bags after a flight",
+      "example": "You can collect your suitcase at baggage claim belt 3.",
+      "exampleVi": "Quý khách có thể lấy vali ở băng chuyền hành lý số 3.",
+      "synonyms": [
+        "baggage reclaim"
+      ]
+    },
+    {
+      "term": "carry-on",
+      "phonetic": "/ˈkæri ɒn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lý xách tay",
+      "meaningEn": "a small bag you can take with you onto a plane",
+      "example": "Each passenger may bring one carry-on of up to seven kilos.",
+      "exampleVi": "Mỗi hành khách được mang một kiện hành lý xách tay tối đa bảy ký.",
+      "synonyms": [
+        "hand luggage"
+      ]
+    },
+    {
+      "term": "check-in counter",
+      "phonetic": "/ˈtʃek ɪn ˌkaʊntə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quầy làm thủ tục",
+      "meaningEn": "the desk at an airport where you show your ticket and leave your bags",
+      "example": "The check-in counter for this flight closes 40 minutes before departure.",
+      "exampleVi": "Quầy làm thủ tục cho chuyến bay này đóng cửa 40 phút trước giờ khởi hành.",
+      "synonyms": [
+        "check-in desk"
+      ]
+    },
+    {
+      "term": "immigration",
+      "phonetic": "/ˌɪmɪˈɡreɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khu xuất nhập cảnh",
+      "meaningEn": "the place where officers check passports and visas",
+      "example": "The queue at immigration was very long this morning.",
+      "exampleVi": "Hàng chờ ở khu nhập cảnh sáng nay rất dài.",
+      "synonyms": [
+        "passport control"
+      ]
+    },
+    {
+      "term": "flight attendant",
+      "phonetic": "/ˈflaɪt əˌtendənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiếp viên hàng không",
+      "meaningEn": "a person who looks after passengers on a plane",
+      "example": "The flight attendant showed us how to use the life jacket.",
+      "exampleVi": "Tiếp viên hàng không hướng dẫn chúng tôi cách dùng áo phao.",
+      "synonyms": [
+        "cabin crew"
+      ]
+    },
+    {
+      "term": "overhead bin",
+      "phonetic": "/ˌəʊvəhed ˈbɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hộc để hành lý phía trên",
+      "meaningEn": "a storage space above the seats on a plane",
+      "example": "Please put your bag in the overhead bin, not on the floor.",
+      "exampleVi": "Vui lòng để túi trong hộc hành lý phía trên, đừng để dưới sàn.",
+      "synonyms": [
+        "overhead locker"
+      ]
+    },
+    {
+      "term": "runway",
+      "phonetic": "/ˈrʌnweɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đường băng",
+      "meaningEn": "a long road where planes take off and land",
+      "example": "The plane is moving slowly towards the runway.",
+      "exampleVi": "Máy bay đang di chuyển chậm về phía đường băng.",
+      "synonyms": [
+        "airstrip"
+      ]
+    },
+    {
+      "term": "land",
+      "phonetic": "/lænd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hạ cánh",
+      "meaningEn": "to come down from the air onto the ground",
+      "example": "We landed safely at Tan Son Nhat Airport.",
+      "exampleVi": "Chúng tôi đã hạ cánh an toàn xuống sân bay Tân Sơn Nhất.",
+      "synonyms": [
+        "touch down"
+      ]
+    },
+    {
+      "term": "baggage allowance",
+      "phonetic": "/ˈbæɡɪdʒ əˌlaʊəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lượng hành lý được phép mang",
+      "meaningEn": "the weight of bags you can take without paying extra",
+      "example": "Your ticket has a baggage allowance of 23 kilos.",
+      "exampleVi": "Vé của bạn có hạn mức hành lý ký gửi 23 ký.",
+      "synonyms": []
+    },
+    {
+      "term": "fasten",
+      "phonetic": "/ˈfɑːsn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thắt, cài chặt",
+      "meaningEn": "to close or tie something firmly",
+      "example": "Please fasten your seat belts and return your seats to the upright position.",
+      "exampleVi": "Vui lòng thắt dây an toàn và dựng thẳng lưng ghế.",
+      "synonyms": [
+        "buckle"
+      ]
+    },
+    {
+      "term": "security check",
+      "phonetic": "/sɪˈkjʊərəti tʃek/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kiểm tra an ninh",
+      "meaningEn": "the place where bags and people are checked for dangerous items",
+      "example": "Take your laptop out of your bag at the security check.",
+      "exampleVi": "Lấy máy tính xách tay ra khỏi túi ở khu kiểm tra an ninh.",
+      "synonyms": [
+        "screening"
+      ]
+    },
+    {
+      "term": "emergency exit",
+      "phonetic": "/ɪˈmɜːdʒənsi ˌeksɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa thoát hiểm",
+      "meaningEn": "a door used to leave quickly when there is danger",
+      "example": "Passengers sitting by the emergency exit must be able to help others.",
+      "exampleVi": "Hành khách ngồi cạnh cửa thoát hiểm phải có khả năng hỗ trợ người khác.",
+      "synonyms": []
+    },
+    {
+      "term": "turbulence",
+      "phonetic": "/ˈtɜːbjələns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhiễu động không khí, sự rung lắc",
+      "meaningEn": "sudden movements of air that shake a plane",
+      "example": "We are experiencing some turbulence, so please return to your seats.",
+      "exampleVi": "Máy bay đang gặp nhiễu động, xin quý khách trở về chỗ ngồi.",
+      "synonyms": []
+    },
+    {
+      "term": "excess baggage",
+      "phonetic": "/ˌekses ˈbæɡɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lý quá cước",
+      "meaningEn": "bags that weigh more than the airline allows",
+      "example": "You will need to pay for excess baggage at the counter.",
+      "exampleVi": "Bạn sẽ phải trả phí hành lý quá cước tại quầy.",
+      "synonyms": [
+        "overweight luggage"
+      ]
+    },
+    {
+      "term": "announcement",
+      "phonetic": "/əˈnaʊnsmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thông báo",
+      "meaningEn": "a public statement giving information",
+      "example": "Listen carefully to the announcement about your gate change.",
+      "exampleVi": "Hãy nghe kỹ thông báo về việc đổi cửa lên máy bay.",
+      "synonyms": [
+        "notice"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "slug": "it-cybersecurity",
+  "title": "CNTT: An ninh mạng",
+  "description": "Từ vựng về các mối đe dọa trên mạng, cách bảo vệ dữ liệu và tài khoản trong môi trường làm việc.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "CNTT",
+  "emoji": "🔐",
+  "words": [
+    {
+      "term": "malware",
+      "phonetic": "/ˈmælweə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phần mềm độc hại",
+      "meaningEn": "software designed to harm a computer or steal data",
+      "example": "Never download cracked software because it often contains malware.",
+      "exampleVi": "Đừng bao giờ tải phần mềm bẻ khóa vì nó thường chứa phần mềm độc hại.",
+      "synonyms": [
+        "virus"
+      ]
+    },
+    {
+      "term": "phishing",
+      "phonetic": "/ˈfɪʃɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lừa đảo giả mạo (qua email, tin nhắn)",
+      "meaningEn": "tricking people into giving personal information through fake messages",
+      "example": "The email looked like it came from our bank, but it was phishing.",
+      "exampleVi": "Email trông như từ ngân hàng của chúng tôi, nhưng thực ra là lừa đảo giả mạo.",
+      "synonyms": []
+    },
+    {
+      "term": "encrypt",
+      "phonetic": "/ɪnˈkrɪpt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mã hóa",
+      "meaningEn": "to change data into a secret code",
+      "example": "The app encrypts every message so only the receiver can read it.",
+      "exampleVi": "Ứng dụng mã hóa mọi tin nhắn để chỉ người nhận đọc được.",
+      "synonyms": [
+        "encode"
+      ]
+    },
+    {
+      "term": "firewall",
+      "phonetic": "/ˈfaɪəwɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tường lửa",
+      "meaningEn": "a system that blocks unwanted network traffic",
+      "example": "The firewall blocked several attacks on our server last night.",
+      "exampleVi": "Tường lửa đã chặn nhiều cuộc tấn công vào máy chủ của chúng tôi đêm qua.",
+      "synonyms": []
+    },
+    {
+      "term": "vulnerability",
+      "phonetic": "/ˌvʌlnərəˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lỗ hổng bảo mật",
+      "meaningEn": "a weakness that attackers can use",
+      "example": "Researchers found a serious vulnerability in the old version of the app.",
+      "exampleVi": "Các nhà nghiên cứu phát hiện một lỗ hổng bảo mật nghiêm trọng trong phiên bản cũ của ứng dụng.",
+      "synonyms": [
+        "weakness",
+        "flaw"
+      ]
+    },
+    {
+      "term": "intrusion",
+      "phonetic": "/ɪnˈtruːʒn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự xâm nhập trái phép",
+      "meaningEn": "entering a system without permission",
+      "example": "The firewall logged an intrusion from an unknown IP address at 2 a.m.",
+      "exampleVi": "Tường lửa ghi nhận một vụ xâm nhập trái phép từ địa chỉ IP lạ lúc 2 giờ sáng.",
+      "synonyms": [
+        "break-in"
+      ]
+    },
+    {
+      "term": "authentication",
+      "phonetic": "/ɔːˌθentɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xác thực",
+      "meaningEn": "the process of proving who you are",
+      "example": "Two-step authentication makes your email account much safer.",
+      "exampleVi": "Xác thực hai bước giúp tài khoản email của bạn an toàn hơn nhiều.",
+      "synonyms": [
+        "verification"
+      ]
+    },
+    {
+      "term": "hacker",
+      "phonetic": "/ˈhækə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tin tặc",
+      "meaningEn": "a person who breaks into computer systems",
+      "example": "A hacker used a weak password to enter the company network.",
+      "exampleVi": "Một tin tặc đã dùng mật khẩu yếu để xâm nhập mạng của công ty.",
+      "synonyms": [
+        "attacker"
+      ]
+    },
+    {
+      "term": "credentials",
+      "phonetic": "/krəˈdenʃlz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thông tin đăng nhập",
+      "meaningEn": "a username and password used to log in",
+      "example": "Never share your login credentials with anyone, even a colleague.",
+      "exampleVi": "Đừng bao giờ chia sẻ thông tin đăng nhập với bất kỳ ai, kể cả đồng nghiệp.",
+      "synonyms": [
+        "login details"
+      ]
+    },
+    {
+      "term": "ransomware",
+      "phonetic": "/ˈrænsəmweə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mã độc tống tiền",
+      "meaningEn": "malware that locks files until money is paid",
+      "example": "Ransomware locked all the files at the clinic for three days.",
+      "exampleVi": "Mã độc tống tiền đã khóa toàn bộ tệp tại phòng khám suốt ba ngày.",
+      "synonyms": []
+    },
+    {
+      "term": "backup",
+      "phonetic": "/ˈbækʌp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản sao lưu",
+      "meaningEn": "a copy of data kept in case the original is lost",
+      "example": "Thanks to a recent backup, we restored all the files in an hour.",
+      "exampleVi": "Nhờ bản sao lưu gần đây, chúng tôi đã khôi phục toàn bộ tệp trong một giờ.",
+      "synonyms": [
+        "copy"
+      ]
+    },
+    {
+      "term": "patch",
+      "phonetic": "/pætʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản vá",
+      "meaningEn": "a small update that fixes a problem in software",
+      "example": "Install the security patch as soon as it is available.",
+      "exampleVi": "Hãy cài bản vá bảo mật ngay khi có.",
+      "synonyms": [
+        "fix",
+        "update"
+      ]
+    },
+    {
+      "term": "threat",
+      "phonetic": "/θret/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mối đe dọa",
+      "meaningEn": "something that could cause harm",
+      "example": "Weak passwords are the biggest threat to small businesses.",
+      "exampleVi": "Mật khẩu yếu là mối đe dọa lớn nhất đối với doanh nghiệp nhỏ.",
+      "synonyms": [
+        "danger",
+        "risk"
+      ]
+    },
+    {
+      "term": "suspicious",
+      "phonetic": "/səˈspɪʃəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đáng ngờ",
+      "meaningEn": "seeming wrong or dishonest",
+      "example": "Do not click suspicious links in messages from strangers.",
+      "exampleVi": "Đừng bấm vào các đường link đáng ngờ trong tin nhắn từ người lạ.",
+      "synonyms": [
+        "dubious"
+      ]
+    },
+    {
+      "term": "compromise",
+      "phonetic": "/ˈkɒmprəmaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xâm phạm, làm lộ",
+      "meaningEn": "to make a system or account unsafe",
+      "example": "Attackers compromised the account and sent spam to all its contacts.",
+      "exampleVi": "Kẻ tấn công đã xâm phạm tài khoản và gửi thư rác tới toàn bộ danh bạ.",
+      "synonyms": [
+        "hack"
+      ]
+    },
+    {
+      "term": "privacy",
+      "phonetic": "/ˈprɪvəsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quyền riêng tư",
+      "meaningEn": "the right to keep personal information private",
+      "example": "Many users worry about their privacy when apps ask for their location.",
+      "exampleVi": "Nhiều người dùng lo lắng về quyền riêng tư khi ứng dụng xin truy cập vị trí.",
+      "synonyms": []
+    },
+    {
+      "term": "unauthorised",
+      "phonetic": "/ʌnˈɔːθəraɪzd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "trái phép, không được phép",
+      "meaningEn": "without official permission",
+      "example": "The system alerts us when someone makes an unauthorised login attempt.",
+      "exampleVi": "Hệ thống cảnh báo chúng tôi khi có người cố đăng nhập trái phép.",
+      "synonyms": [
+        "illegal"
+      ]
+    },
+    {
+      "term": "scam",
+      "phonetic": "/skæm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trò lừa đảo",
+      "meaningEn": "a dishonest plan to get money from people",
+      "example": "The call about a prize was a scam to steal bank details.",
+      "exampleVi": "Cuộc gọi báo trúng thưởng là trò lừa đảo để đánh cắp thông tin ngân hàng.",
+      "synonyms": [
+        "fraud"
+      ]
+    },
+    {
+      "term": "antivirus",
+      "phonetic": "/ˈæntivaɪrəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phần mềm diệt virus",
+      "meaningEn": "software that finds and removes harmful programs",
+      "example": "Keep your antivirus updated, or it cannot detect new threats.",
+      "exampleVi": "Hãy cập nhật phần mềm diệt virus, nếu không nó không thể phát hiện các mối đe dọa mới.",
+      "synonyms": []
+    },
+    {
+      "term": "spyware",
+      "phonetic": "/ˈspaɪweə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phần mềm gián điệp",
+      "meaningEn": "software that secretly records what you do on a device",
+      "example": "The free game installed spyware that recorded every key she pressed.",
+      "exampleVi": "Trò chơi miễn phí đã cài phần mềm gián điệp ghi lại mọi phím cô ấy bấm.",
+      "synonyms": []
+    }
+  ]
+}

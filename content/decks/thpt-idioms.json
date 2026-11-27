@@ -1,0 +1,245 @@
+{
+  "slug": "thpt-idioms",
+  "title": "THPT: Thành ngữ hay thi",
+  "description": "Những thành ngữ tiếng Anh hay xuất hiện trong đề THPT, giải nghĩa dễ hiểu kèm ví dụ đời thường.",
+  "category": "THPT",
+  "level": "Lớp 12",
+  "topic": "Thành ngữ",
+  "emoji": "🎯",
+  "words": [
+    {
+      "term": "rain cats and dogs",
+      "phonetic": "/ˌreɪn ˌkæts ən ˈdɒɡz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "mưa như trút nước",
+      "meaningEn": "to rain very heavily",
+      "example": "It was raining cats and dogs, so we stayed inside all afternoon.",
+      "exampleVi": "Trời mưa như trút nước nên chúng tôi ở trong nhà suốt buổi chiều.",
+      "synonyms": [
+        "pour"
+      ]
+    },
+    {
+      "term": "break the ice",
+      "phonetic": "/ˌbreɪk ði ˈaɪs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "phá vỡ bầu không khí ngại ngùng",
+      "meaningEn": "to make people feel relaxed when they first meet",
+      "example": "Our teacher told a funny story to break the ice on the first day.",
+      "exampleVi": "Thầy giáo kể một câu chuyện vui để phá tan không khí ngại ngùng trong ngày đầu.",
+      "synonyms": []
+    },
+    {
+      "term": "once in a blue moon",
+      "phonetic": "/ˌwʌns ɪn ə ˌbluː ˈmuːn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "hiếm khi, năm thì mười hoạ",
+      "meaningEn": "very rarely",
+      "example": "My brother lives in Germany, so we see him once in a blue moon.",
+      "exampleVi": "Anh trai tôi sống ở Đức nên năm thì mười hoạ chúng tôi mới gặp anh ấy.",
+      "synonyms": [
+        "rarely",
+        "hardly ever"
+      ]
+    },
+    {
+      "term": "hit the books",
+      "phonetic": "/ˌhɪt ðə ˈbʊks/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "học hành chăm chỉ, cắm đầu vào học",
+      "meaningEn": "to study hard",
+      "example": "With the exam only two weeks away, it's time to hit the books.",
+      "exampleVi": "Chỉ còn hai tuần nữa là thi, đã đến lúc phải học hành chăm chỉ.",
+      "synonyms": [
+        "study hard"
+      ]
+    },
+    {
+      "term": "all ears",
+      "phonetic": "/ˌɔːl ˈɪəz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "lắng nghe chăm chú",
+      "meaningEn": "listening carefully and with interest",
+      "example": "Tell me about your trip to Sa Pa, I'm all ears.",
+      "exampleVi": "Kể mình nghe về chuyến đi Sa Pa đi, mình đang nghe đây.",
+      "synonyms": [
+        "attentive"
+      ]
+    },
+    {
+      "term": "a storm in a teacup",
+      "phonetic": "/ə ˌstɔːm ɪn ə ˈtiːkʌp/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chuyện bé xé ra to",
+      "meaningEn": "a lot of anger or worry about something unimportant",
+      "example": "Their argument over the TV remote was just a storm in a teacup.",
+      "exampleVi": "Cuộc cãi nhau vì cái điều khiển ti vi chỉ là chuyện bé xé ra to.",
+      "synonyms": []
+    },
+    {
+      "term": "the last straw",
+      "phonetic": "/ðə ˌlɑːst ˈstrɔː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "giọt nước tràn ly",
+      "meaningEn": "the final problem that makes someone lose patience",
+      "example": "Being late for the third time was the last straw for our coach.",
+      "exampleVi": "Lần đi muộn thứ ba là giọt nước tràn ly đối với huấn luyện viên.",
+      "synonyms": []
+    },
+    {
+      "term": "turn over a new leaf",
+      "phonetic": "/ˌtɜːn ˌəʊvər ə ˌnjuː ˈliːf/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "làm lại cuộc đời, thay đổi để tốt hơn",
+      "meaningEn": "to start behaving in a better way",
+      "example": "After failing the mock exam, Long decided to turn over a new leaf.",
+      "exampleVi": "Sau khi trượt bài thi thử, Long quyết tâm thay đổi bản thân.",
+      "synonyms": [
+        "make a fresh start"
+      ]
+    },
+    {
+      "term": "on cloud nine",
+      "phonetic": "/ɒn ˌklaʊd ˈnaɪn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "vui sướng tột độ, lâng lâng hạnh phúc",
+      "meaningEn": "extremely happy",
+      "example": "Mai was on cloud nine when she passed the university entrance exam.",
+      "exampleVi": "Mai vui như bay lên mây khi đỗ đại học.",
+      "synonyms": [
+        "overjoyed",
+        "delighted"
+      ]
+    },
+    {
+      "term": "learn by heart",
+      "phonetic": "/ˌlɜːn baɪ ˈhɑːt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "học thuộc lòng",
+      "meaningEn": "to learn something so you can remember it exactly",
+      "example": "We had to learn by heart a long poem for literature class.",
+      "exampleVi": "Chúng tôi phải học thuộc một bài thơ dài cho tiết Ngữ văn.",
+      "synonyms": [
+        "memorise"
+      ]
+    },
+    {
+      "term": "like a fish out of water",
+      "phonetic": "/laɪk ə ˌfɪʃ aʊt əv ˈwɔːtə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "như cá mắc cạn, lạc lõng",
+      "meaningEn": "uncomfortable because you are in an unfamiliar situation",
+      "example": "On my first day at the new school, I felt like a fish out of water.",
+      "exampleVi": "Ngày đầu tiên ở trường mới, tôi thấy mình lạc lõng như cá mắc cạn.",
+      "synonyms": [
+        "out of place"
+      ]
+    },
+    {
+      "term": "let the cat out of the bag",
+      "phonetic": "/ˌlet ðə ˈkæt aʊt əv ðə ˈbæɡ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "để lộ bí mật",
+      "meaningEn": "to tell a secret by mistake",
+      "example": "Don't let the cat out of the bag about Mum's surprise party.",
+      "exampleVi": "Đừng để lộ bí mật về bữa tiệc bất ngờ dành cho mẹ nhé.",
+      "synonyms": [
+        "reveal a secret"
+      ]
+    },
+    {
+      "term": "at the drop of a hat",
+      "phonetic": "/ət ðə ˌdrɒp əv ə ˈhæt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ngay lập tức, không chút do dự",
+      "meaningEn": "immediately, without needing time to think",
+      "example": "My best friend would help me at the drop of a hat.",
+      "exampleVi": "Bạn thân tôi sẵn sàng giúp tôi ngay lập tức.",
+      "synonyms": [
+        "immediately",
+        "instantly"
+      ]
+    },
+    {
+      "term": "in hot water",
+      "phonetic": "/ɪn ˌhɒt ˈwɔːtə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "gặp rắc rối",
+      "meaningEn": "in trouble",
+      "example": "Nam will be in hot water if his parents see his test results.",
+      "exampleVi": "Nam sẽ gặp rắc rối to nếu bố mẹ thấy kết quả bài kiểm tra.",
+      "synonyms": [
+        "in trouble"
+      ]
+    },
+    {
+      "term": "see eye to eye",
+      "phonetic": "/ˌsiː ˌaɪ tə ˈaɪ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đồng quan điểm",
+      "meaningEn": "to agree with someone",
+      "example": "My sister and I don't always see eye to eye about music.",
+      "exampleVi": "Tôi và chị gái không phải lúc nào cũng đồng quan điểm về âm nhạc.",
+      "synonyms": [
+        "agree"
+      ]
+    },
+    {
+      "term": "a drop in the ocean",
+      "phonetic": "/ə ˌdrɒp ɪn ði ˈəʊʃn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "muối bỏ bể",
+      "meaningEn": "an amount too small to make a real difference",
+      "example": "Our small donation is a drop in the ocean, but it still helps.",
+      "exampleVi": "Khoản quyên góp nhỏ của chúng tôi chỉ như muối bỏ bể, nhưng vẫn có ích.",
+      "synonyms": []
+    },
+    {
+      "term": "in the same boat",
+      "phonetic": "/ɪn ðə ˌseɪm ˈbəʊt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "cùng hoàn cảnh, cùng cảnh ngộ",
+      "meaningEn": "in the same difficult situation as others",
+      "example": "Don't worry about the hard exam, we're all in the same boat.",
+      "exampleVi": "Đừng lo về bài thi khó, tất cả chúng ta đều cùng cảnh ngộ mà.",
+      "synonyms": []
+    },
+    {
+      "term": "get cold feet",
+      "phonetic": "/ˌɡet ˌkəʊld ˈfiːt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chùn bước, mất can đảm vào phút chót",
+      "meaningEn": "to suddenly feel too nervous to do something you planned",
+      "example": "Many students get cold feet just before giving a speech.",
+      "exampleVi": "Nhiều học sinh bỗng chùn bước ngay trước khi phát biểu.",
+      "synonyms": [
+        "lose your nerve"
+      ]
+    },
+    {
+      "term": "make ends meet",
+      "phonetic": "/ˌmeɪk ˌendz ˈmiːt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "kiếm đủ sống, xoay xở cho đủ tiêu",
+      "meaningEn": "to have just enough money for basic needs",
+      "example": "Many workers take a second job to make ends meet.",
+      "exampleVi": "Nhiều công nhân làm thêm một công việc nữa để đủ trang trải cuộc sống.",
+      "synonyms": [
+        "get by"
+      ]
+    },
+    {
+      "term": "out of the blue",
+      "phonetic": "/ˌaʊt əv ðə ˈbluː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "bất ngờ, không báo trước",
+      "meaningEn": "suddenly and unexpectedly",
+      "example": "An old friend called me out of the blue last night.",
+      "exampleVi": "Tối qua một người bạn cũ bất ngờ gọi điện cho tôi.",
+      "synonyms": [
+        "unexpectedly",
+        "suddenly"
+      ]
+    }
+  ]
+}

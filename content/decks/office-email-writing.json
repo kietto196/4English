@@ -1,0 +1,253 @@
+{
+  "slug": "office-email-writing",
+  "title": "Công sở: Viết email",
+  "description": "Từ và mẫu câu thông dụng để viết email công việc rõ ràng, lịch sự và chuyên nghiệp.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Email",
+  "emoji": "📧",
+  "words": [
+    {
+      "term": "I'm writing to",
+      "phonetic": "/aɪm ˈraɪtɪŋ tuː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tôi viết thư này để",
+      "meaningEn": "a common way to state the purpose of an email",
+      "example": "I'm writing to ask about the training schedule for next month.",
+      "exampleVi": "Tôi viết thư này để hỏi về lịch đào tạo tháng tới.",
+      "synonyms": [
+        "I'm contacting you to"
+      ]
+    },
+    {
+      "term": "attachment",
+      "phonetic": "/əˈtætʃmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tệp đính kèm",
+      "meaningEn": "a file sent together with an email",
+      "example": "Please open the attachment to see the full report.",
+      "exampleVi": "Vui lòng mở tệp đính kèm để xem toàn bộ báo cáo.",
+      "synonyms": [
+        "attached file"
+      ]
+    },
+    {
+      "term": "forward",
+      "phonetic": "/ˈfɔːwəd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chuyển tiếp (email)",
+      "meaningEn": "to send an email you received to another person",
+      "example": "Could you forward this email to the sales team?",
+      "exampleVi": "Bạn có thể chuyển tiếp email này cho đội bán hàng không?",
+      "synonyms": [
+        "pass on",
+        "send on"
+      ]
+    },
+    {
+      "term": "subject line",
+      "phonetic": "/ˈsʌbdʒɪkt laɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dòng tiêu đề (email)",
+      "meaningEn": "the short title of an email that shows what it is about",
+      "example": "Write a clear subject line so people know what your email is about.",
+      "exampleVi": "Hãy viết dòng tiêu đề rõ ràng để mọi người biết email nói về gì.",
+      "synonyms": [
+        "title"
+      ]
+    },
+    {
+      "term": "recipient",
+      "phonetic": "/rɪˈsɪpiənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người nhận",
+      "meaningEn": "a person who receives an email or letter",
+      "example": "Always check the recipient before you click send.",
+      "exampleVi": "Luôn kiểm tra người nhận trước khi bấm gửi.",
+      "synonyms": [
+        "receiver",
+        "addressee"
+      ]
+    },
+    {
+      "term": "cc",
+      "phonetic": "/ˌsiː ˈsiː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gửi đồng thời (cc), gửi bản sao",
+      "meaningEn": "to send a copy of an email to another person",
+      "example": "Please cc my manager when you reply to the client.",
+      "exampleVi": "Khi trả lời khách hàng, vui lòng cc cho quản lý của tôi.",
+      "synonyms": [
+        "copy in"
+      ]
+    },
+    {
+      "term": "reminder",
+      "phonetic": "/rɪˈmaɪndə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời nhắc, thư nhắc",
+      "meaningEn": "a message that helps someone remember something",
+      "example": "I'll send a reminder email to everyone on Friday.",
+      "exampleVi": "Tôi sẽ gửi email nhắc cho mọi người vào thứ Sáu.",
+      "synonyms": [
+        "prompt"
+      ]
+    },
+    {
+      "term": "please find attached",
+      "phonetic": "/pliːz faɪnd əˈtætʃt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "xin gửi kèm theo đây",
+      "meaningEn": "a formal phrase to tell someone a file is attached",
+      "example": "Please find attached the price list you requested yesterday.",
+      "exampleVi": "Xin gửi kèm theo đây bảng giá anh/chị yêu cầu hôm qua.",
+      "synonyms": [
+        "I have attached"
+      ]
+    },
+    {
+      "term": "regarding",
+      "phonetic": "/rɪˈɡɑːdɪŋ/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "về, liên quan đến",
+      "meaningEn": "about or concerning something",
+      "example": "I have a question regarding my new contract.",
+      "exampleVi": "Tôi có một câu hỏi về hợp đồng mới của mình.",
+      "synonyms": [
+        "about",
+        "concerning"
+      ]
+    },
+    {
+      "term": "at your earliest convenience",
+      "phonetic": "/ət jɔː ˈɜːliɪst kənˈviːniəns/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "sớm nhất khi có thể",
+      "meaningEn": "as soon as it is possible for you",
+      "example": "Please send me the signed form at your earliest convenience.",
+      "exampleVi": "Vui lòng gửi tôi mẫu đơn đã ký sớm nhất khi có thể.",
+      "synonyms": [
+        "as soon as possible"
+      ]
+    },
+    {
+      "term": "kind regards",
+      "phonetic": "/ˌkaɪnd rɪˈɡɑːdz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "trân trọng (câu kết thư)",
+      "meaningEn": "a polite way to end an email",
+      "example": "I usually end my work emails with kind regards and my full name.",
+      "exampleVi": "Tôi thường kết thúc email công việc bằng lời trân trọng và họ tên đầy đủ.",
+      "synonyms": [
+        "best regards",
+        "best wishes"
+      ]
+    },
+    {
+      "term": "look forward to hearing from you",
+      "phonetic": "/lʊk ˈfɔːwəd tə ˈhɪərɪŋ frəm juː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "mong nhận được phản hồi từ anh/chị",
+      "meaningEn": "a polite phrase meaning you hope the reader will reply",
+      "example": "Thank you for your time, and I look forward to hearing from you.",
+      "exampleVi": "Cảm ơn anh/chị đã dành thời gian, tôi mong nhận được phản hồi.",
+      "synonyms": []
+    },
+    {
+      "term": "inquiry",
+      "phonetic": "/ɪnˈkwaɪəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "câu hỏi, yêu cầu thông tin",
+      "meaningEn": "a question asking for information",
+      "example": "Thank you for your inquiry about our English courses.",
+      "exampleVi": "Cảm ơn anh/chị đã hỏi về các khoá học tiếng Anh của chúng tôi.",
+      "synonyms": [
+        "enquiry",
+        "question"
+      ]
+    },
+    {
+      "term": "acknowledge",
+      "phonetic": "/əkˈnɒlɪdʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xác nhận đã nhận",
+      "meaningEn": "to say that you have received something",
+      "example": "Please acknowledge this email so I know you received it.",
+      "exampleVi": "Vui lòng xác nhận đã nhận email này để tôi biết anh đã nhận được.",
+      "synonyms": [
+        "confirm"
+      ]
+    },
+    {
+      "term": "draft",
+      "phonetic": "/drɑːft/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản nháp",
+      "meaningEn": "an early version of a piece of writing",
+      "example": "I showed my boss a draft before sending the email to the client.",
+      "exampleVi": "Tôi cho sếp xem bản nháp trước khi gửi email cho khách hàng.",
+      "synonyms": [
+        "first version"
+      ]
+    },
+    {
+      "term": "signature",
+      "phonetic": "/ˈsɪɡnətʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chữ ký",
+      "meaningEn": "your name and contact details at the end of an email",
+      "example": "Add your phone number to your email signature.",
+      "exampleVi": "Hãy thêm số điện thoại vào chữ ký email của bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "out of office",
+      "phonetic": "/ˌaʊt əv ˈɒfɪs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "vắng mặt (thư trả lời tự động)",
+      "meaningEn": "away from work; often used for automatic email replies",
+      "example": "I always set an out of office reply before my holiday.",
+      "exampleVi": "Tôi luôn cài thư trả lời tự động báo vắng mặt trước kỳ nghỉ.",
+      "synonyms": [
+        "away"
+      ]
+    },
+    {
+      "term": "apologise",
+      "phonetic": "/əˈpɒlədʒaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xin lỗi",
+      "meaningEn": "to say that you are sorry",
+      "example": "We apologise for the late reply to your message.",
+      "exampleVi": "Chúng tôi xin lỗi vì trả lời tin nhắn của anh/chị muộn.",
+      "synonyms": [
+        "say sorry"
+      ]
+    },
+    {
+      "term": "inconvenience",
+      "phonetic": "/ˌɪnkənˈviːniəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bất tiện",
+      "meaningEn": "a small problem or trouble for someone",
+      "example": "We are sorry for any inconvenience this delay may cause.",
+      "exampleVi": "Chúng tôi xin lỗi vì mọi bất tiện mà sự chậm trễ này có thể gây ra.",
+      "synonyms": [
+        "trouble",
+        "bother"
+      ]
+    },
+    {
+      "term": "clarify",
+      "phonetic": "/ˈklærəfaɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm rõ",
+      "meaningEn": "to make something easier to understand",
+      "example": "Could you clarify what you mean in the second paragraph?",
+      "exampleVi": "Anh/chị có thể làm rõ ý trong đoạn thứ hai không?",
+      "synonyms": [
+        "explain"
+      ]
+    }
+  ]
+}

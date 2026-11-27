@@ -1,0 +1,232 @@
+{
+  "slug": "ielts-work-employment",
+  "title": "IELTS: Việc làm",
+  "description": "Từ vựng về việc làm, nghề nghiệp và thị trường lao động cho IELTS Writing Task 2 và Speaking.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 6.5",
+  "topic": "Việc làm",
+  "emoji": "👔",
+  "words": [
+    {
+      "term": "underemployed",
+      "phonetic": "/ˌʌndərɪmˈplɔɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "làm việc không đúng năng lực, thiếu việc",
+      "meaningEn": "working in a job below your skills or with too few hours",
+      "example": "Many graduates are underemployed and work as delivery drivers.",
+      "exampleVi": "Nhiều cử nhân phải làm việc dưới năng lực, đi giao hàng kiếm sống.",
+      "synonyms": []
+    },
+    {
+      "term": "job satisfaction",
+      "phonetic": "/ˈdʒɒb sætɪsˌfækʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự hài lòng với công việc",
+      "meaningEn": "the feeling of enjoying your work",
+      "example": "For many people, job satisfaction is more important than a high salary.",
+      "exampleVi": "Với nhiều người, sự hài lòng trong công việc quan trọng hơn mức lương cao.",
+      "synonyms": []
+    },
+    {
+      "term": "work-life balance",
+      "phonetic": "/ˌwɜːk ˈlaɪf ˌbæləns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cân bằng công việc và cuộc sống",
+      "meaningEn": "a healthy division of time between work and personal life",
+      "example": "Working from home can improve your work-life balance.",
+      "exampleVi": "Làm việc tại nhà có thể cải thiện sự cân bằng giữa công việc và cuộc sống.",
+      "synonyms": []
+    },
+    {
+      "term": "remote working",
+      "phonetic": "/rɪˌməʊt ˈwɜːkɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "làm việc từ xa",
+      "meaningEn": "working from home or another place outside the office",
+      "example": "Remote working became very popular during the pandemic.",
+      "exampleVi": "Làm việc từ xa trở nên rất phổ biến trong đại dịch.",
+      "synonyms": [
+        "teleworking"
+      ]
+    },
+    {
+      "term": "headhunt",
+      "phonetic": "/ˈhedhʌnt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "săn đầu người, chiêu mộ nhân tài",
+      "meaningEn": "to find and persuade a skilled person to leave their job for another",
+      "example": "Tech companies often headhunt skilled engineers from their rivals.",
+      "exampleVi": "Các công ty công nghệ thường săn đầu người những kỹ sư giỏi từ đối thủ.",
+      "synonyms": [
+        "recruit"
+      ]
+    },
+    {
+      "term": "lay off",
+      "phonetic": "/ˌleɪ ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cho nghỉ việc, sa thải",
+      "meaningEn": "to stop employing workers because there is not enough work",
+      "example": "The factory is laying off two hundred workers this month.",
+      "exampleVi": "Nhà máy đang cho hai trăm công nhân nghỉ việc trong tháng này.",
+      "synonyms": [
+        "dismiss",
+        "make redundant"
+      ]
+    },
+    {
+      "term": "redundant",
+      "phonetic": "/rɪˈdʌndənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bị cho thôi việc (do dư thừa)",
+      "meaningEn": "having lost your job because you are no longer needed",
+      "example": "Many cashiers may become redundant because of self-checkout machines.",
+      "exampleVi": "Nhiều thu ngân có thể mất việc vì máy tự thanh toán.",
+      "synonyms": [
+        "laid off"
+      ]
+    },
+    {
+      "term": "self-employed",
+      "phonetic": "/ˌself ɪmˈplɔɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tự làm chủ, làm nghề tự do",
+      "meaningEn": "working for yourself rather than for a company",
+      "example": "My uncle is self-employed and runs a small repair shop.",
+      "exampleVi": "Chú tôi tự làm chủ và điều hành một tiệm sửa chữa nhỏ.",
+      "synonyms": [
+        "freelance"
+      ]
+    },
+    {
+      "term": "career prospects",
+      "phonetic": "/kəˈrɪə ˌprɒspekts/",
+      "partOfSpeech": "noun",
+      "meaningVi": "triển vọng nghề nghiệp",
+      "meaningEn": "the chances of success in your future career",
+      "example": "Learning English can greatly improve your career prospects.",
+      "exampleVi": "Học tiếng Anh có thể cải thiện đáng kể triển vọng nghề nghiệp của bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "menial",
+      "phonetic": "/ˈmiːniəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(việc) chân tay, đơn giản và tẻ nhạt",
+      "meaningEn": "boring work that needs little skill",
+      "example": "Robots will soon take over many menial tasks in factories.",
+      "exampleVi": "Robot sẽ sớm đảm nhận nhiều công việc chân tay đơn giản trong nhà máy.",
+      "synonyms": [
+        "humble",
+        "lowly"
+      ]
+    },
+    {
+      "term": "fulfilling",
+      "phonetic": "/fʊlˈfɪlɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mang lại sự thoả mãn, ý nghĩa",
+      "meaningEn": "making you feel happy and satisfied",
+      "example": "Teaching is a tiring but very fulfilling job.",
+      "exampleVi": "Dạy học là một công việc mệt mỏi nhưng rất ý nghĩa.",
+      "synonyms": [
+        "rewarding",
+        "satisfying"
+      ]
+    },
+    {
+      "term": "job-hopping",
+      "phonetic": "/ˈdʒɒb hɒpɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc nhảy việc liên tục",
+      "meaningEn": "changing jobs often to get better pay or conditions",
+      "example": "Job-hopping is common among young workers looking for higher pay.",
+      "exampleVi": "Nhảy việc liên tục rất phổ biến ở người lao động trẻ muốn có lương cao hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "manual labour",
+      "phonetic": "/ˌmænjuəl ˈleɪbə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lao động chân tay",
+      "meaningEn": "physical work done with the hands",
+      "example": "Manual labour is often poorly paid despite being very hard.",
+      "exampleVi": "Lao động chân tay thường được trả lương thấp dù rất vất vả.",
+      "synonyms": [
+        "physical work"
+      ]
+    },
+    {
+      "term": "job security",
+      "phonetic": "/ˈdʒɒb sɪˌkjʊərəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự ổn định công việc",
+      "meaningEn": "the confidence that you will not lose your job",
+      "example": "Government jobs usually offer greater job security than private ones.",
+      "exampleVi": "Công việc nhà nước thường ổn định hơn công việc ở khu vực tư nhân.",
+      "synonyms": []
+    },
+    {
+      "term": "gig economy",
+      "phonetic": "/ˈɡɪɡ iˌkɒnəmi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nền kinh tế việc làm tự do (ngắn hạn)",
+      "meaningEn": "a labour market of short-term, flexible jobs",
+      "example": "Food delivery drivers are part of the growing gig economy.",
+      "exampleVi": "Tài xế giao đồ ăn là một phần của nền kinh tế việc làm tự do đang phát triển.",
+      "synonyms": []
+    },
+    {
+      "term": "retrain",
+      "phonetic": "/ˌriːˈtreɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đào tạo lại",
+      "meaningEn": "to learn new skills for a different job",
+      "example": "Older workers may need to retrain to keep up with new technology.",
+      "exampleVi": "Người lao động lớn tuổi có thể cần đào tạo lại để theo kịp công nghệ mới.",
+      "synonyms": [
+        "reskill"
+      ]
+    },
+    {
+      "term": "white-collar",
+      "phonetic": "/ˌwaɪt ˈkɒlə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) nhân viên văn phòng",
+      "meaningEn": "relating to office work rather than physical work",
+      "example": "White-collar jobs are usually done in offices.",
+      "exampleVi": "Công việc văn phòng thường được thực hiện trong các toà nhà văn phòng.",
+      "synonyms": []
+    },
+    {
+      "term": "blue-collar",
+      "phonetic": "/ˌbluː ˈkɒlə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) lao động chân tay",
+      "meaningEn": "relating to manual or factory work",
+      "example": "Many blue-collar workers in industrial zones work twelve-hour shifts.",
+      "exampleVi": "Nhiều công nhân ở khu công nghiệp làm ca mười hai tiếng.",
+      "synonyms": []
+    },
+    {
+      "term": "employability",
+      "phonetic": "/ɪmˌplɔɪəˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khả năng được tuyển dụng",
+      "meaningEn": "the skills that make someone likely to get a job",
+      "example": "Internships can increase a graduate's employability.",
+      "exampleVi": "Thực tập có thể tăng khả năng được tuyển dụng của sinh viên mới tốt nghiệp.",
+      "synonyms": []
+    },
+    {
+      "term": "workaholic",
+      "phonetic": "/ˌwɜːkəˈhɒlɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người nghiện công việc",
+      "meaningEn": "a person who works too much and finds it hard to stop",
+      "example": "My father is a workaholic who rarely takes a day off.",
+      "exampleVi": "Bố tôi là người nghiện công việc, hiếm khi nghỉ ngày nào.",
+      "synonyms": []
+    }
+  ]
+}

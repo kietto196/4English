@@ -1,0 +1,251 @@
+{
+  "slug": "biz-management",
+  "title": "Kinh doanh: Quản lý & điều hành",
+  "description": "Từ vựng tiếng Anh cho nhà quản lý: giao việc, mục tiêu, hiệu suất, cơ cấu tổ chức và ra quyết định.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "Quản lý",
+  "emoji": "🧭",
+  "words": [
+    {
+      "term": "appoint",
+      "phonetic": "/əˈpɔɪnt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bổ nhiệm",
+      "meaningEn": "to choose someone officially for a job",
+      "example": "The board appointed a new finance director last month.",
+      "exampleVi": "Hội đồng quản trị đã bổ nhiệm giám đốc tài chính mới vào tháng trước.",
+      "synonyms": [
+        "name",
+        "nominate"
+      ]
+    },
+    {
+      "term": "oversee",
+      "phonetic": "/ˌəʊvəˈsiː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giám sát, trông coi",
+      "meaningEn": "to watch and manage work to make sure it is done well",
+      "example": "She oversees a team of twelve engineers in Da Nang.",
+      "exampleVi": "Cô ấy giám sát một nhóm mười hai kỹ sư ở Đà Nẵng.",
+      "synonyms": [
+        "supervise",
+        "manage"
+      ]
+    },
+    {
+      "term": "vision",
+      "phonetic": "/ˈvɪʒn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tầm nhìn",
+      "meaningEn": "a clear idea of what a company wants to become in the future",
+      "example": "The founder shared her vision of a greener, smarter company.",
+      "exampleVi": "Nhà sáng lập chia sẻ tầm nhìn về một công ty xanh hơn và thông minh hơn.",
+      "synonyms": [
+        "dream",
+        "goal"
+      ]
+    },
+    {
+      "term": "KPI",
+      "phonetic": "/ˌkeɪ piː ˈaɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chỉ số đánh giá hiệu quả công việc",
+      "meaningEn": "key performance indicator, a number used to measure success",
+      "example": "Each salesperson has three KPIs to reach every quarter.",
+      "exampleVi": "Mỗi nhân viên bán hàng có ba chỉ số KPI cần đạt mỗi quý.",
+      "synonyms": [
+        "metric"
+      ]
+    },
+    {
+      "term": "micromanage",
+      "phonetic": "/ˌmaɪkrəʊˈmænɪdʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quản lý vi mô, can thiệp quá chi tiết",
+      "meaningEn": "to control every small detail of other people's work",
+      "example": "Nobody likes a boss who micromanages every small task.",
+      "exampleVi": "Không ai thích một người sếp can thiệp vào từng việc nhỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "succession plan",
+      "phonetic": "/səkˈseʃn plæn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kế hoạch kế nhiệm",
+      "meaningEn": "a plan for who will replace important leaders when they leave",
+      "example": "The company needs a succession plan before the director retires.",
+      "exampleVi": "Công ty cần một kế hoạch kế nhiệm trước khi giám đốc nghỉ hưu.",
+      "synonyms": []
+    },
+    {
+      "term": "restructure",
+      "phonetic": "/ˌriːˈstrʌktʃə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tái cơ cấu",
+      "meaningEn": "to change the way an organisation is arranged",
+      "example": "The company restructured its sales department after losing two big clients.",
+      "exampleVi": "Công ty đã tái cơ cấu phòng kinh doanh sau khi mất hai khách hàng lớn.",
+      "synonyms": [
+        "reorganise"
+      ]
+    },
+    {
+      "term": "workforce",
+      "phonetic": "/ˈwɜːkfɔːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lực lượng lao động, toàn bộ nhân viên",
+      "meaningEn": "all the people who work for a company",
+      "example": "Women make up sixty percent of the factory's workforce.",
+      "exampleVi": "Phụ nữ chiếm sáu mươi phần trăm lực lượng lao động của nhà máy.",
+      "synonyms": [
+        "staff",
+        "personnel"
+      ]
+    },
+    {
+      "term": "board of directors",
+      "phonetic": "/ˌbɔːd əv daɪˈrektəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hội đồng quản trị",
+      "meaningEn": "the group of people who control a company",
+      "example": "The board of directors approved the new budget yesterday.",
+      "exampleVi": "Hội đồng quản trị đã thông qua ngân sách mới vào hôm qua.",
+      "synonyms": [
+        "the board"
+      ]
+    },
+    {
+      "term": "performance review",
+      "phonetic": "/pəˈfɔːməns rɪˌvjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi đánh giá hiệu quả công việc",
+      "meaningEn": "a meeting where a manager discusses how well an employee has worked",
+      "example": "Every employee has a performance review at the end of the year.",
+      "exampleVi": "Mỗi nhân viên đều có một buổi đánh giá hiệu quả công việc vào cuối năm.",
+      "synonyms": [
+        "appraisal"
+      ]
+    },
+    {
+      "term": "morale",
+      "phonetic": "/məˈrɑːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tinh thần (làm việc)",
+      "meaningEn": "how confident and happy a group of people feel",
+      "example": "Staff morale improved after the company raised salaries.",
+      "exampleVi": "Tinh thần nhân viên được cải thiện sau khi công ty tăng lương.",
+      "synonyms": [
+        "spirit"
+      ]
+    },
+    {
+      "term": "productivity",
+      "phonetic": "/ˌprɒdʌkˈtɪvəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "năng suất",
+      "meaningEn": "how much work is done in a certain amount of time",
+      "example": "Flexible working hours have increased our team's productivity.",
+      "exampleVi": "Giờ làm việc linh hoạt đã giúp tăng năng suất của nhóm chúng tôi.",
+      "synonyms": [
+        "efficiency",
+        "output"
+      ]
+    },
+    {
+      "term": "empower",
+      "phonetic": "/ɪmˈpaʊə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trao quyền",
+      "meaningEn": "to give someone the power or confidence to make decisions",
+      "example": "We want to empower employees to make their own decisions.",
+      "exampleVi": "Chúng tôi muốn trao quyền cho nhân viên tự đưa ra quyết định.",
+      "synonyms": [
+        "enable",
+        "authorise"
+      ]
+    },
+    {
+      "term": "mission statement",
+      "phonetic": "/ˈmɪʃn ˌsteɪtmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tuyên bố sứ mệnh",
+      "meaningEn": "a short official statement of a company's aims",
+      "example": "Our mission statement is printed on the wall of the lobby.",
+      "exampleVi": "Tuyên bố sứ mệnh của chúng tôi được in trên tường sảnh.",
+      "synonyms": []
+    },
+    {
+      "term": "long-term",
+      "phonetic": "/ˌlɒŋ ˈtɜːm/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dài hạn",
+      "meaningEn": "continuing for or relating to a long period of time",
+      "example": "Training staff is a long-term investment for any company.",
+      "exampleVi": "Đào tạo nhân viên là khoản đầu tư dài hạn cho bất kỳ công ty nào.",
+      "synonyms": [
+        "lasting"
+      ]
+    },
+    {
+      "term": "decision-making",
+      "phonetic": "/dɪˈsɪʒn ˌmeɪkɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc ra quyết định",
+      "meaningEn": "the process of making choices, especially in an organisation",
+      "example": "Good decision-making depends on accurate and up-to-date information.",
+      "exampleVi": "Việc ra quyết định đúng đắn phụ thuộc vào thông tin chính xác và cập nhật.",
+      "synonyms": []
+    },
+    {
+      "term": "hands-on",
+      "phonetic": "/ˌhændz ˈɒn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sát sao, trực tiếp tham gia",
+      "meaningEn": "taking an active, practical part in something",
+      "example": "Our director has a hands-on style and often visits the factory floor.",
+      "exampleVi": "Giám đốc của chúng tôi có phong cách sát sao và thường xuống tận xưởng.",
+      "synonyms": [
+        "practical",
+        "involved"
+      ]
+    },
+    {
+      "term": "step down",
+      "phonetic": "/ˌstep ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "từ chức, rút khỏi vị trí",
+      "meaningEn": "to leave an important job or position",
+      "example": "The CEO decided to step down after ten years in the role.",
+      "exampleVi": "Vị tổng giám đốc quyết định từ chức sau mười năm giữ cương vị.",
+      "synonyms": [
+        "resign"
+      ]
+    },
+    {
+      "term": "headquarters",
+      "phonetic": "/ˌhedˈkwɔːtəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trụ sở chính",
+      "meaningEn": "the main office of a company or organisation",
+      "example": "The company's headquarters is in District 1, Ho Chi Minh City.",
+      "exampleVi": "Trụ sở chính của công ty đặt tại Quận 1, TP. Hồ Chí Minh.",
+      "synonyms": [
+        "head office",
+        "HQ"
+      ]
+    },
+    {
+      "term": "chain of command",
+      "phonetic": "/ˌtʃeɪn əv kəˈmɑːnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hệ thống cấp bậc, chuỗi chỉ huy",
+      "meaningEn": "the order of authority from the top to the bottom of an organisation",
+      "example": "Complaints should go through the proper chain of command.",
+      "exampleVi": "Các khiếu nại nên được chuyển theo đúng hệ thống cấp bậc.",
+      "synonyms": [
+        "hierarchy"
+      ]
+    }
+  ]
+}

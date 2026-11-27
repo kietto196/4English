@@ -1,0 +1,40 @@
+{
+  "slug": "level-c1",
+  "title": "C1 — Cao cấp",
+  "exam": "CEFR",
+  "group": "LEVEL",
+  "difficulty": 4,
+  "description": "Từ vựng học thuật, lập luận, pháp luật và thành ngữ cho người học nâng cao.",
+  "levelFrom": "C1",
+  "levelTo": "C1",
+  "emoji": "🏆",
+  "order": 6,
+  "stages": [
+    {
+      "title": "Tư duy & lập luận",
+      "targetLevel": "C1",
+      "decks": [
+        "c1-abstract-ideas",
+        "c1-argument-debate",
+        "c1-psychology-behaviour"
+      ]
+    },
+    {
+      "title": "Chuyên sâu",
+      "targetLevel": "C1",
+      "decks": [
+        "c1-politics-law",
+        "c1-business-advanced",
+        "c1-idioms-expressions"
+      ]
+    },
+    {
+      "title": "Học thuật & chiến lược",
+      "targetLevel": "C1+",
+      "decks": [
+        "ielts-academic-advanced",
+        "toeic-strategy"
+      ]
+    }
+  ]
+}

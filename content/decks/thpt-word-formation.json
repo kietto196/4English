@@ -1,0 +1,247 @@
+{
+  "slug": "thpt-word-formation",
+  "title": "THPT: Từ vựng cấu tạo từ",
+  "description": "Từ phái sinh với tiền tố, hậu tố hay gặp trong dạng bài cấu tạo từ của đề thi THPT.",
+  "category": "THPT",
+  "level": "Lớp 11",
+  "topic": "Cấu tạo từ",
+  "emoji": "🔤",
+  "words": [
+    {
+      "term": "dependence",
+      "phonetic": "/dɪˈpendəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự phụ thuộc",
+      "meaningEn": "the state of needing someone or something",
+      "example": "Our dependence on smartphones is growing every year.",
+      "exampleVi": "Sự phụ thuộc của chúng ta vào điện thoại thông minh tăng lên mỗi năm.",
+      "synonyms": [
+        "reliance"
+      ]
+    },
+    {
+      "term": "economical",
+      "phonetic": "/ˌiːkəˈnɒmɪkl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tiết kiệm",
+      "meaningEn": "using money, time or fuel carefully",
+      "example": "A motorbike is more economical than a car for short trips.",
+      "exampleVi": "Xe máy tiết kiệm hơn ô tô khi đi quãng đường ngắn.",
+      "synonyms": [
+        "thrifty",
+        "efficient"
+      ]
+    },
+    {
+      "term": "unemployment",
+      "phonetic": "/ˌʌnɪmˈplɔɪmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình trạng thất nghiệp",
+      "meaningEn": "the situation of not having a job",
+      "example": "Learning new skills can help young people avoid unemployment.",
+      "exampleVi": "Học kỹ năng mới có thể giúp người trẻ tránh thất nghiệp.",
+      "synonyms": [
+        "joblessness"
+      ]
+    },
+    {
+      "term": "environmental",
+      "phonetic": "/ɪnˌvaɪrənˈmentl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc về môi trường",
+      "meaningEn": "relating to the natural world",
+      "example": "Plastic bags cause serious environmental problems.",
+      "exampleVi": "Túi ni lông gây ra những vấn đề môi trường nghiêm trọng.",
+      "synonyms": [
+        "ecological"
+      ]
+    },
+    {
+      "term": "development",
+      "phonetic": "/dɪˈveləpmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự phát triển",
+      "meaningEn": "the process of growing or improving",
+      "example": "Reading books is important for a child's development.",
+      "exampleVi": "Đọc sách rất quan trọng cho sự phát triển của trẻ.",
+      "synonyms": [
+        "growth",
+        "progress"
+      ]
+    },
+    {
+      "term": "illiterate",
+      "phonetic": "/ɪˈlɪtərət/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mù chữ",
+      "meaningEn": "unable to read or write",
+      "example": "Volunteers teach illiterate adults in the village to read and write.",
+      "exampleVi": "Các tình nguyện viên dạy người lớn mù chữ trong làng đọc và viết.",
+      "synonyms": []
+    },
+    {
+      "term": "successfully",
+      "phonetic": "/səkˈsesfəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thành công, một cách thành công",
+      "meaningEn": "in a way that achieves what you wanted",
+      "example": "She successfully completed her first marathon.",
+      "exampleVi": "Cô ấy đã hoàn thành thành công cuộc chạy marathon đầu tiên.",
+      "synonyms": []
+    },
+    {
+      "term": "possibility",
+      "phonetic": "/ˌpɒsəˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khả năng (có thể xảy ra)",
+      "meaningEn": "a chance that something may happen",
+      "example": "There is a possibility of storms in central Vietnam this week.",
+      "exampleVi": "Tuần này có khả năng xảy ra bão ở miền Trung.",
+      "synonyms": [
+        "chance",
+        "likelihood"
+      ]
+    },
+    {
+      "term": "enthusiastic",
+      "phonetic": "/ɪnˌθjuːziˈæstɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhiệt tình, hăng hái",
+      "meaningEn": "showing great interest and excitement",
+      "example": "The volunteers were enthusiastic about helping the children.",
+      "exampleVi": "Các tình nguyện viên rất nhiệt tình giúp đỡ các em nhỏ.",
+      "synonyms": [
+        "eager",
+        "keen"
+      ]
+    },
+    {
+      "term": "attraction",
+      "phonetic": "/əˈtrækʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm thu hút, sự hấp dẫn",
+      "meaningEn": "a place or thing that people want to visit or see",
+      "example": "Ha Long Bay is a famous tourist attraction.",
+      "exampleVi": "Vịnh Hạ Long là một điểm du lịch nổi tiếng.",
+      "synonyms": []
+    },
+    {
+      "term": "knowledgeable",
+      "phonetic": "/ˈnɒlɪdʒəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hiểu biết rộng",
+      "meaningEn": "knowing a lot about something",
+      "example": "Our history teacher is very knowledgeable about ancient Vietnam.",
+      "exampleVi": "Thầy dạy sử của chúng tôi rất am hiểu về Việt Nam thời cổ đại.",
+      "synonyms": [
+        "well-informed"
+      ]
+    },
+    {
+      "term": "carelessness",
+      "phonetic": "/ˈkeələsnəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bất cẩn",
+      "meaningEn": "not paying enough attention",
+      "example": "The accident was caused by the driver's carelessness.",
+      "exampleVi": "Tai nạn xảy ra do sự bất cẩn của tài xế.",
+      "synonyms": [
+        "negligence"
+      ]
+    },
+    {
+      "term": "unforgettable",
+      "phonetic": "/ˌʌnfəˈɡetəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "không thể quên được",
+      "meaningEn": "so special that you remember it forever",
+      "example": "Our class trip to Hoi An was an unforgettable experience.",
+      "exampleVi": "Chuyến đi Hội An của lớp là một trải nghiệm khó quên.",
+      "synonyms": [
+        "memorable"
+      ]
+    },
+    {
+      "term": "disappointment",
+      "phonetic": "/ˌdɪsəˈpɔɪntmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự thất vọng",
+      "meaningEn": "the feeling of being sad because something was not as good as hoped",
+      "example": "To our disappointment, the concert was cancelled.",
+      "exampleVi": "Chúng tôi thất vọng vì buổi hoà nhạc bị huỷ.",
+      "synonyms": []
+    },
+    {
+      "term": "inhabitant",
+      "phonetic": "/ɪnˈhæbɪtənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cư dân, người sinh sống",
+      "meaningEn": "a person or animal that lives in a place",
+      "example": "The village has about five hundred inhabitants.",
+      "exampleVi": "Ngôi làng có khoảng năm trăm cư dân.",
+      "synonyms": [
+        "resident"
+      ]
+    },
+    {
+      "term": "unpredictable",
+      "phonetic": "/ˌʌnprɪˈdɪktəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khó đoán trước, thất thường",
+      "meaningEn": "changing so often that you cannot know what will happen",
+      "example": "The weather in the mountains is very unpredictable.",
+      "exampleVi": "Thời tiết ở vùng núi rất khó đoán trước.",
+      "synonyms": [
+        "changeable"
+      ]
+    },
+    {
+      "term": "encouragement",
+      "phonetic": "/ɪnˈkʌrɪdʒmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự khích lệ, động viên",
+      "meaningEn": "words or actions that give someone confidence",
+      "example": "My parents' encouragement helped me pass the exam.",
+      "exampleVi": "Sự động viên của bố mẹ đã giúp tôi vượt qua kỳ thi.",
+      "synonyms": [
+        "support"
+      ]
+    },
+    {
+      "term": "impatient",
+      "phonetic": "/ɪmˈpeɪʃnt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thiếu kiên nhẫn",
+      "meaningEn": "easily annoyed when you have to wait",
+      "example": "Drivers often become impatient in traffic jams.",
+      "exampleVi": "Các tài xế thường trở nên mất kiên nhẫn khi tắc đường.",
+      "synonyms": [
+        "restless"
+      ]
+    },
+    {
+      "term": "creativity",
+      "phonetic": "/ˌkriːeɪˈtɪvəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự sáng tạo",
+      "meaningEn": "the ability to produce new and original ideas",
+      "example": "Art classes help students develop their creativity.",
+      "exampleVi": "Các tiết mỹ thuật giúp học sinh phát triển óc sáng tạo.",
+      "synonyms": [
+        "imagination"
+      ]
+    },
+    {
+      "term": "strengthen",
+      "phonetic": "/ˈstreŋkθn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "củng cố, làm mạnh thêm",
+      "meaningEn": "to make something stronger",
+      "example": "Regular exercise strengthens your heart and muscles.",
+      "exampleVi": "Tập thể dục đều đặn giúp tim và cơ bắp khoẻ hơn.",
+      "synonyms": [
+        "reinforce"
+      ]
+    }
+  ]
+}

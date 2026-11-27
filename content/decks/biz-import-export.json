@@ -1,0 +1,232 @@
+{
+  "slug": "biz-import-export",
+  "title": "Kinh doanh: Xuất nhập khẩu",
+  "description": "Từ vựng tiếng Anh về xuất nhập khẩu: thuế quan, thủ tục hải quan, chứng từ và thanh toán quốc tế.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "Xuất nhập khẩu",
+  "emoji": "🚢",
+  "words": [
+    {
+      "term": "tariff",
+      "phonetic": "/ˈtærɪf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuế quan, biểu thuế",
+      "meaningEn": "a tax paid on goods coming into or going out of a country",
+      "example": "The new tariff on imported steel has raised prices for local builders.",
+      "exampleVi": "Mức thuế quan mới đối với thép nhập khẩu đã đẩy giá lên cao cho các nhà thầu trong nước.",
+      "synonyms": [
+        "duty",
+        "import tax"
+      ]
+    },
+    {
+      "term": "customs clearance",
+      "phonetic": "/ˈkʌstəmz ˌklɪərəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thông quan, thủ tục hải quan",
+      "meaningEn": "official permission from customs for goods to enter or leave a country",
+      "example": "Customs clearance at Cat Lai port usually takes two working days.",
+      "exampleVi": "Thủ tục thông quan ở cảng Cát Lái thường mất hai ngày làm việc.",
+      "synonyms": []
+    },
+    {
+      "term": "bill of lading",
+      "phonetic": "/ˌbɪl əv ˈleɪdɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vận đơn",
+      "meaningEn": "a document listing goods on a ship, given by the carrier to the sender",
+      "example": "Please send us a copy of the bill of lading before the ship arrives.",
+      "exampleVi": "Vui lòng gửi cho chúng tôi bản sao vận đơn trước khi tàu cập cảng.",
+      "synonyms": []
+    },
+    {
+      "term": "letter of credit",
+      "phonetic": "/ˌletər əv ˈkredɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thư tín dụng (L/C)",
+      "meaningEn": "a promise from a bank that a seller will be paid if certain conditions are met",
+      "example": "The bank issued a letter of credit to guarantee payment to the exporter.",
+      "exampleVi": "Ngân hàng đã phát hành thư tín dụng để bảo đảm thanh toán cho nhà xuất khẩu.",
+      "synonyms": [
+        "L/C"
+      ]
+    },
+    {
+      "term": "exporter",
+      "phonetic": "/ekˈspɔːtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà xuất khẩu, nước xuất khẩu",
+      "meaningEn": "a person, company or country that sells goods to other countries",
+      "example": "Vietnam is one of the world's largest exporters of rice and coffee.",
+      "exampleVi": "Việt Nam là một trong những nước xuất khẩu gạo và cà phê lớn nhất thế giới.",
+      "synonyms": []
+    },
+    {
+      "term": "quota",
+      "phonetic": "/ˈkwəʊtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hạn ngạch",
+      "meaningEn": "a fixed limit on the amount of goods that can be imported or exported",
+      "example": "The country set an import quota of fifty thousand tonnes of sugar this year.",
+      "exampleVi": "Năm nay quốc gia đó đặt hạn ngạch nhập khẩu năm mươi nghìn tấn đường.",
+      "synonyms": [
+        "limit"
+      ]
+    },
+    {
+      "term": "duty-free",
+      "phonetic": "/ˌdjuːti ˈfriː/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "miễn thuế",
+      "meaningEn": "not taxed when brought into a country",
+      "example": "Under the agreement, these raw materials can enter the country duty-free.",
+      "exampleVi": "Theo hiệp định, các nguyên liệu thô này được nhập vào nước đó miễn thuế.",
+      "synonyms": [
+        "tax-free"
+      ]
+    },
+    {
+      "term": "certificate of origin",
+      "phonetic": "/səˌtɪfɪkət əv ˈɒrɪdʒɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giấy chứng nhận xuất xứ (C/O)",
+      "meaningEn": "a document showing which country goods were made in",
+      "example": "Our buyer in Japan needs a certificate of origin for every shipment.",
+      "exampleVi": "Khách hàng của chúng tôi ở Nhật cần giấy chứng nhận xuất xứ cho mỗi lô hàng.",
+      "synonyms": [
+        "C/O"
+      ]
+    },
+    {
+      "term": "consignment",
+      "phonetic": "/kənˈsaɪnmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lô hàng, chuyến hàng gửi",
+      "meaningEn": "a quantity of goods sent to someone at one time",
+      "example": "The first consignment of coffee beans left Hai Phong this morning.",
+      "exampleVi": "Lô cà phê hạt đầu tiên đã rời Hải Phòng sáng nay.",
+      "synonyms": [
+        "batch",
+        "load"
+      ]
+    },
+    {
+      "term": "embargo",
+      "phonetic": "/ɪmˈbɑːɡəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lệnh cấm vận",
+      "meaningEn": "an official order that stops trade with another country",
+      "example": "The embargo stopped almost all trade between the two countries for years.",
+      "exampleVi": "Lệnh cấm vận đã làm ngừng gần như mọi giao thương giữa hai nước trong nhiều năm.",
+      "synonyms": [
+        "ban",
+        "sanction"
+      ]
+    },
+    {
+      "term": "landed cost",
+      "phonetic": "/ˈlændɪd kɒst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giá thành hàng về đến kho (gồm cước, bảo hiểm, thuế)",
+      "meaningEn": "the total cost of imported goods, including transport, insurance and taxes",
+      "example": "Our landed cost rose sharply because sea freight prices doubled.",
+      "exampleVi": "Giá thành hàng về kho của chúng tôi tăng mạnh vì cước tàu biển tăng gấp đôi.",
+      "synonyms": []
+    },
+    {
+      "term": "importer",
+      "phonetic": "/ɪmˈpɔːtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà nhập khẩu",
+      "meaningEn": "a person or company that buys goods from other countries",
+      "example": "The importer must pay all taxes before collecting the goods.",
+      "exampleVi": "Nhà nhập khẩu phải nộp đủ thuế trước khi nhận hàng.",
+      "synonyms": []
+    },
+    {
+      "term": "packing list",
+      "phonetic": "/ˈpækɪŋ lɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phiếu đóng gói, bảng kê hàng hóa",
+      "meaningEn": "a document listing what is inside each box of a shipment",
+      "example": "The packing list shows the weight and size of every carton.",
+      "exampleVi": "Phiếu đóng gói ghi rõ trọng lượng và kích thước của từng thùng hàng.",
+      "synonyms": []
+    },
+    {
+      "term": "container",
+      "phonetic": "/kənˈteɪnə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công-te-nơ, thùng chứa hàng",
+      "meaningEn": "a large metal box used to carry goods on ships and trucks",
+      "example": "Each container holds about twenty tonnes of frozen shrimp.",
+      "exampleVi": "Mỗi container chứa khoảng hai mươi tấn tôm đông lạnh.",
+      "synonyms": []
+    },
+    {
+      "term": "trade barrier",
+      "phonetic": "/ˈtreɪd ˌbæriə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "rào cản thương mại",
+      "meaningEn": "a rule or tax that makes trade between countries more difficult",
+      "example": "Removing the trade barrier helped small firms sell their products abroad.",
+      "exampleVi": "Việc dỡ bỏ rào cản thương mại đã giúp các doanh nghiệp nhỏ bán sản phẩm ra nước ngoài.",
+      "synonyms": []
+    },
+    {
+      "term": "dumping",
+      "phonetic": "/ˈdʌmpɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bán phá giá",
+      "meaningEn": "selling goods abroad at a very low price, often below cost",
+      "example": "The company was accused of dumping cheap steel on foreign markets.",
+      "exampleVi": "Công ty bị cáo buộc bán phá giá thép rẻ ra thị trường nước ngoài.",
+      "synonyms": []
+    },
+    {
+      "term": "free trade agreement",
+      "phonetic": "/ˌfriː ˈtreɪd əˌɡriːmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hiệp định thương mại tự do (FTA)",
+      "meaningEn": "a deal between countries to reduce or remove taxes on trade",
+      "example": "The free trade agreement with the EU cut tariffs on Vietnamese shoes.",
+      "exampleVi": "Hiệp định thương mại tự do với EU đã cắt giảm thuế đối với giày dép Việt Nam.",
+      "synonyms": [
+        "FTA"
+      ]
+    },
+    {
+      "term": "customs broker",
+      "phonetic": "/ˈkʌstəmz ˌbrəʊkə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đại lý khai thuê hải quan",
+      "meaningEn": "a person or company paid to deal with customs paperwork for others",
+      "example": "We hired a customs broker to handle all the paperwork for us.",
+      "exampleVi": "Chúng tôi thuê một đại lý hải quan để lo toàn bộ giấy tờ.",
+      "synonyms": [
+        "customs agent"
+      ]
+    },
+    {
+      "term": "smuggle",
+      "phonetic": "/ˈsmʌɡl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "buôn lậu",
+      "meaningEn": "to move goods into or out of a country illegally",
+      "example": "Police caught a gang trying to smuggle cigarettes across the border.",
+      "exampleVi": "Cảnh sát đã bắt một băng nhóm đang tìm cách buôn lậu thuốc lá qua biên giới.",
+      "synonyms": []
+    },
+    {
+      "term": "exchange rate",
+      "phonetic": "/ɪksˈtʃeɪndʒ reɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tỷ giá hối đoái",
+      "meaningEn": "the value of one currency compared with another",
+      "example": "A weak exchange rate makes our exports cheaper for foreign buyers.",
+      "exampleVi": "Tỷ giá yếu khiến hàng xuất khẩu của chúng ta rẻ hơn đối với người mua nước ngoài.",
+      "synonyms": []
+    }
+  ]
+}

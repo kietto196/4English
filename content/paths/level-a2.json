@@ -1,0 +1,58 @@
+{
+  "slug": "level-a2",
+  "title": "A2 — Sơ cấp",
+  "exam": "CEFR",
+  "group": "LEVEL",
+  "difficulty": 2,
+  "description": "Từ vựng đời sống hằng ngày: ăn uống, mua sắm, đi lại, sức khoẻ, sở thích.",
+  "levelFrom": "A2",
+  "levelTo": "A2",
+  "emoji": "🌿",
+  "order": 3,
+  "stages": [
+    {
+      "title": "Chặng 1",
+      "targetLevel": "A2",
+      "decks": [
+        "common-food-drink",
+        "common-kitchen-cooking",
+        "common-household-items",
+        "common-personal-care",
+        "common-health"
+      ]
+    },
+    {
+      "title": "Chặng 2",
+      "targetLevel": "A2",
+      "decks": [
+        "common-sports",
+        "common-devices",
+        "common-nature-plants",
+        "common-places-time",
+        "common-transport"
+      ]
+    },
+    {
+      "title": "Chặng 3",
+      "targetLevel": "A2",
+      "decks": [
+        "common-shopping-money",
+        "common-town-directions",
+        "common-travel-holiday",
+        "common-school",
+        "common-jobs"
+      ]
+    },
+    {
+      "title": "Chặng 4",
+      "targetLevel": "A2",
+      "decks": [
+        "common-hobbies",
+        "common-entertainment",
+        "common-movement-verbs",
+        "common-opposites",
+        "common-frequency-time"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "slug": "b2-science-research",
+  "title": "B2: Khoa học & nghiên cứu",
+  "description": "Từ vựng trình độ B2 về thí nghiệm, dữ liệu, giả thuyết và các phát hiện khoa học.",
+  "category": "GENERAL",
+  "level": "B2",
+  "topic": "Khoa học",
+  "emoji": "🔭",
+  "words": [
+    {
+      "term": "hypothesis",
+      "phonetic": "/haɪˈpɒθəsɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giả thuyết",
+      "meaningEn": "an idea that is tested to see if it is true",
+      "example": "Our hypothesis was that plants grow faster with music.",
+      "exampleVi": "Giả thuyết của chúng tôi là cây cối mọc nhanh hơn khi có âm nhạc.",
+      "synonyms": [
+        "theory",
+        "assumption"
+      ]
+    },
+    {
+      "term": "experiment",
+      "phonetic": "/ɪkˈsperɪmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thí nghiệm",
+      "meaningEn": "a scientific test to discover something",
+      "example": "We did a simple experiment to see how salt changes the boiling point of water.",
+      "exampleVi": "Chúng tôi làm một thí nghiệm đơn giản để xem muối thay đổi nhiệt độ sôi của nước thế nào.",
+      "synonyms": [
+        "test",
+        "trial"
+      ]
+    },
+    {
+      "term": "evidence",
+      "phonetic": "/ˈevɪdəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bằng chứng",
+      "meaningEn": "facts that show something is true",
+      "example": "There is strong evidence that sleep helps memory.",
+      "exampleVi": "Có bằng chứng rõ ràng rằng giấc ngủ giúp cải thiện trí nhớ.",
+      "synonyms": [
+        "proof"
+      ]
+    },
+    {
+      "term": "verify",
+      "phonetic": "/ˈverɪfaɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xác minh, kiểm chứng",
+      "meaningEn": "to check that something is true or correct",
+      "example": "Other scientists must verify the results before they are accepted.",
+      "exampleVi": "Các nhà khoa học khác phải kiểm chứng kết quả trước khi chúng được chấp nhận.",
+      "synonyms": [
+        "confirm",
+        "check"
+      ]
+    },
+    {
+      "term": "molecule",
+      "phonetic": "/ˈmɒlɪkjuːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phân tử",
+      "meaningEn": "the smallest unit of a substance, made of atoms",
+      "example": "A water molecule has two hydrogen atoms and one oxygen atom.",
+      "exampleVi": "Một phân tử nước có hai nguyên tử hydro và một nguyên tử oxy.",
+      "synonyms": []
+    },
+    {
+      "term": "controversial",
+      "phonetic": "/ˌkɒntrəˈvɜːʃl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "gây tranh cãi",
+      "meaningEn": "causing a lot of public disagreement",
+      "example": "Testing new drugs on animals is still a controversial issue.",
+      "exampleVi": "Thử nghiệm thuốc mới trên động vật vẫn là vấn đề gây tranh cãi.",
+      "synonyms": [
+        "debatable"
+      ]
+    },
+    {
+      "term": "theory",
+      "phonetic": "/ˈθɪəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lý thuyết, học thuyết",
+      "meaningEn": "a set of ideas that explains something",
+      "example": "Darwin's theory explains how animals change over time.",
+      "exampleVi": "Học thuyết của Darwin giải thích cách các loài động vật thay đổi theo thời gian.",
+      "synonyms": []
+    },
+    {
+      "term": "sample",
+      "phonetic": "/ˈsɑːmpl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mẫu (thử nghiệm)",
+      "meaningEn": "a small amount of something used for testing",
+      "example": "The nurse took a blood sample to check for the virus.",
+      "exampleVi": "Y tá đã lấy mẫu máu để kiểm tra virus.",
+      "synonyms": [
+        "specimen"
+      ]
+    },
+    {
+      "term": "conclusion",
+      "phonetic": "/kənˈkluːʒn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kết luận",
+      "meaningEn": "a decision you reach after thinking about the facts",
+      "example": "Don't jump to a conclusion before you look at all the data.",
+      "exampleVi": "Đừng vội kết luận trước khi xem hết toàn bộ dữ liệu.",
+      "synonyms": [
+        "result"
+      ]
+    },
+    {
+      "term": "accurate",
+      "phonetic": "/ˈækjərət/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chính xác",
+      "meaningEn": "correct and exact",
+      "example": "This thermometer gives accurate readings to one decimal place.",
+      "exampleVi": "Chiếc nhiệt kế này cho kết quả chính xác đến một chữ số thập phân.",
+      "synonyms": [
+        "precise",
+        "exact"
+      ]
+    },
+    {
+      "term": "observe",
+      "phonetic": "/əbˈzɜːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quan sát",
+      "meaningEn": "to watch something carefully",
+      "example": "The children observed how the caterpillar became a butterfly.",
+      "exampleVi": "Bọn trẻ quan sát con sâu biến thành con bướm như thế nào.",
+      "synonyms": [
+        "watch",
+        "monitor"
+      ]
+    },
+    {
+      "term": "clinical trial",
+      "phonetic": "/ˌklɪnɪkl ˈtraɪəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thử nghiệm lâm sàng",
+      "meaningEn": "a test of a new medicine on real patients",
+      "example": "The new vaccine is now in its final clinical trial.",
+      "exampleVi": "Loại vắc-xin mới hiện đang ở giai đoạn thử nghiệm lâm sàng cuối cùng.",
+      "synonyms": []
+    },
+    {
+      "term": "investigate",
+      "phonetic": "/ɪnˈvestɪɡeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "điều tra, nghiên cứu kỹ",
+      "meaningEn": "to try to find out the facts about something",
+      "example": "Researchers are investigating why coral reefs are losing their colour.",
+      "exampleVi": "Các nhà nghiên cứu đang tìm hiểu vì sao các rạn san hô bị mất màu.",
+      "synonyms": [
+        "examine",
+        "look into"
+      ]
+    },
+    {
+      "term": "data",
+      "phonetic": "/ˈdeɪtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dữ liệu",
+      "meaningEn": "facts or numbers collected for study",
+      "example": "We collected data from five hundred students about their sleeping habits.",
+      "exampleVi": "Chúng tôi thu thập dữ liệu từ năm trăm sinh viên về thói quen ngủ.",
+      "synonyms": [
+        "information"
+      ]
+    },
+    {
+      "term": "prove",
+      "phonetic": "/pruːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chứng minh",
+      "meaningEn": "to show that something is true",
+      "example": "The test proves that the water from this well is safe to drink.",
+      "exampleVi": "Thử nghiệm chứng minh rằng nước từ giếng này an toàn để uống.",
+      "synonyms": [
+        "demonstrate",
+        "confirm"
+      ]
+    },
+    {
+      "term": "scientific",
+      "phonetic": "/ˌsaɪənˈtɪfɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) khoa học",
+      "meaningEn": "related to science or using its methods",
+      "example": "There is no scientific proof that this drink cures cancer.",
+      "exampleVi": "Không có bằng chứng khoa học nào cho thấy loại đồ uống này chữa được ung thư.",
+      "synonyms": []
+    },
+    {
+      "term": "measure",
+      "phonetic": "/ˈmeʒə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đo, đo lường",
+      "meaningEn": "to find the exact size, amount or speed of something",
+      "example": "We measured the temperature of the water every ten minutes.",
+      "exampleVi": "Chúng tôi đo nhiệt độ của nước cứ mười phút một lần.",
+      "synonyms": [
+        "calculate"
+      ]
+    },
+    {
+      "term": "conduct",
+      "phonetic": "/kənˈdʌkt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tiến hành, thực hiện",
+      "meaningEn": "to organise and do a piece of research or activity",
+      "example": "The researchers conducted interviews with farmers in the Mekong Delta.",
+      "exampleVi": "Các nhà nghiên cứu đã tiến hành phỏng vấn nông dân ở đồng bằng sông Cửu Long.",
+      "synonyms": [
+        "carry out",
+        "perform"
+      ]
+    },
+    {
+      "term": "findings",
+      "phonetic": "/ˈfaɪndɪŋz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kết quả nghiên cứu, phát hiện",
+      "meaningEn": "the information discovered in a study",
+      "example": "The findings show that walking daily lowers stress.",
+      "exampleVi": "Kết quả nghiên cứu cho thấy đi bộ hằng ngày giúp giảm căng thẳng.",
+      "synonyms": [
+        "results"
+      ]
+    },
+    {
+      "term": "microscope",
+      "phonetic": "/ˈmaɪkrəskəʊp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kính hiển vi",
+      "meaningEn": "a tool that makes very small things look bigger",
+      "example": "Under the microscope, we could see tiny cells in the leaf.",
+      "exampleVi": "Dưới kính hiển vi, chúng tôi có thể thấy những tế bào nhỏ xíu trong chiếc lá.",
+      "synonyms": []
+    }
+  ]
+}

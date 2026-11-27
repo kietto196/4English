@@ -6,11 +6,40 @@
   "levelFrom": "5.0",
   "levelTo": "8.0+",
   "emoji": "🎓",
-  "order": 3,
+  "order": 30,
   "stages": [
-    { "title": "Chủ đề quen thuộc", "targetLevel": "IELTS 5.0", "decks": ["ielts-education", "ielts-health"] },
-    { "title": "Chủ đề xã hội", "targetLevel": "IELTS 6.5", "decks": ["ielts-environment", "ielts-technology", "ielts-urban"] },
-    { "title": "Học thuật nâng cao", "targetLevel": "IELTS 8.0+", "decks": ["ielts-academic-advanced"] },
-    { "title": "IELTS General", "targetLevel": "IELTS General", "decks": ["ielts-general-everyday"] }
-  ]
+    {
+      "title": "Chủ đề quen thuộc",
+      "targetLevel": "IELTS 5.0",
+      "decks": [
+        "ielts-education",
+        "ielts-health"
+      ]
+    },
+    {
+      "title": "Chủ đề xã hội",
+      "targetLevel": "IELTS 6.5",
+      "decks": [
+        "ielts-environment",
+        "ielts-technology",
+        "ielts-urban"
+      ]
+    },
+    {
+      "title": "Học thuật nâng cao",
+      "targetLevel": "IELTS 8.0+",
+      "decks": [
+        "ielts-academic-advanced"
+      ]
+    },
+    {
+      "title": "IELTS General",
+      "targetLevel": "IELTS General",
+      "decks": [
+        "ielts-general-everyday"
+      ]
+    }
+  ],
+  "group": "IELTS",
+  "difficulty": 3
 }

@@ -1,0 +1,243 @@
+{
+  "slug": "thcs-exam-grade10",
+  "title": "THCS: Ôn thi vào lớp 10",
+  "description": "Những từ và cụm từ hay gặp trong đề thi tuyển sinh vào lớp 10 môn tiếng Anh: động từ, liên từ, cụm cố định.",
+  "category": "SCHOOL",
+  "level": "Lớp 9",
+  "topic": "Ôn thi",
+  "emoji": "🎓",
+  "words": [
+    {
+      "term": "advantage",
+      "phonetic": "/ədˈvɑːntɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lợi ích, ưu điểm",
+      "meaningEn": "something that helps you or makes things better",
+      "example": "One advantage of living in the city is good schools.",
+      "exampleVi": "Một ưu điểm của việc sống ở thành phố là có trường tốt.",
+      "synonyms": [
+        "benefit"
+      ]
+    },
+    {
+      "term": "as soon as",
+      "phonetic": "/əz ˈsuːn əz/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "ngay khi",
+      "meaningEn": "immediately after",
+      "example": "Call me as soon as you get home.",
+      "exampleVi": "Gọi cho mình ngay khi bạn về đến nhà nhé.",
+      "synonyms": [
+        "once"
+      ]
+    },
+    {
+      "term": "apologise for",
+      "phonetic": "/əˈpɒlədʒaɪz fɔː/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "xin lỗi về",
+      "meaningEn": "to say sorry for something",
+      "example": "He apologised for breaking the window.",
+      "exampleVi": "Cậu ấy xin lỗi vì đã làm vỡ cửa kính.",
+      "synonyms": []
+    },
+    {
+      "term": "encourage",
+      "phonetic": "/ɪnˈkʌrɪdʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khuyến khích, động viên",
+      "meaningEn": "to give someone hope or support to do something",
+      "example": "My parents encourage me to learn a foreign language.",
+      "exampleVi": "Bố mẹ khuyến khích tôi học ngoại ngữ.",
+      "synonyms": [
+        "support",
+        "motivate"
+      ]
+    },
+    {
+      "term": "revise",
+      "phonetic": "/rɪˈvaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ôn tập",
+      "meaningEn": "to study again what you have learnt before an exam",
+      "example": "I revise my notes every evening before the exam.",
+      "exampleVi": "Tôi ôn lại vở ghi mỗi tối trước kỳ thi.",
+      "synonyms": [
+        "review"
+      ]
+    },
+    {
+      "term": "reduce",
+      "phonetic": "/rɪˈdjuːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giảm bớt",
+      "meaningEn": "to make something smaller or less",
+      "example": "We should reduce the use of plastic bags.",
+      "exampleVi": "Chúng ta nên giảm việc sử dụng túi ni-lông.",
+      "synonyms": [
+        "cut",
+        "decrease"
+      ]
+    },
+    {
+      "term": "pronunciation",
+      "phonetic": "/prəˌnʌnsiˈeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cách phát âm",
+      "meaningEn": "the way a word is said",
+      "example": "Listening to English songs helps me with my pronunciation.",
+      "exampleVi": "Nghe nhạc tiếng Anh giúp tôi cải thiện cách phát âm.",
+      "synonyms": []
+    },
+    {
+      "term": "achievement",
+      "phonetic": "/əˈtʃiːvmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thành tích, thành tựu",
+      "meaningEn": "something good you have done with effort",
+      "example": "Winning the city prize was a great achievement for our class.",
+      "exampleVi": "Giành giải thành phố là một thành tích lớn của lớp tôi.",
+      "synonyms": [
+        "accomplishment"
+      ]
+    },
+    {
+      "term": "opportunity",
+      "phonetic": "/ˌɒpəˈtjuːnəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ hội",
+      "meaningEn": "a chance to do something",
+      "example": "The trip gave us an opportunity to practise English.",
+      "exampleVi": "Chuyến đi cho chúng tôi cơ hội luyện tiếng Anh.",
+      "synonyms": [
+        "chance"
+      ]
+    },
+    {
+      "term": "admission",
+      "phonetic": "/ədˈmɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tuyển sinh, sự nhận vào",
+      "meaningEn": "permission to enter a school or place",
+      "example": "The admission exam for grade 10 takes place in June.",
+      "exampleVi": "Kỳ thi tuyển sinh vào lớp 10 diễn ra vào tháng Sáu.",
+      "synonyms": [
+        "entrance"
+      ]
+    },
+    {
+      "term": "look forward to",
+      "phonetic": "/lʊk ˈfɔːwəd tuː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "mong đợi, trông chờ",
+      "meaningEn": "to feel happy about something that will happen",
+      "example": "I am looking forward to the summer holiday.",
+      "exampleVi": "Tôi đang mong chờ kỳ nghỉ hè.",
+      "synonyms": []
+    },
+    {
+      "term": "so that",
+      "phonetic": "/ˈsəʊ ðæt/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "để mà, để cho",
+      "meaningEn": "in order to make something possible",
+      "example": "She studies hard so that she can pass the exam.",
+      "exampleVi": "Cô ấy học chăm để có thể thi đỗ.",
+      "synonyms": [
+        "in order that"
+      ]
+    },
+    {
+      "term": "in order to",
+      "phonetic": "/ɪn ˈɔːdə tə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "để, nhằm",
+      "meaningEn": "with the purpose of",
+      "example": "We get up early in order to catch the first bus.",
+      "exampleVi": "Chúng tôi dậy sớm để kịp chuyến xe buýt đầu tiên.",
+      "synonyms": [
+        "so as to"
+      ]
+    },
+    {
+      "term": "successful",
+      "phonetic": "/səkˈsesfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thành công",
+      "meaningEn": "achieving what you want",
+      "example": "The charity concert was very successful.",
+      "exampleVi": "Buổi hòa nhạc từ thiện đã rất thành công.",
+      "synonyms": []
+    },
+    {
+      "term": "necessary",
+      "phonetic": "/ˈnesəsəri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cần thiết",
+      "meaningEn": "needed",
+      "example": "It is necessary to sleep eight hours a night.",
+      "exampleVi": "Ngủ tám tiếng mỗi đêm là điều cần thiết.",
+      "synonyms": [
+        "essential"
+      ]
+    },
+    {
+      "term": "although",
+      "phonetic": "/ɔːlˈðəʊ/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "mặc dù",
+      "meaningEn": "despite the fact that",
+      "example": "Although it was raining, we still went to school.",
+      "exampleVi": "Mặc dù trời mưa, chúng tôi vẫn đến trường.",
+      "synonyms": [
+        "though"
+      ]
+    },
+    {
+      "term": "unless",
+      "phonetic": "/ənˈles/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "trừ khi, nếu không",
+      "meaningEn": "if not",
+      "example": "You will miss the bus unless you hurry.",
+      "exampleVi": "Bạn sẽ lỡ xe buýt nếu không nhanh lên.",
+      "synonyms": []
+    },
+    {
+      "term": "instead of",
+      "phonetic": "/ɪnˈsted əv/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "thay vì",
+      "meaningEn": "in place of",
+      "example": "Let's walk instead of taking a taxi.",
+      "exampleVi": "Chúng ta hãy đi bộ thay vì đi taxi.",
+      "synonyms": [
+        "rather than"
+      ]
+    },
+    {
+      "term": "in spite of",
+      "phonetic": "/ɪn ˈspaɪt əv/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "mặc dù, bất chấp",
+      "meaningEn": "without being stopped by something",
+      "example": "In spite of the heavy rain, the football match continued.",
+      "exampleVi": "Mặc dù mưa to, trận bóng vẫn tiếp tục.",
+      "synonyms": [
+        "despite"
+      ]
+    },
+    {
+      "term": "carefully",
+      "phonetic": "/ˈkeəfəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "cẩn thận",
+      "meaningEn": "with attention so that you make no mistakes",
+      "example": "Read the questions carefully before you answer.",
+      "exampleVi": "Hãy đọc kỹ câu hỏi trước khi trả lời.",
+      "synonyms": [
+        "attentively"
+      ]
+    }
+  ]
+}

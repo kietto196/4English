@@ -1,0 +1,261 @@
+{
+  "slug": "c1-psychology-behaviour",
+  "title": "C1: Tâm lý & hành vi",
+  "description": "Từ vựng C1 về tâm trí, cảm xúc, tính cách và hành vi con người.",
+  "category": "GENERAL",
+  "level": "C1",
+  "topic": "Tâm lý",
+  "emoji": "🧩",
+  "words": [
+    {
+      "term": "cognitive",
+      "phonetic": "/ˈkɒɡnətɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc nhận thức",
+      "meaningEn": "relating to thinking, learning and remembering",
+      "example": "Puzzles can improve cognitive skills in older people.",
+      "exampleVi": "Các trò giải đố có thể cải thiện kỹ năng nhận thức ở người cao tuổi.",
+      "synonyms": [
+        "mental",
+        "intellectual"
+      ]
+    },
+    {
+      "term": "resilience",
+      "phonetic": "/rɪˈzɪliəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khả năng phục hồi, sự kiên cường",
+      "meaningEn": "the ability to recover quickly from difficulties",
+      "example": "Overcoming failure helps children build resilience.",
+      "exampleVi": "Vượt qua thất bại giúp trẻ em rèn luyện sự kiên cường.",
+      "synonyms": [
+        "toughness",
+        "strength"
+      ]
+    },
+    {
+      "term": "impulsive",
+      "phonetic": "/ɪmˈpʌlsɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bốc đồng",
+      "meaningEn": "acting suddenly without thinking carefully",
+      "example": "Big online sales often encourage impulsive buying.",
+      "exampleVi": "Các đợt giảm giá lớn trên mạng thường khuyến khích mua sắm bốc đồng.",
+      "synonyms": [
+        "rash",
+        "spontaneous"
+      ]
+    },
+    {
+      "term": "stereotype",
+      "phonetic": "/ˈsteriətaɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khuôn mẫu, định kiến",
+      "meaningEn": "a fixed, oversimplified idea about a type of person or thing",
+      "example": "The film challenges the stereotype that boys are better at maths.",
+      "exampleVi": "Bộ phim thách thức định kiến rằng con trai giỏi toán hơn.",
+      "synonyms": [
+        "cliché",
+        "generalisation"
+      ]
+    },
+    {
+      "term": "empathy",
+      "phonetic": "/ˈempəθi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đồng cảm, sự thấu cảm",
+      "meaningEn": "the ability to understand how someone else feels",
+      "example": "Good doctors show empathy towards their patients.",
+      "exampleVi": "Bác sĩ giỏi thể hiện sự thấu cảm với bệnh nhân.",
+      "synonyms": [
+        "compassion",
+        "understanding"
+      ]
+    },
+    {
+      "term": "introvert",
+      "phonetic": "/ˈɪntrəvɜːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người hướng nội",
+      "meaningEn": "a quiet person who prefers being alone or with few people",
+      "example": "As an introvert, she needs time alone after big parties.",
+      "exampleVi": "Là người hướng nội, cô ấy cần thời gian ở một mình sau những bữa tiệc lớn.",
+      "synonyms": []
+    },
+    {
+      "term": "anxiety",
+      "phonetic": "/æŋˈzaɪəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự lo âu",
+      "meaningEn": "a feeling of worry or nervousness",
+      "example": "Many students suffer from anxiety before national exams.",
+      "exampleVi": "Nhiều học sinh bị lo âu trước kỳ thi quốc gia.",
+      "synonyms": [
+        "worry",
+        "unease"
+      ]
+    },
+    {
+      "term": "self-esteem",
+      "phonetic": "/ˌself ɪˈstiːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lòng tự trọng, sự tự tin vào bản thân",
+      "meaningEn": "the feeling of being happy with your own abilities and worth",
+      "example": "Constant criticism can damage a child's self-esteem.",
+      "exampleVi": "Bị chỉ trích liên tục có thể làm tổn hại lòng tự trọng của trẻ.",
+      "synonyms": [
+        "self-respect",
+        "confidence"
+      ]
+    },
+    {
+      "term": "conform",
+      "phonetic": "/kənˈfɔːm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tuân theo, làm theo số đông",
+      "meaningEn": "to behave in the way most people expect",
+      "example": "Teenagers often feel pressure to conform to their friends' habits.",
+      "exampleVi": "Thanh thiếu niên thường cảm thấy áp lực phải làm theo thói quen của bạn bè.",
+      "synonyms": [
+        "comply",
+        "fit in"
+      ]
+    },
+    {
+      "term": "subconscious",
+      "phonetic": "/ˌsʌbˈkɒnʃəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc tiềm thức",
+      "meaningEn": "existing in the mind without you being aware of it",
+      "example": "Advertising often works on a subconscious level.",
+      "exampleVi": "Quảng cáo thường tác động ở cấp độ tiềm thức.",
+      "synonyms": [
+        "unconscious"
+      ]
+    },
+    {
+      "term": "trauma",
+      "phonetic": "/ˈtrɔːmə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chấn thương tâm lý",
+      "meaningEn": "severe emotional shock caused by a very bad experience",
+      "example": "Survivors of the flood needed support to deal with trauma.",
+      "exampleVi": "Những người sống sót sau trận lũ cần được hỗ trợ để vượt qua chấn thương tâm lý.",
+      "synonyms": [
+        "shock"
+      ]
+    },
+    {
+      "term": "procrastinate",
+      "phonetic": "/prəˈkræstɪneɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trì hoãn, chần chừ",
+      "meaningEn": "to keep delaying something you should do",
+      "example": "I always procrastinate when I have a difficult essay to write.",
+      "exampleVi": "Tôi luôn trì hoãn mỗi khi phải viết một bài luận khó.",
+      "synonyms": [
+        "delay",
+        "put off"
+      ]
+    },
+    {
+      "term": "compulsive",
+      "phonetic": "/kəmˈpʌlsɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "không kiểm soát được, nghiện",
+      "meaningEn": "unable to stop doing something",
+      "example": "He is a compulsive gamer who often plays until 3 a.m.",
+      "exampleVi": "Anh ấy là người nghiện game, thường chơi đến 3 giờ sáng.",
+      "synonyms": [
+        "obsessive",
+        "addicted"
+      ]
+    },
+    {
+      "term": "stimulus",
+      "phonetic": "/ˈstɪmjələs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tác nhân kích thích",
+      "meaningEn": "something that causes a reaction",
+      "example": "Babies respond quickly to any new stimulus around them.",
+      "exampleVi": "Trẻ sơ sinh phản ứng nhanh với bất kỳ tác nhân kích thích mới nào xung quanh.",
+      "synonyms": [
+        "trigger"
+      ]
+    },
+    {
+      "term": "temperament",
+      "phonetic": "/ˈtemprəmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tính khí, khí chất",
+      "meaningEn": "a person's basic nature and the way they usually behave",
+      "example": "My sister has a calm temperament, unlike me.",
+      "exampleVi": "Chị tôi có tính khí điềm tĩnh, không giống tôi.",
+      "synonyms": [
+        "personality",
+        "disposition"
+      ]
+    },
+    {
+      "term": "reinforce",
+      "phonetic": "/ˌriːɪnˈfɔːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "củng cố, tăng cường",
+      "meaningEn": "to make a behaviour, idea or feeling stronger",
+      "example": "Praise reinforces good behaviour in young children.",
+      "exampleVi": "Lời khen củng cố hành vi tốt ở trẻ nhỏ.",
+      "synonyms": [
+        "strengthen"
+      ]
+    },
+    {
+      "term": "inhibition",
+      "phonetic": "/ˌɪnhɪˈbɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự e dè, sự ức chế",
+      "meaningEn": "a feeling that stops you from behaving naturally",
+      "example": "Chatting in English with friends helped him lose his inhibitions.",
+      "exampleVi": "Trò chuyện bằng tiếng Anh với bạn bè giúp anh ấy bớt e dè.",
+      "synonyms": [
+        "shyness",
+        "self-consciousness"
+      ]
+    },
+    {
+      "term": "irrational",
+      "phonetic": "/ɪˈræʃənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "phi lý, vô lý",
+      "meaningEn": "not based on clear thinking or reason",
+      "example": "She has an irrational fear of small spiders.",
+      "exampleVi": "Cô ấy có nỗi sợ vô lý với những con nhện nhỏ.",
+      "synonyms": [
+        "illogical",
+        "unreasonable"
+      ]
+    },
+    {
+      "term": "rationalise",
+      "phonetic": "/ˈræʃnəlaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hợp lý hoá, biện minh",
+      "meaningEn": "to find reasons to explain behaviour that may not be reasonable",
+      "example": "People often rationalise bad habits instead of changing them.",
+      "exampleVi": "Người ta thường biện minh cho thói quen xấu thay vì thay đổi chúng.",
+      "synonyms": [
+        "justify",
+        "excuse"
+      ]
+    },
+    {
+      "term": "peer pressure",
+      "phonetic": "/ˈpɪə ˌpreʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "áp lực từ bạn bè",
+      "meaningEn": "the influence that people of your age have on your behaviour",
+      "example": "Peer pressure can push teenagers to try smoking.",
+      "exampleVi": "Áp lực từ bạn bè có thể đẩy thanh thiếu niên thử hút thuốc.",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "slug": "b2-work-career",
+  "title": "B2: Công việc & sự nghiệp",
+  "description": "Từ vựng trình độ B2 về công việc, tuyển dụng, thăng tiến và phát triển sự nghiệp.",
+  "category": "GENERAL",
+  "level": "B2",
+  "topic": "Sự nghiệp",
+  "emoji": "📈",
+  "words": [
+    {
+      "term": "promotion",
+      "phonetic": "/prəˈməʊʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự thăng chức",
+      "meaningEn": "a move to a higher position at work",
+      "example": "After three years of hard work, Lan finally got a promotion.",
+      "exampleVi": "Sau ba năm làm việc chăm chỉ, cuối cùng Lan cũng được thăng chức.",
+      "synonyms": [
+        "advancement"
+      ]
+    },
+    {
+      "term": "step down",
+      "phonetic": "/ˌstep ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "từ chức, rút lui",
+      "meaningEn": "to leave an important job or position",
+      "example": "The director decided to step down after ten years in charge.",
+      "exampleVi": "Vị giám đốc quyết định từ chức sau mười năm lãnh đạo.",
+      "synonyms": [
+        "resign",
+        "quit"
+      ]
+    },
+    {
+      "term": "mentor",
+      "phonetic": "/ˈmentɔː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người hướng dẫn, người cố vấn",
+      "meaningEn": "an experienced person who advises someone less experienced",
+      "example": "My first boss was also my mentor and taught me how to deal with clients.",
+      "exampleVi": "Sếp đầu tiên cũng là người cố vấn, dạy tôi cách làm việc với khách hàng.",
+      "synonyms": [
+        "adviser",
+        "coach"
+      ]
+    },
+    {
+      "term": "deadline",
+      "phonetic": "/ˈdedlaɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hạn chót",
+      "meaningEn": "the time by which something must be finished",
+      "example": "We worked late every night to meet the deadline for the project.",
+      "exampleVi": "Chúng tôi làm việc muộn mỗi tối để kịp hạn chót của dự án.",
+      "synonyms": [
+        "time limit"
+      ]
+    },
+    {
+      "term": "demanding",
+      "phonetic": "/dɪˈmɑːndɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đòi hỏi cao, vất vả",
+      "meaningEn": "needing a lot of time, energy or skill",
+      "example": "Nursing is a demanding job, but many people find it meaningful.",
+      "exampleVi": "Điều dưỡng là công việc vất vả, nhưng nhiều người thấy nó ý nghĩa.",
+      "synonyms": [
+        "challenging",
+        "tough"
+      ]
+    },
+    {
+      "term": "rewarding",
+      "phonetic": "/rɪˈwɔːdɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đáng làm, mang lại sự hài lòng",
+      "meaningEn": "giving you satisfaction, even if not much money",
+      "example": "Teaching children in my village is the most rewarding work I have done.",
+      "exampleVi": "Dạy trẻ em ở làng tôi là công việc mang lại nhiều hài lòng nhất tôi từng làm.",
+      "synonyms": [
+        "satisfying",
+        "fulfilling"
+      ]
+    },
+    {
+      "term": "ambitious",
+      "phonetic": "/æmˈbɪʃəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có tham vọng",
+      "meaningEn": "having a strong wish to be successful",
+      "example": "She is very ambitious and hopes to become a manager by thirty.",
+      "exampleVi": "Cô ấy rất có tham vọng và mong trở thành quản lý trước tuổi ba mươi.",
+      "synonyms": [
+        "driven",
+        "determined"
+      ]
+    },
+    {
+      "term": "shortlist",
+      "phonetic": "/ˈʃɔːtlɪst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đưa vào danh sách rút gọn (ứng viên)",
+      "meaningEn": "to choose a small group of the best applicants",
+      "example": "Only five candidates were shortlisted for the final interview.",
+      "exampleVi": "Chỉ năm ứng viên được chọn vào danh sách rút gọn cho vòng phỏng vấn cuối.",
+      "synonyms": []
+    },
+    {
+      "term": "supervise",
+      "phonetic": "/ˈsuːpəvaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giám sát, quản lý",
+      "meaningEn": "to watch over people or work to make sure it is done correctly",
+      "example": "Mr Minh supervises a team of ten workers at the factory.",
+      "exampleVi": "Anh Minh giám sát một nhóm mười công nhân ở nhà máy.",
+      "synonyms": [
+        "oversee",
+        "manage"
+      ]
+    },
+    {
+      "term": "freelance",
+      "phonetic": "/ˈfriːlɑːns/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "làm tự do",
+      "meaningEn": "working for different companies rather than one employer",
+      "example": "My sister works as a freelance designer from her home in Da Nang.",
+      "exampleVi": "Chị tôi làm nhà thiết kế tự do tại nhà ở Đà Nẵng.",
+      "synonyms": [
+        "self-employed"
+      ]
+    },
+    {
+      "term": "perk",
+      "phonetic": "/pɜːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phúc lợi thêm, đặc quyền",
+      "meaningEn": "an extra benefit you get from your job besides your salary",
+      "example": "Free lunch and a gym card are two perks of working here.",
+      "exampleVi": "Bữa trưa miễn phí và thẻ tập gym là hai phúc lợi khi làm việc ở đây.",
+      "synonyms": [
+        "benefit",
+        "bonus"
+      ]
+    },
+    {
+      "term": "apprenticeship",
+      "phonetic": "/əˈprentɪʃɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời gian học nghề",
+      "meaningEn": "a period of learning a skill by working for an expert",
+      "example": "He did a two-year apprenticeship with a car mechanic.",
+      "exampleVi": "Anh ấy đã học nghề hai năm với một thợ sửa ô tô.",
+      "synonyms": [
+        "training"
+      ]
+    },
+    {
+      "term": "take on",
+      "phonetic": "/ˌteɪk ˈɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đảm nhận, nhận thêm (việc)",
+      "meaningEn": "to accept a job or responsibility",
+      "example": "I'm taking on more tasks this month because a colleague is on leave.",
+      "exampleVi": "Tháng này tôi nhận thêm việc vì một đồng nghiệp đang nghỉ phép.",
+      "synonyms": [
+        "accept",
+        "undertake"
+      ]
+    },
+    {
+      "term": "burnout",
+      "phonetic": "/ˈbɜːnaʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình trạng kiệt sức (vì công việc)",
+      "meaningEn": "extreme tiredness caused by working too hard",
+      "example": "Taking regular breaks can help you avoid burnout.",
+      "exampleVi": "Nghỉ ngơi đều đặn có thể giúp bạn tránh bị kiệt sức.",
+      "synonyms": [
+        "exhaustion"
+      ]
+    },
+    {
+      "term": "initiative",
+      "phonetic": "/ɪˈnɪʃətɪv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự chủ động, óc sáng kiến",
+      "meaningEn": "the ability to decide and act without being told",
+      "example": "Managers like staff who show initiative and solve problems themselves.",
+      "exampleVi": "Các quản lý thích những nhân viên biết chủ động và tự giải quyết vấn đề.",
+      "synonyms": [
+        "drive",
+        "enterprise"
+      ]
+    },
+    {
+      "term": "career ladder",
+      "phonetic": "/kəˈrɪə ˌlædə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nấc thang sự nghiệp",
+      "meaningEn": "the series of jobs from low to high positions in a career",
+      "example": "She climbed the career ladder quickly thanks to her good English.",
+      "exampleVi": "Cô ấy thăng tiến nhanh trên nấc thang sự nghiệp nhờ tiếng Anh giỏi.",
+      "synonyms": []
+    },
+    {
+      "term": "prospect",
+      "phonetic": "/ˈprɒspekt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "triển vọng, cơ hội",
+      "meaningEn": "the chance of future success",
+      "example": "Learning a second language can improve your job prospects.",
+      "exampleVi": "Học thêm một ngoại ngữ có thể cải thiện triển vọng nghề nghiệp của bạn.",
+      "synonyms": [
+        "opportunity",
+        "outlook"
+      ]
+    },
+    {
+      "term": "dismiss",
+      "phonetic": "/dɪsˈmɪs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "sa thải, đuổi việc",
+      "meaningEn": "to officially remove someone from their job",
+      "example": "The guard was dismissed for sleeping during his night shift.",
+      "exampleVi": "Người bảo vệ bị sa thải vì ngủ trong ca đêm.",
+      "synonyms": [
+        "fire",
+        "sack"
+      ]
+    },
+    {
+      "term": "productive",
+      "phonetic": "/prəˈdʌktɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "năng suất, hiệu quả",
+      "meaningEn": "achieving a lot in a period of time",
+      "example": "I feel most productive early in the morning before emails arrive.",
+      "exampleVi": "Tôi thấy mình làm việc hiệu quả nhất vào sáng sớm trước khi có email đến.",
+      "synonyms": [
+        "efficient"
+      ]
+    },
+    {
+      "term": "internship",
+      "phonetic": "/ˈɪntɜːnʃɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỳ thực tập",
+      "meaningEn": "a short period of work to gain experience, often for students",
+      "example": "Huy did a summer internship at a bank in Ho Chi Minh City.",
+      "exampleVi": "Huy đã thực tập mùa hè tại một ngân hàng ở Thành phố Hồ Chí Minh.",
+      "synonyms": [
+        "placement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "level-a1",
+  "title": "A1 — Người mới bắt đầu",
+  "exam": "CEFR",
+  "group": "LEVEL",
+  "difficulty": 1,
+  "description": "Những từ đầu tiên cho người mới học: chào hỏi, số đếm, gia đình, nhà cửa, cơ thể.",
+  "levelFrom": "A1",
+  "levelTo": "A1",
+  "emoji": "🐣",
+  "order": 2,
+  "stages": [
+    {
+      "title": "Chặng 1",
+      "targetLevel": "A1",
+      "decks": [
+        "common-greetings",
+        "common-people-family",
+        "common-numbers-quantity",
+        "common-colors-shapes"
+      ]
+    },
+    {
+      "title": "Chặng 2",
+      "targetLevel": "A1",
+      "decks": [
+        "common-calendar",
+        "common-function-words",
+        "common-home-routine",
+        "common-body"
+      ]
+    },
+    {
+      "title": "Chặng 3",
+      "targetLevel": "A1",
+      "decks": [
+        "common-clothes",
+        "common-rooms-furniture",
+        "common-weather",
+        "common-animals"
+      ]
+    }
+  ]
+}

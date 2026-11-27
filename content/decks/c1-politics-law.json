@@ -1,0 +1,258 @@
+{
+  "slug": "c1-politics-law",
+  "title": "C1: Chính trị & pháp luật",
+  "description": "Từ vựng C1 về nhà nước, luật pháp, toà án và đời sống chính trị.",
+  "category": "GENERAL",
+  "level": "C1",
+  "topic": "Pháp luật",
+  "emoji": "⚖️",
+  "words": [
+    {
+      "term": "legislation",
+      "phonetic": "/ˌledʒɪsˈleɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "luật pháp, sự lập pháp",
+      "meaningEn": "a law or set of laws made by a government",
+      "example": "New legislation bans smoking in all public buildings.",
+      "exampleVi": "Luật mới cấm hút thuốc ở tất cả các toà nhà công cộng.",
+      "synonyms": [
+        "law"
+      ]
+    },
+    {
+      "term": "jurisdiction",
+      "phonetic": "/ˌdʒʊərɪsˈdɪkʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quyền tài phán, thẩm quyền",
+      "meaningEn": "the official power to make legal decisions",
+      "example": "The case falls outside the court's jurisdiction.",
+      "exampleVi": "Vụ án nằm ngoài thẩm quyền của toà án.",
+      "synonyms": [
+        "authority"
+      ]
+    },
+    {
+      "term": "ratify",
+      "phonetic": "/ˈrætɪfaɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phê chuẩn",
+      "meaningEn": "to make an agreement officially valid by signing or voting",
+      "example": "Both countries ratified the trade agreement last year.",
+      "exampleVi": "Cả hai nước đã phê chuẩn hiệp định thương mại vào năm ngoái.",
+      "synonyms": [
+        "approve",
+        "endorse"
+      ]
+    },
+    {
+      "term": "sovereignty",
+      "phonetic": "/ˈsɒvrənti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chủ quyền",
+      "meaningEn": "the power of a country to govern itself",
+      "example": "Every nation has the right to protect its sovereignty.",
+      "exampleVi": "Mọi quốc gia đều có quyền bảo vệ chủ quyền của mình.",
+      "synonyms": [
+        "independence",
+        "autonomy"
+      ]
+    },
+    {
+      "term": "defendant",
+      "phonetic": "/dɪˈfendənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bị cáo, bị đơn",
+      "meaningEn": "a person accused of a crime in court",
+      "example": "The defendant denied all the charges in court.",
+      "exampleVi": "Bị cáo đã phủ nhận mọi cáo buộc tại toà.",
+      "synonyms": [
+        "accused"
+      ]
+    },
+    {
+      "term": "verdict",
+      "phonetic": "/ˈvɜːdɪkt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phán quyết, bản án",
+      "meaningEn": "an official decision made in a court case",
+      "example": "The jury reached a verdict after three days.",
+      "exampleVi": "Bồi thẩm đoàn đã đưa ra phán quyết sau ba ngày.",
+      "synonyms": [
+        "ruling",
+        "judgement"
+      ]
+    },
+    {
+      "term": "prosecute",
+      "phonetic": "/ˈprɒsɪkjuːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "truy tố, khởi tố",
+      "meaningEn": "to officially accuse someone of a crime in court",
+      "example": "Shops that sell fake goods will be prosecuted.",
+      "exampleVi": "Các cửa hàng bán hàng giả sẽ bị truy tố.",
+      "synonyms": [
+        "charge"
+      ]
+    },
+    {
+      "term": "constitution",
+      "phonetic": "/ˌkɒnstɪˈtjuːʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hiến pháp",
+      "meaningEn": "the basic laws and principles of a country",
+      "example": "The constitution guarantees the right to freedom of belief.",
+      "exampleVi": "Hiến pháp bảo đảm quyền tự do tín ngưỡng.",
+      "synonyms": []
+    },
+    {
+      "term": "referendum",
+      "phonetic": "/ˌrefəˈrendəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc trưng cầu dân ý",
+      "meaningEn": "a vote by all citizens on one important question",
+      "example": "The country held a referendum on changing its voting system.",
+      "exampleVi": "Đất nước đã tổ chức trưng cầu dân ý về việc thay đổi hệ thống bầu cử.",
+      "synonyms": [
+        "plebiscite"
+      ]
+    },
+    {
+      "term": "enforce",
+      "phonetic": "/ɪnˈfɔːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thi hành, thực thi",
+      "meaningEn": "to make sure that people obey a law",
+      "example": "The police are trying to enforce the new helmet law.",
+      "exampleVi": "Cảnh sát đang cố gắng thực thi luật đội mũ bảo hiểm mới.",
+      "synonyms": [
+        "apply",
+        "implement"
+      ]
+    },
+    {
+      "term": "coalition",
+      "phonetic": "/ˌkəʊəˈlɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "liên minh",
+      "meaningEn": "a group of parties or people who agree to work together",
+      "example": "The two parties formed a coalition to run the government.",
+      "exampleVi": "Hai đảng đã lập liên minh để điều hành chính phủ.",
+      "synonyms": [
+        "alliance"
+      ]
+    },
+    {
+      "term": "accountable",
+      "phonetic": "/əˈkaʊntəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chịu trách nhiệm",
+      "meaningEn": "responsible for your actions and expected to explain them",
+      "example": "Leaders must be held accountable for their decisions.",
+      "exampleVi": "Các nhà lãnh đạo phải chịu trách nhiệm về quyết định của mình.",
+      "synonyms": [
+        "responsible",
+        "answerable"
+      ]
+    },
+    {
+      "term": "bribery",
+      "phonetic": "/ˈbraɪbəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự hối lộ, đưa hối lộ",
+      "meaningEn": "the crime of giving someone money to make them act dishonestly",
+      "example": "The official was arrested on charges of bribery.",
+      "exampleVi": "Viên chức đó bị bắt vì tội nhận hối lộ.",
+      "synonyms": [
+        "corruption"
+      ]
+    },
+    {
+      "term": "litigation",
+      "phonetic": "/ˌlɪtɪˈɡeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự kiện tụng, vụ tranh tụng",
+      "meaningEn": "the process of taking a case to a court of law",
+      "example": "The company spent millions on litigation over the patent.",
+      "exampleVi": "Công ty đã chi hàng triệu cho vụ kiện tụng về bằng sáng chế.",
+      "synonyms": [
+        "lawsuit"
+      ]
+    },
+    {
+      "term": "impose",
+      "phonetic": "/ɪmˈpəʊz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "áp đặt, ban hành",
+      "meaningEn": "to officially introduce a rule, tax or punishment",
+      "example": "The city imposed a fine on drivers who park on pavements.",
+      "exampleVi": "Thành phố áp dụng mức phạt đối với tài xế đỗ xe trên vỉa hè.",
+      "synonyms": [
+        "introduce",
+        "enforce"
+      ]
+    },
+    {
+      "term": "electorate",
+      "phonetic": "/ɪˈlektərət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cử tri, toàn thể cử tri",
+      "meaningEn": "all the people who are allowed to vote",
+      "example": "The electorate is increasingly concerned about air pollution.",
+      "exampleVi": "Cử tri ngày càng quan tâm đến ô nhiễm không khí.",
+      "synonyms": [
+        "voters"
+      ]
+    },
+    {
+      "term": "bureaucracy",
+      "phonetic": "/bjʊəˈrɒkrəsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bộ máy quan liêu, thủ tục hành chính rườm rà",
+      "meaningEn": "a complicated system of official rules and procedures",
+      "example": "Too much bureaucracy slows down small businesses.",
+      "exampleVi": "Quá nhiều thủ tục hành chính làm chậm các doanh nghiệp nhỏ.",
+      "synonyms": [
+        "red tape",
+        "administration"
+      ]
+    },
+    {
+      "term": "statutory",
+      "phonetic": "/ˈstætʃətri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "theo luật định",
+      "meaningEn": "required or fixed by law",
+      "example": "All employees are entitled to statutory holidays.",
+      "exampleVi": "Tất cả nhân viên đều được hưởng các ngày nghỉ theo luật định.",
+      "synonyms": [
+        "legal",
+        "mandatory"
+      ]
+    },
+    {
+      "term": "infringe",
+      "phonetic": "/ɪnˈfrɪndʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "vi phạm, xâm phạm",
+      "meaningEn": "to break a law or limit someone's rights",
+      "example": "Copying the software would infringe the company's copyright.",
+      "exampleVi": "Sao chép phần mềm sẽ vi phạm bản quyền của công ty.",
+      "synonyms": [
+        "violate",
+        "breach"
+      ]
+    },
+    {
+      "term": "unconstitutional",
+      "phonetic": "/ˌʌnˌkɒnstɪˈtjuːʃənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vi hiến",
+      "meaningEn": "not allowed by a country's constitution",
+      "example": "The court ruled that the new law was unconstitutional.",
+      "exampleVi": "Toà án phán quyết rằng luật mới là vi hiến.",
+      "synonyms": [
+        "illegal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "slug": "toeic-health-insurance",
+  "title": "TOEIC: Sức khoẻ & bảo hiểm",
+  "description": "Từ vựng TOEIC về bảo hiểm y tế, khám bệnh, đơn thuốc, bồi thường và nghỉ ốm.",
+  "category": "TOEIC",
+  "level": "TOEIC 750",
+  "topic": "Bảo hiểm",
+  "emoji": "🩹",
+  "words": [
+    {
+      "term": "insurance policy",
+      "phonetic": "/ɪnˈʃʊərəns ˌpɒləsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hợp đồng bảo hiểm",
+      "meaningEn": "a written agreement with an insurance company",
+      "example": "Read your insurance policy carefully before you sign it.",
+      "exampleVi": "Hãy đọc kỹ hợp đồng bảo hiểm trước khi ký.",
+      "synonyms": []
+    },
+    {
+      "term": "premium",
+      "phonetic": "/ˈpriːmiəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phí bảo hiểm",
+      "meaningEn": "the amount you pay regularly for insurance",
+      "example": "Our monthly premium went up after the accident.",
+      "exampleVi": "Phí bảo hiểm hằng tháng của chúng tôi tăng lên sau vụ tai nạn.",
+      "synonyms": []
+    },
+    {
+      "term": "coverage",
+      "phonetic": "/ˈkʌvərɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phạm vi bảo hiểm, quyền lợi bảo hiểm",
+      "meaningEn": "the things that an insurance policy pays for",
+      "example": "Does your coverage include dental care?",
+      "exampleVi": "Quyền lợi bảo hiểm của bạn có bao gồm chăm sóc răng miệng không?",
+      "synonyms": [
+        "protection"
+      ]
+    },
+    {
+      "term": "claim",
+      "phonetic": "/kleɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "yêu cầu bồi thường",
+      "meaningEn": "an official request for money from an insurance company",
+      "example": "He made a claim after his car was damaged in the flood.",
+      "exampleVi": "Anh ấy đã yêu cầu bồi thường sau khi xe bị hư hại trong trận lụt.",
+      "synonyms": [
+        "application",
+        "request"
+      ]
+    },
+    {
+      "term": "policyholder",
+      "phonetic": "/ˈpɒləsiˌhəʊldə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chủ hợp đồng bảo hiểm",
+      "meaningEn": "a person who has an insurance policy",
+      "example": "Every policyholder receives a free annual health check.",
+      "exampleVi": "Mỗi chủ hợp đồng bảo hiểm đều được khám sức khoẻ miễn phí hằng năm.",
+      "synonyms": [
+        "insured"
+      ]
+    },
+    {
+      "term": "reimburse",
+      "phonetic": "/ˌriːɪmˈbɜːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hoàn trả, bồi hoàn",
+      "meaningEn": "to pay back money that someone has spent",
+      "example": "The company will reimburse you for medical costs.",
+      "exampleVi": "Công ty sẽ hoàn trả cho bạn các chi phí y tế.",
+      "synonyms": [
+        "repay",
+        "refund"
+      ]
+    },
+    {
+      "term": "prescription",
+      "phonetic": "/prɪˈskrɪpʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đơn thuốc",
+      "meaningEn": "a doctor's written order for medicine",
+      "example": "You need a prescription from a doctor to buy this medicine.",
+      "exampleVi": "Bạn cần có đơn thuốc của bác sĩ để mua loại thuốc này.",
+      "synonyms": []
+    },
+    {
+      "term": "beneficiary",
+      "phonetic": "/ˌbenɪˈfɪʃəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người thụ hưởng",
+      "meaningEn": "a person who receives money from an insurance policy",
+      "example": "She named her son as the beneficiary of her life insurance.",
+      "exampleVi": "Bà ấy chỉ định con trai là người thụ hưởng hợp đồng bảo hiểm nhân thọ.",
+      "synonyms": [
+        "recipient"
+      ]
+    },
+    {
+      "term": "dental",
+      "phonetic": "/ˈdentl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) răng, nha khoa",
+      "meaningEn": "connected with teeth",
+      "example": "Basic dental treatment is included in the company health plan.",
+      "exampleVi": "Điều trị nha khoa cơ bản có trong gói bảo hiểm sức khoẻ của công ty.",
+      "synonyms": []
+    },
+    {
+      "term": "vaccination",
+      "phonetic": "/ˌvæksɪˈneɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tiêm chủng, tiêm vắc-xin",
+      "meaningEn": "an injection that protects people from a disease",
+      "example": "The clinic offers free flu vaccination to all staff in October.",
+      "exampleVi": "Phòng khám tiêm vắc-xin cúm miễn phí cho toàn bộ nhân viên vào tháng Mười.",
+      "synonyms": [
+        "immunization"
+      ]
+    },
+    {
+      "term": "physician",
+      "phonetic": "/fɪˈzɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bác sĩ (nội khoa)",
+      "meaningEn": "a medical doctor",
+      "example": "Please consult your physician before starting a new diet.",
+      "exampleVi": "Hãy hỏi ý kiến bác sĩ trước khi bắt đầu một chế độ ăn mới.",
+      "synonyms": [
+        "doctor"
+      ]
+    },
+    {
+      "term": "wellness",
+      "phonetic": "/ˈwelnəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sức khoẻ tốt, sự khoẻ mạnh",
+      "meaningEn": "the state of being healthy in body and mind",
+      "example": "The firm offers a wellness program with free yoga classes.",
+      "exampleVi": "Công ty có chương trình chăm sóc sức khoẻ với các lớp yoga miễn phí.",
+      "synonyms": [
+        "health",
+        "well-being"
+      ]
+    },
+    {
+      "term": "deductible",
+      "phonetic": "/dɪˈdʌktəbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mức khấu trừ, khoản tự chi trả",
+      "meaningEn": "the amount you pay yourself before insurance starts to pay",
+      "example": "With this plan, you pay a deductible of two million dong per year.",
+      "exampleVi": "Với gói này, bạn tự chi trả mức khấu trừ hai triệu đồng mỗi năm.",
+      "synonyms": [
+        "excess"
+      ]
+    },
+    {
+      "term": "medication",
+      "phonetic": "/ˌmedɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuốc (điều trị)",
+      "meaningEn": "a drug used to treat an illness",
+      "example": "Take this medication twice a day after meals.",
+      "exampleVi": "Hãy uống thuốc này hai lần mỗi ngày sau bữa ăn.",
+      "synonyms": [
+        "medicine",
+        "drug"
+      ]
+    },
+    {
+      "term": "allergic",
+      "phonetic": "/əˈlɜːdʒɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bị dị ứng",
+      "meaningEn": "having a bad reaction to a food, drug or substance",
+      "example": "Tell the nurse if you are allergic to any medicine.",
+      "exampleVi": "Hãy báo cho y tá nếu bạn bị dị ứng với bất kỳ loại thuốc nào.",
+      "synonyms": []
+    },
+    {
+      "term": "injury",
+      "phonetic": "/ˈɪndʒəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chấn thương, vết thương",
+      "meaningEn": "physical harm to the body",
+      "example": "The policy also covers injuries that happen at work.",
+      "exampleVi": "Hợp đồng cũng chi trả cho các chấn thương xảy ra khi làm việc.",
+      "synonyms": [
+        "wound",
+        "harm"
+      ]
+    },
+    {
+      "term": "medical",
+      "phonetic": "/ˈmedɪkl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) y tế",
+      "meaningEn": "connected with illness, injury and their treatment",
+      "example": "Please bring your medical records to the first visit.",
+      "exampleVi": "Vui lòng mang theo hồ sơ y tế của bạn trong lần khám đầu tiên.",
+      "synonyms": []
+    },
+    {
+      "term": "sick leave",
+      "phonetic": "/ˈsɪk liːv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nghỉ ốm (có phép)",
+      "meaningEn": "time off work allowed because you are ill",
+      "example": "He has already used all his sick leave for this year.",
+      "exampleVi": "Anh ấy đã dùng hết số ngày nghỉ ốm của năm nay.",
+      "synonyms": []
+    },
+    {
+      "term": "preventive",
+      "phonetic": "/prɪˈventɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(mang tính) phòng ngừa",
+      "meaningEn": "intended to stop illness or problems before they happen",
+      "example": "The plan pays for preventive care such as regular screenings.",
+      "exampleVi": "Gói bảo hiểm chi trả cho chăm sóc phòng ngừa như khám sàng lọc định kỳ.",
+      "synonyms": [
+        "preventative"
+      ]
+    },
+    {
+      "term": "enroll",
+      "phonetic": "/ɪnˈrəʊl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đăng ký tham gia",
+      "meaningEn": "to officially join a program or plan",
+      "example": "New employees can enroll in the health plan after one month.",
+      "exampleVi": "Nhân viên mới có thể đăng ký tham gia gói bảo hiểm sức khoẻ sau một tháng.",
+      "synonyms": [
+        "sign up",
+        "register"
+      ]
+    }
+  ]
+}

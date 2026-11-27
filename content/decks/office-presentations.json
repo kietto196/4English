@@ -1,0 +1,246 @@
+{
+  "slug": "office-presentations",
+  "title": "Công sở: Thuyết trình",
+  "description": "Từ vựng và mẫu câu giúp bạn chuẩn bị và trình bày một bài thuyết trình tự tin trước đồng nghiệp.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Thuyết trình",
+  "emoji": "📊",
+  "words": [
+    {
+      "term": "slide",
+      "phonetic": "/slaɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trang chiếu, slide",
+      "meaningEn": "one page of a presentation shown on a screen",
+      "example": "Each slide should have only a few short lines of text.",
+      "exampleVi": "Mỗi trang chiếu chỉ nên có vài dòng chữ ngắn.",
+      "synonyms": []
+    },
+    {
+      "term": "bullet point",
+      "phonetic": "/ˈbʊlɪt pɔɪnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gạch đầu dòng",
+      "meaningEn": "a short line of text with a dot in front of it",
+      "example": "Keep each bullet point short and easy to read.",
+      "exampleVi": "Hãy giữ mỗi gạch đầu dòng ngắn và dễ đọc.",
+      "synonyms": []
+    },
+    {
+      "term": "audience",
+      "phonetic": "/ˈɔːdiəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khán giả, người nghe",
+      "meaningEn": "the people who watch or listen to a talk",
+      "example": "Look at the audience, not at your notes.",
+      "exampleVi": "Hãy nhìn vào người nghe, đừng nhìn vào ghi chú.",
+      "synonyms": [
+        "listeners",
+        "viewers"
+      ]
+    },
+    {
+      "term": "outline",
+      "phonetic": "/ˈaʊtlaɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trình bày khái quát, phác thảo",
+      "meaningEn": "to describe the main parts of something briefly",
+      "example": "First, I will outline the three parts of my talk.",
+      "exampleVi": "Đầu tiên, tôi sẽ trình bày khái quát ba phần của bài nói.",
+      "synonyms": [
+        "sketch",
+        "summarise"
+      ]
+    },
+    {
+      "term": "chart",
+      "phonetic": "/tʃɑːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biểu đồ",
+      "meaningEn": "a picture that shows numbers or information",
+      "example": "This chart shows our sales over the last six months.",
+      "exampleVi": "Biểu đồ này cho thấy doanh số của chúng ta trong sáu tháng qua.",
+      "synonyms": [
+        "graph",
+        "diagram"
+      ]
+    },
+    {
+      "term": "let me start by",
+      "phonetic": "/ˌlet mi ˈstɑːt baɪ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tôi xin bắt đầu bằng việc",
+      "meaningEn": "a phrase to begin a talk",
+      "example": "Let me start by introducing myself and my team.",
+      "exampleVi": "Tôi xin bắt đầu bằng việc giới thiệu bản thân và nhóm của tôi.",
+      "synonyms": [
+        "first of all"
+      ]
+    },
+    {
+      "term": "to sum up",
+      "phonetic": "/tə ˈsʌm ʌp/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tóm lại",
+      "meaningEn": "used before giving a short summary at the end",
+      "example": "To sum up, our sales grew by twenty percent this year.",
+      "exampleVi": "Tóm lại, doanh số của chúng ta tăng hai mươi phần trăm trong năm nay.",
+      "synonyms": [
+        "in short",
+        "in conclusion"
+      ]
+    },
+    {
+      "term": "emphasise",
+      "phonetic": "/ˈemfəsaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhấn mạnh",
+      "meaningEn": "to show that something is especially important",
+      "example": "I want to emphasise how important this result is.",
+      "exampleVi": "Tôi muốn nhấn mạnh kết quả này quan trọng đến mức nào.",
+      "synonyms": [
+        "stress",
+        "highlight"
+      ]
+    },
+    {
+      "term": "figure",
+      "phonetic": "/ˈfɪɡə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "số liệu, con số",
+      "meaningEn": "a number, especially in official information",
+      "example": "These figures come from our customer survey in May.",
+      "exampleVi": "Những số liệu này lấy từ cuộc khảo sát khách hàng hồi tháng Năm.",
+      "synonyms": [
+        "number",
+        "statistic"
+      ]
+    },
+    {
+      "term": "as you can see",
+      "phonetic": "/əz juː kən ˈsiː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "như quý vị có thể thấy",
+      "meaningEn": "used to point to information on a slide or chart",
+      "example": "As you can see, the number of users doubled in June.",
+      "exampleVi": "Như quý vị có thể thấy, số người dùng đã tăng gấp đôi vào tháng Sáu.",
+      "synonyms": []
+    },
+    {
+      "term": "handout",
+      "phonetic": "/ˈhændaʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tài liệu phát tay",
+      "meaningEn": "a printed sheet given to people at a talk",
+      "example": "I will give everyone a handout at the end of the talk.",
+      "exampleVi": "Tôi sẽ phát tài liệu cho mọi người vào cuối buổi nói chuyện.",
+      "synonyms": [
+        "printout"
+      ]
+    },
+    {
+      "term": "rehearse",
+      "phonetic": "/rɪˈhɜːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tập dượt, diễn tập",
+      "meaningEn": "to practise a talk or performance before the real event",
+      "example": "She rehearsed her presentation three times the night before.",
+      "exampleVi": "Cô ấy đã tập dượt bài thuyết trình ba lần vào tối hôm trước.",
+      "synonyms": [
+        "practise",
+        "run through"
+      ]
+    },
+    {
+      "term": "projector",
+      "phonetic": "/prəˈdʒektə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy chiếu",
+      "meaningEn": "a machine that shows images on a screen or wall",
+      "example": "The projector isn't working, so let's use the big TV.",
+      "exampleVi": "Máy chiếu không hoạt động, vậy chúng ta dùng chiếc TV lớn nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "visual aid",
+      "phonetic": "/ˌvɪʒuəl ˈeɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công cụ hỗ trợ trực quan",
+      "meaningEn": "a picture, chart or object that helps explain something",
+      "example": "A good visual aid helps the audience remember your message.",
+      "exampleVi": "Một công cụ trực quan tốt giúp người nghe nhớ thông điệp của bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "point out",
+      "phonetic": "/ˌpɔɪnt ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chỉ ra",
+      "meaningEn": "to tell someone about a fact they should notice",
+      "example": "I'd like to point out one important difference here.",
+      "exampleVi": "Tôi muốn chỉ ra một điểm khác biệt quan trọng ở đây.",
+      "synonyms": [
+        "mention",
+        "indicate"
+      ]
+    },
+    {
+      "term": "feel free to ask",
+      "phonetic": "/ˌfiːl ˈfriː tu ˈɑːsk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "cứ thoải mái đặt câu hỏi",
+      "meaningEn": "used to invite people to ask questions",
+      "example": "Please feel free to ask questions at any time.",
+      "exampleVi": "Mọi người cứ thoải mái đặt câu hỏi bất cứ lúc nào.",
+      "synonyms": []
+    },
+    {
+      "term": "engaging",
+      "phonetic": "/ɪnˈɡeɪdʒɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lôi cuốn, hấp dẫn",
+      "meaningEn": "interesting and able to hold people's attention",
+      "example": "Short stories make your presentation more engaging.",
+      "exampleVi": "Những câu chuyện ngắn giúp bài thuyết trình của bạn lôi cuốn hơn.",
+      "synonyms": [
+        "interesting"
+      ]
+    },
+    {
+      "term": "stage fright",
+      "phonetic": "/ˈsteɪdʒ fraɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chứng sợ sân khấu, run khi nói trước đám đông",
+      "meaningEn": "fear of speaking or performing in front of people",
+      "example": "Many people get stage fright before speaking in public.",
+      "exampleVi": "Nhiều người bị run trước khi nói trước đám đông.",
+      "synonyms": []
+    },
+    {
+      "term": "overview",
+      "phonetic": "/ˈəʊvəvjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái nhìn tổng quan",
+      "meaningEn": "a short description of the main facts",
+      "example": "Let me give you a quick overview of the project.",
+      "exampleVi": "Tôi xin trình bày tổng quan nhanh về dự án.",
+      "synonyms": [
+        "summary"
+      ]
+    },
+    {
+      "term": "go over",
+      "phonetic": "/ˌɡəʊ ˈəʊvə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "xem lại, điểm lại",
+      "meaningEn": "to look at or explain something again carefully",
+      "example": "Let's go over the main points one more time.",
+      "exampleVi": "Chúng ta cùng điểm lại các ý chính thêm một lần nữa.",
+      "synonyms": [
+        "review",
+        "run through"
+      ]
+    }
+  ]
+}

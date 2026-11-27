@@ -1,0 +1,32 @@
+{
+  "slug": "toeic-750",
+  "title": "TOEIC 750+",
+  "exam": "TOEIC",
+  "group": "TOEIC",
+  "difficulty": 3,
+  "description": "Từ vựng TOEIC nâng cao: sản xuất, vận chuyển, ngân hàng, bảo hiểm, sự kiện, bất động sản.",
+  "levelFrom": "650",
+  "levelTo": "850",
+  "emoji": "📊",
+  "order": 41,
+  "stages": [
+    {
+      "title": "Vận hành doanh nghiệp",
+      "targetLevel": "TOEIC 750",
+      "decks": [
+        "toeic-manufacturing",
+        "toeic-purchasing-shipping",
+        "toeic-banking"
+      ]
+    },
+    {
+      "title": "Dịch vụ & đời sống",
+      "targetLevel": "TOEIC 750",
+      "decks": [
+        "toeic-health-insurance",
+        "toeic-dining-events",
+        "toeic-real-estate"
+      ]
+    }
+  ]
+}

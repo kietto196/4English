@@ -1,0 +1,221 @@
+{
+  "slug": "kids-at-home",
+  "title": "Tiểu học: Ở nhà",
+  "description": "Tên các phòng, đồ vật trong nhà và việc làm hằng ngày ở nhà cho học sinh tiểu học.",
+  "category": "SCHOOL",
+  "level": "Tiểu học",
+  "topic": "Ở nhà",
+  "emoji": "🏠",
+  "words": [
+    {
+      "term": "house",
+      "phonetic": "/haʊs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngôi nhà",
+      "meaningEn": "a building where a family lives",
+      "example": "My house is near the school.",
+      "exampleVi": "Nhà mình ở gần trường.",
+      "synonyms": [
+        "home"
+      ]
+    },
+    {
+      "term": "bedroom",
+      "phonetic": "/ˈbedruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng ngủ",
+      "meaningEn": "a room for sleeping",
+      "example": "My bedroom is blue and white.",
+      "exampleVi": "Phòng ngủ của mình màu xanh và trắng.",
+      "synonyms": []
+    },
+    {
+      "term": "kitchen",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà bếp",
+      "meaningEn": "a room where you cook food",
+      "example": "Mum is cooking in the kitchen.",
+      "exampleVi": "Mẹ đang nấu ăn trong bếp.",
+      "synonyms": []
+    },
+    {
+      "term": "bathroom",
+      "phonetic": "/ˈbɑːθruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng tắm",
+      "meaningEn": "a room where you wash and brush your teeth",
+      "example": "I brush my teeth in the bathroom.",
+      "exampleVi": "Mình đánh răng trong phòng tắm.",
+      "synonyms": []
+    },
+    {
+      "term": "living room",
+      "phonetic": "/ˈlɪvɪŋ ruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng khách",
+      "meaningEn": "a room where a family sits and relaxes",
+      "example": "We watch films in the living room.",
+      "exampleVi": "Cả nhà xem phim trong phòng khách.",
+      "synonyms": []
+    },
+    {
+      "term": "bed",
+      "phonetic": "/bed/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái giường",
+      "meaningEn": "a piece of furniture for sleeping on",
+      "example": "I go to bed at nine.",
+      "exampleVi": "Mình đi ngủ lúc chín giờ.",
+      "synonyms": []
+    },
+    {
+      "term": "table",
+      "phonetic": "/ˈteɪbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái bàn",
+      "meaningEn": "a piece of furniture with a flat top and legs",
+      "example": "Put the bowls on the table.",
+      "exampleVi": "Con đặt bát lên bàn nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "door",
+      "phonetic": "/dɔː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa ra vào",
+      "meaningEn": "the thing you open to go in or out of a room",
+      "example": "Please open the door for me.",
+      "exampleVi": "Làm ơn mở cửa giúp mình.",
+      "synonyms": []
+    },
+    {
+      "term": "window",
+      "phonetic": "/ˈwɪndəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa sổ",
+      "meaningEn": "an opening in a wall with glass",
+      "example": "I look out of the window.",
+      "exampleVi": "Mình nhìn ra ngoài cửa sổ.",
+      "synonyms": []
+    },
+    {
+      "term": "sofa",
+      "phonetic": "/ˈsəʊfə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ghế sô-pha",
+      "meaningEn": "a long soft seat for two or more people",
+      "example": "The cat sleeps on the sofa.",
+      "exampleVi": "Con mèo ngủ trên ghế sô-pha.",
+      "synonyms": [
+        "couch"
+      ]
+    },
+    {
+      "term": "TV",
+      "phonetic": "/ˌtiː ˈviː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ti vi, tivi",
+      "meaningEn": "a machine that shows programmes and films",
+      "example": "We watch TV after dinner.",
+      "exampleVi": "Cả nhà xem ti vi sau bữa tối.",
+      "synonyms": [
+        "television"
+      ]
+    },
+    {
+      "term": "lamp",
+      "phonetic": "/læmp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đèn, đèn bàn",
+      "meaningEn": "a small light that you turn on",
+      "example": "Turn on the lamp, please.",
+      "exampleVi": "Bật đèn lên giúp mình nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "clock",
+      "phonetic": "/klɒk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồng hồ (treo tường, để bàn)",
+      "meaningEn": "a thing on the wall that shows the time",
+      "example": "The clock on the wall is slow.",
+      "exampleVi": "Chiếc đồng hồ trên tường chạy chậm.",
+      "synonyms": []
+    },
+    {
+      "term": "fridge",
+      "phonetic": "/frɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tủ lạnh",
+      "meaningEn": "a machine that keeps food cold",
+      "example": "The milk is in the fridge.",
+      "exampleVi": "Sữa ở trong tủ lạnh.",
+      "synonyms": [
+        "refrigerator"
+      ]
+    },
+    {
+      "term": "bowl",
+      "phonetic": "/bəʊl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái bát, cái tô",
+      "meaningEn": "a round deep dish for rice or soup",
+      "example": "I eat a bowl of rice.",
+      "exampleVi": "Mình ăn một bát cơm.",
+      "synonyms": []
+    },
+    {
+      "term": "chopsticks",
+      "phonetic": "/ˈtʃɒpstɪks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đôi đũa",
+      "meaningEn": "two thin sticks used for eating",
+      "example": "I eat noodles with chopsticks.",
+      "exampleVi": "Mình ăn mì bằng đũa.",
+      "synonyms": []
+    },
+    {
+      "term": "garden",
+      "phonetic": "/ˈɡɑːdn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khu vườn",
+      "meaningEn": "a place near a house with flowers and plants",
+      "example": "Grandpa grows flowers in the garden.",
+      "exampleVi": "Ông trồng hoa trong vườn.",
+      "synonyms": []
+    },
+    {
+      "term": "sleep",
+      "phonetic": "/sliːp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ngủ",
+      "meaningEn": "to rest with your eyes closed",
+      "example": "The baby is sleeping now.",
+      "exampleVi": "Em bé đang ngủ.",
+      "synonyms": []
+    },
+    {
+      "term": "cook",
+      "phonetic": "/kʊk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nấu ăn",
+      "meaningEn": "to make food hot and ready to eat",
+      "example": "My dad cooks dinner on Sundays.",
+      "exampleVi": "Bố mình nấu bữa tối vào Chủ nhật.",
+      "synonyms": []
+    },
+    {
+      "term": "clean",
+      "phonetic": "/kliːn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "dọn dẹp, lau chùi",
+      "meaningEn": "to make something tidy and not dirty",
+      "example": "I clean my room every Saturday.",
+      "exampleVi": "Thứ Bảy nào mình cũng dọn phòng.",
+      "synonyms": [
+        "tidy"
+      ]
+    }
+  ]
+}

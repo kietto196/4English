@@ -1,0 +1,228 @@
+{
+  "slug": "c1-idioms-expressions",
+  "title": "C1: Thành ngữ & cách diễn đạt",
+  "description": "Những thành ngữ tiếng Anh thông dụng giúp bạn nói và viết tự nhiên như người bản xứ.",
+  "category": "GENERAL",
+  "level": "C1",
+  "topic": "Thành ngữ",
+  "emoji": "🎭",
+  "words": [
+    {
+      "term": "blessing in disguise",
+      "phonetic": "/ˌblesɪŋ ɪn dɪsˈɡaɪz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "trong cái rủi có cái may",
+      "meaningEn": "something that seems bad at first but turns out to be good",
+      "example": "Losing that job was a blessing in disguise for me.",
+      "exampleVi": "Mất công việc đó hoá ra lại là trong cái rủi có cái may đối với tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "cut to the chase",
+      "phonetic": "/ˌkʌt tə ðə ˈtʃeɪs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đi thẳng vào vấn đề",
+      "meaningEn": "to talk about the most important thing immediately",
+      "example": "Let's cut to the chase: how much will it cost?",
+      "exampleVi": "Hãy đi thẳng vào vấn đề: nó sẽ tốn bao nhiêu?",
+      "synonyms": [
+        "get to the point"
+      ]
+    },
+    {
+      "term": "beat around the bush",
+      "phonetic": "/ˌbiːt əˌraʊnd ðə ˈbʊʃ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nói vòng vo",
+      "meaningEn": "to avoid talking about the main point",
+      "example": "Stop beating around the bush and tell me what happened.",
+      "exampleVi": "Đừng vòng vo nữa, kể cho tôi nghe chuyện gì đã xảy ra.",
+      "synonyms": []
+    },
+    {
+      "term": "elephant in the room",
+      "phonetic": "/ˌelɪfənt ɪn ðə ˈruːm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "vấn đề hiển nhiên mà ai cũng né tránh",
+      "meaningEn": "an obvious problem that people avoid talking about",
+      "example": "Nobody wanted to mention the elephant in the room: the budget cuts.",
+      "exampleVi": "Không ai muốn nhắc đến vấn đề ai cũng biết nhưng né tránh: việc cắt giảm ngân sách.",
+      "synonyms": []
+    },
+    {
+      "term": "sit on the fence",
+      "phonetic": "/ˌsɪt ɒn ðə ˈfens/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đứng giữa, không theo phe nào",
+      "meaningEn": "to avoid choosing a side in an argument",
+      "example": "You can't sit on the fence forever; you have to choose.",
+      "exampleVi": "Bạn không thể cứ đứng giữa mãi được; bạn phải lựa chọn.",
+      "synonyms": []
+    },
+    {
+      "term": "tip of the iceberg",
+      "phonetic": "/ˌtɪp əv ði ˈaɪsbɜːɡ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "bề nổi của tảng băng chìm",
+      "meaningEn": "a small, visible part of a much bigger problem",
+      "example": "These complaints are just the tip of the iceberg.",
+      "exampleVi": "Những lời phàn nàn này chỉ là bề nổi của tảng băng chìm.",
+      "synonyms": []
+    },
+    {
+      "term": "cut corners",
+      "phonetic": "/ˌkʌt ˈkɔːnəz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "làm ẩu, đi tắt",
+      "meaningEn": "to do something cheaply or quickly by ignoring rules or quality",
+      "example": "The company was accused of cutting corners on safety.",
+      "exampleVi": "Công ty bị cáo buộc làm ẩu trong khâu an toàn.",
+      "synonyms": []
+    },
+    {
+      "term": "get the hang of",
+      "phonetic": "/ˌɡet ðə ˈhæŋ əv/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "quen tay, nắm được cách làm",
+      "meaningEn": "to learn how to do something",
+      "example": "It took me a week to get the hang of riding a motorbike.",
+      "exampleVi": "Tôi mất một tuần mới quen tay lái xe máy.",
+      "synonyms": [
+        "master"
+      ]
+    },
+    {
+      "term": "under the weather",
+      "phonetic": "/ˌʌndə ðə ˈweðə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "thấy không khoẻ, hơi mệt",
+      "meaningEn": "slightly ill",
+      "example": "I'm feeling a bit under the weather today.",
+      "exampleVi": "Hôm nay tôi thấy hơi mệt trong người.",
+      "synonyms": [
+        "unwell"
+      ]
+    },
+    {
+      "term": "bite off more than you can chew",
+      "phonetic": "/ˌbaɪt ɒf ˈmɔː ðən juː kən ˈtʃuː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ôm đồm quá sức",
+      "meaningEn": "to try to do more than you are able to",
+      "example": "Don't bite off more than you can chew by taking five courses at once.",
+      "exampleVi": "Đừng ôm đồm quá sức bằng cách học năm khoá cùng lúc.",
+      "synonyms": [
+        "overcommit"
+      ]
+    },
+    {
+      "term": "on the same page",
+      "phonetic": "/ɒn ðə ˌseɪm ˈpeɪdʒ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "cùng quan điểm, hiểu ý nhau",
+      "meaningEn": "agreeing or understanding something in the same way",
+      "example": "Let's meet first to make sure we're all on the same page.",
+      "exampleVi": "Hãy họp trước để chắc chắn tất cả chúng ta cùng hiểu một ý.",
+      "synonyms": [
+        "in agreement"
+      ]
+    },
+    {
+      "term": "spill the beans",
+      "phonetic": "/ˌspɪl ðə ˈbiːnz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "để lộ bí mật",
+      "meaningEn": "to tell people secret information",
+      "example": "Who spilled the beans about the surprise party?",
+      "exampleVi": "Ai đã để lộ bí mật về bữa tiệc bất ngờ vậy?",
+      "synonyms": [
+        "let the cat out of the bag"
+      ]
+    },
+    {
+      "term": "break the ice",
+      "phonetic": "/ˌbreɪk ði ˈaɪs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "phá vỡ bầu không khí ngại ngùng",
+      "meaningEn": "to make people feel relaxed when they first meet",
+      "example": "The teacher played a game to break the ice on the first day.",
+      "exampleVi": "Cô giáo chơi một trò chơi để phá tan sự ngại ngùng trong ngày đầu tiên.",
+      "synonyms": []
+    },
+    {
+      "term": "piece of cake",
+      "phonetic": "/ˌpiːs əv ˈkeɪk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "dễ như ăn bánh, dễ ợt",
+      "meaningEn": "something very easy to do",
+      "example": "The grammar test was a piece of cake.",
+      "exampleVi": "Bài kiểm tra ngữ pháp dễ ợt.",
+      "synonyms": [
+        "breeze"
+      ]
+    },
+    {
+      "term": "learn the ropes",
+      "phonetic": "/ˌlɜːn ðə ˈrəʊps/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "học việc, làm quen với công việc",
+      "meaningEn": "to learn the basic skills of a new job or activity",
+      "example": "It usually takes a few weeks to learn the ropes in a new job.",
+      "exampleVi": "Thường phải mất vài tuần để làm quen với công việc mới.",
+      "synonyms": []
+    },
+    {
+      "term": "miss the boat",
+      "phonetic": "/ˌmɪs ðə ˈbəʊt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "lỡ cơ hội",
+      "meaningEn": "to lose a chance by being too slow",
+      "example": "If you don't apply today, you'll miss the boat.",
+      "exampleVi": "Nếu hôm nay bạn không nộp đơn, bạn sẽ lỡ mất cơ hội.",
+      "synonyms": []
+    },
+    {
+      "term": "in the long run",
+      "phonetic": "/ɪn ðə ˈlɒŋ rʌn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "về lâu dài",
+      "meaningEn": "over a long period of time",
+      "example": "Learning a few words every day pays off in the long run.",
+      "exampleVi": "Mỗi ngày học vài từ sẽ mang lại kết quả về lâu dài.",
+      "synonyms": [
+        "eventually",
+        "ultimately"
+      ]
+    },
+    {
+      "term": "steal the show",
+      "phonetic": "/ˌstiːl ðə ˈʃəʊ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chiếm hết spotlight, gây ấn tượng nhất",
+      "meaningEn": "to get the most attention and praise at an event",
+      "example": "The youngest dancer managed to steal the show at the school festival.",
+      "exampleVi": "Vũ công nhỏ tuổi nhất đã gây ấn tượng nhất tại lễ hội của trường.",
+      "synonyms": []
+    },
+    {
+      "term": "back to square one",
+      "phonetic": "/ˌbæk tə ˌskweə ˈwʌn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "trở lại vạch xuất phát",
+      "meaningEn": "back to the beginning after a failed attempt",
+      "example": "The plan failed, so we're back to square one.",
+      "exampleVi": "Kế hoạch thất bại nên chúng tôi lại trở về vạch xuất phát.",
+      "synonyms": []
+    },
+    {
+      "term": "go the extra mile",
+      "phonetic": "/ˌɡəʊ ði ˌekstrə ˈmaɪl/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nỗ lực hơn mong đợi",
+      "meaningEn": "to make more effort than is expected",
+      "example": "Good teachers always go the extra mile for their students.",
+      "exampleVi": "Giáo viên giỏi luôn nỗ lực hơn mong đợi vì học trò của mình.",
+      "synonyms": []
+    }
+  ]
+}

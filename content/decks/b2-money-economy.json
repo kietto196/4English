@@ -1,0 +1,240 @@
+{
+  "slug": "b2-money-economy",
+  "title": "B2: Tiền bạc & kinh tế",
+  "description": "Từ vựng trình độ B2 về quản lý tiền bạc, chi tiêu, đầu tư và tình hình kinh tế.",
+  "category": "GENERAL",
+  "level": "B2",
+  "topic": "Kinh tế",
+  "emoji": "💹",
+  "words": [
+    {
+      "term": "budget",
+      "phonetic": "/ˈbʌdʒɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngân sách, khoản tiền dự tính chi",
+      "meaningEn": "a plan of how much money you can spend",
+      "example": "We set a small budget for our trip to Hoi An.",
+      "exampleVi": "Chúng tôi đặt ra một ngân sách nhỏ cho chuyến đi Hội An.",
+      "synonyms": [
+        "allowance"
+      ]
+    },
+    {
+      "term": "inflation",
+      "phonetic": "/ɪnˈfleɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lạm phát",
+      "meaningEn": "a general rise in prices over time",
+      "example": "Because of inflation, a bowl of pho costs more than it did last year.",
+      "exampleVi": "Vì lạm phát, một bát phở giờ đắt hơn năm ngoái.",
+      "synonyms": []
+    },
+    {
+      "term": "income",
+      "phonetic": "/ˈɪnkʌm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thu nhập",
+      "meaningEn": "money you receive regularly from work or investments",
+      "example": "Many families need a second income to pay for rent and school fees.",
+      "exampleVi": "Nhiều gia đình cần thêm một nguồn thu nhập để trả tiền thuê nhà và học phí.",
+      "synonyms": [
+        "earnings",
+        "salary"
+      ]
+    },
+    {
+      "term": "debt",
+      "phonetic": "/det/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản nợ",
+      "meaningEn": "money that you owe to someone",
+      "example": "He worked two jobs to pay off his credit card debt.",
+      "exampleVi": "Anh ấy làm hai công việc để trả hết nợ thẻ tín dụng.",
+      "synonyms": []
+    },
+    {
+      "term": "afford",
+      "phonetic": "/əˈfɔːd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "có đủ khả năng (chi trả)",
+      "meaningEn": "to have enough money to pay for something",
+      "example": "Young couples in big cities often can't afford to buy a flat.",
+      "exampleVi": "Các cặp vợ chồng trẻ ở thành phố lớn thường không đủ tiền mua căn hộ.",
+      "synonyms": []
+    },
+    {
+      "term": "savings",
+      "phonetic": "/ˈseɪvɪŋz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền tiết kiệm",
+      "meaningEn": "money that you have kept and not spent",
+      "example": "She used all her savings to open a small bakery.",
+      "exampleVi": "Cô ấy đã dùng toàn bộ tiền tiết kiệm để mở một tiệm bánh nhỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "owe",
+      "phonetic": "/əʊ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nợ, mắc nợ",
+      "meaningEn": "to have to pay back money that you borrowed",
+      "example": "I still owe my sister 500,000 dong for the concert ticket.",
+      "exampleVi": "Tôi vẫn còn nợ chị gái 500.000 đồng tiền vé xem hoà nhạc.",
+      "synonyms": []
+    },
+    {
+      "term": "stock market",
+      "phonetic": "/ˈstɒk ˌmɑːkɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thị trường chứng khoán",
+      "meaningEn": "the place where shares in companies are bought and sold",
+      "example": "He lost a lot of money when the stock market fell suddenly.",
+      "exampleVi": "Anh ấy mất rất nhiều tiền khi thị trường chứng khoán sụt giảm đột ngột.",
+      "synonyms": [
+        "stock exchange"
+      ]
+    },
+    {
+      "term": "invest",
+      "phonetic": "/ɪnˈvest/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đầu tư",
+      "meaningEn": "to put money into something to make a profit",
+      "example": "My uncle invested in land outside the city ten years ago.",
+      "exampleVi": "Chú tôi đã đầu tư vào đất ở ngoại thành từ mười năm trước.",
+      "synonyms": []
+    },
+    {
+      "term": "recession",
+      "phonetic": "/rɪˈseʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "suy thoái kinh tế",
+      "meaningEn": "a period when the economy does badly",
+      "example": "Many shops closed during the recession.",
+      "exampleVi": "Nhiều cửa hàng đã đóng cửa trong thời kỳ suy thoái kinh tế.",
+      "synonyms": [
+        "downturn",
+        "slump"
+      ]
+    },
+    {
+      "term": "splash out",
+      "phonetic": "/ˌsplæʃ ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "vung tiền, chi mạnh tay",
+      "meaningEn": "to spend a lot of money on something you enjoy",
+      "example": "We splashed out on a fancy dinner for Mum's birthday.",
+      "exampleVi": "Chúng tôi chi mạnh tay cho một bữa tối sang trọng mừng sinh nhật mẹ.",
+      "synonyms": [
+        "splurge"
+      ]
+    },
+    {
+      "term": "bargain",
+      "phonetic": "/ˈbɑːɡɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "món hời",
+      "meaningEn": "something bought for less than its usual price",
+      "example": "This jacket was a real bargain at only 200,000 dong.",
+      "exampleVi": "Chiếc áo khoác này đúng là món hời, chỉ có 200.000 đồng.",
+      "synonyms": [
+        "good deal"
+      ]
+    },
+    {
+      "term": "thrifty",
+      "phonetic": "/ˈθrɪfti/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tiết kiệm, chắt chiu",
+      "meaningEn": "careful with money and not wasting it",
+      "example": "My grandmother is very thrifty and never throws away food.",
+      "exampleVi": "Bà tôi rất tiết kiệm và không bao giờ bỏ phí thức ăn.",
+      "synonyms": [
+        "frugal",
+        "careful"
+      ]
+    },
+    {
+      "term": "wealthy",
+      "phonetic": "/ˈwelθi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "giàu có",
+      "meaningEn": "having a lot of money",
+      "example": "The wealthy businessman gave money to build a new hospital.",
+      "exampleVi": "Doanh nhân giàu có đã quyên tiền xây một bệnh viện mới.",
+      "synonyms": [
+        "rich",
+        "well-off"
+      ]
+    },
+    {
+      "term": "cost of living",
+      "phonetic": "/ˌkɒst əv ˈlɪvɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chi phí sinh hoạt",
+      "meaningEn": "the amount of money needed to pay for basic things",
+      "example": "The cost of living in Hanoi has risen a lot recently.",
+      "exampleVi": "Chi phí sinh hoạt ở Hà Nội gần đây đã tăng lên nhiều.",
+      "synonyms": []
+    },
+    {
+      "term": "tax",
+      "phonetic": "/tæks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuế",
+      "meaningEn": "money people and companies must pay to the government",
+      "example": "Part of the price you pay in the shop goes to tax.",
+      "exampleVi": "Một phần số tiền bạn trả ở cửa hàng là tiền thuế.",
+      "synonyms": []
+    },
+    {
+      "term": "bankrupt",
+      "phonetic": "/ˈbæŋkrʌpt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "phá sản",
+      "meaningEn": "unable to pay your debts",
+      "example": "The restaurant went bankrupt after only one year.",
+      "exampleVi": "Nhà hàng đã phá sản chỉ sau một năm.",
+      "synonyms": [
+        "broke",
+        "insolvent"
+      ]
+    },
+    {
+      "term": "purchase",
+      "phonetic": "/ˈpɜːtʃəs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mua",
+      "meaningEn": "to buy something (formal)",
+      "example": "You can purchase tickets online or at the station.",
+      "exampleVi": "Bạn có thể mua vé trực tuyến hoặc tại nhà ga.",
+      "synonyms": [
+        "buy"
+      ]
+    },
+    {
+      "term": "cut back",
+      "phonetic": "/ˌkʌt ˈbæk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cắt giảm (chi tiêu)",
+      "meaningEn": "to spend or use less of something",
+      "example": "We are cutting back on eating out to save for a new laptop.",
+      "exampleVi": "Chúng tôi đang hạn chế ăn ngoài để dành tiền mua laptop mới.",
+      "synonyms": [
+        "reduce"
+      ]
+    },
+    {
+      "term": "financial",
+      "phonetic": "/faɪˈnænʃl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) tài chính",
+      "meaningEn": "related to money",
+      "example": "Students from poor families can apply for financial support.",
+      "exampleVi": "Sinh viên từ gia đình khó khăn có thể xin hỗ trợ tài chính.",
+      "synonyms": [
+        "monetary"
+      ]
+    }
+  ]
+}

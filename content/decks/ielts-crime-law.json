@@ -1,0 +1,244 @@
+{
+  "slug": "ielts-crime-law",
+  "title": "IELTS: Tội phạm & pháp luật",
+  "description": "Từ vựng chủ đề tội phạm, hình phạt và pháp luật cho IELTS Writing Task 2 và Speaking.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 7.0",
+  "topic": "Tội phạm",
+  "emoji": "🚓",
+  "words": [
+    {
+      "term": "offender",
+      "phonetic": "/əˈfendə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người phạm tội",
+      "meaningEn": "a person who has committed a crime",
+      "example": "Young offenders should be given a second chance to change their lives.",
+      "exampleVi": "Người phạm tội trẻ tuổi nên được trao cơ hội thứ hai để thay đổi cuộc đời.",
+      "synonyms": [
+        "criminal",
+        "lawbreaker"
+      ]
+    },
+    {
+      "term": "deterrent",
+      "phonetic": "/dɪˈterənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biện pháp răn đe",
+      "meaningEn": "something that makes people decide not to do something",
+      "example": "Many people believe heavy fines act as a deterrent to speeding.",
+      "exampleVi": "Nhiều người tin rằng mức phạt nặng có tác dụng răn đe việc chạy quá tốc độ.",
+      "synonyms": [
+        "disincentive"
+      ]
+    },
+    {
+      "term": "rehabilitation",
+      "phonetic": "/ˌriːəˌbɪlɪˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự cải tạo, sự phục hồi",
+      "meaningEn": "helping someone return to a normal, useful life",
+      "example": "Prisons should focus more on rehabilitation than on punishment.",
+      "exampleVi": "Nhà tù nên tập trung vào việc cải tạo hơn là trừng phạt.",
+      "synonyms": [
+        "reform"
+      ]
+    },
+    {
+      "term": "juvenile",
+      "phonetic": "/ˈdʒuːvənaɪl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc vị thành niên",
+      "meaningEn": "relating to young people who are not yet adults",
+      "example": "Juvenile crime has risen in some big cities.",
+      "exampleVi": "Tội phạm vị thành niên đã gia tăng ở một số thành phố lớn.",
+      "synonyms": [
+        "young",
+        "teenage"
+      ]
+    },
+    {
+      "term": "sentence",
+      "phonetic": "/ˈsentəns/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kết án, tuyên án",
+      "meaningEn": "to officially give a punishment to someone in court",
+      "example": "The judge sentenced the thief to three years in prison.",
+      "exampleVi": "Thẩm phán kết án tên trộm ba năm tù.",
+      "synonyms": [
+        "condemn"
+      ]
+    },
+    {
+      "term": "imprisonment",
+      "phonetic": "/ɪmˈprɪznmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bỏ tù, án tù",
+      "meaningEn": "the state of being kept in prison",
+      "example": "Life imprisonment is the harshest punishment in many countries.",
+      "exampleVi": "Tù chung thân là hình phạt nặng nhất ở nhiều quốc gia.",
+      "synonyms": [
+        "detention",
+        "custody"
+      ]
+    },
+    {
+      "term": "law-abiding",
+      "phonetic": "/ˈlɔːr əbaɪdɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tuân thủ pháp luật",
+      "meaningEn": "obeying the law",
+      "example": "Most citizens are law-abiding and pay their taxes on time.",
+      "exampleVi": "Hầu hết công dân đều tuân thủ pháp luật và nộp thuế đúng hạn.",
+      "synonyms": [
+        "honest"
+      ]
+    },
+    {
+      "term": "commit a crime",
+      "phonetic": "/kəˌmɪt ə ˈkraɪm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "phạm tội",
+      "meaningEn": "to do something illegal",
+      "example": "Poverty may push some young people to commit a crime.",
+      "exampleVi": "Nghèo đói có thể đẩy một số người trẻ đến chỗ phạm tội.",
+      "synonyms": [
+        "break the law"
+      ]
+    },
+    {
+      "term": "capital punishment",
+      "phonetic": "/ˌkæpɪtl ˈpʌnɪʃmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "án tử hình",
+      "meaningEn": "punishment by death",
+      "example": "Capital punishment is still a controversial topic in many countries.",
+      "exampleVi": "Án tử hình vẫn là chủ đề gây tranh cãi ở nhiều quốc gia.",
+      "synonyms": [
+        "death penalty"
+      ]
+    },
+    {
+      "term": "law enforcement",
+      "phonetic": "/ˈlɔːr ɪnˌfɔːsmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ quan thực thi pháp luật, việc thi hành luật",
+      "meaningEn": "the police and others whose job is to make people obey the law",
+      "example": "Law enforcement agencies are using AI to predict where crimes may happen.",
+      "exampleVi": "Các cơ quan thực thi pháp luật đang dùng AI để dự đoán nơi tội phạm có thể xảy ra.",
+      "synonyms": [
+        "the police"
+      ]
+    },
+    {
+      "term": "reoffend",
+      "phonetic": "/ˌriːəˈfend/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tái phạm",
+      "meaningEn": "to commit a crime again",
+      "example": "Prisoners who learn a useful skill are less likely to reoffend.",
+      "exampleVi": "Tù nhân học được một kỹ năng hữu ích sẽ ít có khả năng tái phạm hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "vandalism",
+      "phonetic": "/ˈvændəlɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành vi phá hoại của công",
+      "meaningEn": "the deliberate damage of public or private property",
+      "example": "Vandalism of bus shelters costs the city a lot of money every year.",
+      "exampleVi": "Hành vi phá hoại nhà chờ xe buýt khiến thành phố tốn rất nhiều tiền mỗi năm.",
+      "synonyms": []
+    },
+    {
+      "term": "shoplifting",
+      "phonetic": "/ˈʃɒplɪftɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tội ăn cắp ở cửa hàng",
+      "meaningEn": "stealing goods from a shop",
+      "example": "Shoplifting is a growing problem in convenience stores.",
+      "exampleVi": "Trộm cắp trong cửa hàng là vấn đề ngày càng nhức nhối ở các cửa hàng tiện lợi.",
+      "synonyms": []
+    },
+    {
+      "term": "victim",
+      "phonetic": "/ˈvɪktɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nạn nhân",
+      "meaningEn": "a person who is harmed by a crime or accident",
+      "example": "Victims of online fraud often feel too ashamed to report it.",
+      "exampleVi": "Nạn nhân của lừa đảo trực tuyến thường quá xấu hổ để trình báo.",
+      "synonyms": []
+    },
+    {
+      "term": "lenient",
+      "phonetic": "/ˈliːniənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khoan hồng, nhẹ tay",
+      "meaningEn": "not as strict or severe as expected",
+      "example": "Some people think judges are too lenient with rich criminals.",
+      "exampleVi": "Một số người cho rằng thẩm phán quá nhẹ tay với tội phạm giàu có.",
+      "synonyms": [
+        "soft",
+        "merciful"
+      ]
+    },
+    {
+      "term": "crack down on",
+      "phonetic": "/ˌkræk ˈdaʊn ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "trấn áp, mạnh tay xử lý",
+      "meaningEn": "to start dealing with a problem much more strictly",
+      "example": "The government is cracking down on drunk driving.",
+      "exampleVi": "Chính phủ đang mạnh tay xử lý tình trạng lái xe khi say rượu.",
+      "synonyms": [
+        "clamp down on"
+      ]
+    },
+    {
+      "term": "petty",
+      "phonetic": "/ˈpeti/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vặt, nhỏ nhặt (tội nhẹ)",
+      "meaningEn": "small and not very serious",
+      "example": "Petty theft, such as stealing phones, is common in crowded markets.",
+      "exampleVi": "Trộm vặt, chẳng hạn như móc điện thoại, rất phổ biến ở các chợ đông người.",
+      "synonyms": [
+        "minor",
+        "trivial"
+      ]
+    },
+    {
+      "term": "recidivism",
+      "phonetic": "/rɪˈsɪdɪvɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tái phạm tội",
+      "meaningEn": "the tendency of criminals to commit crimes again",
+      "example": "Education programmes in prison can reduce recidivism.",
+      "exampleVi": "Các chương trình giáo dục trong tù có thể giảm tình trạng tái phạm.",
+      "synonyms": [
+        "reoffending"
+      ]
+    },
+    {
+      "term": "community service",
+      "phonetic": "/kəˌmjuːnəti ˈsɜːvɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lao động công ích",
+      "meaningEn": "unpaid work for the community given as a punishment",
+      "example": "Instead of prison, the teenager was ordered to do community service.",
+      "exampleVi": "Thay vì đi tù, thiếu niên đó bị buộc phải lao động công ích.",
+      "synonyms": []
+    },
+    {
+      "term": "suspect",
+      "phonetic": "/ˈsʌspekt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nghi phạm",
+      "meaningEn": "a person thought to have committed a crime",
+      "example": "The police arrested two suspects near the bank.",
+      "exampleVi": "Cảnh sát đã bắt giữ hai nghi phạm gần ngân hàng.",
+      "synonyms": []
+    }
+  ]
+}

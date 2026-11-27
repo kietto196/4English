@@ -1,0 +1,244 @@
+{
+  "slug": "biz-ecommerce",
+  "title": "Kinh doanh: Thương mại điện tử",
+  "description": "Từ vựng tiếng Anh về mua bán trực tuyến: giỏ hàng, thanh toán, mã giảm giá, đánh giá và đổi trả.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "TMĐT",
+  "emoji": "🛍️",
+  "words": [
+    {
+      "term": "online store",
+      "phonetic": "/ˌɒnlaɪn ˈstɔː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa hàng trực tuyến",
+      "meaningEn": "a shop that sells things on the internet",
+      "example": "She opened an online store to sell handmade bags.",
+      "exampleVi": "Cô ấy mở một cửa hàng trực tuyến để bán túi xách thủ công.",
+      "synonyms": [
+        "web shop"
+      ]
+    },
+    {
+      "term": "checkout",
+      "phonetic": "/ˈtʃekaʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bước thanh toán, quầy thanh toán",
+      "meaningEn": "the place or step where you pay for what you are buying",
+      "example": "Your discount code will be applied at checkout.",
+      "exampleVi": "Mã giảm giá của bạn sẽ được áp dụng ở bước thanh toán.",
+      "synonyms": []
+    },
+    {
+      "term": "shopping cart",
+      "phonetic": "/ˈʃɒpɪŋ kɑːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giỏ hàng",
+      "meaningEn": "the place on a website where you keep items before paying",
+      "example": "I left three items in my shopping cart and forgot to pay.",
+      "exampleVi": "Tôi để ba món trong giỏ hàng rồi quên thanh toán.",
+      "synonyms": [
+        "basket"
+      ]
+    },
+    {
+      "term": "refund",
+      "phonetic": "/ˈriːfʌnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền hoàn lại, sự hoàn tiền",
+      "meaningEn": "money that is given back to you",
+      "example": "If the shoes don't fit, you can ask for a full refund.",
+      "exampleVi": "Nếu giày không vừa, bạn có thể yêu cầu hoàn tiền toàn bộ.",
+      "synonyms": [
+        "repayment"
+      ]
+    },
+    {
+      "term": "review",
+      "phonetic": "/rɪˈvjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài đánh giá, nhận xét",
+      "meaningEn": "a comment that a buyer writes about a product",
+      "example": "I always read the reviews before I buy anything online.",
+      "exampleVi": "Tôi luôn đọc các đánh giá trước khi mua bất cứ thứ gì trên mạng.",
+      "synonyms": [
+        "feedback",
+        "comment"
+      ]
+    },
+    {
+      "term": "rating",
+      "phonetic": "/ˈreɪtɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm đánh giá, xếp hạng sao",
+      "meaningEn": "a score that shows how good something is",
+      "example": "This phone case has a rating of 4.8 out of 5 stars.",
+      "exampleVi": "Ốp điện thoại này được đánh giá 4,8 trên 5 sao.",
+      "synonyms": [
+        "score"
+      ]
+    },
+    {
+      "term": "voucher",
+      "phonetic": "/ˈvaʊtʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phiếu giảm giá, mã ưu đãi",
+      "meaningEn": "a code or ticket that lets you pay less",
+      "example": "New users get a fifty-thousand-dong voucher for their first order.",
+      "exampleVi": "Người dùng mới được tặng phiếu giảm giá năm mươi nghìn đồng cho đơn đầu tiên.",
+      "synonyms": [
+        "coupon"
+      ]
+    },
+    {
+      "term": "cash on delivery",
+      "phonetic": "/ˌkæʃ ɒn dɪˈlɪvəri/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "thanh toán khi nhận hàng (COD)",
+      "meaningEn": "paying for goods when they are delivered to you",
+      "example": "Many Vietnamese shoppers still prefer cash on delivery.",
+      "exampleVi": "Nhiều người mua sắm Việt Nam vẫn thích thanh toán khi nhận hàng.",
+      "synonyms": [
+        "COD"
+      ]
+    },
+    {
+      "term": "livestream",
+      "phonetic": "/ˈlaɪvstriːm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phát trực tiếp (livestream)",
+      "meaningEn": "to broadcast video over the internet as it happens",
+      "example": "The shop livestreams every evening to show its new clothes.",
+      "exampleVi": "Cửa hàng phát trực tiếp mỗi tối để giới thiệu quần áo mới.",
+      "synonyms": [
+        "stream"
+      ]
+    },
+    {
+      "term": "flash sale",
+      "phonetic": "/ˈflæʃ seɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đợt giảm giá chớp nhoáng",
+      "meaningEn": "a sale with very low prices that lasts only a short time",
+      "example": "The flash sale starts at midnight and lasts only two hours.",
+      "exampleVi": "Đợt flash sale bắt đầu lúc nửa đêm và chỉ kéo dài hai tiếng.",
+      "synonyms": []
+    },
+    {
+      "term": "seller",
+      "phonetic": "/ˈselə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người bán, nhà bán hàng",
+      "meaningEn": "a person or shop that sells something",
+      "example": "Contact the seller if your package has not arrived.",
+      "exampleVi": "Hãy liên hệ người bán nếu gói hàng của bạn chưa đến.",
+      "synonyms": [
+        "vendor",
+        "merchant"
+      ]
+    },
+    {
+      "term": "browse",
+      "phonetic": "/braʊz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "lướt xem, xem qua",
+      "meaningEn": "to look at things without a clear plan to buy",
+      "example": "I like to browse online shops before going to bed.",
+      "exampleVi": "Tôi thích lướt xem các cửa hàng trực tuyến trước khi đi ngủ.",
+      "synonyms": [
+        "look around"
+      ]
+    },
+    {
+      "term": "marketplace",
+      "phonetic": "/ˈmɑːkɪtpleɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sàn thương mại điện tử, chợ trực tuyến",
+      "meaningEn": "a website where many different sellers offer their products",
+      "example": "Shopee is one of the most popular online marketplaces in Vietnam.",
+      "exampleVi": "Shopee là một trong những sàn thương mại điện tử phổ biến nhất ở Việt Nam.",
+      "synonyms": [
+        "e-commerce site"
+      ]
+    },
+    {
+      "term": "payment gateway",
+      "phonetic": "/ˈpeɪmənt ˌɡeɪtweɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cổng thanh toán",
+      "meaningEn": "a service that handles card or online payments for a website",
+      "example": "The website uses a secure payment gateway to protect card details.",
+      "exampleVi": "Trang web dùng cổng thanh toán an toàn để bảo vệ thông tin thẻ.",
+      "synonyms": []
+    },
+    {
+      "term": "return policy",
+      "phonetic": "/rɪˈtɜːn ˌpɒləsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chính sách đổi trả",
+      "meaningEn": "a shop's rules about sending back things you have bought",
+      "example": "Please read the return policy before you buy sale items.",
+      "exampleVi": "Vui lòng đọc chính sách đổi trả trước khi mua hàng giảm giá.",
+      "synonyms": []
+    },
+    {
+      "term": "free shipping",
+      "phonetic": "/ˌfriː ˈʃɪpɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "miễn phí vận chuyển",
+      "meaningEn": "delivery that the customer does not have to pay for",
+      "example": "Orders over three hundred thousand dong get free shipping.",
+      "exampleVi": "Đơn hàng trên ba trăm nghìn đồng được miễn phí vận chuyển.",
+      "synonyms": [
+        "free delivery"
+      ]
+    },
+    {
+      "term": "counterfeit",
+      "phonetic": "/ˈkaʊntəfɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "giả, nhái",
+      "meaningEn": "made to look exactly like the real thing in order to trick people",
+      "example": "Be careful of counterfeit perfume sold at very low prices.",
+      "exampleVi": "Hãy cẩn thận với nước hoa giả được bán với giá rất rẻ.",
+      "synonyms": [
+        "fake"
+      ]
+    },
+    {
+      "term": "promo code",
+      "phonetic": "/ˈprəʊməʊ kəʊd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mã khuyến mãi",
+      "meaningEn": "a short code you type in to get a lower price online",
+      "example": "Enter the promo code at checkout to save ten percent.",
+      "exampleVi": "Nhập mã khuyến mãi ở bước thanh toán để tiết kiệm mười phần trăm.",
+      "synonyms": [
+        "discount code",
+        "coupon code"
+      ]
+    },
+    {
+      "term": "wishlist",
+      "phonetic": "/ˈwɪʃlɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "danh sách yêu thích",
+      "meaningEn": "a list of things you would like to buy or have later",
+      "example": "I added the headphones to my wishlist and waited for a sale.",
+      "exampleVi": "Tôi thêm chiếc tai nghe vào danh sách yêu thích và chờ đợt giảm giá.",
+      "synonyms": []
+    },
+    {
+      "term": "unbox",
+      "phonetic": "/ʌnˈbɒks/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mở hộp, đập hộp",
+      "meaningEn": "to take a new product out of its box",
+      "example": "She filmed herself unboxing the new phone for her followers.",
+      "exampleVi": "Cô ấy quay video mình đập hộp chiếc điện thoại mới cho người theo dõi.",
+      "synonyms": [
+        "unpack"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "school-primary",
+  "title": "Tiếng Anh Tiểu học",
+  "exam": "Tiểu học",
+  "group": "SCHOOL",
+  "difficulty": 1,
+  "description": "Từ vựng đơn giản, gần gũi cho các bạn nhỏ: đồ dùng học tập, đồ chơi, trái cây, hành động, ở nhà.",
+  "levelFrom": "Lớp 1",
+  "levelTo": "Lớp 5",
+  "emoji": "🧒",
+  "order": 60,
+  "stages": [
+    {
+      "title": "Ở trường & ở nhà",
+      "targetLevel": "Tiểu học",
+      "decks": [
+        "kids-school-things",
+        "kids-at-home",
+        "kids-toys-games"
+      ]
+    },
+    {
+      "title": "Thế giới quanh em",
+      "targetLevel": "Tiểu học",
+      "decks": [
+        "kids-fruits-vegetables",
+        "kids-actions",
+        "kids-feelings-weather"
+      ]
+    }
+  ]
+}

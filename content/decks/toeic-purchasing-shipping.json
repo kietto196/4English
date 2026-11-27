@@ -1,0 +1,256 @@
+{
+  "slug": "toeic-purchasing-shipping",
+  "title": "TOEIC: Mua hàng & vận chuyển",
+  "description": "Từ vựng TOEIC về đặt hàng, nhà cung cấp, giao nhận, theo dõi đơn và hải quan.",
+  "category": "TOEIC",
+  "level": "TOEIC 750",
+  "topic": "Vận chuyển",
+  "emoji": "📦",
+  "words": [
+    {
+      "term": "purchase order",
+      "phonetic": "/ˈpɜːtʃəs ˌɔːdə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đơn đặt hàng",
+      "meaningEn": "an official document a buyer sends to order goods",
+      "example": "Please send us a purchase order before we ship the goods.",
+      "exampleVi": "Vui lòng gửi cho chúng tôi đơn đặt hàng trước khi chúng tôi giao hàng.",
+      "synonyms": []
+    },
+    {
+      "term": "supplier",
+      "phonetic": "/səˈplaɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà cung cấp",
+      "meaningEn": "a company that provides goods to another business",
+      "example": "We are looking for a new supplier of packaging materials.",
+      "exampleVi": "Chúng tôi đang tìm một nhà cung cấp vật liệu đóng gói mới.",
+      "synonyms": [
+        "provider"
+      ]
+    },
+    {
+      "term": "shipment",
+      "phonetic": "/ˈʃɪpmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lô hàng, chuyến hàng",
+      "meaningEn": "a load of goods that is sent together",
+      "example": "The shipment from Shanghai arrived two days late.",
+      "exampleVi": "Lô hàng từ Thượng Hải đến trễ hai ngày.",
+      "synonyms": [
+        "consignment",
+        "delivery"
+      ]
+    },
+    {
+      "term": "deliver",
+      "phonetic": "/dɪˈlɪvə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giao hàng, chuyển đến",
+      "meaningEn": "to take goods to the person or place they were sent to",
+      "example": "The courier delivered the parcel to the wrong address.",
+      "exampleVi": "Nhân viên chuyển phát đã giao bưu kiện đến nhầm địa chỉ.",
+      "synonyms": [
+        "bring",
+        "drop off"
+      ]
+    },
+    {
+      "term": "dispatch",
+      "phonetic": "/dɪˈspætʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gửi đi, xuất hàng",
+      "meaningEn": "to send goods or a message somewhere",
+      "example": "Orders placed before noon are dispatched on the same day.",
+      "exampleVi": "Đơn hàng đặt trước buổi trưa sẽ được gửi đi ngay trong ngày.",
+      "synonyms": [
+        "send",
+        "ship"
+      ]
+    },
+    {
+      "term": "in stock",
+      "phonetic": "/ɪn ˈstɒk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "còn hàng",
+      "meaningEn": "available in a shop or warehouse to be sold",
+      "example": "Sorry, this printer model is not in stock at the moment.",
+      "exampleVi": "Xin lỗi, mẫu máy in này hiện đang hết hàng.",
+      "synonyms": [
+        "available"
+      ]
+    },
+    {
+      "term": "inventory",
+      "phonetic": "/ˈɪnvəntri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hàng tồn kho, bảng kiểm kê",
+      "meaningEn": "all the goods a company has in store at one time",
+      "example": "We count our inventory at the end of every month.",
+      "exampleVi": "Chúng tôi kiểm kê hàng tồn kho vào cuối mỗi tháng.",
+      "synonyms": [
+        "stock"
+      ]
+    },
+    {
+      "term": "bulk",
+      "phonetic": "/bʌlk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "số lượng lớn",
+      "meaningEn": "a large quantity, often bought at a lower price",
+      "example": "Buying paper in bulk saves the office a lot of money.",
+      "exampleVi": "Mua giấy với số lượng lớn giúp văn phòng tiết kiệm được nhiều tiền.",
+      "synonyms": []
+    },
+    {
+      "term": "quote",
+      "phonetic": "/kwəʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bảng báo giá",
+      "meaningEn": "a statement of how much a job or goods will cost",
+      "example": "Could you give us a quote for 200 office chairs?",
+      "exampleVi": "Anh có thể gửi cho chúng tôi báo giá cho 200 chiếc ghế văn phòng không?",
+      "synonyms": [
+        "estimate",
+        "quotation"
+      ]
+    },
+    {
+      "term": "vendor",
+      "phonetic": "/ˈvendə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bên bán, nhà cung ứng",
+      "meaningEn": "a person or company that sells something",
+      "example": "The vendor agreed to lower the price for regular customers.",
+      "exampleVi": "Bên bán đồng ý giảm giá cho khách hàng thường xuyên.",
+      "synonyms": [
+        "seller",
+        "supplier"
+      ]
+    },
+    {
+      "term": "freight",
+      "phonetic": "/freɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hàng hoá vận chuyển, cước vận chuyển",
+      "meaningEn": "goods carried by ship, plane, train or truck",
+      "example": "Air freight is fast but much more expensive than sea freight.",
+      "exampleVi": "Vận chuyển hàng bằng đường hàng không nhanh nhưng đắt hơn nhiều so với đường biển.",
+      "synonyms": [
+        "cargo"
+      ]
+    },
+    {
+      "term": "track",
+      "phonetic": "/træk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "theo dõi, truy vết",
+      "meaningEn": "to follow the movement or progress of something",
+      "example": "You can track your package online with this code.",
+      "exampleVi": "Bạn có thể theo dõi kiện hàng trực tuyến bằng mã này.",
+      "synonyms": [
+        "trace",
+        "follow"
+      ]
+    },
+    {
+      "term": "fragile",
+      "phonetic": "/ˈfrædʒaɪl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dễ vỡ",
+      "meaningEn": "easily broken or damaged",
+      "example": "Please mark the box as fragile because it contains glassware.",
+      "exampleVi": "Vui lòng ghi chú thùng hàng là dễ vỡ vì bên trong có đồ thuỷ tinh.",
+      "synonyms": [
+        "delicate",
+        "breakable"
+      ]
+    },
+    {
+      "term": "expedite",
+      "phonetic": "/ˈekspədaɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xúc tiến, đẩy nhanh",
+      "meaningEn": "to make a process happen more quickly",
+      "example": "We paid an extra fee to expedite the delivery.",
+      "exampleVi": "Chúng tôi trả thêm phí để đẩy nhanh việc giao hàng.",
+      "synonyms": [
+        "speed up",
+        "hasten"
+      ]
+    },
+    {
+      "term": "customs",
+      "phonetic": "/ˈkʌstəmz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hải quan",
+      "meaningEn": "the government office that checks goods entering a country",
+      "example": "The machines are still waiting to clear customs at Cat Lai port.",
+      "exampleVi": "Máy móc vẫn đang chờ thông quan ở cảng Cát Lái.",
+      "synonyms": []
+    },
+    {
+      "term": "courier",
+      "phonetic": "/ˈkʊriə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người chuyển phát, dịch vụ chuyển phát",
+      "meaningEn": "a person or company that delivers letters and packages quickly",
+      "example": "The documents will be sent by courier this afternoon.",
+      "exampleVi": "Hồ sơ sẽ được gửi bằng dịch vụ chuyển phát vào chiều nay.",
+      "synonyms": [
+        "messenger"
+      ]
+    },
+    {
+      "term": "refund",
+      "phonetic": "/ˈriːfʌnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền hoàn lại",
+      "meaningEn": "money that is paid back to a customer",
+      "example": "The customer asked for a full refund for the broken items.",
+      "exampleVi": "Khách hàng yêu cầu hoàn lại toàn bộ tiền cho những món hàng bị vỡ.",
+      "synonyms": [
+        "reimbursement",
+        "repayment"
+      ]
+    },
+    {
+      "term": "damaged",
+      "phonetic": "/ˈdæmɪdʒd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bị hư hỏng",
+      "meaningEn": "harmed or broken so that it does not look or work as it should",
+      "example": "Two of the boxes were damaged during transport.",
+      "exampleVi": "Hai trong số các thùng hàng bị hư hỏng trong quá trình vận chuyển.",
+      "synonyms": [
+        "broken",
+        "harmed"
+      ]
+    },
+    {
+      "term": "promptly",
+      "phonetic": "/ˈprɒmptli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ngay lập tức, kịp thời",
+      "meaningEn": "quickly and without delay",
+      "example": "The supplier replied promptly to our complaint.",
+      "exampleVi": "Nhà cung cấp đã phản hồi khiếu nại của chúng tôi rất kịp thời.",
+      "synonyms": [
+        "quickly",
+        "immediately"
+      ]
+    },
+    {
+      "term": "place an order",
+      "phonetic": "/ˌpleɪs ən ˈɔːdə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đặt hàng",
+      "meaningEn": "to ask a company to supply goods",
+      "example": "I would like to place an order for fifty boxes of printer ink.",
+      "exampleVi": "Tôi muốn đặt mua năm mươi hộp mực in.",
+      "synonyms": [
+        "order"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "thpt-collocations",
+  "title": "THPT: Cụm từ cố định",
+  "description": "Các collocation quen thuộc trong đề THPT với make, do, take, pay… giúp chọn đúng từ đi kèm.",
+  "category": "THPT",
+  "level": "Lớp 12",
+  "topic": "Collocation",
+  "emoji": "🧱",
+  "words": [
+    {
+      "term": "make an effort",
+      "phonetic": "/ˌmeɪk ən ˈefət/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nỗ lực, cố gắng",
+      "meaningEn": "to try hard to do something",
+      "example": "You need to make an effort to speak English in class.",
+      "exampleVi": "Bạn cần cố gắng nói tiếng Anh trong lớp.",
+      "synonyms": [
+        "try hard"
+      ]
+    },
+    {
+      "term": "make progress",
+      "phonetic": "/ˌmeɪk ˈprəʊɡres/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tiến bộ",
+      "meaningEn": "to improve or develop over time",
+      "example": "Tuan is making progress in his listening skills.",
+      "exampleVi": "Tuấn đang tiến bộ về kỹ năng nghe.",
+      "synonyms": [
+        "improve"
+      ]
+    },
+    {
+      "term": "make a contribution",
+      "phonetic": "/ˌmeɪk ə ˌkɒntrɪˈbjuːʃn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đóng góp",
+      "meaningEn": "to help achieve something",
+      "example": "Every student can make a contribution to keeping the school clean.",
+      "exampleVi": "Mỗi học sinh đều có thể góp phần giữ trường học sạch sẽ.",
+      "synonyms": [
+        "contribute"
+      ]
+    },
+    {
+      "term": "make a difference",
+      "phonetic": "/ˌmeɪk ə ˈdɪfrəns/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tạo ra sự khác biệt, có ảnh hưởng tích cực",
+      "meaningEn": "to have a good effect on a situation",
+      "example": "Small actions like saving water can make a difference.",
+      "exampleVi": "Những hành động nhỏ như tiết kiệm nước có thể tạo nên sự khác biệt.",
+      "synonyms": []
+    },
+    {
+      "term": "make room for",
+      "phonetic": "/ˌmeɪk ˈruːm fə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "dọn chỗ, nhường chỗ cho",
+      "meaningEn": "to create space for someone or something",
+      "example": "Please move your bag to make room for the new student.",
+      "exampleVi": "Bạn hãy dịch cặp sang để nhường chỗ cho bạn học sinh mới.",
+      "synonyms": []
+    },
+    {
+      "term": "do research",
+      "phonetic": "/ˌduː rɪˈsɜːtʃ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nghiên cứu, tìm hiểu",
+      "meaningEn": "to study a subject carefully to find information",
+      "example": "We need to do research on local festivals for our project.",
+      "exampleVi": "Chúng tôi cần tìm hiểu về các lễ hội địa phương cho dự án.",
+      "synonyms": [
+        "research"
+      ]
+    },
+    {
+      "term": "do harm",
+      "phonetic": "/ˌduː ˈhɑːm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "gây hại",
+      "meaningEn": "to cause damage or injury",
+      "example": "Too much screen time can do harm to your eyes.",
+      "exampleVi": "Dùng màn hình quá nhiều có thể gây hại cho mắt.",
+      "synonyms": [
+        "harm",
+        "damage"
+      ]
+    },
+    {
+      "term": "take responsibility",
+      "phonetic": "/ˌteɪk rɪˌspɒnsəˈbɪləti/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chịu trách nhiệm",
+      "meaningEn": "to accept that you must deal with something",
+      "example": "Students should take responsibility for their own learning.",
+      "exampleVi": "Học sinh nên tự chịu trách nhiệm với việc học của mình.",
+      "synonyms": [
+        "be accountable"
+      ]
+    },
+    {
+      "term": "take advantage of",
+      "phonetic": "/ˌteɪk ədˈvɑːntɪdʒ əv/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tận dụng, lợi dụng",
+      "meaningEn": "to use an opportunity well",
+      "example": "You should take advantage of the free online courses.",
+      "exampleVi": "Bạn nên tận dụng các khoá học trực tuyến miễn phí.",
+      "synonyms": [
+        "make use of"
+      ]
+    },
+    {
+      "term": "take place",
+      "phonetic": "/ˌteɪk ˈpleɪs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "diễn ra",
+      "meaningEn": "to happen, especially as planned",
+      "example": "The school sports day will take place next Saturday.",
+      "exampleVi": "Hội khoẻ của trường sẽ diễn ra vào thứ Bảy tới.",
+      "synonyms": [
+        "happen",
+        "occur"
+      ]
+    },
+    {
+      "term": "pay a visit",
+      "phonetic": "/ˌpeɪ ə ˈvɪzɪt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đến thăm",
+      "meaningEn": "to go to see a person or place",
+      "example": "We often pay a visit to our grandparents during Tet.",
+      "exampleVi": "Chúng tôi thường về thăm ông bà dịp Tết.",
+      "synonyms": [
+        "visit"
+      ]
+    },
+    {
+      "term": "catch sight of",
+      "phonetic": "/ˌkætʃ ˈsaɪt əv/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "thoáng thấy, bắt gặp",
+      "meaningEn": "to see something suddenly or briefly",
+      "example": "The children always shout with joy when they catch sight of the sea.",
+      "exampleVi": "Bọn trẻ luôn reo lên sung sướng khi thoáng thấy biển.",
+      "synonyms": [
+        "glimpse",
+        "spot"
+      ]
+    },
+    {
+      "term": "lose touch with",
+      "phonetic": "/ˌluːz ˈtʌtʃ wɪð/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "mất liên lạc với",
+      "meaningEn": "to stop communicating with someone",
+      "example": "Many people lose touch with their classmates after graduation.",
+      "exampleVi": "Nhiều người mất liên lạc với bạn cùng lớp sau khi tốt nghiệp.",
+      "synonyms": []
+    },
+    {
+      "term": "meet a deadline",
+      "phonetic": "/ˌmiːt ə ˈdedlaɪn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "kịp hạn chót",
+      "meaningEn": "to finish something by the required time",
+      "example": "Our group worked late to meet a deadline for the science fair.",
+      "exampleVi": "Nhóm chúng tôi làm việc muộn để kịp hạn chót cho hội chợ khoa học.",
+      "synonyms": []
+    },
+    {
+      "term": "raise awareness",
+      "phonetic": "/ˌreɪz əˈweənəs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nâng cao nhận thức",
+      "meaningEn": "to help people know more about an issue",
+      "example": "The campaign aims to raise awareness of road safety among teenagers.",
+      "exampleVi": "Chiến dịch nhằm nâng cao nhận thức về an toàn giao thông cho thanh thiếu niên.",
+      "synonyms": []
+    },
+    {
+      "term": "break a record",
+      "phonetic": "/ˌbreɪk ə ˈrekɔːd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "phá kỷ lục",
+      "meaningEn": "to do better than the best result before",
+      "example": "The young swimmer hopes to break a record at the SEA Games.",
+      "exampleVi": "Kình ngư trẻ hy vọng sẽ phá kỷ lục tại SEA Games.",
+      "synonyms": []
+    },
+    {
+      "term": "keep calm",
+      "phonetic": "/ˌkiːp ˈkɑːm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "giữ bình tĩnh",
+      "meaningEn": "to stay relaxed and not get upset",
+      "example": "Try to keep calm and read each question carefully.",
+      "exampleVi": "Hãy cố gắng giữ bình tĩnh và đọc kỹ từng câu hỏi.",
+      "synonyms": [
+        "stay calm"
+      ]
+    },
+    {
+      "term": "draw attention to",
+      "phonetic": "/ˌdrɔː əˈtenʃn tə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "thu hút sự chú ý đến",
+      "meaningEn": "to make people notice something",
+      "example": "The poster helps draw attention to the problem of plastic waste.",
+      "exampleVi": "Tấm áp phích giúp thu hút sự chú ý đến vấn đề rác thải nhựa.",
+      "synonyms": [
+        "highlight"
+      ]
+    },
+    {
+      "term": "have an impact on",
+      "phonetic": "/ˌhæv ən ˈɪmpækt ɒn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "có tác động đến",
+      "meaningEn": "to have a strong effect on something",
+      "example": "Social media can have an impact on teenagers' sleep.",
+      "exampleVi": "Mạng xã hội có thể ảnh hưởng đến giấc ngủ của thanh thiếu niên.",
+      "synonyms": [
+        "affect",
+        "influence"
+      ]
+    },
+    {
+      "term": "come to an end",
+      "phonetic": "/ˌkʌm tu ən ˈend/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "kết thúc",
+      "meaningEn": "to finish",
+      "example": "The summer holiday is coming to an end, and school starts next week.",
+      "exampleVi": "Kỳ nghỉ hè sắp kết thúc, tuần sau đã đi học rồi.",
+      "synonyms": [
+        "end",
+        "finish"
+      ]
+    }
+  ]
+}

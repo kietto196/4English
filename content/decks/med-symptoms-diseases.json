@@ -1,0 +1,232 @@
+{
+  "slug": "med-symptoms-diseases",
+  "title": "Y khoa: Triệu chứng & bệnh",
+  "description": "Từ vựng tiếng Anh mô tả triệu chứng và các bệnh thường gặp, giúp hỏi bệnh và ghi nhận tình trạng người bệnh.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Y khoa",
+  "emoji": "🤒",
+  "words": [
+    {
+      "term": "symptom",
+      "phonetic": "/ˈsɪmptəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "triệu chứng",
+      "meaningEn": "a sign of an illness that a person notices",
+      "example": "Fever and joint pain are common symptoms of dengue.",
+      "exampleVi": "Sốt và đau khớp là các triệu chứng thường gặp của sốt xuất huyết.",
+      "synonyms": [
+        "sign"
+      ]
+    },
+    {
+      "term": "infection",
+      "phonetic": "/ɪnˈfekʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nhiễm trùng, nhiễm khuẩn",
+      "meaningEn": "an illness caused by bacteria or a virus entering the body",
+      "example": "Keep the cut clean to avoid infection.",
+      "exampleVi": "Giữ vết cắt sạch sẽ để tránh nhiễm trùng.",
+      "synonyms": []
+    },
+    {
+      "term": "inflammation",
+      "phonetic": "/ˌɪnfləˈmeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự viêm",
+      "meaningEn": "redness, heat and swelling in a part of the body",
+      "example": "The cream reduces inflammation around the wound.",
+      "exampleVi": "Kem bôi giúp giảm viêm quanh vết thương.",
+      "synonyms": [
+        "swelling"
+      ]
+    },
+    {
+      "term": "rash",
+      "phonetic": "/ræʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phát ban, mẩn đỏ",
+      "meaningEn": "an area of red spots on the skin",
+      "example": "The child developed a red rash after eating shrimp.",
+      "exampleVi": "Đứa trẻ bị nổi mẩn đỏ sau khi ăn tôm.",
+      "synonyms": []
+    },
+    {
+      "term": "nausea",
+      "phonetic": "/ˈnɔːziə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "buồn nôn",
+      "meaningEn": "the feeling that you are going to vomit",
+      "example": "This medicine may cause mild nausea in some patients.",
+      "exampleVi": "Thuốc này có thể gây buồn nôn nhẹ ở một số bệnh nhân.",
+      "synonyms": [
+        "sickness"
+      ]
+    },
+    {
+      "term": "vomit",
+      "phonetic": "/ˈvɒmɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nôn, ói",
+      "meaningEn": "to bring food up from the stomach through the mouth",
+      "example": "The boy vomited twice on the way to the hospital.",
+      "exampleVi": "Cậu bé nôn hai lần trên đường đến bệnh viện.",
+      "synonyms": [
+        "throw up"
+      ]
+    },
+    {
+      "term": "diarrhoea",
+      "phonetic": "/ˌdaɪəˈrɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiêu chảy",
+      "meaningEn": "an illness in which waste from the bowels is watery and frequent",
+      "example": "Drinking unclean water can lead to diarrhoea.",
+      "exampleVi": "Uống nước không sạch có thể dẫn đến tiêu chảy.",
+      "synonyms": []
+    },
+    {
+      "term": "swollen",
+      "phonetic": "/ˈswəʊlən/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sưng, sưng tấy",
+      "meaningEn": "larger than normal because of injury or illness",
+      "example": "Her ankle was badly swollen after she slipped on the stairs.",
+      "exampleVi": "Mắt cá chân của cô ấy sưng to sau khi trượt chân trên cầu thang.",
+      "synonyms": []
+    },
+    {
+      "term": "itchy",
+      "phonetic": "/ˈɪtʃi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngứa",
+      "meaningEn": "making you want to scratch your skin",
+      "example": "Mosquito bites make my skin red and itchy.",
+      "exampleVi": "Muỗi đốt làm da tôi đỏ và ngứa.",
+      "synonyms": []
+    },
+    {
+      "term": "dehydrated",
+      "phonetic": "/ˌdiːhaɪˈdreɪtɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mất nước",
+      "meaningEn": "having lost too much water from the body",
+      "example": "Patients with severe diarrhoea quickly become dehydrated.",
+      "exampleVi": "Bệnh nhân bị tiêu chảy nặng nhanh chóng bị mất nước.",
+      "synonyms": []
+    },
+    {
+      "term": "diabetes",
+      "phonetic": "/ˌdaɪəˈbiːtiːz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bệnh tiểu đường",
+      "meaningEn": "a disease in which the body cannot control the level of sugar in the blood",
+      "example": "My grandfather checks his blood sugar every day because of diabetes.",
+      "exampleVi": "Ông tôi kiểm tra đường huyết mỗi ngày vì bị tiểu đường.",
+      "synonyms": []
+    },
+    {
+      "term": "asthma",
+      "phonetic": "/ˈæsmə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bệnh hen suyễn",
+      "meaningEn": "a condition that makes breathing difficult at times",
+      "example": "She always carries an inhaler because she has asthma.",
+      "exampleVi": "Cô ấy luôn mang theo bình xịt vì bị hen suyễn.",
+      "synonyms": []
+    },
+    {
+      "term": "pneumonia",
+      "phonetic": "/njuːˈməʊniə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "viêm phổi",
+      "meaningEn": "a serious infection of the lungs",
+      "example": "The old man was admitted to hospital with pneumonia.",
+      "exampleVi": "Cụ ông nhập viện vì viêm phổi.",
+      "synonyms": []
+    },
+    {
+      "term": "stroke",
+      "phonetic": "/strəʊk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đột quỵ, tai biến",
+      "meaningEn": "a sudden loss of blood supply to the brain",
+      "example": "Quick treatment after a stroke can save the patient's life.",
+      "exampleVi": "Điều trị nhanh sau đột quỵ có thể cứu sống bệnh nhân.",
+      "synonyms": []
+    },
+    {
+      "term": "hypertension",
+      "phonetic": "/ˌhaɪpəˈtenʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bệnh tăng huyết áp, cao huyết áp",
+      "meaningEn": "blood pressure that is higher than normal",
+      "example": "Eating too much salt increases the risk of hypertension.",
+      "exampleVi": "Ăn quá mặn làm tăng nguy cơ cao huyết áp.",
+      "synonyms": [
+        "high blood pressure"
+      ]
+    },
+    {
+      "term": "seizure",
+      "phonetic": "/ˈsiːʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơn co giật",
+      "meaningEn": "a sudden attack of uncontrolled shaking caused by the brain",
+      "example": "The child had a seizure when his fever went too high.",
+      "exampleVi": "Đứa trẻ bị co giật khi sốt quá cao.",
+      "synonyms": [
+        "fit",
+        "convulsion"
+      ]
+    },
+    {
+      "term": "contagious",
+      "phonetic": "/kənˈteɪdʒəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dễ lây, truyền nhiễm",
+      "meaningEn": "able to spread from one person to another",
+      "example": "Chickenpox is very contagious, so he must stay home from school.",
+      "exampleVi": "Thuỷ đậu rất dễ lây nên cậu bé phải nghỉ học ở nhà.",
+      "synonyms": [
+        "infectious"
+      ]
+    },
+    {
+      "term": "dengue fever",
+      "phonetic": "/ˈdeŋɡi ˌfiːvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sốt xuất huyết",
+      "meaningEn": "a tropical disease spread by mosquitoes that causes fever and pain",
+      "example": "Dengue fever cases rise sharply during the rainy season.",
+      "exampleVi": "Số ca sốt xuất huyết tăng mạnh vào mùa mưa.",
+      "synonyms": [
+        "dengue"
+      ]
+    },
+    {
+      "term": "fracture",
+      "phonetic": "/ˈfræktʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự gãy xương, chỗ gãy",
+      "meaningEn": "a break or crack in a bone",
+      "example": "The X-ray confirmed a fracture in her wrist.",
+      "exampleVi": "Phim X-quang xác nhận cổ tay cô ấy bị gãy.",
+      "synonyms": [
+        "break"
+      ]
+    },
+    {
+      "term": "faint",
+      "phonetic": "/feɪnt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ngất, xỉu",
+      "meaningEn": "to suddenly become unconscious for a short time",
+      "example": "He fainted in the queue because he had not eaten breakfast.",
+      "exampleVi": "Anh ấy ngất khi đang xếp hàng vì chưa ăn sáng.",
+      "synonyms": [
+        "pass out"
+      ]
+    }
+  ]
+}

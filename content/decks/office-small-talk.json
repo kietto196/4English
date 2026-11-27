@@ -1,0 +1,232 @@
+{
+  "slug": "office-small-talk",
+  "title": "Công sở: Giao tiếp xã giao",
+  "description": "Câu chào hỏi và chuyện trò xã giao giúp bạn gần gũi hơn với đồng nghiệp mỗi ngày.",
+  "category": "PROFESSIONAL",
+  "level": "A2",
+  "topic": "Xã giao",
+  "emoji": "☕",
+  "words": [
+    {
+      "term": "how's it going",
+      "phonetic": "/ˌhaʊz ɪt ˈɡəʊɪŋ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "dạo này thế nào",
+      "meaningEn": "an informal way to ask how someone is",
+      "example": "Hi Minh, how's it going this week?",
+      "exampleVi": "Chào Minh, tuần này thế nào rồi?",
+      "synonyms": [
+        "how are you"
+      ]
+    },
+    {
+      "term": "how was your weekend",
+      "phonetic": "/ˌhaʊ wəz jɔː ˌwiːkˈend/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "cuối tuần của bạn thế nào",
+      "meaningEn": "a friendly question to ask on Monday",
+      "example": "Good morning, Tuấn! How was your weekend at the beach?",
+      "exampleVi": "Chào buổi sáng, Tuấn! Cuối tuần đi biển của bạn thế nào?",
+      "synonyms": []
+    },
+    {
+      "term": "catch up",
+      "phonetic": "/ˌkætʃ ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "hàn huyên, cập nhật tin tức cho nhau",
+      "meaningEn": "to talk with someone about what has happened recently",
+      "example": "Let's catch up over coffee after work.",
+      "exampleVi": "Tan làm mình đi cà phê hàn huyên nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "team building",
+      "phonetic": "/ˈtiːm ˌbɪldɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoạt động gắn kết đội nhóm",
+      "meaningEn": "activities that help colleagues work well together",
+      "example": "Our company has a team building trip to Vũng Tàu every summer.",
+      "exampleVi": "Mỗi mùa hè công ty tôi có chuyến team building ở Vũng Tàu.",
+      "synonyms": []
+    },
+    {
+      "term": "commute",
+      "phonetic": "/kəˈmjuːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quãng đường đi làm hằng ngày",
+      "meaningEn": "the trip from home to work and back",
+      "example": "My commute takes about forty minutes by motorbike.",
+      "exampleVi": "Quãng đường đi làm của tôi mất khoảng bốn mươi phút bằng xe máy.",
+      "synonyms": []
+    },
+    {
+      "term": "nice to meet you",
+      "phonetic": "/ˌnaɪs tə ˈmiːt juː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "rất vui được gặp bạn",
+      "meaningEn": "a polite thing to say when you meet someone new",
+      "example": "Hi, I'm Linh from Marketing. Nice to meet you.",
+      "exampleVi": "Chào anh, em là Linh bên Marketing. Rất vui được gặp anh.",
+      "synonyms": [
+        "pleased to meet you"
+      ]
+    },
+    {
+      "term": "long time no see",
+      "phonetic": "/ˌlɒŋ taɪm nəʊ ˈsiː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "lâu rồi không gặp",
+      "meaningEn": "said when you meet someone after a long time",
+      "example": "Long time no see! How was your trip to Đà Nẵng?",
+      "exampleVi": "Lâu rồi không gặp! Chuyến đi Đà Nẵng của bạn thế nào?",
+      "synonyms": []
+    },
+    {
+      "term": "by the way",
+      "phonetic": "/ˌbaɪ ðə ˈweɪ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nhân tiện, à này",
+      "meaningEn": "used to add a new topic to a conversation",
+      "example": "By the way, did you watch the football match last night?",
+      "exampleVi": "À này, tối qua bạn có xem trận bóng đá không?",
+      "synonyms": [
+        "incidentally"
+      ]
+    },
+    {
+      "term": "hectic",
+      "phonetic": "/ˈhektɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bận rộn, tất bật",
+      "meaningEn": "very busy and full of activity",
+      "example": "It's been a hectic week with so many reports.",
+      "exampleVi": "Tuần này thật tất bật với quá nhiều báo cáo.",
+      "synonyms": [
+        "busy",
+        "crazy"
+      ]
+    },
+    {
+      "term": "what brings you here",
+      "phonetic": "/ˌwɒt brɪŋz juː ˈhɪə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "điều gì đưa bạn đến đây",
+      "meaningEn": "a friendly way to ask why someone has come",
+      "example": "Hello, what brings you here to our office today?",
+      "exampleVi": "Xin chào, hôm nay điều gì đưa anh đến văn phòng chúng tôi vậy?",
+      "synonyms": []
+    },
+    {
+      "term": "I couldn't agree more",
+      "phonetic": "/aɪ ˌkʊdnt əˌɡriː ˈmɔː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tôi hoàn toàn đồng ý",
+      "meaningEn": "used to say you completely agree",
+      "example": "Hà says the new canteen is great, and I couldn't agree more.",
+      "exampleVi": "Hà nói căng-tin mới rất tuyệt, và tôi hoàn toàn đồng ý.",
+      "synonyms": [
+        "absolutely"
+      ]
+    },
+    {
+      "term": "chat",
+      "phonetic": "/tʃæt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trò chuyện, tán gẫu",
+      "meaningEn": "to talk in a friendly, informal way",
+      "example": "We chatted about the weather while waiting for the lift.",
+      "exampleVi": "Chúng tôi trò chuyện về thời tiết trong lúc chờ thang máy.",
+      "synonyms": [
+        "talk"
+      ]
+    },
+    {
+      "term": "have a good weekend",
+      "phonetic": "/ˌhæv ə ɡʊd ˌwiːkˈend/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "cuối tuần vui vẻ nhé",
+      "meaningEn": "a friendly thing to say on Friday afternoon",
+      "example": "See you on Monday, everyone, and have a good weekend!",
+      "exampleVi": "Hẹn gặp mọi người thứ Hai, cuối tuần vui vẻ nhé!",
+      "synonyms": [
+        "enjoy your weekend"
+      ]
+    },
+    {
+      "term": "welcome aboard",
+      "phonetic": "/ˌwelkəm əˈbɔːd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chào mừng bạn gia nhập",
+      "meaningEn": "said to welcome a new member of a team",
+      "example": "Welcome aboard! We're happy to have you on the team.",
+      "exampleVi": "Chào mừng bạn gia nhập! Chúng tôi rất vui có bạn trong nhóm.",
+      "synonyms": []
+    },
+    {
+      "term": "running late",
+      "phonetic": "/ˌrʌnɪŋ ˈleɪt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "bị trễ, đến muộn",
+      "meaningEn": "later than you planned to be",
+      "example": "Sorry, I'm running late because of the heavy rain.",
+      "exampleVi": "Xin lỗi, tôi đến trễ vì trời mưa to.",
+      "synonyms": []
+    },
+    {
+      "term": "icebreaker",
+      "phonetic": "/ˈaɪsbreɪkə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoạt động phá băng (làm quen)",
+      "meaningEn": "a game or joke that helps people relax and start talking",
+      "example": "We played a short game as an icebreaker.",
+      "exampleVi": "Chúng tôi chơi một trò ngắn để phá băng.",
+      "synonyms": [
+        "warm-up"
+      ]
+    },
+    {
+      "term": "small talk",
+      "phonetic": "/ˈsmɔːl tɔːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyện phiếm, nói chuyện xã giao",
+      "meaningEn": "polite talk about unimportant topics",
+      "example": "Small talk about the weather is common at work.",
+      "exampleVi": "Nói chuyện xã giao về thời tiết rất phổ biến ở chỗ làm.",
+      "synonyms": [
+        "chit-chat"
+      ]
+    },
+    {
+      "term": "small world",
+      "phonetic": "/ˌsmɔːl ˈwɜːld/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "trái đất tròn thật",
+      "meaningEn": "said when you are surprised to meet someone you have a link with",
+      "example": "You went to my old school too? It's a small world!",
+      "exampleVi": "Bạn cũng học trường cũ của mình à? Trái đất tròn thật!",
+      "synonyms": []
+    },
+    {
+      "term": "pantry",
+      "phonetic": "/ˈpæntri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng pha trà, khu bếp văn phòng",
+      "meaningEn": "a small kitchen area in an office",
+      "example": "We often chat in the pantry after lunch.",
+      "exampleVi": "Chúng tôi thường tán gẫu ở phòng pha trà sau bữa trưa.",
+      "synonyms": [
+        "kitchen"
+      ]
+    },
+    {
+      "term": "grab a coffee",
+      "phonetic": "/ˌɡræb ə ˈkɒfi/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đi uống cà phê",
+      "meaningEn": "to get a quick coffee, often with someone",
+      "example": "Do you want to grab a coffee after the meeting?",
+      "exampleVi": "Họp xong bạn có muốn đi uống cà phê không?",
+      "synonyms": []
+    }
+  ]
+}

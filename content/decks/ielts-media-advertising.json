@@ -1,0 +1,245 @@
+{
+  "slug": "ielts-media-advertising",
+  "title": "IELTS: Truyền thông & quảng cáo",
+  "description": "Từ vựng về báo chí, truyền thông và quảng cáo cho IELTS Writing Task 2 và Speaking.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 6.5",
+  "topic": "Truyền thông",
+  "emoji": "📺",
+  "words": [
+    {
+      "term": "commercial",
+      "phonetic": "/kəˈmɜːʃl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quảng cáo (trên TV, radio)",
+      "meaningEn": "an advertisement on television or radio",
+      "example": "TV commercials often target young children with colourful images.",
+      "exampleVi": "Quảng cáo trên TV thường nhắm vào trẻ nhỏ bằng hình ảnh sặc sỡ.",
+      "synonyms": [
+        "advert",
+        "ad"
+      ]
+    },
+    {
+      "term": "persuasive",
+      "phonetic": "/pəˈsweɪsɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có sức thuyết phục",
+      "meaningEn": "able to make people believe or do something",
+      "example": "Advertisers use persuasive language to make us buy more.",
+      "exampleVi": "Các nhà quảng cáo dùng ngôn ngữ thuyết phục để khiến chúng ta mua nhiều hơn.",
+      "synonyms": [
+        "convincing",
+        "compelling"
+      ]
+    },
+    {
+      "term": "consumerism",
+      "phonetic": "/kənˈsjuːmərɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chủ nghĩa tiêu dùng",
+      "meaningEn": "the belief that buying more goods is good",
+      "example": "Advertising is often blamed for encouraging consumerism.",
+      "exampleVi": "Quảng cáo thường bị đổ lỗi vì khuyến khích chủ nghĩa tiêu dùng.",
+      "synonyms": [
+        "materialism"
+      ]
+    },
+    {
+      "term": "endorse",
+      "phonetic": "/ɪnˈdɔːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quảng bá, chứng thực (cho sản phẩm)",
+      "meaningEn": "to say publicly that you support a product",
+      "example": "Famous footballers are paid millions to endorse sports shoes.",
+      "exampleVi": "Các cầu thủ nổi tiếng được trả hàng triệu đô để quảng bá giày thể thao.",
+      "synonyms": [
+        "promote",
+        "back"
+      ]
+    },
+    {
+      "term": "misleading",
+      "phonetic": "/ˌmɪsˈliːdɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "gây hiểu lầm, sai lệch",
+      "meaningEn": "giving the wrong idea or impression",
+      "example": "Misleading adverts about health products should be banned.",
+      "exampleVi": "Những quảng cáo sai lệch về sản phẩm sức khoẻ nên bị cấm.",
+      "synonyms": [
+        "deceptive"
+      ]
+    },
+    {
+      "term": "watchdog",
+      "phonetic": "/ˈwɒtʃdɒɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ quan giám sát",
+      "meaningEn": "an organisation that checks companies behave legally",
+      "example": "A consumer watchdog fined the company for making false claims.",
+      "exampleVi": "Một cơ quan bảo vệ người tiêu dùng đã phạt công ty vì đưa ra tuyên bố sai sự thật.",
+      "synonyms": [
+        "regulator"
+      ]
+    },
+    {
+      "term": "tabloid",
+      "phonetic": "/ˈtæblɔɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "báo lá cải",
+      "meaningEn": "a newspaper with short stories, gossip and many pictures",
+      "example": "Tabloids often publish gossip about celebrities' private lives.",
+      "exampleVi": "Báo lá cải thường đăng chuyện tầm phào về đời tư người nổi tiếng.",
+      "synonyms": []
+    },
+    {
+      "term": "clickbait",
+      "phonetic": "/ˈklɪkbeɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tin câu view, nội dung giật tít",
+      "meaningEn": "online content designed to make people click on it",
+      "example": "Clickbait headlines often promise more than the article delivers.",
+      "exampleVi": "Các tiêu đề câu view thường hứa hẹn nhiều hơn nội dung bài viết.",
+      "synonyms": []
+    },
+    {
+      "term": "airtime",
+      "phonetic": "/ˈeətaɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời lượng phát sóng",
+      "meaningEn": "time given to a programme or advert on TV or radio",
+      "example": "Advertisers pay huge sums for airtime during the World Cup final.",
+      "exampleVi": "Các nhà quảng cáo trả số tiền khổng lồ cho thời lượng phát sóng trong trận chung kết World Cup.",
+      "synonyms": []
+    },
+    {
+      "term": "sensationalism",
+      "phonetic": "/senˈseɪʃənəlɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự giật gân",
+      "meaningEn": "presenting news in a shocking way to attract attention",
+      "example": "Some news websites rely on sensationalism to attract clicks.",
+      "exampleVi": "Một số trang tin dựa vào sự giật gân để thu hút lượt nhấp.",
+      "synonyms": []
+    },
+    {
+      "term": "target audience",
+      "phonetic": "/ˌtɑːɡɪt ˈɔːdiəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đối tượng mục tiêu",
+      "meaningEn": "the group of people a product or message is aimed at",
+      "example": "Teenagers are the main target audience for this energy drink.",
+      "exampleVi": "Thanh thiếu niên là đối tượng mục tiêu chính của loại nước tăng lực này.",
+      "synonyms": [
+        "target market"
+      ]
+    },
+    {
+      "term": "brand loyalty",
+      "phonetic": "/ˌbrænd ˈlɔɪəlti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự trung thành với thương hiệu",
+      "meaningEn": "the habit of always buying the same brand",
+      "example": "Clever advertising can build strong brand loyalty among customers.",
+      "exampleVi": "Quảng cáo khéo léo có thể xây dựng lòng trung thành thương hiệu mạnh mẽ ở khách hàng.",
+      "synonyms": []
+    },
+    {
+      "term": "subliminal",
+      "phonetic": "/ˌsʌbˈlɪmɪnl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tác động ngầm (vào tiềm thức)",
+      "meaningEn": "affecting your mind without you noticing",
+      "example": "Subliminal messages in adverts are illegal in many countries.",
+      "exampleVi": "Thông điệp tác động ngầm trong quảng cáo là bất hợp pháp ở nhiều quốc gia.",
+      "synonyms": [
+        "subconscious"
+      ]
+    },
+    {
+      "term": "mass media",
+      "phonetic": "/ˌmæs ˈmiːdiə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "truyền thông đại chúng",
+      "meaningEn": "newspapers, TV and radio that reach many people",
+      "example": "The mass media strongly shape how people see the world.",
+      "exampleVi": "Truyền thông đại chúng ảnh hưởng mạnh mẽ đến cách con người nhìn nhận thế giới.",
+      "synonyms": [
+        "the media"
+      ]
+    },
+    {
+      "term": "paparazzi",
+      "phonetic": "/ˌpæpəˈrætsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thợ săn ảnh",
+      "meaningEn": "photographers who follow famous people to take pictures",
+      "example": "The paparazzi followed the actress everywhere she went.",
+      "exampleVi": "Đám thợ săn ảnh bám theo nữ diễn viên đến mọi nơi.",
+      "synonyms": []
+    },
+    {
+      "term": "manipulate",
+      "phonetic": "/məˈnɪpjuleɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thao túng, lôi kéo",
+      "meaningEn": "to control or influence someone in a dishonest way",
+      "example": "Adverts can manipulate children into wanting expensive toys.",
+      "exampleVi": "Quảng cáo có thể thao túng trẻ em khiến chúng thèm muốn đồ chơi đắt tiền.",
+      "synonyms": [
+        "influence",
+        "exploit"
+      ]
+    },
+    {
+      "term": "publicity",
+      "phonetic": "/pʌbˈlɪsəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự chú ý của công chúng, sự quảng bá",
+      "meaningEn": "attention given to someone or something by the media",
+      "example": "The scandal brought the singer a lot of negative publicity.",
+      "exampleVi": "Vụ bê bối khiến nữ ca sĩ bị công chúng chú ý theo hướng tiêu cực.",
+      "synonyms": [
+        "attention",
+        "exposure"
+      ]
+    },
+    {
+      "term": "intrusive",
+      "phonetic": "/ɪnˈtruːsɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "xâm phạm, gây phiền nhiễu",
+      "meaningEn": "annoying and affecting someone's privacy",
+      "example": "Pop-up adverts on websites are annoying and intrusive.",
+      "exampleVi": "Quảng cáo bật lên trên các trang web vừa khó chịu vừa gây phiền nhiễu.",
+      "synonyms": [
+        "invasive"
+      ]
+    },
+    {
+      "term": "gullible",
+      "phonetic": "/ˈɡʌləbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cả tin, dễ bị lừa",
+      "meaningEn": "easily believing what other people tell you",
+      "example": "Gullible viewers may believe everything they see in adverts.",
+      "exampleVi": "Người xem cả tin có thể tin mọi thứ họ thấy trong quảng cáo.",
+      "synonyms": [
+        "naive",
+        "credulous"
+      ]
+    },
+    {
+      "term": "press freedom",
+      "phonetic": "/ˌpres ˈfriːdəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tự do báo chí",
+      "meaningEn": "the right of journalists to report without control",
+      "example": "Press freedom is essential for a healthy democracy.",
+      "exampleVi": "Tự do báo chí là điều thiết yếu cho một nền dân chủ lành mạnh.",
+      "synonyms": [
+        "freedom of the press"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "slug": "it-software-development",
+  "title": "CNTT: Phát triển phần mềm",
+  "description": "Từ vựng về quy trình làm phần mềm: yêu cầu, kho mã, kiểm thử, triển khai và bảo trì sản phẩm.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "CNTT",
+  "emoji": "🛠️",
+  "words": [
+    {
+      "term": "deploy",
+      "phonetic": "/dɪˈplɔɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "triển khai",
+      "meaningEn": "to put new software into use on a live system",
+      "example": "We usually deploy new features on Tuesday mornings.",
+      "exampleVi": "Chúng tôi thường triển khai tính năng mới vào sáng thứ Ba.",
+      "synonyms": [
+        "release",
+        "launch"
+      ]
+    },
+    {
+      "term": "repository",
+      "phonetic": "/rɪˈpɒzətri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kho mã nguồn",
+      "meaningEn": "a place where a project's code and history are stored",
+      "example": "Clone the repository and follow the setup guide in the README.",
+      "exampleVi": "Hãy sao chép kho mã nguồn về và làm theo hướng dẫn cài đặt trong README.",
+      "synonyms": [
+        "repo"
+      ]
+    },
+    {
+      "term": "version control",
+      "phonetic": "/ˈvɜːʃn kənˌtrəʊl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quản lý phiên bản",
+      "meaningEn": "a system that tracks changes to code over time",
+      "example": "Without version control, it is hard to know who changed what.",
+      "exampleVi": "Không có quản lý phiên bản thì khó biết ai đã thay đổi gì.",
+      "synonyms": [
+        "source control"
+      ]
+    },
+    {
+      "term": "requirement",
+      "phonetic": "/rɪˈkwaɪəmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "yêu cầu",
+      "meaningEn": "something the software must do or have",
+      "example": "The client added a new requirement just before the deadline.",
+      "exampleVi": "Khách hàng thêm một yêu cầu mới ngay trước hạn chót.",
+      "synonyms": [
+        "need"
+      ]
+    },
+    {
+      "term": "specification",
+      "phonetic": "/ˌspesɪfɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đặc tả",
+      "meaningEn": "a detailed description of how something should work",
+      "example": "Read the specification carefully before you start coding.",
+      "exampleVi": "Hãy đọc kỹ bản đặc tả trước khi bắt đầu viết mã.",
+      "synonyms": [
+        "spec"
+      ]
+    },
+    {
+      "term": "framework",
+      "phonetic": "/ˈfreɪmwɜːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bộ khung phát triển (framework)",
+      "meaningEn": "a set of tools and rules for building software",
+      "example": "Our team builds the website with a popular JavaScript framework.",
+      "exampleVi": "Đội chúng tôi xây trang web bằng một framework JavaScript phổ biến.",
+      "synonyms": [
+        "platform"
+      ]
+    },
+    {
+      "term": "interface",
+      "phonetic": "/ˈɪntəfeɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giao diện",
+      "meaningEn": "the way users or programs interact with a system",
+      "example": "Users like the new interface because it is simple and clean.",
+      "exampleVi": "Người dùng thích giao diện mới vì nó đơn giản và gọn gàng.",
+      "synonyms": [
+        "UI"
+      ]
+    },
+    {
+      "term": "integrate",
+      "phonetic": "/ˈɪntɪɡreɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tích hợp",
+      "meaningEn": "to connect one system with another so they work together",
+      "example": "We plan to integrate the shop with a local payment app.",
+      "exampleVi": "Chúng tôi dự định tích hợp cửa hàng với một ứng dụng thanh toán trong nước.",
+      "synonyms": [
+        "combine"
+      ]
+    },
+    {
+      "term": "refactor",
+      "phonetic": "/ˌriːˈfæktə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tái cấu trúc mã",
+      "meaningEn": "to improve code structure without changing what it does",
+      "example": "We refactored the old module to make it easier to test.",
+      "exampleVi": "Chúng tôi đã tái cấu trúc mô-đun cũ để dễ kiểm thử hơn.",
+      "synonyms": [
+        "restructure"
+      ]
+    },
+    {
+      "term": "maintain",
+      "phonetic": "/meɪnˈteɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bảo trì, duy trì",
+      "meaningEn": "to keep software working well over time",
+      "example": "Two developers maintain the payroll system for the whole company.",
+      "exampleVi": "Hai lập trình viên bảo trì hệ thống tính lương cho cả công ty.",
+      "synonyms": [
+        "support"
+      ]
+    },
+    {
+      "term": "scalable",
+      "phonetic": "/ˈskeɪləbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có khả năng mở rộng",
+      "meaningEn": "able to handle more users or work as it grows",
+      "example": "The app must be scalable enough for millions of users during sales events.",
+      "exampleVi": "Ứng dụng phải đủ khả năng mở rộng cho hàng triệu người dùng trong các đợt khuyến mãi.",
+      "synonyms": [
+        "expandable"
+      ]
+    },
+    {
+      "term": "compatible",
+      "phonetic": "/kəmˈpætəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tương thích",
+      "meaningEn": "able to work with another device or system",
+      "example": "The new version is not compatible with older Android phones.",
+      "exampleVi": "Phiên bản mới không tương thích với các điện thoại Android đời cũ.",
+      "synonyms": []
+    },
+    {
+      "term": "release",
+      "phonetic": "/rɪˈliːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản phát hành",
+      "meaningEn": "a version of software made available to users",
+      "example": "The next release will include dark mode and faster search.",
+      "exampleVi": "Bản phát hành tới sẽ có chế độ tối và tìm kiếm nhanh hơn.",
+      "synonyms": [
+        "version"
+      ]
+    },
+    {
+      "term": "prototype",
+      "phonetic": "/ˈprəʊtətaɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản mẫu thử",
+      "meaningEn": "an early simple version used for testing ideas",
+      "example": "We showed a clickable prototype to the client last week.",
+      "exampleVi": "Tuần trước chúng tôi đã cho khách hàng xem một bản mẫu thử có thể bấm được.",
+      "synonyms": [
+        "mock-up",
+        "draft"
+      ]
+    },
+    {
+      "term": "documentation",
+      "phonetic": "/ˌdɒkjumenˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tài liệu hướng dẫn",
+      "meaningEn": "written information that explains how software works",
+      "example": "Good documentation saves new team members a lot of time.",
+      "exampleVi": "Tài liệu hướng dẫn tốt giúp thành viên mới tiết kiệm rất nhiều thời gian.",
+      "synonyms": [
+        "docs"
+      ]
+    },
+    {
+      "term": "test case",
+      "phonetic": "/ˈtest keɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ca kiểm thử",
+      "meaningEn": "a set of steps and expected results for testing a feature",
+      "example": "The tester wrote a test case for every step of the checkout.",
+      "exampleVi": "Người kiểm thử đã viết một ca kiểm thử cho từng bước thanh toán.",
+      "synonyms": []
+    },
+    {
+      "term": "merge",
+      "phonetic": "/mɜːdʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hợp nhất (mã)",
+      "meaningEn": "to combine changes from different branches",
+      "example": "Please merge your branch after the code review is approved.",
+      "exampleVi": "Hãy hợp nhất nhánh của bạn sau khi phần review mã được duyệt.",
+      "synonyms": [
+        "combine"
+      ]
+    },
+    {
+      "term": "roll back",
+      "phonetic": "/ˌrəʊl ˈbæk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "khôi phục về bản trước",
+      "meaningEn": "to return a system to an earlier version",
+      "example": "We rolled back the update because users could not log in.",
+      "exampleVi": "Chúng tôi đã khôi phục về bản trước vì người dùng không đăng nhập được.",
+      "synonyms": [
+        "revert"
+      ]
+    },
+    {
+      "term": "dependency",
+      "phonetic": "/dɪˈpendənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thư viện phụ thuộc",
+      "meaningEn": "a piece of software that a project needs to work",
+      "example": "Update every dependency regularly to avoid security problems.",
+      "exampleVi": "Hãy cập nhật thường xuyên mọi thư viện phụ thuộc để tránh lỗi bảo mật.",
+      "synonyms": []
+    },
+    {
+      "term": "robust",
+      "phonetic": "/rəʊˈbʌst/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vững chắc, ổn định",
+      "meaningEn": "strong and unlikely to fail",
+      "example": "We need a robust system that keeps working when traffic suddenly rises.",
+      "exampleVi": "Chúng ta cần một hệ thống vững chắc, vẫn hoạt động khi lưu lượng tăng đột ngột.",
+      "synonyms": [
+        "reliable",
+        "stable"
+      ]
+    }
+  ]
+}

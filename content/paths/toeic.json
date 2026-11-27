@@ -6,11 +6,40 @@
   "levelFrom": "450",
   "levelTo": "900+",
   "emoji": "💼",
-  "order": 2,
+  "order": 40,
   "stages": [
-    { "title": "Nền tảng công sở", "targetLevel": "TOEIC 450", "decks": ["toeic-office", "toeic-travel"] },
-    { "title": "Giao tiếp doanh nghiệp", "targetLevel": "TOEIC 600", "decks": ["toeic-hr", "toeic-marketing"] },
-    { "title": "Hợp đồng & tài chính", "targetLevel": "TOEIC 750", "decks": ["toeic-contracts", "toeic-finance"] },
-    { "title": "Chiến lược & đàm phán", "targetLevel": "TOEIC 900+", "decks": ["toeic-strategy"] }
-  ]
+    {
+      "title": "Nền tảng công sở",
+      "targetLevel": "TOEIC 450",
+      "decks": [
+        "toeic-office",
+        "toeic-travel"
+      ]
+    },
+    {
+      "title": "Giao tiếp doanh nghiệp",
+      "targetLevel": "TOEIC 600",
+      "decks": [
+        "toeic-hr",
+        "toeic-marketing"
+      ]
+    },
+    {
+      "title": "Hợp đồng & tài chính",
+      "targetLevel": "TOEIC 750",
+      "decks": [
+        "toeic-contracts",
+        "toeic-finance"
+      ]
+    },
+    {
+      "title": "Chiến lược & đàm phán",
+      "targetLevel": "TOEIC 900+",
+      "decks": [
+        "toeic-strategy"
+      ]
+    }
+  ],
+  "group": "TOEIC",
+  "difficulty": 2
 }

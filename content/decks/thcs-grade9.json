@@ -1,0 +1,233 @@
+{
+  "slug": "thcs-grade9",
+  "title": "THCS: Từ vựng lớp 9",
+  "description": "Từ vựng lớp 9 về làng nghề, cuộc sống đô thị, áp lực tuổi teen, di sản, tiếng Anh toàn cầu, du lịch và nghề nghiệp.",
+  "category": "SCHOOL",
+  "level": "Lớp 9",
+  "topic": "Lớp 9",
+  "emoji": "9️⃣",
+  "words": [
+    {
+      "term": "craft village",
+      "phonetic": "/krɑːft ˈvɪlɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "làng nghề",
+      "meaningEn": "a village where people make traditional handmade products",
+      "example": "Bat Trang is a craft village famous for pottery.",
+      "exampleVi": "Bát Tràng là một làng nghề nổi tiếng về gốm.",
+      "synonyms": []
+    },
+    {
+      "term": "artisan",
+      "phonetic": "/ˌɑːtɪˈzæn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nghệ nhân, thợ thủ công",
+      "meaningEn": "a person who makes things skilfully by hand",
+      "example": "The artisan made a beautiful silk lantern.",
+      "exampleVi": "Người nghệ nhân đã làm một chiếc đèn lồng lụa tuyệt đẹp.",
+      "synonyms": [
+        "craftsman"
+      ]
+    },
+    {
+      "term": "handicraft",
+      "phonetic": "/ˈhændikrɑːft/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ thủ công",
+      "meaningEn": "an object made skilfully by hand",
+      "example": "Tourists often buy handicrafts as gifts.",
+      "exampleVi": "Du khách thường mua đồ thủ công làm quà.",
+      "synonyms": [
+        "craft"
+      ]
+    },
+    {
+      "term": "skyscraper",
+      "phonetic": "/ˈskaɪskreɪpə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà chọc trời",
+      "meaningEn": "a very tall building in a city",
+      "example": "There are more skyscrapers in Ho Chi Minh City now.",
+      "exampleVi": "Bây giờ có nhiều nhà chọc trời hơn ở Thành phố Hồ Chí Minh.",
+      "synonyms": [
+        "tower block"
+      ]
+    },
+    {
+      "term": "stressed",
+      "phonetic": "/strest/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "căng thẳng",
+      "meaningEn": "worried and nervous",
+      "example": "Many students feel stressed before exams.",
+      "exampleVi": "Nhiều học sinh cảm thấy căng thẳng trước kỳ thi.",
+      "synonyms": [
+        "anxious",
+        "tense"
+      ]
+    },
+    {
+      "term": "cope with",
+      "phonetic": "/kəʊp wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đối phó với, đương đầu với",
+      "meaningEn": "to deal with a difficult situation",
+      "example": "Talking to friends helps me cope with stress.",
+      "exampleVi": "Trò chuyện với bạn bè giúp tôi đương đầu với căng thẳng.",
+      "synonyms": [
+        "deal with",
+        "handle"
+      ]
+    },
+    {
+      "term": "frustrated",
+      "phonetic": "/frʌˈstreɪtɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bực bội, nản lòng",
+      "meaningEn": "annoyed because you cannot do what you want",
+      "example": "I felt frustrated when I couldn't solve the maths problem.",
+      "exampleVi": "Tôi cảm thấy bực bội khi không giải được bài toán.",
+      "synonyms": [
+        "annoyed"
+      ]
+    },
+    {
+      "term": "heritage",
+      "phonetic": "/ˈherɪtɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "di sản",
+      "meaningEn": "history, traditions and places passed down from the past",
+      "example": "Hue is a World Heritage Site.",
+      "exampleVi": "Huế là một Di sản Thế giới.",
+      "synonyms": []
+    },
+    {
+      "term": "limestone",
+      "phonetic": "/ˈlaɪmstəʊn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đá vôi",
+      "meaningEn": "a white or grey rock",
+      "example": "Ha Long Bay has thousands of limestone islands.",
+      "exampleVi": "Vịnh Hạ Long có hàng nghìn hòn đảo đá vôi.",
+      "synonyms": []
+    },
+    {
+      "term": "fluent",
+      "phonetic": "/ˈfluːənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "trôi chảy, lưu loát",
+      "meaningEn": "able to speak a language easily and well",
+      "example": "My goal is to become fluent in English.",
+      "exampleVi": "Mục tiêu của tôi là nói tiếng Anh lưu loát.",
+      "synonyms": [
+        "articulate"
+      ]
+    },
+    {
+      "term": "mother tongue",
+      "phonetic": "/ˈmʌðə tʌŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiếng mẹ đẻ",
+      "meaningEn": "the first language you learn as a child",
+      "example": "Vietnamese is my mother tongue.",
+      "exampleVi": "Tiếng Việt là tiếng mẹ đẻ của tôi.",
+      "synonyms": [
+        "native language"
+      ]
+    },
+    {
+      "term": "citadel",
+      "phonetic": "/ˈsɪtədəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thành, thành cổ",
+      "meaningEn": "a strong building in a city, built to protect people",
+      "example": "The Imperial Citadel of Thang Long is in the centre of Ha Noi.",
+      "exampleVi": "Hoàng thành Thăng Long nằm ở trung tâm Hà Nội.",
+      "synonyms": [
+        "fortress"
+      ]
+    },
+    {
+      "term": "bilingual",
+      "phonetic": "/baɪˈlɪŋɡwəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "song ngữ, nói được hai thứ tiếng",
+      "meaningEn": "able to speak two languages equally well",
+      "example": "Children who grow up in Singapore are often bilingual.",
+      "exampleVi": "Trẻ em lớn lên ở Singapore thường nói được hai thứ tiếng.",
+      "synonyms": []
+    },
+    {
+      "term": "dialect",
+      "phonetic": "/ˈdaɪəlekt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiếng địa phương, phương ngữ",
+      "meaningEn": "a form of a language spoken in one area",
+      "example": "My grandmother speaks the dialect of Nghe An.",
+      "exampleVi": "Bà tôi nói tiếng địa phương Nghệ An.",
+      "synonyms": []
+    },
+    {
+      "term": "flyover",
+      "phonetic": "/ˈflaɪəʊvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cầu vượt",
+      "meaningEn": "a bridge that carries a road over another road",
+      "example": "The new flyover helps cars move faster at the crossroads.",
+      "exampleVi": "Cầu vượt mới giúp xe cộ đi nhanh hơn ở ngã tư.",
+      "synonyms": [
+        "overpass"
+      ]
+    },
+    {
+      "term": "vocational",
+      "phonetic": "/vəʊˈkeɪʃənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc về nghề, hướng nghiệp",
+      "meaningEn": "teaching skills for a particular job",
+      "example": "He wants to go to a vocational school after grade 9.",
+      "exampleVi": "Cậu ấy muốn học trường nghề sau lớp 9.",
+      "synonyms": []
+    },
+    {
+      "term": "lacquerware",
+      "phonetic": "/ˈlækəweə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ sơn mài",
+      "meaningEn": "objects covered with a shiny hard paint",
+      "example": "Vietnamese lacquerware is a popular gift for foreign visitors.",
+      "exampleVi": "Đồ sơn mài Việt Nam là món quà được khách nước ngoài ưa chuộng.",
+      "synonyms": []
+    },
+    {
+      "term": "package tour",
+      "phonetic": "/ˈpækɪdʒ tʊə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến du lịch trọn gói",
+      "meaningEn": "a holiday where travel, hotel and food are arranged for you",
+      "example": "We booked a package tour to Phu Quoc for the summer.",
+      "exampleVi": "Chúng tôi đã đặt một chuyến du lịch trọn gói đi Phú Quốc vào mùa hè.",
+      "synonyms": []
+    },
+    {
+      "term": "weave",
+      "phonetic": "/wiːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "dệt, đan",
+      "meaningEn": "to make cloth or baskets by crossing threads",
+      "example": "The women in this village weave silk by hand.",
+      "exampleVi": "Phụ nữ trong làng này dệt lụa bằng tay.",
+      "synonyms": []
+    },
+    {
+      "term": "generation",
+      "phonetic": "/ˌdʒenəˈreɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thế hệ",
+      "meaningEn": "all the people born around the same time",
+      "example": "Three generations live together in my house.",
+      "exampleVi": "Ba thế hệ sống chung trong nhà tôi.",
+      "synonyms": []
+    }
+  ]
+}

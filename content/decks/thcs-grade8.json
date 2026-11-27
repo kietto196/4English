@@ -1,0 +1,227 @@
+{
+  "slug": "thcs-grade8",
+  "title": "THCS: Từ vựng lớp 8",
+  "description": "Từ vựng lớp 8 về thời gian rảnh, cuộc sống nông thôn, dân tộc, phong tục, thiên tai, giao tiếp, khoa học và vũ trụ.",
+  "category": "SCHOOL",
+  "level": "Lớp 8",
+  "topic": "Lớp 8",
+  "emoji": "8️⃣",
+  "words": [
+    {
+      "term": "leisure",
+      "phonetic": "/ˈleʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời gian rảnh, sự nhàn rỗi",
+      "meaningEn": "free time when you are not working or studying",
+      "example": "In my leisure time, I like reading comics.",
+      "exampleVi": "Lúc rảnh rỗi, tôi thích đọc truyện tranh.",
+      "synonyms": [
+        "free time"
+      ]
+    },
+    {
+      "term": "addicted",
+      "phonetic": "/əˈdɪktɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nghiện",
+      "meaningEn": "unable to stop doing something",
+      "example": "Some teenagers are addicted to their phones.",
+      "exampleVi": "Một số thanh thiếu niên bị nghiện điện thoại.",
+      "synonyms": [
+        "hooked"
+      ]
+    },
+    {
+      "term": "harvest",
+      "phonetic": "/ˈhɑːvɪst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thu hoạch, gặt",
+      "meaningEn": "to collect crops from the fields",
+      "example": "Farmers harvest rice twice a year here.",
+      "exampleVi": "Ở đây nông dân thu hoạch lúa hai lần một năm.",
+      "synonyms": [
+        "gather"
+      ]
+    },
+    {
+      "term": "paddy field",
+      "phonetic": "/ˈpædi fiːld/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ruộng lúa",
+      "meaningEn": "a field where rice is grown in water",
+      "example": "The children fly kites near the paddy field.",
+      "exampleVi": "Lũ trẻ thả diều gần cánh đồng lúa.",
+      "synonyms": [
+        "rice field"
+      ]
+    },
+    {
+      "term": "ethnic",
+      "phonetic": "/ˈeθnɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc dân tộc",
+      "meaningEn": "relating to a group of people with the same culture",
+      "example": "Viet Nam has 54 ethnic groups.",
+      "exampleVi": "Việt Nam có 54 dân tộc.",
+      "synonyms": []
+    },
+    {
+      "term": "brocade",
+      "phonetic": "/brəˈkeɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vải thổ cẩm",
+      "meaningEn": "thick cloth with colourful patterns woven into it",
+      "example": "She bought a brocade bag at the Sa Pa market.",
+      "exampleVi": "Cô ấy mua một chiếc túi thổ cẩm ở chợ Sa Pa.",
+      "synonyms": []
+    },
+    {
+      "term": "custom",
+      "phonetic": "/ˈkʌstəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phong tục",
+      "meaningEn": "a usual way of doing something in a society",
+      "example": "It is a custom to visit relatives at Tet.",
+      "exampleVi": "Đi thăm họ hàng vào dịp Tết là một phong tục.",
+      "synonyms": [
+        "practice"
+      ]
+    },
+    {
+      "term": "herd",
+      "phonetic": "/hɜːd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chăn (trâu, bò)",
+      "meaningEn": "to move a group of animals together",
+      "example": "The boys herd buffaloes in the fields after school.",
+      "exampleVi": "Các cậu bé chăn trâu ngoài đồng sau giờ học.",
+      "synonyms": []
+    },
+    {
+      "term": "stilt house",
+      "phonetic": "/ˈstɪlt haʊs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà sàn",
+      "meaningEn": "a house built on posts above the ground",
+      "example": "The Tay family invited us to stay in their stilt house.",
+      "exampleVi": "Gia đình người Tày mời chúng tôi ở lại nhà sàn của họ.",
+      "synonyms": []
+    },
+    {
+      "term": "plough",
+      "phonetic": "/plaʊ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cày (ruộng)",
+      "meaningEn": "to turn over the soil before planting",
+      "example": "In the past, farmers used buffaloes to plough the fields.",
+      "exampleVi": "Ngày xưa, nông dân dùng trâu để cày ruộng.",
+      "synonyms": []
+    },
+    {
+      "term": "gong",
+      "phonetic": "/ɡɒŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cồng chiêng",
+      "meaningEn": "a round metal musical instrument that you hit",
+      "example": "The sound of the gong is important in Central Highlands festivals.",
+      "exampleVi": "Tiếng cồng chiêng rất quan trọng trong các lễ hội Tây Nguyên.",
+      "synonyms": []
+    },
+    {
+      "term": "earthquake",
+      "phonetic": "/ˈɜːθkweɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "động đất",
+      "meaningEn": "a sudden shaking of the ground",
+      "example": "The earthquake damaged many buildings.",
+      "exampleVi": "Trận động đất đã làm hư hại nhiều tòa nhà.",
+      "synonyms": []
+    },
+    {
+      "term": "flood",
+      "phonetic": "/flʌd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lũ lụt",
+      "meaningEn": "a lot of water covering land that is usually dry",
+      "example": "The flood in the central region lasted for a week.",
+      "exampleVi": "Trận lũ ở miền Trung kéo dài một tuần.",
+      "synonyms": []
+    },
+    {
+      "term": "evacuate",
+      "phonetic": "/ɪˈvækjueɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "sơ tán",
+      "meaningEn": "to move people away from a dangerous place",
+      "example": "The villagers were evacuated before the storm came.",
+      "exampleVi": "Dân làng đã được sơ tán trước khi bão đến.",
+      "synonyms": []
+    },
+    {
+      "term": "landslide",
+      "phonetic": "/ˈlændslaɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sạt lở đất",
+      "meaningEn": "a mass of earth and rocks falling down a hill",
+      "example": "Heavy rain caused a landslide on the mountain road.",
+      "exampleVi": "Mưa lớn gây sạt lở đất trên đường đèo.",
+      "synonyms": []
+    },
+    {
+      "term": "telepathy",
+      "phonetic": "/təˈlepəθi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thần giao cách cảm",
+      "meaningEn": "talking with minds, without words",
+      "example": "Maybe in the future we can communicate by telepathy.",
+      "exampleVi": "Có lẽ trong tương lai chúng ta có thể giao tiếp bằng thần giao cách cảm.",
+      "synonyms": []
+    },
+    {
+      "term": "emoji",
+      "phonetic": "/ɪˈməʊdʒi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biểu tượng cảm xúc",
+      "meaningEn": "a small picture used in a text message",
+      "example": "She added a smiling emoji to her message.",
+      "exampleVi": "Cô ấy thêm một biểu tượng mặt cười vào tin nhắn.",
+      "synonyms": [
+        "emoticon"
+      ]
+    },
+    {
+      "term": "tornado",
+      "phonetic": "/tɔːˈneɪdəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lốc xoáy",
+      "meaningEn": "a very strong wind that spins round and round",
+      "example": "The tornado destroyed several houses in the village.",
+      "exampleVi": "Cơn lốc xoáy đã phá hủy vài ngôi nhà trong làng.",
+      "synonyms": [
+        "twister"
+      ]
+    },
+    {
+      "term": "astronaut",
+      "phonetic": "/ˈæstrənɔːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phi hành gia",
+      "meaningEn": "a person who travels into space",
+      "example": "My little brother dreams of becoming an astronaut.",
+      "exampleVi": "Em trai tôi mơ ước trở thành phi hành gia.",
+      "synonyms": [
+        "spaceman"
+      ]
+    },
+    {
+      "term": "planet",
+      "phonetic": "/ˈplænɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành tinh",
+      "meaningEn": "a large round object that moves around a star",
+      "example": "Mars is called the red planet.",
+      "exampleVi": "Sao Hỏa được gọi là hành tinh đỏ.",
+      "synonyms": []
+    }
+  ]
+}

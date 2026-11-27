@@ -6,10 +6,32 @@
   "levelFrom": "Lớp 10",
   "levelTo": "Lớp 12",
   "emoji": "📚",
-  "order": 4,
+  "order": 20,
   "stages": [
-    { "title": "Đời sống & gia đình", "targetLevel": "Lớp 10", "decks": ["thpt-family-life", "thpt-culture-society"] },
-    { "title": "Thiên nhiên & khoa học", "targetLevel": "Lớp 11", "decks": ["thpt-environment-nature", "thpt-science-technology"] },
-    { "title": "Ôn thi tốt nghiệp", "targetLevel": "Lớp 12", "decks": ["thpt-education-career"] }
-  ]
+    {
+      "title": "Đời sống & gia đình",
+      "targetLevel": "Lớp 10",
+      "decks": [
+        "thpt-family-life",
+        "thpt-culture-society"
+      ]
+    },
+    {
+      "title": "Thiên nhiên & khoa học",
+      "targetLevel": "Lớp 11",
+      "decks": [
+        "thpt-environment-nature",
+        "thpt-science-technology"
+      ]
+    },
+    {
+      "title": "Ôn thi tốt nghiệp",
+      "targetLevel": "Lớp 12",
+      "decks": [
+        "thpt-education-career"
+      ]
+    }
+  ],
+  "group": "THPT",
+  "difficulty": 2
 }

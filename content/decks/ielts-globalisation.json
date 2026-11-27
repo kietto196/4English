@@ -1,0 +1,239 @@
+{
+  "slug": "ielts-globalisation",
+  "title": "IELTS: Toàn cầu hoá",
+  "description": "Từ vựng về toàn cầu hoá, thương mại quốc tế và giao lưu văn hoá cho IELTS Writing Task 2 và Speaking.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 7.0",
+  "topic": "Toàn cầu hoá",
+  "emoji": "🌐",
+  "words": [
+    {
+      "term": "globalisation",
+      "phonetic": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự toàn cầu hoá",
+      "meaningEn": "the process by which countries become more connected",
+      "example": "Globalisation has made foreign products cheaper and easier to buy.",
+      "exampleVi": "Toàn cầu hoá đã khiến hàng hoá nước ngoài rẻ hơn và dễ mua hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "multinational",
+      "phonetic": "/ˌmʌltiˈnæʃnəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đa quốc gia",
+      "meaningEn": "operating in several different countries",
+      "example": "Many multinational companies have opened factories in Vietnam.",
+      "exampleVi": "Nhiều công ty đa quốc gia đã mở nhà máy tại Việt Nam.",
+      "synonyms": [
+        "international",
+        "global"
+      ]
+    },
+    {
+      "term": "outsource",
+      "phonetic": "/ˈaʊtsɔːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thuê ngoài",
+      "meaningEn": "to pay another company, often abroad, to do work",
+      "example": "Many firms outsource their customer service to cheaper countries.",
+      "exampleVi": "Nhiều công ty thuê ngoài dịch vụ khách hàng ở những nước có chi phí rẻ hơn.",
+      "synonyms": [
+        "subcontract"
+      ]
+    },
+    {
+      "term": "interdependent",
+      "phonetic": "/ˌɪntədɪˈpendənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "phụ thuộc lẫn nhau",
+      "meaningEn": "depending on each other",
+      "example": "The world's economies are more interdependent than ever before.",
+      "exampleVi": "Các nền kinh tế thế giới phụ thuộc lẫn nhau hơn bao giờ hết.",
+      "synonyms": [
+        "interconnected"
+      ]
+    },
+    {
+      "term": "homogenise",
+      "phonetic": "/həˈmɒdʒənaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đồng nhất hoá, làm cho giống nhau",
+      "meaningEn": "to make things the same or similar",
+      "example": "Some people fear that global brands will homogenise local cultures.",
+      "exampleVi": "Một số người lo ngại các thương hiệu toàn cầu sẽ đồng nhất hoá văn hoá địa phương.",
+      "synonyms": [
+        "standardise"
+      ]
+    },
+    {
+      "term": "cultural identity",
+      "phonetic": "/ˌkʌltʃərəl aɪˈdentəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản sắc văn hoá",
+      "meaningEn": "the feeling of belonging to a particular culture",
+      "example": "Young people should be proud of their cultural identity.",
+      "exampleVi": "Người trẻ nên tự hào về bản sắc văn hoá của mình.",
+      "synonyms": [
+        "heritage"
+      ]
+    },
+    {
+      "term": "free trade",
+      "phonetic": "/ˌfriː ˈtreɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thương mại tự do",
+      "meaningEn": "trade between countries without taxes or limits",
+      "example": "Free trade agreements have boosted Vietnam's exports in recent years.",
+      "exampleVi": "Các hiệp định thương mại tự do đã thúc đẩy xuất khẩu của Việt Nam trong những năm gần đây.",
+      "synonyms": []
+    },
+    {
+      "term": "tariff",
+      "phonetic": "/ˈtærɪf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuế quan",
+      "meaningEn": "a tax on goods coming into or leaving a country",
+      "example": "Higher tariffs make imported cars much more expensive.",
+      "exampleVi": "Thuế quan cao hơn khiến ô tô nhập khẩu đắt hơn nhiều.",
+      "synonyms": [
+        "duty",
+        "levy"
+      ]
+    },
+    {
+      "term": "foreign investment",
+      "phonetic": "/ˌfɒrən ɪnˈvestmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đầu tư nước ngoài",
+      "meaningEn": "money put into a country's businesses by foreign companies",
+      "example": "Foreign investment has created thousands of jobs in industrial zones.",
+      "exampleVi": "Đầu tư nước ngoài đã tạo ra hàng nghìn việc làm tại các khu công nghiệp.",
+      "synonyms": []
+    },
+    {
+      "term": "integration",
+      "phonetic": "/ˌɪntɪˈɡreɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự hội nhập",
+      "meaningEn": "the process of joining or combining with others",
+      "example": "International integration brings both opportunities and risks.",
+      "exampleVi": "Hội nhập quốc tế mang lại cả cơ hội lẫn rủi ro.",
+      "synonyms": [
+        "unification"
+      ]
+    },
+    {
+      "term": "exploit",
+      "phonetic": "/ɪkˈsplɔɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bóc lột",
+      "meaningEn": "to treat someone unfairly for your own benefit",
+      "example": "Some factories exploit workers by paying them very low wages.",
+      "exampleVi": "Một số nhà máy bóc lột công nhân bằng cách trả lương rất thấp.",
+      "synonyms": [
+        "take advantage of"
+      ]
+    },
+    {
+      "term": "sweatshop",
+      "phonetic": "/ˈswetʃɒp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xưởng bóc lột sức lao động",
+      "meaningEn": "a factory where people work long hours for little pay",
+      "example": "Consumers should avoid brands that use sweatshops.",
+      "exampleVi": "Người tiêu dùng nên tránh những thương hiệu sử dụng xưởng bóc lột lao động.",
+      "synonyms": []
+    },
+    {
+      "term": "widen",
+      "phonetic": "/ˈwaɪdn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nới rộng, làm rộng thêm",
+      "meaningEn": "to become or make something wider",
+      "example": "Free markets may widen the gap between rich and poor.",
+      "exampleVi": "Thị trường tự do có thể nới rộng khoảng cách giàu nghèo.",
+      "synonyms": [
+        "broaden",
+        "increase"
+      ]
+    },
+    {
+      "term": "borderless",
+      "phonetic": "/ˈbɔːdələs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "không biên giới",
+      "meaningEn": "without borders or limits between countries",
+      "example": "The internet has created a borderless market for online sellers.",
+      "exampleVi": "Internet đã tạo ra một thị trường không biên giới cho người bán hàng trực tuyến.",
+      "synonyms": []
+    },
+    {
+      "term": "westernisation",
+      "phonetic": "/ˌwestənaɪˈzeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự Tây hoá",
+      "meaningEn": "the adoption of Western culture and lifestyle",
+      "example": "Some elderly people worry about the westernisation of young people's lifestyles.",
+      "exampleVi": "Một số người lớn tuổi lo ngại về sự Tây hoá trong lối sống của giới trẻ.",
+      "synonyms": []
+    },
+    {
+      "term": "emerging economy",
+      "phonetic": "/ɪˌmɜːdʒɪŋ ɪˈkɒnəmi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nền kinh tế mới nổi",
+      "meaningEn": "a country whose economy is growing quickly",
+      "example": "Vietnam is often described as an emerging economy in Asia.",
+      "exampleVi": "Việt Nam thường được mô tả là một nền kinh tế mới nổi ở châu Á.",
+      "synonyms": [
+        "developing economy"
+      ]
+    },
+    {
+      "term": "migrant worker",
+      "phonetic": "/ˌmaɪɡrənt ˈwɜːkə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lao động nhập cư",
+      "meaningEn": "a person who moves to another place to find work",
+      "example": "A migrant worker often sends most of his salary home to his family.",
+      "exampleVi": "Một lao động nhập cư thường gửi phần lớn tiền lương về cho gia đình.",
+      "synonyms": [
+        "guest worker"
+      ]
+    },
+    {
+      "term": "erode",
+      "phonetic": "/ɪˈrəʊd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xói mòn, làm mai một",
+      "meaningEn": "to gradually weaken or destroy something",
+      "example": "Global fast food chains may erode traditional eating habits.",
+      "exampleVi": "Các chuỗi đồ ăn nhanh toàn cầu có thể làm mai một thói quen ăn uống truyền thống.",
+      "synonyms": [
+        "undermine",
+        "weaken"
+      ]
+    },
+    {
+      "term": "cultural exchange",
+      "phonetic": "/ˌkʌltʃərəl ɪksˈtʃeɪndʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giao lưu văn hoá",
+      "meaningEn": "the sharing of ideas and customs between cultures",
+      "example": "Student programmes abroad encourage cultural exchange between nations.",
+      "exampleVi": "Các chương trình du học khuyến khích giao lưu văn hoá giữa các quốc gia.",
+      "synonyms": []
+    },
+    {
+      "term": "protectionism",
+      "phonetic": "/prəˈtekʃənɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chủ nghĩa bảo hộ",
+      "meaningEn": "the policy of protecting local industries from foreign competition",
+      "example": "Protectionism can harm consumers by raising prices.",
+      "exampleVi": "Chủ nghĩa bảo hộ có thể gây hại cho người tiêu dùng do làm tăng giá cả.",
+      "synonyms": []
+    }
+  ]
+}

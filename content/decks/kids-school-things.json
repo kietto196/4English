@@ -1,0 +1,219 @@
+{
+  "slug": "kids-school-things",
+  "title": "Tiểu học: Đồ dùng học tập",
+  "description": "Những đồ dùng học tập và từ quen thuộc trong lớp học dành cho học sinh tiểu học.",
+  "category": "SCHOOL",
+  "level": "Tiểu học",
+  "topic": "Trường học",
+  "emoji": "✏️",
+  "words": [
+    {
+      "term": "pencil",
+      "phonetic": "/ˈpensl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bút chì",
+      "meaningEn": "a thin tool with grey lead for writing or drawing",
+      "example": "I write with a pencil.",
+      "exampleVi": "Mình viết bằng bút chì.",
+      "synonyms": []
+    },
+    {
+      "term": "pen",
+      "phonetic": "/pen/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bút, bút mực",
+      "meaningEn": "a tool for writing with ink",
+      "example": "My pen is blue.",
+      "exampleVi": "Bút của mình màu xanh dương.",
+      "synonyms": []
+    },
+    {
+      "term": "eraser",
+      "phonetic": "/ɪˈreɪzə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cục tẩy",
+      "meaningEn": "a small thing used to rub out pencil marks",
+      "example": "Can I use your eraser?",
+      "exampleVi": "Mình dùng cục tẩy của bạn được không?",
+      "synonyms": [
+        "rubber"
+      ]
+    },
+    {
+      "term": "ruler",
+      "phonetic": "/ˈruːlə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thước kẻ",
+      "meaningEn": "a flat stick for drawing straight lines and measuring",
+      "example": "Draw a line with your ruler.",
+      "exampleVi": "Hãy kẻ một đường bằng thước của em.",
+      "synonyms": []
+    },
+    {
+      "term": "notebook",
+      "phonetic": "/ˈnəʊtbʊk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quyển vở",
+      "meaningEn": "a book with empty pages for writing",
+      "example": "Write your name on the notebook.",
+      "exampleVi": "Hãy viết tên em lên quyển vở.",
+      "synonyms": []
+    },
+    {
+      "term": "schoolbag",
+      "phonetic": "/ˈskuːlbæɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cặp sách",
+      "meaningEn": "a bag for carrying books to school",
+      "example": "My schoolbag is very heavy today.",
+      "exampleVi": "Hôm nay cặp sách của mình rất nặng.",
+      "synonyms": [
+        "backpack"
+      ]
+    },
+    {
+      "term": "crayon",
+      "phonetic": "/ˈkreɪən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bút sáp màu",
+      "meaningEn": "a stick of coloured wax for drawing",
+      "example": "She has ten colourful crayons.",
+      "exampleVi": "Bạn ấy có mười cây bút sáp nhiều màu.",
+      "synonyms": []
+    },
+    {
+      "term": "desk",
+      "phonetic": "/desk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bàn học",
+      "meaningEn": "a table where you sit to read and write",
+      "example": "Put your books on the desk.",
+      "exampleVi": "Hãy để sách của em lên bàn.",
+      "synonyms": []
+    },
+    {
+      "term": "board",
+      "phonetic": "/bɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bảng",
+      "meaningEn": "a large flat surface on the wall for writing",
+      "example": "The teacher writes on the board.",
+      "exampleVi": "Cô giáo viết lên bảng.",
+      "synonyms": [
+        "blackboard"
+      ]
+    },
+    {
+      "term": "teacher",
+      "phonetic": "/ˈtiːtʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giáo viên, thầy cô",
+      "meaningEn": "a person who teaches at a school",
+      "example": "My teacher is very kind.",
+      "exampleVi": "Cô giáo của mình rất hiền.",
+      "synonyms": []
+    },
+    {
+      "term": "classmate",
+      "phonetic": "/ˈklɑːsmeɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn cùng lớp",
+      "meaningEn": "a person in the same class as you",
+      "example": "Lan is my new classmate.",
+      "exampleVi": "Lan là bạn cùng lớp mới của mình.",
+      "synonyms": []
+    },
+    {
+      "term": "classroom",
+      "phonetic": "/ˈklɑːsruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lớp học, phòng học",
+      "meaningEn": "a room where students have lessons",
+      "example": "Our classroom is big and clean.",
+      "exampleVi": "Lớp học của chúng mình rộng và sạch.",
+      "synonyms": []
+    },
+    {
+      "term": "glue",
+      "phonetic": "/ɡluː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "keo dán, hồ dán",
+      "meaningEn": "a sticky liquid for joining things together",
+      "example": "I need some glue for my picture.",
+      "exampleVi": "Mình cần ít hồ dán cho bức tranh.",
+      "synonyms": []
+    },
+    {
+      "term": "scissors",
+      "phonetic": "/ˈsɪzəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái kéo",
+      "meaningEn": "a tool with two blades for cutting paper",
+      "example": "Be careful with the scissors.",
+      "exampleVi": "Cẩn thận với cái kéo nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "paper",
+      "phonetic": "/ˈpeɪpə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giấy",
+      "meaningEn": "thin material for writing or drawing on",
+      "example": "Please give me a piece of paper.",
+      "exampleVi": "Làm ơn cho mình một tờ giấy.",
+      "synonyms": []
+    },
+    {
+      "term": "pencil case",
+      "phonetic": "/ˈpensl keɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hộp bút",
+      "meaningEn": "a small box or bag for pens and pencils",
+      "example": "My pencil case has a cat on it.",
+      "exampleVi": "Hộp bút của mình có hình con mèo.",
+      "synonyms": []
+    },
+    {
+      "term": "sharpener",
+      "phonetic": "/ˈʃɑːpnə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gọt bút chì",
+      "meaningEn": "a small tool for making a pencil sharp",
+      "example": "Where is my sharpener?",
+      "exampleVi": "Cái gọt bút chì của mình đâu rồi?",
+      "synonyms": []
+    },
+    {
+      "term": "map",
+      "phonetic": "/mæp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản đồ",
+      "meaningEn": "a picture showing countries, cities or roads",
+      "example": "There is a big map on the wall.",
+      "exampleVi": "Có một tấm bản đồ lớn trên tường.",
+      "synonyms": []
+    },
+    {
+      "term": "lesson",
+      "phonetic": "/ˈlesn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài học, tiết học",
+      "meaningEn": "a time when you learn something at school",
+      "example": "Our English lesson starts at eight.",
+      "exampleVi": "Tiết tiếng Anh của chúng mình bắt đầu lúc tám giờ.",
+      "synonyms": [
+        "class"
+      ]
+    },
+    {
+      "term": "homework",
+      "phonetic": "/ˈhəʊmwɜːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài tập về nhà",
+      "meaningEn": "school work that you do at home",
+      "example": "I do my homework after dinner.",
+      "exampleVi": "Mình làm bài tập về nhà sau bữa tối.",
+      "synonyms": []
+    }
+  ]
+}

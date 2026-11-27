@@ -1,0 +1,38 @@
+{
+  "slug": "pro-business",
+  "title": "Kinh doanh & Xuất nhập khẩu",
+  "exam": "Chuyên ngành",
+  "group": "WORK",
+  "difficulty": 3,
+  "description": "Tiếng Anh cho bán hàng, xuất nhập khẩu, logistics, kế toán, quản lý và thương mại điện tử.",
+  "levelFrom": "B1",
+  "levelTo": "B2",
+  "emoji": "🚢",
+  "order": 51,
+  "stages": [
+    {
+      "title": "Bán hàng & thương mại",
+      "targetLevel": "B1",
+      "decks": [
+        "biz-sales-negotiation",
+        "biz-ecommerce"
+      ]
+    },
+    {
+      "title": "Xuất nhập khẩu & kho vận",
+      "targetLevel": "B2",
+      "decks": [
+        "biz-import-export",
+        "biz-logistics"
+      ]
+    },
+    {
+      "title": "Tài chính & quản trị",
+      "targetLevel": "B2",
+      "decks": [
+        "biz-accounting",
+        "biz-management"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "slug": "b2-media-communication",
+  "title": "B2: Truyền thông & giao tiếp",
+  "description": "Từ vựng trình độ B2 về báo chí, mạng xã hội, quảng cáo và kỹ năng giao tiếp.",
+  "category": "GENERAL",
+  "level": "B2",
+  "topic": "Truyền thông",
+  "emoji": "📰",
+  "words": [
+    {
+      "term": "headline",
+      "phonetic": "/ˈhedlaɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiêu đề (bài báo)",
+      "meaningEn": "the title of a news story, printed in large letters",
+      "example": "Many people only read the headline and never open the article.",
+      "exampleVi": "Nhiều người chỉ đọc tiêu đề mà không bao giờ mở bài báo.",
+      "synonyms": [
+        "title"
+      ]
+    },
+    {
+      "term": "press conference",
+      "phonetic": "/ˈpres ˌkɒnfərəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "họp báo",
+      "meaningEn": "a meeting where someone answers questions from journalists",
+      "example": "The coach held a press conference after the team lost the match.",
+      "exampleVi": "Huấn luyện viên đã tổ chức họp báo sau khi đội thua trận.",
+      "synonyms": [
+        "news conference"
+      ]
+    },
+    {
+      "term": "journalist",
+      "phonetic": "/ˈdʒɜːnəlɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà báo",
+      "meaningEn": "a person who writes news for newspapers, TV or websites",
+      "example": "The journalist spent months investigating the illegal factory.",
+      "exampleVi": "Nhà báo đã dành nhiều tháng điều tra nhà máy bất hợp pháp.",
+      "synonyms": [
+        "reporter"
+      ]
+    },
+    {
+      "term": "rumour",
+      "phonetic": "/ˈruːmə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tin đồn",
+      "meaningEn": "a story that may not be true, passed from person to person",
+      "example": "There is a rumour that our school will close next year.",
+      "exampleVi": "Có tin đồn rằng trường chúng tôi sẽ đóng cửa vào năm sau.",
+      "synonyms": [
+        "gossip",
+        "hearsay"
+      ]
+    },
+    {
+      "term": "sensational",
+      "phonetic": "/senˈseɪʃənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "giật gân",
+      "meaningEn": "made to shock people and get attention",
+      "example": "Some websites use sensational headlines just to get more clicks.",
+      "exampleVi": "Một số trang web dùng tiêu đề giật gân chỉ để có thêm lượt nhấp.",
+      "synonyms": [
+        "shocking"
+      ]
+    },
+    {
+      "term": "fake news",
+      "phonetic": "/ˌfeɪk ˈnjuːz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tin giả",
+      "meaningEn": "false stories that look like real news",
+      "example": "Fake news spreads quickly on social media, so always check the source.",
+      "exampleVi": "Tin giả lan truyền rất nhanh trên mạng xã hội, vì vậy hãy luôn kiểm tra nguồn.",
+      "synonyms": [
+        "misinformation"
+      ]
+    },
+    {
+      "term": "influencer",
+      "phonetic": "/ˈɪnfluənsə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người có sức ảnh hưởng (trên mạng)",
+      "meaningEn": "a person who affects what their many online followers buy or do",
+      "example": "The brand paid a food influencer to review its new noodles.",
+      "exampleVi": "Thương hiệu đã trả tiền cho một người có ảnh hưởng về ẩm thực để review món mì mới.",
+      "synonyms": []
+    },
+    {
+      "term": "viral",
+      "phonetic": "/ˈvaɪrəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lan truyền nhanh (trên mạng)",
+      "meaningEn": "spread quickly across the internet",
+      "example": "Her funny cooking video went viral overnight.",
+      "exampleVi": "Video nấu ăn hài hước của cô ấy lan truyền chóng mặt chỉ sau một đêm.",
+      "synonyms": []
+    },
+    {
+      "term": "follower",
+      "phonetic": "/ˈfɒləʊə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người theo dõi",
+      "meaningEn": "a person who chooses to see someone's posts on social media",
+      "example": "Her cooking channel now has over a million followers.",
+      "exampleVi": "Kênh nấu ăn của cô ấy hiện có hơn một triệu người theo dõi.",
+      "synonyms": [
+        "fan",
+        "subscriber"
+      ]
+    },
+    {
+      "term": "advertisement",
+      "phonetic": "/ədˈvɜːtɪsmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quảng cáo",
+      "meaningEn": "a picture, video or text that tries to sell something",
+      "example": "There are too many advertisements before each video on this app.",
+      "exampleVi": "Có quá nhiều quảng cáo trước mỗi video trên ứng dụng này.",
+      "synonyms": [
+        "ad",
+        "commercial"
+      ]
+    },
+    {
+      "term": "publish",
+      "phonetic": "/ˈpʌblɪʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xuất bản, đăng tải",
+      "meaningEn": "to print or put something online for the public",
+      "example": "The magazine published my short story in its summer issue.",
+      "exampleVi": "Tạp chí đã đăng truyện ngắn của tôi trong số mùa hè.",
+      "synonyms": [
+        "release",
+        "print"
+      ]
+    },
+    {
+      "term": "audience",
+      "phonetic": "/ˈɔːdiəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khán giả, người xem",
+      "meaningEn": "the people who watch, read or listen to something",
+      "example": "The show attracts a young audience aged between 15 and 25.",
+      "exampleVi": "Chương trình thu hút khán giả trẻ từ 15 đến 25 tuổi.",
+      "synonyms": [
+        "viewers",
+        "listeners"
+      ]
+    },
+    {
+      "term": "editor",
+      "phonetic": "/ˈedɪtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biên tập viên",
+      "meaningEn": "a person who checks and improves texts before they are published",
+      "example": "The editor asked me to make my article shorter.",
+      "exampleVi": "Biên tập viên yêu cầu tôi viết bài ngắn hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "misinterpret",
+      "phonetic": "/ˌmɪsɪnˈtɜːprɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hiểu sai, diễn giải sai",
+      "meaningEn": "to understand something in the wrong way",
+      "example": "Emojis are easy to misinterpret, especially between different age groups.",
+      "exampleVi": "Biểu tượng cảm xúc rất dễ bị hiểu sai, nhất là giữa các thế hệ khác nhau.",
+      "synonyms": [
+        "misunderstand",
+        "misread"
+      ]
+    },
+    {
+      "term": "misunderstanding",
+      "phonetic": "/ˌmɪsʌndəˈstændɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự hiểu lầm",
+      "meaningEn": "a failure to understand something correctly",
+      "example": "A short text message caused a big misunderstanding between the two friends.",
+      "exampleVi": "Một tin nhắn ngắn đã gây ra hiểu lầm lớn giữa hai người bạn.",
+      "synonyms": [
+        "confusion"
+      ]
+    },
+    {
+      "term": "body language",
+      "phonetic": "/ˈbɒdi ˌlæŋɡwɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngôn ngữ cơ thể",
+      "meaningEn": "the way your movements and posture show your feelings",
+      "example": "Good body language can make you look confident in an interview.",
+      "exampleVi": "Ngôn ngữ cơ thể tốt có thể giúp bạn trông tự tin khi phỏng vấn.",
+      "synonyms": [
+        "gestures"
+      ]
+    },
+    {
+      "term": "convey",
+      "phonetic": "/kənˈveɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "truyền đạt, chuyển tải",
+      "meaningEn": "to express or communicate an idea or feeling",
+      "example": "The song conveys the sadness of leaving your hometown.",
+      "exampleVi": "Bài hát truyền tải nỗi buồn khi rời xa quê hương.",
+      "synonyms": [
+        "communicate",
+        "express"
+      ]
+    },
+    {
+      "term": "eloquent",
+      "phonetic": "/ˈeləkwənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hùng hồn, có tài ăn nói",
+      "meaningEn": "speaking or writing in a clear, powerful way",
+      "example": "The student gave an eloquent speech about protecting the environment.",
+      "exampleVi": "Bạn sinh viên đã có một bài phát biểu hùng hồn về bảo vệ môi trường.",
+      "synonyms": [
+        "articulate",
+        "fluent"
+      ]
+    },
+    {
+      "term": "eye contact",
+      "phonetic": "/ˈaɪ ˌkɒntækt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giao tiếp bằng mắt",
+      "meaningEn": "looking directly at someone while you talk to them",
+      "example": "Try to keep eye contact with the examiner during the speaking test.",
+      "exampleVi": "Hãy cố gắng nhìn vào mắt giám khảo trong suốt bài thi nói.",
+      "synonyms": []
+    },
+    {
+      "term": "get across",
+      "phonetic": "/ˌɡet əˈkrɒs/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "truyền đạt (cho người khác hiểu)",
+      "meaningEn": "to make people understand an idea",
+      "example": "It is hard to get across a complex idea in a one-minute video.",
+      "exampleVi": "Thật khó để truyền đạt một ý tưởng phức tạp trong video một phút.",
+      "synonyms": [
+        "communicate",
+        "put across"
+      ]
+    }
+  ]
+}

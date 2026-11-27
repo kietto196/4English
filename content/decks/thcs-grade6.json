@@ -1,0 +1,229 @@
+{
+  "slug": "thcs-grade6",
+  "title": "THCS: Từ vựng lớp 6",
+  "description": "Từ vựng lớp 6 về trường mới, khu phố, ngôi nhà, lễ Tết, kỳ quan thiên nhiên và bảo vệ môi trường.",
+  "category": "SCHOOL",
+  "level": "Lớp 6",
+  "topic": "Lớp 6",
+  "emoji": "6️⃣",
+  "words": [
+    {
+      "term": "neighbourhood",
+      "phonetic": "/ˈneɪbəhʊd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khu phố, khu vực lân cận",
+      "meaningEn": "the area around the place where you live",
+      "example": "There is a big market in my neighbourhood.",
+      "exampleVi": "Có một khu chợ lớn trong khu phố của tôi.",
+      "synonyms": [
+        "area",
+        "district"
+      ]
+    },
+    {
+      "term": "creative",
+      "phonetic": "/kriˈeɪtɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sáng tạo",
+      "meaningEn": "good at thinking of new and original ideas",
+      "example": "Lan is very creative and draws beautiful pictures.",
+      "exampleVi": "Lan rất sáng tạo và vẽ những bức tranh đẹp.",
+      "synonyms": [
+        "imaginative",
+        "inventive"
+      ]
+    },
+    {
+      "term": "ceiling fan",
+      "phonetic": "/ˈsiːlɪŋ fæn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quạt trần",
+      "meaningEn": "a fan fixed to the ceiling of a room",
+      "example": "There is a ceiling fan in every classroom.",
+      "exampleVi": "Phòng học nào cũng có một chiếc quạt trần.",
+      "synonyms": []
+    },
+    {
+      "term": "first-footer",
+      "phonetic": "/ˌfɜːst ˈfʊtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người xông đất",
+      "meaningEn": "the first visitor to a home after New Year's Eve",
+      "example": "My uncle is our first-footer because he is always cheerful.",
+      "exampleVi": "Chú tôi là người xông đất nhà tôi vì chú lúc nào cũng vui vẻ.",
+      "synonyms": []
+    },
+    {
+      "term": "calculator",
+      "phonetic": "/ˈkælkjuleɪtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy tính cầm tay",
+      "meaningEn": "a small machine that does maths for you",
+      "example": "We can use a calculator in the maths test.",
+      "exampleVi": "Chúng tôi được dùng máy tính cầm tay trong bài kiểm tra toán.",
+      "synonyms": []
+    },
+    {
+      "term": "compass",
+      "phonetic": "/ˈkʌmpəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "com-pa, la bàn",
+      "meaningEn": "a tool for drawing circles; a tool that shows north",
+      "example": "I need a compass to draw a circle.",
+      "exampleVi": "Tôi cần một cái com-pa để vẽ hình tròn.",
+      "synonyms": []
+    },
+    {
+      "term": "uniform",
+      "phonetic": "/ˈjuːnɪfɔːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồng phục",
+      "meaningEn": "special clothes that all students wear at school",
+      "example": "We wear our school uniform from Monday to Friday.",
+      "exampleVi": "Chúng tôi mặc đồng phục từ thứ Hai đến thứ Sáu.",
+      "synonyms": []
+    },
+    {
+      "term": "boarding school",
+      "phonetic": "/ˈbɔːdɪŋ skuːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trường nội trú",
+      "meaningEn": "a school where students live and study",
+      "example": "My cousin studies at a boarding school in Ha Noi.",
+      "exampleVi": "Anh họ tôi học ở một trường nội trú tại Hà Nội.",
+      "synonyms": []
+    },
+    {
+      "term": "firework",
+      "phonetic": "/ˈfaɪəwɜːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "pháo hoa",
+      "meaningEn": "a small object that explodes and makes coloured light in the sky",
+      "example": "We watch fireworks at midnight on New Year's Eve.",
+      "exampleVi": "Chúng tôi xem pháo hoa lúc nửa đêm giao thừa.",
+      "synonyms": []
+    },
+    {
+      "term": "kumquat tree",
+      "phonetic": "/ˈkʌmkwɒt triː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cây quất",
+      "meaningEn": "a small tree with little orange fruit, popular at Tet",
+      "example": "In the South, many families put a kumquat tree in front of the house.",
+      "exampleVi": "Ở miền Nam, nhiều gia đình đặt một cây quất trước nhà.",
+      "synonyms": []
+    },
+    {
+      "term": "lucky money",
+      "phonetic": "/ˈlʌki ˈmʌni/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền lì xì, tiền mừng tuổi",
+      "meaningEn": "money in red envelopes given to children at Tet",
+      "example": "Children love getting lucky money from their grandparents.",
+      "exampleVi": "Trẻ em rất thích nhận tiền lì xì từ ông bà.",
+      "synonyms": []
+    },
+    {
+      "term": "peach blossom",
+      "phonetic": "/piːtʃ ˈblɒsəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoa đào",
+      "meaningEn": "the pink flower of the peach tree",
+      "example": "Many families in the North buy a peach blossom branch for Tet.",
+      "exampleVi": "Nhiều gia đình miền Bắc mua một cành hoa đào chơi Tết.",
+      "synonyms": []
+    },
+    {
+      "term": "pen pal",
+      "phonetic": "/ˈpen pæl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn qua thư",
+      "meaningEn": "a friend you write to but may never meet",
+      "example": "My pen pal lives in Australia and loves koalas.",
+      "exampleVi": "Bạn qua thư của tôi sống ở Úc và rất thích gấu túi.",
+      "synonyms": [
+        "pen friend"
+      ]
+    },
+    {
+      "term": "crowded",
+      "phonetic": "/ˈkraʊdɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đông đúc",
+      "meaningEn": "full of people",
+      "example": "The street near my school is always crowded in the morning.",
+      "exampleVi": "Con đường gần trường tôi luôn đông đúc vào buổi sáng.",
+      "synonyms": [
+        "busy",
+        "packed"
+      ]
+    },
+    {
+      "term": "historic",
+      "phonetic": "/hɪˈstɒrɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có tính lịch sử, cổ kính",
+      "meaningEn": "important in history",
+      "example": "Hoi An is a historic town with old yellow houses.",
+      "exampleVi": "Hội An là một phố cổ với những ngôi nhà vàng cổ kính.",
+      "synonyms": [
+        "ancient"
+      ]
+    },
+    {
+      "term": "kind-hearted",
+      "phonetic": "/ˌkaɪnd ˈhɑːtɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tốt bụng",
+      "meaningEn": "kind and caring towards other people",
+      "example": "Our kind-hearted neighbour often helps old people cross the road.",
+      "exampleVi": "Người hàng xóm tốt bụng của chúng tôi hay giúp người già qua đường.",
+      "synonyms": [
+        "kind",
+        "caring"
+      ]
+    },
+    {
+      "term": "town house",
+      "phonetic": "/ˈtaʊn haʊs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà phố, nhà ống",
+      "meaningEn": "a tall, narrow house in a town",
+      "example": "My family lives in a four-storey town house.",
+      "exampleVi": "Gia đình tôi sống trong một căn nhà phố bốn tầng.",
+      "synonyms": []
+    },
+    {
+      "term": "desert",
+      "phonetic": "/ˈdezət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sa mạc",
+      "meaningEn": "a large, dry, hot area with lots of sand",
+      "example": "It rarely rains in the desert.",
+      "exampleVi": "Ở sa mạc hiếm khi có mưa.",
+      "synonyms": []
+    },
+    {
+      "term": "chest of drawers",
+      "phonetic": "/ˌtʃest əv ˈdrɔːz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tủ có ngăn kéo",
+      "meaningEn": "a piece of furniture with drawers for clothes",
+      "example": "I keep my T-shirts in the chest of drawers.",
+      "exampleVi": "Tôi để áo phông trong tủ ngăn kéo.",
+      "synonyms": []
+    },
+    {
+      "term": "recycle",
+      "phonetic": "/ˌriːˈsaɪkl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tái chế",
+      "meaningEn": "to make used things into something new",
+      "example": "We recycle old paper and plastic bottles at school.",
+      "exampleVi": "Chúng tôi tái chế giấy cũ và chai nhựa ở trường.",
+      "synonyms": [
+        "reuse"
+      ]
+    }
+  ]
+}

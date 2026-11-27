@@ -1,0 +1,261 @@
+{
+  "slug": "thpt-reading-vocab",
+  "title": "THPT: Từ vựng đọc hiểu",
+  "description": "Từ vựng học thuật hay xuất hiện trong bài đọc hiểu của đề thi THPT, kèm ví dụ dễ nhớ.",
+  "category": "THPT",
+  "level": "Lớp 12",
+  "topic": "Đọc hiểu",
+  "emoji": "📖",
+  "words": [
+    {
+      "term": "significant",
+      "phonetic": "/sɪɡˈnɪfɪkənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đáng kể, quan trọng",
+      "meaningEn": "large or important enough to be noticed",
+      "example": "There has been a significant increase in online shopping.",
+      "exampleVi": "Mua sắm trực tuyến đã tăng lên đáng kể.",
+      "synonyms": [
+        "considerable",
+        "important"
+      ]
+    },
+    {
+      "term": "approximately",
+      "phonetic": "/əˈprɒksɪmətli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "xấp xỉ, khoảng chừng",
+      "meaningEn": "close to an exact number but not exactly",
+      "example": "Approximately one million students take the exam every year.",
+      "exampleVi": "Khoảng một triệu thí sinh dự thi mỗi năm.",
+      "synonyms": [
+        "about",
+        "roughly"
+      ]
+    },
+    {
+      "term": "consequence",
+      "phonetic": "/ˈkɒnsɪkwəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hậu quả, kết quả",
+      "meaningEn": "a result of an action, often a bad one",
+      "example": "Flooding is one consequence of cutting down forests.",
+      "exampleVi": "Lũ lụt là một hậu quả của việc chặt phá rừng.",
+      "synonyms": [
+        "result",
+        "effect"
+      ]
+    },
+    {
+      "term": "evidence",
+      "phonetic": "/ˈevɪdəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bằng chứng",
+      "meaningEn": "facts that show something is true",
+      "example": "Scientists have found evidence that the Earth is getting warmer.",
+      "exampleVi": "Các nhà khoa học đã tìm thấy bằng chứng cho thấy Trái Đất đang nóng lên.",
+      "synonyms": [
+        "proof"
+      ]
+    },
+    {
+      "term": "reveal",
+      "phonetic": "/rɪˈviːl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tiết lộ, cho thấy",
+      "meaningEn": "to make something known or seen",
+      "example": "The survey revealed that most teenagers sleep less than seven hours.",
+      "exampleVi": "Cuộc khảo sát cho thấy phần lớn thanh thiếu niên ngủ ít hơn bảy tiếng.",
+      "synonyms": [
+        "show",
+        "disclose"
+      ]
+    },
+    {
+      "term": "phenomenon",
+      "phonetic": "/fəˈnɒmɪnən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hiện tượng",
+      "meaningEn": "something that happens and can be observed",
+      "example": "Online learning has become a global phenomenon.",
+      "exampleVi": "Học trực tuyến đã trở thành một hiện tượng toàn cầu.",
+      "synonyms": []
+    },
+    {
+      "term": "thrive",
+      "phonetic": "/θraɪv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phát triển mạnh, thịnh vượng",
+      "meaningEn": "to grow or develop very well",
+      "example": "Rice plants thrive in warm, wet conditions.",
+      "exampleVi": "Cây lúa phát triển tốt trong điều kiện ấm và ẩm ướt.",
+      "synonyms": [
+        "flourish",
+        "prosper"
+      ]
+    },
+    {
+      "term": "decline",
+      "phonetic": "/dɪˈklaɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "suy giảm, giảm sút",
+      "meaningEn": "to become smaller or weaker",
+      "example": "The number of wild elephants in Vietnam has declined sharply.",
+      "exampleVi": "Số lượng voi hoang dã ở Việt Nam đã giảm mạnh.",
+      "synonyms": [
+        "decrease",
+        "fall"
+      ]
+    },
+    {
+      "term": "contribute",
+      "phonetic": "/kənˈtrɪbjuːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đóng góp, góp phần",
+      "meaningEn": "to help cause or achieve something",
+      "example": "Regular exercise contributes to a longer life.",
+      "exampleVi": "Tập thể dục đều đặn góp phần giúp sống lâu hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "obstacle",
+      "phonetic": "/ˈɒbstəkl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trở ngại, chướng ngại",
+      "meaningEn": "something that makes progress difficult",
+      "example": "Lack of money is a major obstacle for many talented students.",
+      "exampleVi": "Thiếu tiền là trở ngại lớn đối với nhiều học sinh giỏi.",
+      "synonyms": [
+        "barrier",
+        "difficulty"
+      ]
+    },
+    {
+      "term": "crucial",
+      "phonetic": "/ˈkruːʃl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cốt yếu, quyết định",
+      "meaningEn": "extremely important",
+      "example": "Sleep is crucial for memory and learning.",
+      "exampleVi": "Giấc ngủ cực kỳ quan trọng đối với trí nhớ và việc học.",
+      "synonyms": [
+        "vital",
+        "essential"
+      ]
+    },
+    {
+      "term": "alter",
+      "phonetic": "/ˈɔːltə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thay đổi, biến đổi",
+      "meaningEn": "to change something, usually slightly",
+      "example": "Smartphones have altered the way we communicate.",
+      "exampleVi": "Điện thoại thông minh đã thay đổi cách chúng ta giao tiếp.",
+      "synonyms": [
+        "change",
+        "modify"
+      ]
+    },
+    {
+      "term": "adapt",
+      "phonetic": "/əˈdæpt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thích nghi, thích ứng",
+      "meaningEn": "to change to suit a new situation",
+      "example": "Farmers in the Mekong Delta are adapting to rising sea levels.",
+      "exampleVi": "Nông dân ở Đồng bằng sông Cửu Long đang thích ứng với mực nước biển dâng.",
+      "synonyms": [
+        "adjust"
+      ]
+    },
+    {
+      "term": "ultimately",
+      "phonetic": "/ˈʌltɪmətli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "cuối cùng, rốt cuộc",
+      "meaningEn": "in the end, after a long process",
+      "example": "Hard work ultimately leads to success.",
+      "exampleVi": "Sự chăm chỉ cuối cùng sẽ dẫn đến thành công.",
+      "synonyms": [
+        "eventually",
+        "finally"
+      ]
+    },
+    {
+      "term": "widespread",
+      "phonetic": "/ˈwaɪdspred/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lan rộng, phổ biến",
+      "meaningEn": "existing in many places or among many people",
+      "example": "The use of social media is widespread among young people.",
+      "exampleVi": "Việc sử dụng mạng xã hội rất phổ biến trong giới trẻ.",
+      "synonyms": [
+        "common",
+        "extensive"
+      ]
+    },
+    {
+      "term": "abundant",
+      "phonetic": "/əˈbʌndənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dồi dào, phong phú",
+      "meaningEn": "existing in large amounts",
+      "example": "Vietnam has abundant sunshine for solar energy.",
+      "exampleVi": "Việt Nam có nguồn nắng dồi dào cho năng lượng mặt trời.",
+      "synonyms": [
+        "plentiful",
+        "rich"
+      ]
+    },
+    {
+      "term": "perceive",
+      "phonetic": "/pəˈsiːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhận thức, cảm nhận",
+      "meaningEn": "to notice or understand something in a particular way",
+      "example": "Many people perceive science as a difficult subject.",
+      "exampleVi": "Nhiều người cho rằng khoa học là một môn khó.",
+      "synonyms": [
+        "regard",
+        "see"
+      ]
+    },
+    {
+      "term": "enormous",
+      "phonetic": "/ɪˈnɔːməs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "to lớn, khổng lồ",
+      "meaningEn": "extremely large",
+      "example": "The new bridge was an enormous project for the city.",
+      "exampleVi": "Cây cầu mới là một dự án khổng lồ của thành phố.",
+      "synonyms": [
+        "huge",
+        "vast"
+      ]
+    },
+    {
+      "term": "inevitable",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "không thể tránh khỏi",
+      "meaningEn": "certain to happen",
+      "example": "Mistakes are inevitable when you learn a new language.",
+      "exampleVi": "Mắc lỗi là điều không thể tránh khỏi khi học một ngôn ngữ mới.",
+      "synonyms": [
+        "unavoidable"
+      ]
+    },
+    {
+      "term": "constantly",
+      "phonetic": "/ˈkɒnstəntli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "liên tục, không ngừng",
+      "meaningEn": "all the time or very often",
+      "example": "Technology is constantly changing our daily lives.",
+      "exampleVi": "Công nghệ đang không ngừng thay đổi cuộc sống hằng ngày của chúng ta.",
+      "synonyms": [
+        "continually"
+      ]
+    }
+  ]
+}

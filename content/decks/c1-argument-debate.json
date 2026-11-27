@@ -1,0 +1,265 @@
+{
+  "slug": "c1-argument-debate",
+  "title": "C1: Lập luận & tranh biện",
+  "description": "Từ vựng C1 giúp bạn lập luận chặt chẽ, phản biện và tranh luận thuyết phục bằng tiếng Anh.",
+  "category": "GENERAL",
+  "level": "C1",
+  "topic": "Tranh biện",
+  "emoji": "🗣️",
+  "words": [
+    {
+      "term": "assertion",
+      "phonetic": "/əˈsɜːʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự khẳng định, lời quả quyết",
+      "meaningEn": "a statement that you strongly believe is true",
+      "example": "His assertion that the plan would fail proved correct.",
+      "exampleVi": "Lời khẳng định của anh ấy rằng kế hoạch sẽ thất bại đã đúng.",
+      "synonyms": [
+        "claim",
+        "statement"
+      ]
+    },
+    {
+      "term": "refute",
+      "phonetic": "/rɪˈfjuːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bác bỏ",
+      "meaningEn": "to prove that a statement or idea is wrong",
+      "example": "The scientist refuted the claim with clear evidence.",
+      "exampleVi": "Nhà khoa học đã bác bỏ tuyên bố đó bằng bằng chứng rõ ràng.",
+      "synonyms": [
+        "disprove",
+        "rebut"
+      ]
+    },
+    {
+      "term": "concede",
+      "phonetic": "/kənˈsiːd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thừa nhận, nhượng bộ",
+      "meaningEn": "to admit that something is true, often unwillingly",
+      "example": "I concede that your point about the cost is valid.",
+      "exampleVi": "Tôi thừa nhận rằng ý kiến của bạn về chi phí là có cơ sở.",
+      "synonyms": [
+        "admit",
+        "acknowledge"
+      ]
+    },
+    {
+      "term": "counterargument",
+      "phonetic": "/ˈkaʊntərɑːɡjumənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lập luận phản bác",
+      "meaningEn": "an argument that opposes another argument",
+      "example": "A strong essay should address at least one counterargument.",
+      "exampleVi": "Một bài luận tốt nên đề cập đến ít nhất một lập luận phản bác.",
+      "synonyms": [
+        "objection"
+      ]
+    },
+    {
+      "term": "compelling",
+      "phonetic": "/kəmˈpelɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuyết phục, hấp dẫn",
+      "meaningEn": "so strong or interesting that you must accept or notice it",
+      "example": "She made a compelling case for free public transport.",
+      "exampleVi": "Cô ấy đã đưa ra lý lẽ thuyết phục cho giao thông công cộng miễn phí.",
+      "synonyms": [
+        "convincing",
+        "persuasive"
+      ]
+    },
+    {
+      "term": "fallacy",
+      "phonetic": "/ˈfæləsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngụy biện, quan niệm sai lầm",
+      "meaningEn": "a false idea or a mistake in reasoning",
+      "example": "It is a fallacy that expensive schools always give a better education.",
+      "exampleVi": "Cho rằng trường đắt tiền luôn dạy tốt hơn là một quan niệm sai lầm.",
+      "synonyms": [
+        "misconception",
+        "myth"
+      ]
+    },
+    {
+      "term": "substantiate",
+      "phonetic": "/səbˈstænʃieɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chứng minh, xác minh",
+      "meaningEn": "to provide evidence that something is true",
+      "example": "You need reliable data to substantiate your claims.",
+      "exampleVi": "Bạn cần dữ liệu đáng tin cậy để chứng minh các tuyên bố của mình.",
+      "synonyms": [
+        "prove",
+        "support"
+      ]
+    },
+    {
+      "term": "premise",
+      "phonetic": "/ˈpremɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền đề",
+      "meaningEn": "an idea on which an argument is based",
+      "example": "The whole argument rests on a false premise.",
+      "exampleVi": "Toàn bộ lập luận dựa trên một tiền đề sai.",
+      "synonyms": [
+        "assumption",
+        "basis"
+      ]
+    },
+    {
+      "term": "rebuttal",
+      "phonetic": "/rɪˈbʌtl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bác bỏ, lời phản bác",
+      "meaningEn": "a statement that argues against something",
+      "example": "Each team has two minutes for its rebuttal.",
+      "exampleVi": "Mỗi đội có hai phút để phản bác.",
+      "synonyms": [
+        "refutation"
+      ]
+    },
+    {
+      "term": "contentious",
+      "phonetic": "/kənˈtenʃəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "gây tranh cãi",
+      "meaningEn": "likely to cause disagreement",
+      "example": "Raising tuition fees remains a contentious issue in Vietnam.",
+      "exampleVi": "Tăng học phí vẫn là một vấn đề gây tranh cãi ở Việt Nam.",
+      "synonyms": [
+        "controversial",
+        "disputed"
+      ]
+    },
+    {
+      "term": "cogent",
+      "phonetic": "/ˈkəʊdʒənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chặt chẽ, có sức thuyết phục",
+      "meaningEn": "clear, logical and convincing",
+      "example": "The lawyer presented a cogent argument that impressed the judge.",
+      "exampleVi": "Luật sư đã trình bày một lập luận chặt chẽ khiến thẩm phán ấn tượng.",
+      "synonyms": [
+        "convincing",
+        "sound"
+      ]
+    },
+    {
+      "term": "undermine",
+      "phonetic": "/ˌʌndəˈmaɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm suy yếu, phá hoại",
+      "meaningEn": "to make something gradually weaker or less effective",
+      "example": "One mistake in the data can undermine the whole report.",
+      "exampleVi": "Một lỗi trong dữ liệu có thể làm mất uy tín cả bản báo cáo.",
+      "synonyms": [
+        "weaken",
+        "erode"
+      ]
+    },
+    {
+      "term": "validity",
+      "phonetic": "/vəˈlɪdəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tính hợp lệ, tính xác đáng",
+      "meaningEn": "the quality of being based on truth or reason",
+      "example": "Critics questioned the validity of the survey results.",
+      "exampleVi": "Các nhà phê bình đặt nghi vấn về tính xác đáng của kết quả khảo sát.",
+      "synonyms": [
+        "soundness"
+      ]
+    },
+    {
+      "term": "reiterate",
+      "phonetic": "/riˈɪtəreɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhắc lại, nhấn mạnh lại",
+      "meaningEn": "to repeat something to make it clear or emphasise it",
+      "example": "In the conclusion, reiterate your main point in different words.",
+      "exampleVi": "Ở phần kết luận, hãy nhắc lại ý chính của bạn bằng cách diễn đạt khác.",
+      "synonyms": [
+        "repeat",
+        "restate"
+      ]
+    },
+    {
+      "term": "plausible",
+      "phonetic": "/ˈplɔːzəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hợp lý, có vẻ đúng",
+      "meaningEn": "seeming likely to be true",
+      "example": "Her explanation for being late sounded plausible.",
+      "exampleVi": "Lời giải thích của cô ấy về việc đến muộn nghe có vẻ hợp lý.",
+      "synonyms": [
+        "believable",
+        "credible"
+      ]
+    },
+    {
+      "term": "contend",
+      "phonetic": "/kənˈtend/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cho rằng, khẳng định",
+      "meaningEn": "to say that something is true, especially in an argument",
+      "example": "Some experts contend that homework does little to help young children.",
+      "exampleVi": "Một số chuyên gia cho rằng bài tập về nhà ít giúp ích cho trẻ nhỏ.",
+      "synonyms": [
+        "argue",
+        "maintain"
+      ]
+    },
+    {
+      "term": "nonetheless",
+      "phonetic": "/ˌnʌnðəˈles/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "tuy nhiên, dù vậy",
+      "meaningEn": "despite what has just been said",
+      "example": "The plan is risky; nonetheless, it deserves a try.",
+      "exampleVi": "Kế hoạch này có rủi ro; dù vậy, nó vẫn đáng để thử.",
+      "synonyms": [
+        "nevertheless",
+        "however"
+      ]
+    },
+    {
+      "term": "conversely",
+      "phonetic": "/ˈkɒnvɜːsli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ngược lại",
+      "meaningEn": "in an opposite way",
+      "example": "Cities offer more jobs; conversely, the countryside offers cleaner air.",
+      "exampleVi": "Thành phố có nhiều việc làm hơn; ngược lại, nông thôn có không khí trong lành hơn.",
+      "synonyms": [
+        "on the other hand"
+      ]
+    },
+    {
+      "term": "on the contrary",
+      "phonetic": "/ɒn ðə ˈkɒntrəri/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "trái lại, ngược lại",
+      "meaningEn": "used to say that the opposite is true",
+      "example": "The test wasn't easy; on the contrary, it was the hardest one this year.",
+      "exampleVi": "Bài kiểm tra không dễ; trái lại, đó là bài khó nhất năm nay.",
+      "synonyms": [
+        "by contrast"
+      ]
+    },
+    {
+      "term": "rhetoric",
+      "phonetic": "/ˈretərɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời lẽ hoa mỹ, thuật hùng biện",
+      "meaningEn": "language intended to persuade, often without real substance",
+      "example": "The speech was full of rhetoric but lacked real solutions.",
+      "exampleVi": "Bài phát biểu đầy lời lẽ hoa mỹ nhưng thiếu giải pháp thực sự.",
+      "synonyms": [
+        "oratory"
+      ]
+    }
+  ]
+}

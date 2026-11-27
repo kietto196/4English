@@ -1,0 +1,247 @@
+{
+  "slug": "it-workplace-agile",
+  "title": "CNTT: Làm việc nhóm & Agile",
+  "description": "Từ vựng giao tiếp hằng ngày trong đội phát triển phần mềm: sprint, họp đứng, ước lượng, phản hồi và phối hợp.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "CNTT",
+  "emoji": "🗂️",
+  "words": [
+    {
+      "term": "sprint",
+      "phonetic": "/sprɪnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sprint (chu kỳ làm việc ngắn)",
+      "meaningEn": "a short, fixed period in which a team finishes planned work",
+      "example": "Our team works in two-week sprints.",
+      "exampleVi": "Đội chúng tôi làm việc theo các sprint kéo dài hai tuần.",
+      "synonyms": [
+        "iteration"
+      ]
+    },
+    {
+      "term": "backlog",
+      "phonetic": "/ˈbæklɒɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "danh sách công việc tồn đọng",
+      "meaningEn": "a list of work waiting to be done",
+      "example": "The product owner adds new ideas to the backlog every week.",
+      "exampleVi": "Chủ sản phẩm thêm ý tưởng mới vào danh sách công việc mỗi tuần.",
+      "synonyms": []
+    },
+    {
+      "term": "stand-up",
+      "phonetic": "/ˈstænd ʌp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc họp đứng hằng ngày",
+      "meaningEn": "a short daily team meeting",
+      "example": "In the stand-up, each person says what they did yesterday.",
+      "exampleVi": "Trong cuộc họp đứng, mỗi người nói hôm qua mình đã làm gì.",
+      "synonyms": [
+        "daily meeting"
+      ]
+    },
+    {
+      "term": "estimate",
+      "phonetic": "/ˈestɪmeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ước lượng",
+      "meaningEn": "to guess the size, time or cost of something",
+      "example": "Can you estimate how long this feature will take?",
+      "exampleVi": "Bạn có thể ước lượng tính năng này sẽ mất bao lâu không?",
+      "synonyms": [
+        "guess",
+        "calculate"
+      ]
+    },
+    {
+      "term": "prioritise",
+      "phonetic": "/praɪˈɒrətaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ưu tiên",
+      "meaningEn": "to decide which tasks are most important",
+      "example": "We need to prioritise bugs that affect paying customers.",
+      "exampleVi": "Chúng ta cần ưu tiên các lỗi ảnh hưởng đến khách hàng trả phí.",
+      "synonyms": [
+        "rank"
+      ]
+    },
+    {
+      "term": "deliverable",
+      "phonetic": "/dɪˈlɪvərəbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sản phẩm bàn giao",
+      "meaningEn": "a piece of work that must be handed over by a set time",
+      "example": "The main deliverable for this sprint is a working payment page.",
+      "exampleVi": "Sản phẩm bàn giao chính của sprint này là một trang thanh toán chạy được.",
+      "synonyms": [
+        "output"
+      ]
+    },
+    {
+      "term": "feedback",
+      "phonetic": "/ˈfiːdbæk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phản hồi, góp ý",
+      "meaningEn": "comments about how good or useful something is",
+      "example": "The designer asked for feedback on the new home screen.",
+      "exampleVi": "Nhà thiết kế xin góp ý về màn hình chính mới.",
+      "synonyms": [
+        "comments",
+        "response"
+      ]
+    },
+    {
+      "term": "stakeholder",
+      "phonetic": "/ˈsteɪkhəʊldə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bên liên quan",
+      "meaningEn": "a person who is affected by or interested in a project",
+      "example": "We will present the demo to all stakeholders on Friday.",
+      "exampleVi": "Chúng ta sẽ trình bày bản demo cho tất cả các bên liên quan vào thứ Sáu.",
+      "synonyms": []
+    },
+    {
+      "term": "milestone",
+      "phonetic": "/ˈmaɪlstəʊn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cột mốc",
+      "meaningEn": "an important point in a project",
+      "example": "Launching the beta version was a big milestone for the team.",
+      "exampleVi": "Ra mắt phiên bản beta là một cột mốc lớn của cả đội.",
+      "synonyms": [
+        "landmark"
+      ]
+    },
+    {
+      "term": "retrospective",
+      "phonetic": "/ˌretrəˈspektɪv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi họp nhìn lại",
+      "meaningEn": "a meeting to discuss what went well and what to improve",
+      "example": "In the retrospective, we agreed to write clearer tickets.",
+      "exampleVi": "Trong buổi họp nhìn lại, chúng tôi thống nhất viết ticket rõ ràng hơn.",
+      "synonyms": [
+        "review"
+      ]
+    },
+    {
+      "term": "iteration",
+      "phonetic": "/ˌɪtəˈreɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vòng lặp phát triển, lần cải tiến",
+      "meaningEn": "one round of building and improving a product",
+      "example": "Each iteration adds a few small features to the app.",
+      "exampleVi": "Mỗi vòng phát triển bổ sung một vài tính năng nhỏ cho ứng dụng.",
+      "synonyms": [
+        "cycle"
+      ]
+    },
+    {
+      "term": "blocker",
+      "phonetic": "/ˈblɒkə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vấn đề gây cản trở",
+      "meaningEn": "a problem that stops work from moving forward",
+      "example": "My main blocker is that I still have no access to the server.",
+      "exampleVi": "Vấn đề cản trở chính của tôi là vẫn chưa được cấp quyền vào máy chủ.",
+      "synonyms": [
+        "obstacle"
+      ]
+    },
+    {
+      "term": "assign",
+      "phonetic": "/əˈsaɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giao (việc), phân công",
+      "meaningEn": "to give someone a task to do",
+      "example": "The team lead assigned the login bug to me this morning.",
+      "exampleVi": "Sáng nay trưởng nhóm đã giao lỗi đăng nhập cho tôi.",
+      "synonyms": [
+        "allocate",
+        "give"
+      ]
+    },
+    {
+      "term": "collaborate",
+      "phonetic": "/kəˈlæbəreɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phối hợp, cộng tác",
+      "meaningEn": "to work together with others",
+      "example": "Developers and testers collaborate closely in our team.",
+      "exampleVi": "Lập trình viên và người kiểm thử phối hợp chặt chẽ trong đội của chúng tôi.",
+      "synonyms": [
+        "cooperate",
+        "work together"
+      ]
+    },
+    {
+      "term": "user story",
+      "phonetic": "/ˈjuːzə ˌstɔːri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "câu chuyện người dùng",
+      "meaningEn": "a short description of a feature from the user's point of view",
+      "example": "Each user story starts with \"As a customer, I want to...\".",
+      "exampleVi": "Mỗi câu chuyện người dùng bắt đầu bằng \"Là một khách hàng, tôi muốn...\".",
+      "synonyms": []
+    },
+    {
+      "term": "remote",
+      "phonetic": "/rɪˈməʊt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "từ xa",
+      "meaningEn": "working from a place away from the office",
+      "example": "Half of our team is remote, so we meet online every day.",
+      "exampleVi": "Một nửa đội chúng tôi làm việc từ xa nên ngày nào chúng tôi cũng họp trực tuyến.",
+      "synonyms": [
+        "distant"
+      ]
+    },
+    {
+      "term": "onboarding",
+      "phonetic": "/ˈɒnbɔːdɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quá trình hướng dẫn nhân viên mới",
+      "meaningEn": "helping a new employee learn the job and the team",
+      "example": "During onboarding, a mentor helps you set up your laptop and tools.",
+      "exampleVi": "Trong quá trình hướng dẫn nhân viên mới, một người hướng dẫn sẽ giúp bạn cài đặt laptop và công cụ.",
+      "synonyms": [
+        "induction"
+      ]
+    },
+    {
+      "term": "follow up",
+      "phonetic": "/ˌfɒləʊ ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "theo dõi tiếp, liên hệ lại",
+      "meaningEn": "to take further action after something",
+      "example": "I will follow up with the client about the missing requirements.",
+      "exampleVi": "Tôi sẽ liên hệ lại với khách hàng về các yêu cầu còn thiếu.",
+      "synonyms": [
+        "check back"
+      ]
+    },
+    {
+      "term": "scrum master",
+      "phonetic": "/ˈskrʌm ˌmɑːstə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người điều phối Scrum",
+      "meaningEn": "a person who helps a team follow Scrum and removes obstacles",
+      "example": "The scrum master keeps every meeting short and focused.",
+      "exampleVi": "Người điều phối Scrum giữ cho mọi cuộc họp ngắn gọn và tập trung.",
+      "synonyms": []
+    },
+    {
+      "term": "code review",
+      "phonetic": "/ˈkəʊd rɪˌvjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đánh giá mã",
+      "meaningEn": "checking another person's code before it is merged",
+      "example": "A senior developer found two mistakes during the code review.",
+      "exampleVi": "Một lập trình viên cấp cao đã phát hiện hai lỗi trong lúc đánh giá mã.",
+      "synonyms": [
+        "peer review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "slug": "toeic-real-estate",
+  "title": "TOEIC: Bất động sản & nhà ở",
+  "description": "Từ vựng TOEIC về thuê nhà, mua bán bất động sản, hợp đồng thuê và văn phòng cho thuê.",
+  "category": "TOEIC",
+  "level": "TOEIC 750",
+  "topic": "Bất động sản",
+  "emoji": "🏢",
+  "words": [
+    {
+      "term": "tenant",
+      "phonetic": "/ˈtenənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người thuê nhà",
+      "meaningEn": "a person who pays rent to live in or use a building",
+      "example": "The tenant must pay the rent before the fifth of each month.",
+      "exampleVi": "Người thuê nhà phải trả tiền thuê trước ngày mùng 5 hằng tháng.",
+      "synonyms": [
+        "renter"
+      ]
+    },
+    {
+      "term": "landlord",
+      "phonetic": "/ˈlændlɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chủ nhà (cho thuê)",
+      "meaningEn": "a person who rents out a house, flat or room",
+      "example": "Our landlord agreed to fix the air conditioner.",
+      "exampleVi": "Chủ nhà đã đồng ý sửa máy điều hoà cho chúng tôi.",
+      "synonyms": [
+        "owner",
+        "landlady"
+      ]
+    },
+    {
+      "term": "rental",
+      "phonetic": "/ˈrentl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc cho thuê, tiền thuê",
+      "meaningEn": "the act of renting something, or the money paid for it",
+      "example": "Monthly rental for a two-bedroom flat here is about ten million dong.",
+      "exampleVi": "Tiền thuê hằng tháng cho căn hộ hai phòng ngủ ở đây khoảng mười triệu đồng.",
+      "synonyms": [
+        "rent"
+      ]
+    },
+    {
+      "term": "property",
+      "phonetic": "/ˈprɒpəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bất động sản, tài sản",
+      "meaningEn": "a building or land that someone owns",
+      "example": "Property prices in Hanoi have risen quickly in recent years.",
+      "exampleVi": "Giá bất động sản ở Hà Nội đã tăng nhanh trong những năm gần đây.",
+      "synonyms": [
+        "real estate"
+      ]
+    },
+    {
+      "term": "real estate agent",
+      "phonetic": "/ˈrɪəl ɪsteɪt ˌeɪdʒənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người môi giới bất động sản",
+      "meaningEn": "a person whose job is to help people buy, sell or rent homes",
+      "example": "A real estate agent showed us three apartments in District 7.",
+      "exampleVi": "Một người môi giới bất động sản đã dẫn chúng tôi xem ba căn hộ ở Quận 7.",
+      "synonyms": [
+        "estate agent",
+        "realtor"
+      ]
+    },
+    {
+      "term": "rent",
+      "phonetic": "/rent/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thuê",
+      "meaningEn": "to pay money regularly to use a house, room or office",
+      "example": "Many young workers rent small rooms near industrial parks.",
+      "exampleVi": "Nhiều công nhân trẻ thuê phòng nhỏ gần các khu công nghiệp.",
+      "synonyms": [
+        "hire"
+      ]
+    },
+    {
+      "term": "upscale",
+      "phonetic": "/ˌʌpˈskeɪl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cao cấp",
+      "meaningEn": "expensive and designed for rich customers",
+      "example": "They bought a flat in an upscale building with a rooftop pool.",
+      "exampleVi": "Họ mua một căn hộ trong toà nhà cao cấp có hồ bơi trên sân thượng.",
+      "synonyms": [
+        "luxury",
+        "high-end"
+      ]
+    },
+    {
+      "term": "utilities",
+      "phonetic": "/juːˈtɪlətiz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "các dịch vụ điện, nước, ga",
+      "meaningEn": "services such as electricity, water and gas supplied to a building",
+      "example": "Utilities such as water and electricity are included in the rent.",
+      "exampleVi": "Các chi phí như điện và nước đã được tính vào tiền thuê.",
+      "synonyms": []
+    },
+    {
+      "term": "spacious",
+      "phonetic": "/ˈspeɪʃəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "rộng rãi",
+      "meaningEn": "having a lot of space inside",
+      "example": "The living room is bright and spacious.",
+      "exampleVi": "Phòng khách sáng sủa và rộng rãi.",
+      "synonyms": [
+        "roomy",
+        "large"
+      ]
+    },
+    {
+      "term": "renovate",
+      "phonetic": "/ˈrenəveɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cải tạo, sửa sang",
+      "meaningEn": "to repair and improve an old building",
+      "example": "The owners renovated the old house before selling it.",
+      "exampleVi": "Chủ nhà đã cải tạo căn nhà cũ trước khi bán.",
+      "synonyms": [
+        "refurbish",
+        "restore"
+      ]
+    },
+    {
+      "term": "occupancy",
+      "phonetic": "/ˈɒkjəpənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tỉ lệ lấp đầy, việc sử dụng",
+      "meaningEn": "the use of a building, or how much of it is being used",
+      "example": "The office tower has an occupancy rate of 90 percent.",
+      "exampleVi": "Toà văn phòng có tỉ lệ lấp đầy 90%.",
+      "synonyms": []
+    },
+    {
+      "term": "occupant",
+      "phonetic": "/ˈɒkjəpənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người cư ngụ, người sử dụng",
+      "meaningEn": "a person who lives in or uses a building or room",
+      "example": "The previous occupant left the apartment very clean.",
+      "exampleVi": "Người ở trước đã để lại căn hộ rất sạch sẽ.",
+      "synonyms": [
+        "resident"
+      ]
+    },
+    {
+      "term": "vacant",
+      "phonetic": "/ˈveɪkənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "trống, chưa có người ở",
+      "meaningEn": "empty and available to be used",
+      "example": "There are still two vacant units on the tenth floor.",
+      "exampleVi": "Vẫn còn hai căn trống ở tầng mười.",
+      "synonyms": [
+        "empty",
+        "unoccupied"
+      ]
+    },
+    {
+      "term": "listing",
+      "phonetic": "/ˈlɪstɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tin rao (bán, cho thuê)",
+      "meaningEn": "an advertisement for a home or building that is for sale or rent",
+      "example": "I found this apartment through an online listing.",
+      "exampleVi": "Tôi tìm thấy căn hộ này qua một tin rao trên mạng.",
+      "synonyms": [
+        "advertisement"
+      ]
+    },
+    {
+      "term": "down payment",
+      "phonetic": "/ˌdaʊn ˈpeɪmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản trả trước",
+      "meaningEn": "the first part of the price you pay when buying something expensive",
+      "example": "They saved for five years to make a down payment on a flat.",
+      "exampleVi": "Họ đã tiết kiệm năm năm để trả trước tiền mua một căn hộ.",
+      "synonyms": []
+    },
+    {
+      "term": "floor plan",
+      "phonetic": "/ˈflɔː plæn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sơ đồ mặt bằng",
+      "meaningEn": "a drawing that shows the layout of rooms in a building",
+      "example": "The floor plan shows two bedrooms and a large balcony.",
+      "exampleVi": "Sơ đồ mặt bằng cho thấy hai phòng ngủ và một ban công rộng.",
+      "synonyms": [
+        "layout"
+      ]
+    },
+    {
+      "term": "appraise",
+      "phonetic": "/əˈpreɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "định giá, thẩm định",
+      "meaningEn": "to officially judge how much something is worth",
+      "example": "An expert appraised the house at four billion dong.",
+      "exampleVi": "Một chuyên gia đã định giá căn nhà ở mức bốn tỉ đồng.",
+      "synonyms": [
+        "value",
+        "assess"
+      ]
+    },
+    {
+      "term": "security deposit",
+      "phonetic": "/sɪˈkjʊərəti dɪˌpɒzɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền đặt cọc (thuê nhà)",
+      "meaningEn": "money paid to a landlord that is returned if nothing is damaged",
+      "example": "The landlord asked for a security deposit of two months' rent.",
+      "exampleVi": "Chủ nhà yêu cầu đặt cọc bằng hai tháng tiền thuê.",
+      "synonyms": [
+        "bond"
+      ]
+    },
+    {
+      "term": "premises",
+      "phonetic": "/ˈpremɪsɪz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ sở, mặt bằng (nhà và đất)",
+      "meaningEn": "the buildings and land that a business uses",
+      "example": "Smoking is not allowed anywhere on the premises.",
+      "exampleVi": "Không được hút thuốc ở bất kỳ đâu trong khuôn viên toà nhà.",
+      "synonyms": [
+        "building",
+        "property"
+      ]
+    },
+    {
+      "term": "conveniently",
+      "phonetic": "/kənˈviːniəntli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "(một cách) thuận tiện",
+      "meaningEn": "in a way that is useful or easy to reach",
+      "example": "The building is conveniently located near a metro station.",
+      "exampleVi": "Toà nhà nằm ở vị trí thuận tiện, gần một ga tàu điện.",
+      "synonyms": [
+        "handily"
+      ]
+    }
+  ]
+}

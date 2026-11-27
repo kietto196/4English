@@ -1,0 +1,32 @@
+{
+  "slug": "school-secondary",
+  "title": "THCS & Ôn thi vào 10",
+  "exam": "THCS",
+  "group": "SCHOOL",
+  "difficulty": 2,
+  "description": "Từ vựng theo chủ đề lớp 6 – 9, động từ bất quy tắc và từ vựng ôn thi vào lớp 10.",
+  "levelFrom": "Lớp 6",
+  "levelTo": "Lớp 9",
+  "emoji": "🎒",
+  "order": 61,
+  "stages": [
+    {
+      "title": "Lớp 6 – 7",
+      "targetLevel": "Lớp 6–7",
+      "decks": [
+        "thcs-grade6",
+        "thcs-grade7",
+        "thcs-irregular-verbs"
+      ]
+    },
+    {
+      "title": "Lớp 8 – 9",
+      "targetLevel": "Lớp 8–9",
+      "decks": [
+        "thcs-grade8",
+        "thcs-grade9",
+        "thcs-exam-grade10"
+      ]
+    }
+  ]
+}

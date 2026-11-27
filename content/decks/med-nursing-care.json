@@ -1,0 +1,240 @@
+{
+  "slug": "med-nursing-care",
+  "title": "Y khoa: Điều dưỡng & chăm sóc",
+  "description": "Từ vựng tiếng Anh về công việc điều dưỡng: vệ sinh, chăm sóc vết thương, theo dõi dấu hiệu sinh tồn và hỗ trợ người bệnh.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "Y khoa",
+  "emoji": "🩺",
+  "words": [
+    {
+      "term": "caregiver",
+      "phonetic": "/ˈkeəɡɪvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người chăm sóc",
+      "meaningEn": "a person who looks after someone who is ill, old or disabled",
+      "example": "Many caregivers in Vietnam are family members of the patient.",
+      "exampleVi": "Nhiều người chăm sóc ở Việt Nam là người nhà của bệnh nhân.",
+      "synonyms": [
+        "carer"
+      ]
+    },
+    {
+      "term": "bedridden",
+      "phonetic": "/ˈbedrɪdn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nằm liệt giường",
+      "meaningEn": "unable to get out of bed because of illness or age",
+      "example": "Her grandmother has been bedridden since the stroke.",
+      "exampleVi": "Bà của cô ấy nằm liệt giường từ sau cơn đột quỵ.",
+      "synonyms": []
+    },
+    {
+      "term": "hygiene",
+      "phonetic": "/ˈhaɪdʒiːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vệ sinh",
+      "meaningEn": "the practice of keeping yourself and your surroundings clean",
+      "example": "Good hand hygiene is the best way to stop infections spreading in hospital.",
+      "exampleVi": "Vệ sinh tay tốt là cách tốt nhất để ngăn nhiễm khuẩn lây lan trong bệnh viện.",
+      "synonyms": [
+        "cleanliness"
+      ]
+    },
+    {
+      "term": "sterile",
+      "phonetic": "/ˈsteraɪl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vô trùng, vô khuẩn",
+      "meaningEn": "completely free from bacteria",
+      "example": "Always use sterile gloves when changing a dressing.",
+      "exampleVi": "Luôn dùng găng tay vô trùng khi thay băng.",
+      "synonyms": [
+        "sterilised"
+      ]
+    },
+    {
+      "term": "disinfect",
+      "phonetic": "/ˌdɪsɪnˈfekt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khử trùng, sát khuẩn",
+      "meaningEn": "to clean something with chemicals to kill bacteria",
+      "example": "Disinfect the bed rails after each patient leaves.",
+      "exampleVi": "Hãy khử trùng thanh chắn giường sau khi mỗi bệnh nhân rời đi.",
+      "synonyms": [
+        "sanitise"
+      ]
+    },
+    {
+      "term": "wound",
+      "phonetic": "/wuːnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vết thương",
+      "meaningEn": "an injury in which the skin is cut or broken",
+      "example": "The nurse cleaned the wound with saline.",
+      "exampleVi": "Điều dưỡng rửa vết thương bằng nước muối sinh lý.",
+      "synonyms": [
+        "injury"
+      ]
+    },
+    {
+      "term": "dressing",
+      "phonetic": "/ˈdresɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "băng gạc (vết thương)",
+      "meaningEn": "a covering put on a wound to protect it",
+      "example": "The dressing should be changed every day until the wound heals.",
+      "exampleVi": "Băng gạc nên được thay hằng ngày cho đến khi vết thương lành.",
+      "synonyms": []
+    },
+    {
+      "term": "drip",
+      "phonetic": "/drɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dây truyền dịch, chai truyền",
+      "meaningEn": "equipment that slowly passes liquid into a patient's vein",
+      "example": "The patient was put on a drip because he could not drink.",
+      "exampleVi": "Bệnh nhân được truyền dịch vì không thể uống nước.",
+      "synonyms": [
+        "IV"
+      ]
+    },
+    {
+      "term": "catheter",
+      "phonetic": "/ˈkæθɪtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ống thông",
+      "meaningEn": "a thin tube put into the body to remove or add liquid",
+      "example": "The nurse checked that the catheter was not blocked.",
+      "exampleVi": "Điều dưỡng kiểm tra để chắc chắn ống thông không bị tắc.",
+      "synonyms": []
+    },
+    {
+      "term": "bedsore",
+      "phonetic": "/ˈbedsɔː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vết loét do nằm lâu",
+      "meaningEn": "a sore on the skin caused by lying in bed for a long time",
+      "example": "Turning the patient regularly helps prevent bedsores.",
+      "exampleVi": "Trở mình cho bệnh nhân thường xuyên giúp phòng ngừa loét tì đè.",
+      "synonyms": [
+        "pressure ulcer"
+      ]
+    },
+    {
+      "term": "vital signs",
+      "phonetic": "/ˌvaɪtl ˈsaɪnz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dấu hiệu sinh tồn",
+      "meaningEn": "measurements such as pulse, temperature and blood pressure",
+      "example": "Nurses record each patient's vital signs every four hours.",
+      "exampleVi": "Điều dưỡng ghi lại dấu hiệu sinh tồn của từng bệnh nhân bốn tiếng một lần.",
+      "synonyms": []
+    },
+    {
+      "term": "bed bath",
+      "phonetic": "/ˈbed bɑːθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tắm tại giường",
+      "meaningEn": "a wash given to a patient who cannot get out of bed",
+      "example": "The nurse gives Mr Hai a bed bath every morning.",
+      "exampleVi": "Điều dưỡng tắm tại giường cho ông Hải mỗi sáng.",
+      "synonyms": [
+        "blanket bath"
+      ]
+    },
+    {
+      "term": "reposition",
+      "phonetic": "/ˌriːpəˈzɪʃn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đổi tư thế, xoay trở",
+      "meaningEn": "to move someone or something into a different position",
+      "example": "Bedridden patients should be repositioned every two hours.",
+      "exampleVi": "Bệnh nhân nằm liệt giường nên được xoay trở tư thế hai giờ một lần.",
+      "synonyms": [
+        "turn"
+      ]
+    },
+    {
+      "term": "mobility",
+      "phonetic": "/məʊˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khả năng vận động, đi lại",
+      "meaningEn": "the ability to move freely",
+      "example": "Gentle walking every day improves mobility after surgery.",
+      "exampleVi": "Đi bộ nhẹ nhàng mỗi ngày cải thiện khả năng vận động sau phẫu thuật.",
+      "synonyms": [
+        "movement"
+      ]
+    },
+    {
+      "term": "reassure",
+      "phonetic": "/ˌriːəˈʃʊə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trấn an, làm yên lòng",
+      "meaningEn": "to make someone feel less worried",
+      "example": "The nurse reassured the child that the injection would be quick.",
+      "exampleVi": "Điều dưỡng trấn an đứa trẻ rằng mũi tiêm sẽ rất nhanh.",
+      "synonyms": [
+        "comfort"
+      ]
+    },
+    {
+      "term": "handover",
+      "phonetic": "/ˈhændəʊvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bàn giao ca",
+      "meaningEn": "the passing of information and duties to the next shift",
+      "example": "During the handover, the night nurse reported two new admissions.",
+      "exampleVi": "Trong lúc giao ca, điều dưỡng ca đêm báo cáo có hai ca nhập viện mới.",
+      "synonyms": []
+    },
+    {
+      "term": "nursing home",
+      "phonetic": "/ˈnɜːsɪŋ həʊm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "viện dưỡng lão",
+      "meaningEn": "a place where old or sick people live and receive care",
+      "example": "More families now choose a nursing home for elderly parents.",
+      "exampleVi": "Ngày càng nhiều gia đình chọn viện dưỡng lão cho cha mẹ già.",
+      "synonyms": [
+        "care home"
+      ]
+    },
+    {
+      "term": "fluid intake",
+      "phonetic": "/ˈfluːɪd ˌɪnteɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lượng dịch nạp vào",
+      "meaningEn": "the amount of liquid a person drinks or receives",
+      "example": "Please write down the patient's fluid intake on this chart.",
+      "exampleVi": "Vui lòng ghi lượng dịch bệnh nhân nạp vào trên bảng này.",
+      "synonyms": []
+    },
+    {
+      "term": "assess",
+      "phonetic": "/əˈses/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đánh giá",
+      "meaningEn": "to examine something carefully to make a judgement",
+      "example": "The nurse assessed the patient's pain level on a scale of 1 to 10.",
+      "exampleVi": "Điều dưỡng đánh giá mức độ đau của bệnh nhân trên thang điểm từ 1 đến 10.",
+      "synonyms": [
+        "evaluate"
+      ]
+    },
+    {
+      "term": "compassionate",
+      "phonetic": "/kəmˈpæʃənət/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "giàu lòng trắc ẩn, đầy thương cảm",
+      "meaningEn": "showing kindness and understanding to people who suffer",
+      "example": "A good nurse is both skilled and compassionate.",
+      "exampleVi": "Một điều dưỡng giỏi vừa có chuyên môn vừa giàu lòng trắc ẩn.",
+      "synonyms": [
+        "caring",
+        "sympathetic"
+      ]
+    }
+  ]
+}

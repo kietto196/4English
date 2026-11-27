@@ -1,0 +1,244 @@
+{
+  "slug": "office-meetings",
+  "title": "Công sở: Họp hành",
+  "description": "Từ vựng và mẫu câu cần thiết để tham gia, điều hành và tóm tắt các cuộc họp ở công ty.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Cuộc họp",
+  "emoji": "🗓️",
+  "words": [
+    {
+      "term": "kick off",
+      "phonetic": "/ˌkɪk ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bắt đầu, khởi động",
+      "meaningEn": "to start a meeting or event",
+      "example": "Let's kick off the meeting with a quick update from each team.",
+      "exampleVi": "Chúng ta bắt đầu cuộc họp bằng phần cập nhật nhanh của từng nhóm nhé.",
+      "synonyms": [
+        "start",
+        "begin"
+      ]
+    },
+    {
+      "term": "take the minutes",
+      "phonetic": "/teɪk ðə ˈmɪnɪts/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ghi biên bản cuộc họp",
+      "meaningEn": "to write down what is said and decided at a meeting",
+      "example": "Who is taking the minutes at today's meeting?",
+      "exampleVi": "Ai sẽ ghi biên bản cuộc họp hôm nay?",
+      "synonyms": [
+        "take notes"
+      ]
+    },
+    {
+      "term": "mute",
+      "phonetic": "/mjuːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tắt tiếng (micro)",
+      "meaningEn": "to turn off the sound of your microphone",
+      "example": "Please mute your microphone when you're not speaking.",
+      "exampleVi": "Vui lòng tắt micro khi bạn không nói.",
+      "synonyms": [
+        "silence"
+      ]
+    },
+    {
+      "term": "attendee",
+      "phonetic": "/ˌætenˈdiː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người tham dự",
+      "meaningEn": "a person who goes to a meeting or event",
+      "example": "Each attendee should bring a laptop to the workshop.",
+      "exampleVi": "Mỗi người tham dự nên mang theo máy tính xách tay đến buổi hội thảo.",
+      "synonyms": [
+        "participant"
+      ]
+    },
+    {
+      "term": "postpone",
+      "phonetic": "/pəˈspəʊn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hoãn lại",
+      "meaningEn": "to move an event to a later time",
+      "example": "We need to postpone the meeting until Friday.",
+      "exampleVi": "Chúng ta cần hoãn cuộc họp đến thứ Sáu.",
+      "synonyms": [
+        "put off",
+        "delay"
+      ]
+    },
+    {
+      "term": "reschedule",
+      "phonetic": "/ˌriːˈʃedjuːl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "dời lịch, sắp xếp lại lịch",
+      "meaningEn": "to change the time of a planned event",
+      "example": "Can we reschedule our call to next Tuesday?",
+      "exampleVi": "Chúng ta có thể dời cuộc gọi sang thứ Ba tuần sau không?",
+      "synonyms": [
+        "rearrange"
+      ]
+    },
+    {
+      "term": "action item",
+      "phonetic": "/ˈækʃn ˌaɪtəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đầu việc cần làm (sau cuộc họp)",
+      "meaningEn": "a task that someone must do after a meeting",
+      "example": "Each action item needs a clear owner and a deadline.",
+      "exampleVi": "Mỗi đầu việc cần có người phụ trách rõ ràng và hạn chót.",
+      "synonyms": [
+        "task",
+        "to-do"
+      ]
+    },
+    {
+      "term": "let's move on",
+      "phonetic": "/lets ˌmuːv ˈɒn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chúng ta chuyển sang phần tiếp theo",
+      "meaningEn": "used to start talking about the next topic",
+      "example": "Let's move on to the next point on our list.",
+      "exampleVi": "Chúng ta chuyển sang mục tiếp theo trong danh sách nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "brainstorm",
+      "phonetic": "/ˈbreɪnstɔːm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "động não, cùng nhau nghĩ ý tưởng",
+      "meaningEn": "to share many ideas quickly in a group",
+      "example": "We need to brainstorm names for the new coffee shop.",
+      "exampleVi": "Chúng ta cần cùng nghĩ tên cho quán cà phê mới.",
+      "synonyms": []
+    },
+    {
+      "term": "go round the table",
+      "phonetic": "/ˌɡəʊ raʊnd ðə ˈteɪbl/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "lần lượt hỏi ý kiến từng người",
+      "meaningEn": "to let each person in a meeting speak in turn",
+      "example": "Let's go round the table and hear from everyone.",
+      "exampleVi": "Chúng ta lần lượt nghe ý kiến của từng người nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "propose",
+      "phonetic": "/prəˈpəʊz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đề xuất, đề nghị",
+      "meaningEn": "to suggest a plan or idea for others to consider",
+      "example": "I propose that we start the project in March.",
+      "exampleVi": "Tôi đề xuất chúng ta bắt đầu dự án vào tháng Ba.",
+      "synonyms": [
+        "suggest",
+        "put forward"
+      ]
+    },
+    {
+      "term": "vote",
+      "phonetic": "/vəʊt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "biểu quyết, bỏ phiếu",
+      "meaningEn": "to show your choice, for example by raising your hand",
+      "example": "Let's vote on the two logo designs now.",
+      "exampleVi": "Bây giờ chúng ta biểu quyết chọn một trong hai mẫu logo nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "I see your point",
+      "phonetic": "/aɪ ˌsiː jɔː ˈpɔɪnt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tôi hiểu ý anh/chị",
+      "meaningEn": "used to show you understand someone's opinion",
+      "example": "I see your point, but our budget is too small.",
+      "exampleVi": "Tôi hiểu ý anh, nhưng ngân sách của chúng ta quá ít.",
+      "synonyms": [
+        "I understand"
+      ]
+    },
+    {
+      "term": "summarise",
+      "phonetic": "/ˈsʌməraɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tóm tắt",
+      "meaningEn": "to give the main points in a short form",
+      "example": "Can you summarise the main decisions at the end?",
+      "exampleVi": "Cuối buổi bạn có thể tóm tắt các quyết định chính không?",
+      "synonyms": [
+        "sum up"
+      ]
+    },
+    {
+      "term": "wrap up",
+      "phonetic": "/ˌræp ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "kết thúc, khép lại",
+      "meaningEn": "to finish a meeting or activity",
+      "example": "Let's wrap up the meeting in five minutes.",
+      "exampleVi": "Chúng ta kết thúc cuộc họp trong năm phút nữa nhé.",
+      "synonyms": [
+        "finish",
+        "conclude"
+      ]
+    },
+    {
+      "term": "can everyone hear me",
+      "phonetic": "/kən ˈevriwʌn ˈhɪə mi/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "mọi người có nghe rõ tôi không",
+      "meaningEn": "used to check the sound at the start of an online meeting",
+      "example": "Before we begin, can everyone hear me clearly?",
+      "exampleVi": "Trước khi bắt đầu, mọi người có nghe rõ tôi không?",
+      "synonyms": []
+    },
+    {
+      "term": "interrupt",
+      "phonetic": "/ˌɪntəˈrʌpt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ngắt lời, làm gián đoạn",
+      "meaningEn": "to stop someone while they are speaking",
+      "example": "Sorry to interrupt, but I have a quick question.",
+      "exampleVi": "Xin lỗi đã ngắt lời, nhưng tôi có một câu hỏi nhanh.",
+      "synonyms": [
+        "cut in"
+      ]
+    },
+    {
+      "term": "show of hands",
+      "phonetic": "/ˌʃəʊ əv ˈhændz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "giơ tay biểu quyết",
+      "meaningEn": "a vote where people raise their hands",
+      "example": "Let's decide by a show of hands, shall we?",
+      "exampleVi": "Chúng ta quyết định bằng cách giơ tay biểu quyết nhé?",
+      "synonyms": []
+    },
+    {
+      "term": "any other business",
+      "phonetic": "/ˌeni ˈʌðə ˈbɪznəs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "các vấn đề khác (cuối cuộc họp)",
+      "meaningEn": "the last part of a meeting for topics not on the list",
+      "example": "Is there any other business before we finish today?",
+      "exampleVi": "Còn vấn đề nào khác trước khi chúng ta kết thúc hôm nay không?",
+      "synonyms": [
+        "AOB"
+      ]
+    },
+    {
+      "term": "conference call",
+      "phonetic": "/ˈkɒnfərəns kɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc gọi hội nghị (nhiều người)",
+      "meaningEn": "a phone or video call with several people",
+      "example": "We have a conference call with the Singapore office at nine.",
+      "exampleVi": "Chúng ta có cuộc gọi hội nghị với văn phòng Singapore lúc chín giờ.",
+      "synonyms": [
+        "video call"
+      ]
+    }
+  ]
+}

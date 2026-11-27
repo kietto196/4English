@@ -1,0 +1,246 @@
+{
+  "slug": "restaurant-kitchen",
+  "title": "Nhà hàng: Bếp chuyên nghiệp",
+  "description": "Từ vựng tiếng Anh cho đầu bếp và phụ bếp: nguyên liệu, cách chế biến, dụng cụ và vệ sinh an toàn thực phẩm.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Nhà hàng",
+  "emoji": "👨‍🍳",
+  "words": [
+    {
+      "term": "chef",
+      "phonetic": "/ʃef/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đầu bếp",
+      "meaningEn": "a professional cook, especially the main cook in a restaurant",
+      "example": "The head chef checks every plate before it leaves the kitchen.",
+      "exampleVi": "Bếp trưởng kiểm tra từng đĩa trước khi mang ra khỏi bếp.",
+      "synonyms": [
+        "cook"
+      ]
+    },
+    {
+      "term": "broth",
+      "phonetic": "/brɒθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nước dùng, nước lèo",
+      "meaningEn": "a clear soup made by cooking meat or bones in water",
+      "example": "A good pho broth needs star anise, cinnamon and grilled onion.",
+      "exampleVi": "Nước dùng phở ngon cần hoa hồi, quế và hành nướng.",
+      "synonyms": [
+        "stock"
+      ]
+    },
+    {
+      "term": "chop",
+      "phonetic": "/tʃɒp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "băm, chặt, thái nhỏ",
+      "meaningEn": "to cut something into small pieces with a knife",
+      "example": "Chop the garlic and onions before you heat the pan.",
+      "exampleVi": "Băm tỏi và hành trước khi làm nóng chảo.",
+      "synonyms": [
+        "dice",
+        "mince"
+      ]
+    },
+    {
+      "term": "deep-fry",
+      "phonetic": "/ˌdiːp ˈfraɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chiên ngập dầu",
+      "meaningEn": "to cook food in a lot of hot oil",
+      "example": "Deep-fry the spring rolls until they turn golden.",
+      "exampleVi": "Chiên ngập dầu chả giò cho đến khi vàng đều.",
+      "synonyms": [
+        "fry"
+      ]
+    },
+    {
+      "term": "blanch",
+      "phonetic": "/blɑːntʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chần (qua nước sôi)",
+      "meaningEn": "to put food into boiling water for a very short time",
+      "example": "Blanch the bean sprouts for ten seconds, then drain them.",
+      "exampleVi": "Chần giá đỗ trong mười giây rồi để ráo.",
+      "synonyms": [
+        "scald"
+      ]
+    },
+    {
+      "term": "stir-fry",
+      "phonetic": "/ˈstɜː fraɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xào",
+      "meaningEn": "to cook small pieces of food quickly in hot oil while stirring",
+      "example": "Stir-fry the morning glory with garlic over high heat.",
+      "exampleVi": "Xào rau muống với tỏi trên lửa lớn.",
+      "synonyms": [
+        "sauté"
+      ]
+    },
+    {
+      "term": "simmer",
+      "phonetic": "/ˈsɪmə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ninh, hầm nhỏ lửa",
+      "meaningEn": "to cook liquid gently, just below boiling",
+      "example": "Let the beef bones simmer for at least six hours.",
+      "exampleVi": "Để xương bò ninh nhỏ lửa ít nhất sáu tiếng.",
+      "synonyms": [
+        "stew"
+      ]
+    },
+    {
+      "term": "sous chef",
+      "phonetic": "/ˈsuː ʃef/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bếp phó",
+      "meaningEn": "the second most important chef in a kitchen",
+      "example": "The sous chef runs the kitchen when the head chef is away.",
+      "exampleVi": "Bếp phó điều hành bếp khi bếp trưởng vắng mặt.",
+      "synonyms": [
+        "deputy chef"
+      ]
+    },
+    {
+      "term": "marinate",
+      "phonetic": "/ˈmærɪneɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ướp",
+      "meaningEn": "to leave food in a sauce before cooking to add flavour",
+      "example": "We marinate the pork in lemongrass overnight.",
+      "exampleVi": "Chúng tôi ướp thịt heo với sả qua đêm.",
+      "synonyms": []
+    },
+    {
+      "term": "spatula",
+      "phonetic": "/ˈspætʃələ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái xẻng, cái sạn (nấu ăn)",
+      "meaningEn": "a kitchen tool with a wide flat blade for turning food",
+      "example": "Use a wooden spatula so you don't scratch the non-stick pan.",
+      "exampleVi": "Dùng sạn gỗ để không làm xước chảo chống dính.",
+      "synonyms": [
+        "turner"
+      ]
+    },
+    {
+      "term": "portion",
+      "phonetic": "/ˈpɔːʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khẩu phần, suất",
+      "meaningEn": "the amount of food for one person",
+      "example": "Each portion of rice should weigh about 200 grams.",
+      "exampleVi": "Mỗi suất cơm nên nặng khoảng 200 gam.",
+      "synonyms": [
+        "serving"
+      ]
+    },
+    {
+      "term": "cross-contamination",
+      "phonetic": "/ˌkrɒs kənˌtæmɪˈneɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhiễm chéo",
+      "meaningEn": "the spread of bacteria from one food or surface to another",
+      "example": "Use separate boards for meat and vegetables to avoid cross-contamination.",
+      "exampleVi": "Dùng thớt riêng cho thịt và rau để tránh nhiễm chéo.",
+      "synonyms": []
+    },
+    {
+      "term": "expiry date",
+      "phonetic": "/ɪkˈspaɪəri deɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hạn sử dụng",
+      "meaningEn": "the last date when food is safe to use",
+      "example": "Check the expiry date on the milk before using it.",
+      "exampleVi": "Kiểm tra hạn sử dụng của sữa trước khi dùng.",
+      "synonyms": [
+        "use-by date"
+      ]
+    },
+    {
+      "term": "utensil",
+      "phonetic": "/juːˈtensl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dụng cụ nhà bếp",
+      "meaningEn": "a tool used for cooking, such as a ladle or spatula",
+      "example": "Wash every utensil in hot water after use.",
+      "exampleVi": "Rửa mọi dụng cụ bếp bằng nước nóng sau khi dùng.",
+      "synonyms": [
+        "kitchen tool"
+      ]
+    },
+    {
+      "term": "grill",
+      "phonetic": "/ɡrɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nướng (trên vỉ)",
+      "meaningEn": "to cook food over or under strong direct heat",
+      "example": "We grill the pork over charcoal for our bun cha.",
+      "exampleVi": "Chúng tôi nướng thịt trên than hoa cho món bún chả.",
+      "synonyms": [
+        "barbecue"
+      ]
+    },
+    {
+      "term": "garnish",
+      "phonetic": "/ˈɡɑːnɪʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trang trí (món ăn)",
+      "meaningEn": "to decorate food with a small amount of another food",
+      "example": "Garnish each bowl with spring onions and coriander.",
+      "exampleVi": "Trang trí mỗi bát với hành lá và ngò.",
+      "synonyms": [
+        "decorate"
+      ]
+    },
+    {
+      "term": "whisk",
+      "phonetic": "/wɪsk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đánh (trứng, kem)",
+      "meaningEn": "to mix eggs or cream very quickly",
+      "example": "Whisk the eggs with a little fish sauce before frying.",
+      "exampleVi": "Đánh trứng với chút nước mắm trước khi chiên.",
+      "synonyms": [
+        "beat"
+      ]
+    },
+    {
+      "term": "thaw",
+      "phonetic": "/θɔː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "rã đông",
+      "meaningEn": "to let frozen food become soft and unfrozen",
+      "example": "Thaw the frozen shrimp in the fridge, not on the counter.",
+      "exampleVi": "Rã đông tôm trong tủ lạnh, đừng để trên mặt bàn.",
+      "synonyms": [
+        "defrost"
+      ]
+    },
+    {
+      "term": "apron",
+      "phonetic": "/ˈeɪprən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tạp dề",
+      "meaningEn": "a piece of clothing worn over your clothes to keep them clean",
+      "example": "Put on a clean apron and a hat before you start work.",
+      "exampleVi": "Mặc tạp dề sạch và đội mũ trước khi bắt đầu làm việc.",
+      "synonyms": []
+    },
+    {
+      "term": "ladle",
+      "phonetic": "/ˈleɪdl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái muôi, cái vá",
+      "meaningEn": "a large deep spoon for serving soup",
+      "example": "Use a ladle to pour the broth over the noodles.",
+      "exampleVi": "Dùng muôi để chan nước dùng lên bánh phở.",
+      "synonyms": [
+        "scoop"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "slug": "it-programming",
+  "title": "CNTT: Lập trình cơ bản",
+  "description": "Từ vựng nền tảng cho người mới học lập trình: biến, hàm, vòng lặp, cú pháp và cách gỡ lỗi chương trình.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "CNTT",
+  "emoji": "💻",
+  "words": [
+    {
+      "term": "code",
+      "phonetic": "/kəʊd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mã nguồn, mã lệnh",
+      "meaningEn": "instructions written for a computer to follow",
+      "example": "Please keep your code clean so your teammates can read it easily.",
+      "exampleVi": "Hãy giữ mã nguồn gọn gàng để đồng đội có thể đọc dễ dàng.",
+      "synonyms": [
+        "source code"
+      ]
+    },
+    {
+      "term": "debug",
+      "phonetic": "/ˌdiːˈbʌɡ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gỡ lỗi",
+      "meaningEn": "to find and remove errors in a program",
+      "example": "It took me two hours to debug the login page yesterday.",
+      "exampleVi": "Hôm qua tôi mất hai tiếng để gỡ lỗi trang đăng nhập.",
+      "synonyms": [
+        "troubleshoot"
+      ]
+    },
+    {
+      "term": "variable",
+      "phonetic": "/ˈveəriəbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biến",
+      "meaningEn": "a named place in a program that stores a value",
+      "example": "Give each variable a clear name, such as totalPrice or userAge.",
+      "exampleVi": "Hãy đặt cho mỗi biến một cái tên rõ ràng, như totalPrice hoặc userAge.",
+      "synonyms": []
+    },
+    {
+      "term": "function",
+      "phonetic": "/ˈfʌŋkʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hàm",
+      "meaningEn": "a block of code that does one specific job",
+      "example": "This function calculates the shipping fee for every order.",
+      "exampleVi": "Hàm này tính phí giao hàng cho mỗi đơn hàng.",
+      "synonyms": [
+        "method"
+      ]
+    },
+    {
+      "term": "loop",
+      "phonetic": "/luːp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vòng lặp",
+      "meaningEn": "code that repeats until a condition is met",
+      "example": "The loop prints the names of all thirty students in the class.",
+      "exampleVi": "Vòng lặp in ra tên của cả ba mươi học sinh trong lớp.",
+      "synonyms": []
+    },
+    {
+      "term": "syntax",
+      "phonetic": "/ˈsɪntæks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cú pháp",
+      "meaningEn": "the rules for writing code in a language",
+      "example": "Python syntax is simple, so many beginners choose it as their first language.",
+      "exampleVi": "Cú pháp Python đơn giản nên nhiều người mới bắt đầu chọn nó làm ngôn ngữ đầu tiên.",
+      "synonyms": []
+    },
+    {
+      "term": "compile",
+      "phonetic": "/kəmˈpaɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "biên dịch",
+      "meaningEn": "to turn source code into a program the computer can run",
+      "example": "The project compiles in less than a minute on my new laptop.",
+      "exampleVi": "Dự án biên dịch chưa tới một phút trên chiếc laptop mới của tôi.",
+      "synonyms": [
+        "build"
+      ]
+    },
+    {
+      "term": "bug",
+      "phonetic": "/bʌɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lỗi phần mềm",
+      "meaningEn": "a mistake in a program that makes it work wrongly",
+      "example": "A small bug in the app showed the wrong prices to customers.",
+      "exampleVi": "Một lỗi nhỏ trong ứng dụng đã hiển thị sai giá cho khách hàng.",
+      "synonyms": [
+        "error",
+        "defect"
+      ]
+    },
+    {
+      "term": "array",
+      "phonetic": "/əˈreɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mảng",
+      "meaningEn": "a list of values stored together in order",
+      "example": "We store the scores of all players in an array.",
+      "exampleVi": "Chúng tôi lưu điểm của tất cả người chơi trong một mảng.",
+      "synonyms": [
+        "list"
+      ]
+    },
+    {
+      "term": "string",
+      "phonetic": "/strɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuỗi ký tự",
+      "meaningEn": "a piece of text used as data in a program",
+      "example": "The program checks whether the string contains an email address.",
+      "exampleVi": "Chương trình kiểm tra xem chuỗi ký tự có chứa địa chỉ email hay không.",
+      "synonyms": []
+    },
+    {
+      "term": "execute",
+      "phonetic": "/ˈeksɪkjuːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thực thi, chạy",
+      "meaningEn": "to make a computer carry out instructions",
+      "example": "The script executes every night at midnight to clean old files.",
+      "exampleVi": "Đoạn script được thực thi mỗi đêm lúc nửa đêm để dọn các tệp cũ.",
+      "synonyms": [
+        "run"
+      ]
+    },
+    {
+      "term": "Boolean",
+      "phonetic": "/ˈbuːliən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kiểu logic đúng/sai (Boolean)",
+      "meaningEn": "a value that can only be true or false",
+      "example": "The isPaid field is a Boolean that shows whether the order is paid.",
+      "exampleVi": "Trường isPaid là một giá trị Boolean cho biết đơn hàng đã thanh toán hay chưa.",
+      "synonyms": []
+    },
+    {
+      "term": "input",
+      "phonetic": "/ˈɪnpʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đầu vào, dữ liệu nhập",
+      "meaningEn": "data that is given to a program",
+      "example": "The form rejects any input that is longer than fifty characters.",
+      "exampleVi": "Biểu mẫu từ chối mọi dữ liệu nhập dài hơn năm mươi ký tự.",
+      "synonyms": [
+        "data"
+      ]
+    },
+    {
+      "term": "condition",
+      "phonetic": "/kənˈdɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điều kiện",
+      "meaningEn": "a test in code that is either true or false",
+      "example": "If the condition is true, the app shows a welcome message.",
+      "exampleVi": "Nếu điều kiện đúng, ứng dụng sẽ hiện lời chào.",
+      "synonyms": []
+    },
+    {
+      "term": "integer",
+      "phonetic": "/ˈɪntɪdʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "số nguyên",
+      "meaningEn": "a whole number with no decimal part",
+      "example": "The age field only accepts an integer, not text or decimals.",
+      "exampleVi": "Trường tuổi chỉ chấp nhận số nguyên, không nhận chữ hay số thập phân.",
+      "synonyms": [
+        "whole number"
+      ]
+    },
+    {
+      "term": "semicolon",
+      "phonetic": "/ˌsemiˈkəʊlən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dấu chấm phẩy",
+      "meaningEn": "the ; symbol, used to end a statement in many languages",
+      "example": "The build failed because I forgot a semicolon at the end of the line.",
+      "exampleVi": "Bản build bị lỗi vì tôi quên dấu chấm phẩy ở cuối dòng.",
+      "synonyms": []
+    },
+    {
+      "term": "algorithm",
+      "phonetic": "/ˈælɡərɪðəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuật toán",
+      "meaningEn": "a set of steps for solving a problem",
+      "example": "Students in Vietnam often practise sorting algorithms for coding contests.",
+      "exampleVi": "Học sinh Việt Nam thường luyện các thuật toán sắp xếp cho các cuộc thi lập trình.",
+      "synonyms": []
+    },
+    {
+      "term": "object-oriented",
+      "phonetic": "/ˌɒbdʒɪkt ˈɔːrientɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hướng đối tượng",
+      "meaningEn": "based on objects that hold data and actions",
+      "example": "Java is an object-oriented language that many universities teach.",
+      "exampleVi": "Java là một ngôn ngữ hướng đối tượng được nhiều trường đại học giảng dạy.",
+      "synonyms": []
+    },
+    {
+      "term": "indent",
+      "phonetic": "/ɪnˈdent/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thụt lề",
+      "meaningEn": "to start a line further from the edge than others",
+      "example": "In Python, you must indent the code inside every loop.",
+      "exampleVi": "Trong Python, bạn phải thụt lề đoạn mã bên trong mỗi vòng lặp.",
+      "synonyms": []
+    },
+    {
+      "term": "parameter",
+      "phonetic": "/pəˈræmɪtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tham số",
+      "meaningEn": "a value that you pass into a function",
+      "example": "This function needs two parameters: the price and the tax rate.",
+      "exampleVi": "Hàm này cần hai tham số: giá và thuế suất.",
+      "synonyms": [
+        "argument"
+      ]
+    }
+  ]
+}

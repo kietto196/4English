@@ -1,0 +1,231 @@
+{
+  "slug": "med-lab-tests",
+  "title": "Y khoa: Xét nghiệm & chẩn đoán",
+  "description": "Từ vựng tiếng Anh về xét nghiệm, chẩn đoán hình ảnh và cách đọc kết quả, dùng trong phòng khám và phòng xét nghiệm.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "Y khoa",
+  "emoji": "🧪",
+  "words": [
+    {
+      "term": "blood test",
+      "phonetic": "/ˈblʌd test/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xét nghiệm máu",
+      "meaningEn": "a medical examination of a sample of blood",
+      "example": "You should not eat anything for eight hours before the blood test.",
+      "exampleVi": "Bạn không nên ăn gì trong tám tiếng trước khi xét nghiệm máu.",
+      "synonyms": []
+    },
+    {
+      "term": "urine sample",
+      "phonetic": "/ˈjʊərɪn ˌsɑːmpl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mẫu nước tiểu",
+      "meaningEn": "a small amount of urine collected for testing",
+      "example": "Please give a urine sample at the laboratory window.",
+      "exampleVi": "Vui lòng nộp mẫu nước tiểu ở quầy xét nghiệm.",
+      "synonyms": []
+    },
+    {
+      "term": "X-ray",
+      "phonetic": "/ˈeks reɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phim X-quang, chụp X-quang",
+      "meaningEn": "a picture of the inside of the body made with radiation",
+      "example": "The doctor ordered a chest X-ray to check for pneumonia.",
+      "exampleVi": "Bác sĩ chỉ định chụp X-quang ngực để kiểm tra viêm phổi.",
+      "synonyms": [
+        "radiograph"
+      ]
+    },
+    {
+      "term": "ultrasound",
+      "phonetic": "/ˈʌltrəsaʊnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "siêu âm",
+      "meaningEn": "a scan that uses sound waves to show the inside of the body",
+      "example": "The ultrasound showed that the baby was growing normally.",
+      "exampleVi": "Kết quả siêu âm cho thấy em bé phát triển bình thường.",
+      "synonyms": [
+        "sonogram"
+      ]
+    },
+    {
+      "term": "scan",
+      "phonetic": "/skæn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự chụp chiếu (CT, MRI…)",
+      "meaningEn": "an examination using a machine that makes images of the inside of the body",
+      "example": "He had a brain scan after hitting his head.",
+      "exampleVi": "Anh ấy được chụp não sau khi bị va đập đầu.",
+      "synonyms": []
+    },
+    {
+      "term": "diagnose",
+      "phonetic": "/ˈdaɪəɡnəʊz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chẩn đoán",
+      "meaningEn": "to identify the illness someone has",
+      "example": "She was diagnosed with anaemia after a routine check-up.",
+      "exampleVi": "Cô ấy được chẩn đoán thiếu máu sau một lần khám định kỳ.",
+      "synonyms": []
+    },
+    {
+      "term": "biopsy",
+      "phonetic": "/ˈbaɪɒpsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sinh thiết",
+      "meaningEn": "the removal of a small piece of tissue for testing",
+      "example": "A biopsy is the only way to know if the lump is cancer.",
+      "exampleVi": "Sinh thiết là cách duy nhất để biết khối u có phải ung thư hay không.",
+      "synonyms": []
+    },
+    {
+      "term": "specimen",
+      "phonetic": "/ˈspesɪmən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mẫu bệnh phẩm",
+      "meaningEn": "a small amount of blood, tissue, etc. taken for testing",
+      "example": "Label every specimen with the patient's full name and date of birth.",
+      "exampleVi": "Dán nhãn mọi mẫu bệnh phẩm với họ tên đầy đủ và ngày sinh của bệnh nhân.",
+      "synonyms": [
+        "sample"
+      ]
+    },
+    {
+      "term": "positive",
+      "phonetic": "/ˈpɒzətɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dương tính",
+      "meaningEn": "showing that a substance or disease is present",
+      "example": "Three members of the family tested positive for the virus.",
+      "exampleVi": "Ba thành viên trong gia đình xét nghiệm dương tính với virus.",
+      "synonyms": []
+    },
+    {
+      "term": "negative",
+      "phonetic": "/ˈneɡətɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "âm tính",
+      "meaningEn": "showing that a substance or disease is not present",
+      "example": "Good news: your test result is negative.",
+      "exampleVi": "Tin tốt: kết quả xét nghiệm của bạn âm tính.",
+      "synonyms": []
+    },
+    {
+      "term": "cholesterol",
+      "phonetic": "/kəˈlestərɒl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cholesterol, mỡ máu",
+      "meaningEn": "a fatty substance in the blood that can block arteries",
+      "example": "High cholesterol increases the risk of heart disease.",
+      "exampleVi": "Mỡ máu cao làm tăng nguy cơ mắc bệnh tim.",
+      "synonyms": []
+    },
+    {
+      "term": "glucose",
+      "phonetic": "/ˈɡluːkəʊs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đường glucose, đường huyết",
+      "meaningEn": "a type of sugar found in the blood",
+      "example": "Diabetic patients must check their glucose level before meals.",
+      "exampleVi": "Bệnh nhân tiểu đường phải kiểm tra mức đường huyết trước bữa ăn.",
+      "synonyms": [
+        "blood sugar"
+      ]
+    },
+    {
+      "term": "abnormal",
+      "phonetic": "/æbˈnɔːml/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bất thường",
+      "meaningEn": "different from what is normal, often in a worrying way",
+      "example": "The blood test showed an abnormal number of white cells.",
+      "exampleVi": "Xét nghiệm máu cho thấy số lượng bạch cầu bất thường.",
+      "synonyms": [
+        "irregular",
+        "unusual"
+      ]
+    },
+    {
+      "term": "screening",
+      "phonetic": "/ˈskriːnɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sàng lọc, tầm soát",
+      "meaningEn": "testing people to find a disease before symptoms appear",
+      "example": "Women over forty should have regular breast cancer screening.",
+      "exampleVi": "Phụ nữ trên bốn mươi tuổi nên tầm soát ung thư vú định kỳ.",
+      "synonyms": []
+    },
+    {
+      "term": "laboratory",
+      "phonetic": "/ləˈbɒrətri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng xét nghiệm",
+      "meaningEn": "a room or building where scientific tests are done",
+      "example": "The laboratory will send the results to your doctor tomorrow.",
+      "exampleVi": "Phòng xét nghiệm sẽ gửi kết quả cho bác sĩ của bạn vào ngày mai.",
+      "synonyms": [
+        "lab"
+      ]
+    },
+    {
+      "term": "fasting",
+      "phonetic": "/ˈfɑːstɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lúc đói, khi nhịn ăn",
+      "meaningEn": "done after a period of not eating",
+      "example": "A fasting blood test is usually done early in the morning.",
+      "exampleVi": "Xét nghiệm máu lúc đói thường được làm vào sáng sớm.",
+      "synonyms": []
+    },
+    {
+      "term": "benign",
+      "phonetic": "/bɪˈnaɪn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lành tính",
+      "meaningEn": "not cancerous and not dangerous to health",
+      "example": "Luckily, the tumour turned out to be benign.",
+      "exampleVi": "May mắn là khối u hoá ra lành tính.",
+      "synonyms": [
+        "harmless"
+      ]
+    },
+    {
+      "term": "malignant",
+      "phonetic": "/məˈlɪɡnənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ác tính",
+      "meaningEn": "cancerous and likely to spread",
+      "example": "Malignant cells can spread to other parts of the body.",
+      "exampleVi": "Tế bào ác tính có thể lan sang các bộ phận khác của cơ thể.",
+      "synonyms": [
+        "cancerous"
+      ]
+    },
+    {
+      "term": "tumour",
+      "phonetic": "/ˈtjuːmə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khối u",
+      "meaningEn": "a mass of cells growing abnormally in the body",
+      "example": "The scan found a small tumour in his lung.",
+      "exampleVi": "Kết quả chụp phát hiện một khối u nhỏ trong phổi của anh ấy.",
+      "synonyms": [
+        "growth",
+        "lump"
+      ]
+    },
+    {
+      "term": "blood pressure",
+      "phonetic": "/ˈblʌd ˌpreʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "huyết áp",
+      "meaningEn": "the force of blood pushing against the walls of the arteries",
+      "example": "The nurse took my blood pressure before I saw the doctor.",
+      "exampleVi": "Điều dưỡng đo huyết áp cho tôi trước khi tôi gặp bác sĩ.",
+      "synonyms": []
+    }
+  ]
+}

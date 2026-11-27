@@ -1,0 +1,217 @@
+{
+  "slug": "kids-actions",
+  "title": "Tiểu học: Hành động đơn giản",
+  "description": "Các động từ chỉ hành động đơn giản hằng ngày và mệnh lệnh quen thuộc trong lớp cho học sinh tiểu học.",
+  "category": "SCHOOL",
+  "level": "Tiểu học",
+  "topic": "Hành động",
+  "emoji": "🤸",
+  "words": [
+    {
+      "term": "run",
+      "phonetic": "/rʌn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chạy",
+      "meaningEn": "to move fast on your legs",
+      "example": "I run fast in the park.",
+      "exampleVi": "Mình chạy nhanh trong công viên.",
+      "synonyms": []
+    },
+    {
+      "term": "jump",
+      "phonetic": "/dʒʌmp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhảy, nhảy lên",
+      "meaningEn": "to push yourself up into the air with your legs",
+      "example": "The frog can jump very high.",
+      "exampleVi": "Con ếch có thể nhảy rất cao.",
+      "synonyms": [
+        "hop"
+      ]
+    },
+    {
+      "term": "walk",
+      "phonetic": "/wɔːk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đi bộ",
+      "meaningEn": "to move along on your feet",
+      "example": "I walk to school with my mum.",
+      "exampleVi": "Mình đi bộ đến trường cùng mẹ.",
+      "synonyms": []
+    },
+    {
+      "term": "swim",
+      "phonetic": "/swɪm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bơi",
+      "meaningEn": "to move through water using your arms and legs",
+      "example": "Fish can swim in the water.",
+      "exampleVi": "Cá có thể bơi trong nước.",
+      "synonyms": []
+    },
+    {
+      "term": "sing",
+      "phonetic": "/sɪŋ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hát",
+      "meaningEn": "to make music with your voice",
+      "example": "Let's sing a happy song!",
+      "exampleVi": "Mình cùng hát một bài vui nhé!",
+      "synonyms": []
+    },
+    {
+      "term": "dance",
+      "phonetic": "/dɑːns/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhảy múa, khiêu vũ",
+      "meaningEn": "to move your body to music",
+      "example": "My sister loves to dance.",
+      "exampleVi": "Em gái mình rất thích nhảy múa.",
+      "synonyms": []
+    },
+    {
+      "term": "read",
+      "phonetic": "/riːd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đọc",
+      "meaningEn": "to look at words and understand them",
+      "example": "I read a book before bed.",
+      "exampleVi": "Mình đọc sách trước khi đi ngủ.",
+      "synonyms": []
+    },
+    {
+      "term": "write",
+      "phonetic": "/raɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "viết",
+      "meaningEn": "to make letters or words with a pen or pencil",
+      "example": "Please write your name here.",
+      "exampleVi": "Em hãy viết tên vào đây.",
+      "synonyms": []
+    },
+    {
+      "term": "draw",
+      "phonetic": "/drɔː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "vẽ",
+      "meaningEn": "to make a picture with a pencil or pen",
+      "example": "Can you draw a cat?",
+      "exampleVi": "Bạn vẽ được con mèo không?",
+      "synonyms": []
+    },
+    {
+      "term": "sit down",
+      "phonetic": "/ˌsɪt ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "ngồi xuống",
+      "meaningEn": "to move your body onto a chair or the floor",
+      "example": "Please sit down, children.",
+      "exampleVi": "Các em ngồi xuống nào.",
+      "synonyms": []
+    },
+    {
+      "term": "stand up",
+      "phonetic": "/ˌstænd ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đứng lên",
+      "meaningEn": "to get up onto your feet",
+      "example": "Stand up and say hello.",
+      "exampleVi": "Đứng lên và chào nào.",
+      "synonyms": [
+        "get up"
+      ]
+    },
+    {
+      "term": "open",
+      "phonetic": "/ˈəʊpən/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mở",
+      "meaningEn": "to make something not closed",
+      "example": "Open your book, please.",
+      "exampleVi": "Các em mở sách ra nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "close",
+      "phonetic": "/kləʊz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đóng",
+      "meaningEn": "to shut something",
+      "example": "Please close the door.",
+      "exampleVi": "Làm ơn đóng cửa lại.",
+      "synonyms": [
+        "shut"
+      ]
+    },
+    {
+      "term": "listen",
+      "phonetic": "/ˈlɪsn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nghe, lắng nghe",
+      "meaningEn": "to pay attention to a sound",
+      "example": "Listen to your teacher.",
+      "exampleVi": "Hãy lắng nghe thầy cô.",
+      "synonyms": []
+    },
+    {
+      "term": "look",
+      "phonetic": "/lʊk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhìn",
+      "meaningEn": "to turn your eyes to see something",
+      "example": "Look at the blue sky!",
+      "exampleVi": "Nhìn bầu trời xanh kìa!",
+      "synonyms": []
+    },
+    {
+      "term": "clap",
+      "phonetic": "/klæp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "vỗ tay",
+      "meaningEn": "to hit your hands together to make a sound",
+      "example": "Let's clap our hands!",
+      "exampleVi": "Mình cùng vỗ tay nào!",
+      "synonyms": []
+    },
+    {
+      "term": "climb",
+      "phonetic": "/klaɪm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "leo, trèo",
+      "meaningEn": "to go up something using your hands and feet",
+      "example": "The cat can climb the tree.",
+      "exampleVi": "Con mèo có thể trèo cây.",
+      "synonyms": []
+    },
+    {
+      "term": "throw",
+      "phonetic": "/θrəʊ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ném",
+      "meaningEn": "to send something through the air with your hand",
+      "example": "Throw the ball to me!",
+      "exampleVi": "Ném bóng cho mình nào!",
+      "synonyms": []
+    },
+    {
+      "term": "catch",
+      "phonetic": "/kætʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bắt, chụp",
+      "meaningEn": "to take hold of something moving in the air",
+      "example": "Can you catch the ball?",
+      "exampleVi": "Bạn bắt được quả bóng không?",
+      "synonyms": []
+    },
+    {
+      "term": "wave",
+      "phonetic": "/weɪv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "vẫy tay",
+      "meaningEn": "to move your hand to say hello or goodbye",
+      "example": "I wave goodbye to my friends.",
+      "exampleVi": "Mình vẫy tay chào tạm biệt các bạn.",
+      "synonyms": []
+    }
+  ]
+}

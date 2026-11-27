@@ -1,0 +1,234 @@
+{
+  "slug": "med-treatment-drugs",
+  "title": "Y khoa: Điều trị & thuốc",
+  "description": "Từ vựng tiếng Anh về thuốc, liều dùng, tác dụng phụ và các phương pháp điều trị phổ biến trong y khoa.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "Y khoa",
+  "emoji": "💉",
+  "words": [
+    {
+      "term": "prescription",
+      "phonetic": "/prɪˈskrɪpʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đơn thuốc",
+      "meaningEn": "a doctor's written instruction for medicine",
+      "example": "Antibiotics should only be sold with a prescription.",
+      "exampleVi": "Thuốc kháng sinh chỉ nên được bán khi có đơn thuốc.",
+      "synonyms": []
+    },
+    {
+      "term": "prescribe",
+      "phonetic": "/prɪˈskraɪb/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kê đơn",
+      "meaningEn": "to say officially what medicine a patient should take",
+      "example": "The doctor prescribed a cough syrup and plenty of rest.",
+      "exampleVi": "Bác sĩ kê một lọ siro ho và dặn nghỉ ngơi nhiều.",
+      "synonyms": []
+    },
+    {
+      "term": "dosage",
+      "phonetic": "/ˈdəʊsɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "liều lượng",
+      "meaningEn": "the amount of medicine to take and how often",
+      "example": "Check the dosage carefully before giving medicine to a child.",
+      "exampleVi": "Hãy kiểm tra kỹ liều lượng trước khi cho trẻ uống thuốc.",
+      "synonyms": [
+        "dose"
+      ]
+    },
+    {
+      "term": "antibiotic",
+      "phonetic": "/ˌæntibaɪˈɒtɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuốc kháng sinh",
+      "meaningEn": "a medicine that kills bacteria",
+      "example": "Antibiotics do not work against viruses such as the flu.",
+      "exampleVi": "Kháng sinh không có tác dụng với virus như cúm.",
+      "synonyms": []
+    },
+    {
+      "term": "painkiller",
+      "phonetic": "/ˈpeɪnkɪlə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuốc giảm đau",
+      "meaningEn": "a medicine that reduces pain",
+      "example": "She took a painkiller for her back pain.",
+      "exampleVi": "Cô ấy uống một viên thuốc giảm đau vì đau lưng.",
+      "synonyms": [
+        "analgesic"
+      ]
+    },
+    {
+      "term": "side effect",
+      "phonetic": "/ˈsaɪd ɪˌfekt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tác dụng phụ",
+      "meaningEn": "an unwanted effect of a medicine",
+      "example": "Drowsiness is a common side effect of this allergy medicine.",
+      "exampleVi": "Buồn ngủ là tác dụng phụ thường gặp của thuốc dị ứng này.",
+      "synonyms": []
+    },
+    {
+      "term": "vaccine",
+      "phonetic": "/ˈvæksiːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vắc-xin",
+      "meaningEn": "a substance given to protect people from a disease",
+      "example": "Babies receive their first hepatitis B vaccine soon after birth.",
+      "exampleVi": "Trẻ sơ sinh được tiêm mũi vắc-xin viêm gan B đầu tiên ngay sau khi chào đời.",
+      "synonyms": []
+    },
+    {
+      "term": "surgery",
+      "phonetic": "/ˈsɜːdʒəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phẫu thuật",
+      "meaningEn": "medical treatment in which a doctor cuts open the body",
+      "example": "He needs surgery to remove his appendix.",
+      "exampleVi": "Anh ấy cần phẫu thuật cắt ruột thừa.",
+      "synonyms": [
+        "operation"
+      ]
+    },
+    {
+      "term": "physiotherapy",
+      "phonetic": "/ˌfɪziəʊˈθerəpi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vật lý trị liệu",
+      "meaningEn": "treatment of injuries using exercise and massage",
+      "example": "After the knee operation, she had physiotherapy twice a week.",
+      "exampleVi": "Sau ca mổ đầu gối, cô ấy tập vật lý trị liệu hai lần một tuần.",
+      "synonyms": [
+        "physical therapy"
+      ]
+    },
+    {
+      "term": "ointment",
+      "phonetic": "/ˈɔɪntmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuốc mỡ",
+      "meaningEn": "a smooth substance rubbed on the skin to heal it",
+      "example": "Apply the ointment to the burn three times a day.",
+      "exampleVi": "Bôi thuốc mỡ lên vết bỏng ba lần mỗi ngày.",
+      "synonyms": [
+        "cream"
+      ]
+    },
+    {
+      "term": "capsule",
+      "phonetic": "/ˈkæpsjuːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "viên nang",
+      "meaningEn": "a small container of medicine that you swallow",
+      "example": "Swallow the capsule whole with a glass of water.",
+      "exampleVi": "Nuốt nguyên viên nang với một cốc nước.",
+      "synonyms": []
+    },
+    {
+      "term": "overdose",
+      "phonetic": "/ˈəʊvədəʊs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự quá liều",
+      "meaningEn": "too much of a drug taken at one time",
+      "example": "Taking several cold medicines together can cause an overdose.",
+      "exampleVi": "Uống nhiều loại thuốc cảm cùng lúc có thể gây quá liều.",
+      "synonyms": []
+    },
+    {
+      "term": "sedative",
+      "phonetic": "/ˈsedətɪv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuốc an thần",
+      "meaningEn": "a drug that makes a person calm or sleepy",
+      "example": "The nurse gave the anxious patient a mild sedative.",
+      "exampleVi": "Điều dưỡng cho bệnh nhân đang lo lắng dùng một liều an thần nhẹ.",
+      "synonyms": [
+        "tranquilliser"
+      ]
+    },
+    {
+      "term": "administer",
+      "phonetic": "/ədˈmɪnɪstə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cho dùng (thuốc), tiêm",
+      "meaningEn": "to give a drug or treatment to someone",
+      "example": "Only trained staff may administer this injection.",
+      "exampleVi": "Chỉ nhân viên được đào tạo mới được tiêm thuốc này.",
+      "synonyms": [
+        "give"
+      ]
+    },
+    {
+      "term": "anaesthetic",
+      "phonetic": "/ˌænəsˈθetɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuốc gây mê, thuốc gây tê",
+      "meaningEn": "a drug that stops you feeling pain during an operation",
+      "example": "The dentist used a local anaesthetic before pulling the tooth.",
+      "exampleVi": "Nha sĩ dùng thuốc gây tê tại chỗ trước khi nhổ răng.",
+      "synonyms": []
+    },
+    {
+      "term": "transplant",
+      "phonetic": "/ˈtrænsplɑːnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự cấy ghép (nội tạng)",
+      "meaningEn": "an operation to put a new organ into someone's body",
+      "example": "He has been waiting two years for a kidney transplant.",
+      "exampleVi": "Anh ấy đã chờ ghép thận hai năm nay.",
+      "synonyms": []
+    },
+    {
+      "term": "chemotherapy",
+      "phonetic": "/ˌkiːməʊˈθerəpi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoá trị",
+      "meaningEn": "treatment of cancer with strong drugs",
+      "example": "Chemotherapy often makes patients lose their hair.",
+      "exampleVi": "Hoá trị thường khiến bệnh nhân rụng tóc.",
+      "synonyms": [
+        "chemo"
+      ]
+    },
+    {
+      "term": "rehabilitation",
+      "phonetic": "/ˌriːəˌbɪlɪˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự phục hồi chức năng",
+      "meaningEn": "the process of helping someone return to normal life after illness",
+      "example": "Stroke patients often need months of rehabilitation.",
+      "exampleVi": "Bệnh nhân đột quỵ thường cần nhiều tháng phục hồi chức năng.",
+      "synonyms": [
+        "rehab"
+      ]
+    },
+    {
+      "term": "over-the-counter",
+      "phonetic": "/ˌəʊvə ðə ˈkaʊntə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "không cần kê đơn",
+      "meaningEn": "able to be bought without a prescription",
+      "example": "Paracetamol is an over-the-counter drug in most countries.",
+      "exampleVi": "Paracetamol là thuốc không cần kê đơn ở hầu hết các nước.",
+      "synonyms": [
+        "non-prescription"
+      ]
+    },
+    {
+      "term": "relieve",
+      "phonetic": "/rɪˈliːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm dịu, giảm bớt",
+      "meaningEn": "to make pain or a problem less severe",
+      "example": "A warm towel can help relieve stomach cramps.",
+      "exampleVi": "Một chiếc khăn ấm có thể giúp làm dịu cơn đau quặn bụng.",
+      "synonyms": [
+        "ease",
+        "alleviate"
+      ]
+    }
+  ]
+}

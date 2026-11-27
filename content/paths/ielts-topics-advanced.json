@@ -1,0 +1,32 @@
+{
+  "slug": "ielts-topics-advanced",
+  "title": "IELTS: Chủ đề Writing & Speaking",
+  "exam": "IELTS",
+  "group": "IELTS",
+  "difficulty": 4,
+  "description": "Từ vựng theo các chủ đề hay gặp trong IELTS Writing Task 2 và Speaking Part 3.",
+  "levelFrom": "6.5",
+  "levelTo": "7.5",
+  "emoji": "✍️",
+  "order": 31,
+  "stages": [
+    {
+      "title": "Con người & xã hội",
+      "targetLevel": "IELTS 6.5",
+      "decks": [
+        "ielts-family-society",
+        "ielts-work-employment",
+        "ielts-tourism"
+      ]
+    },
+    {
+      "title": "Toàn cầu & truyền thông",
+      "targetLevel": "IELTS 7.0",
+      "decks": [
+        "ielts-media-advertising",
+        "ielts-globalisation",
+        "ielts-crime-law"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "pro-hospitality",
+  "title": "Khách sạn – Nhà hàng – Du lịch",
+  "exam": "Chuyên ngành",
+  "group": "WORK",
+  "difficulty": 2,
+  "description": "Tiếng Anh cho lễ tân, buồng phòng, phục vụ, bếp, hướng dẫn viên và nhân viên sân bay.",
+  "levelFrom": "A2",
+  "levelTo": "B1",
+  "emoji": "🛎️",
+  "order": 54,
+  "stages": [
+    {
+      "title": "Khách sạn",
+      "targetLevel": "A2",
+      "decks": [
+        "hotel-front-desk",
+        "hotel-housekeeping"
+      ]
+    },
+    {
+      "title": "Nhà hàng",
+      "targetLevel": "A2",
+      "decks": [
+        "restaurant-service",
+        "restaurant-kitchen"
+      ]
+    },
+    {
+      "title": "Du lịch & hàng không",
+      "targetLevel": "B1",
+      "decks": [
+        "tour-guide",
+        "airline-airport"
+      ]
+    }
+  ]
+}

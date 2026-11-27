@@ -1,0 +1,245 @@
+{
+  "slug": "it-hardware-networks",
+  "title": "CNTT: Phần cứng & mạng",
+  "description": "Từ vựng về linh kiện máy tính, thiết bị mạng và sự cố thường gặp khi làm việc với phần cứng.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "CNTT",
+  "emoji": "🌐",
+  "words": [
+    {
+      "term": "hardware",
+      "phonetic": "/ˈhɑːdweə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phần cứng",
+      "meaningEn": "the physical parts of a computer",
+      "example": "Our company replaces old hardware every four years.",
+      "exampleVi": "Công ty chúng tôi thay phần cứng cũ bốn năm một lần.",
+      "synonyms": [
+        "equipment"
+      ]
+    },
+    {
+      "term": "processor",
+      "phonetic": "/ˈprəʊsesə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bộ vi xử lý",
+      "meaningEn": "the main chip that carries out instructions",
+      "example": "A faster processor helps video editing software run smoothly.",
+      "exampleVi": "Bộ vi xử lý nhanh hơn giúp phần mềm dựng video chạy mượt mà.",
+      "synonyms": [
+        "CPU",
+        "chip"
+      ]
+    },
+    {
+      "term": "memory",
+      "phonetic": "/ˈmeməri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bộ nhớ (RAM)",
+      "meaningEn": "the part of a computer that holds data while it works",
+      "example": "My laptop slows down because it only has four gigabytes of memory.",
+      "exampleVi": "Laptop của tôi chạy chậm vì chỉ có bốn gigabyte bộ nhớ.",
+      "synonyms": [
+        "RAM"
+      ]
+    },
+    {
+      "term": "storage",
+      "phonetic": "/ˈstɔːrɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dung lượng lưu trữ",
+      "meaningEn": "space for keeping files and data",
+      "example": "The phone has 256 gigabytes of storage for photos and videos.",
+      "exampleVi": "Chiếc điện thoại có 256 gigabyte dung lượng lưu trữ cho ảnh và video.",
+      "synonyms": [
+        "disk space"
+      ]
+    },
+    {
+      "term": "motherboard",
+      "phonetic": "/ˈmʌðəbɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bo mạch chủ",
+      "meaningEn": "the main circuit board that connects all parts",
+      "example": "The technician found a burnt part on the motherboard.",
+      "exampleVi": "Kỹ thuật viên phát hiện một linh kiện bị cháy trên bo mạch chủ.",
+      "synonyms": [
+        "mainboard"
+      ]
+    },
+    {
+      "term": "router",
+      "phonetic": "/ˈruːtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bộ định tuyến, cục phát wifi",
+      "meaningEn": "a device that sends internet data to other devices",
+      "example": "Try restarting the router if the wifi in the office stops working.",
+      "exampleVi": "Hãy thử khởi động lại bộ định tuyến nếu wifi trong văn phòng ngừng hoạt động.",
+      "synonyms": []
+    },
+    {
+      "term": "bandwidth",
+      "phonetic": "/ˈbændwɪdθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "băng thông",
+      "meaningEn": "the amount of data a connection can carry",
+      "example": "Video calls use a lot of bandwidth during working hours.",
+      "exampleVi": "Các cuộc gọi video tiêu tốn nhiều băng thông trong giờ làm việc.",
+      "synonyms": []
+    },
+    {
+      "term": "server",
+      "phonetic": "/ˈsɜːvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy chủ",
+      "meaningEn": "a computer that provides data or services to others",
+      "example": "The website went down because the server ran out of memory.",
+      "exampleVi": "Trang web bị sập vì máy chủ hết bộ nhớ.",
+      "synonyms": [
+        "host"
+      ]
+    },
+    {
+      "term": "graphics card",
+      "phonetic": "/ˈɡræfɪks kɑːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "card đồ họa",
+      "meaningEn": "a part that produces images on the screen",
+      "example": "Designers and gamers usually need a powerful graphics card.",
+      "exampleVi": "Nhà thiết kế và game thủ thường cần một card đồ họa mạnh.",
+      "synonyms": [
+        "GPU",
+        "video card"
+      ]
+    },
+    {
+      "term": "wireless",
+      "phonetic": "/ˈwaɪələs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "không dây",
+      "meaningEn": "working without cables",
+      "example": "I bought a wireless mouse so my desk looks tidier.",
+      "exampleVi": "Tôi mua một con chuột không dây để bàn làm việc gọn gàng hơn.",
+      "synonyms": [
+        "cordless"
+      ]
+    },
+    {
+      "term": "configure",
+      "phonetic": "/kənˈfɪɡə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cấu hình, thiết lập",
+      "meaningEn": "to set up a device or program to work in a certain way",
+      "example": "The IT team will configure your new laptop before Monday.",
+      "exampleVi": "Đội IT sẽ cấu hình laptop mới của bạn trước thứ Hai.",
+      "synonyms": [
+        "set up"
+      ]
+    },
+    {
+      "term": "reboot",
+      "phonetic": "/ˌriːˈbuːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khởi động lại",
+      "meaningEn": "to turn a computer off and start it again",
+      "example": "Save your work before you reboot the machine.",
+      "exampleVi": "Hãy lưu công việc trước khi bạn khởi động lại máy.",
+      "synonyms": [
+        "restart"
+      ]
+    },
+    {
+      "term": "troubleshoot",
+      "phonetic": "/ˈtrʌblʃuːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xử lý sự cố, khắc phục lỗi",
+      "meaningEn": "to find and fix problems with a device or system",
+      "example": "The helpdesk staff troubleshoot printer problems almost every day.",
+      "exampleVi": "Nhân viên hỗ trợ kỹ thuật xử lý sự cố máy in gần như mỗi ngày.",
+      "synonyms": [
+        "fix",
+        "diagnose"
+      ]
+    },
+    {
+      "term": "peripheral",
+      "phonetic": "/pəˈrɪfərəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thiết bị ngoại vi",
+      "meaningEn": "a device connected to a computer, like a printer",
+      "example": "Keyboards, printers and webcams are common peripherals.",
+      "exampleVi": "Bàn phím, máy in và webcam là các thiết bị ngoại vi phổ biến.",
+      "synonyms": [
+        "accessory"
+      ]
+    },
+    {
+      "term": "port",
+      "phonetic": "/pɔːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cổng (kết nối)",
+      "meaningEn": "a socket on a computer for plugging in devices",
+      "example": "This thin laptop has only two USB ports.",
+      "exampleVi": "Chiếc laptop mỏng này chỉ có hai cổng USB.",
+      "synonyms": [
+        "socket"
+      ]
+    },
+    {
+      "term": "latency",
+      "phonetic": "/ˈleɪtənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "độ trễ",
+      "meaningEn": "the delay before data arrives",
+      "example": "Online gamers in Vietnam often complain about high latency to foreign servers.",
+      "exampleVi": "Game thủ ở Việt Nam thường phàn nàn về độ trễ cao khi kết nối máy chủ nước ngoài.",
+      "synonyms": [
+        "delay",
+        "lag"
+      ]
+    },
+    {
+      "term": "firmware",
+      "phonetic": "/ˈfɜːmweə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phần mềm điều khiển thiết bị (firmware)",
+      "meaningEn": "software built into a device to control it",
+      "example": "Update the router firmware to fix the security problem.",
+      "exampleVi": "Hãy cập nhật firmware của bộ định tuyến để khắc phục lỗi bảo mật.",
+      "synonyms": []
+    },
+    {
+      "term": "plug in",
+      "phonetic": "/ˌplʌɡ ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cắm (điện, thiết bị)",
+      "meaningEn": "to connect a device to power or another device",
+      "example": "I plugged in the charger, but the laptop still would not turn on.",
+      "exampleVi": "Tôi đã cắm sạc nhưng laptop vẫn không bật lên.",
+      "synonyms": [
+        "connect"
+      ]
+    },
+    {
+      "term": "overheat",
+      "phonetic": "/ˌəʊvəˈhiːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quá nóng",
+      "meaningEn": "to become too hot",
+      "example": "Computers often overheat in summer if the room has no air conditioning.",
+      "exampleVi": "Máy tính thường bị quá nóng vào mùa hè nếu phòng không có điều hòa.",
+      "synonyms": []
+    },
+    {
+      "term": "IP address",
+      "phonetic": "/ˌaɪ ˈpiː əˌdres/",
+      "partOfSpeech": "noun",
+      "meaningVi": "địa chỉ IP",
+      "meaningEn": "a number that identifies a device on a network",
+      "example": "Each device on the network has its own IP address.",
+      "exampleVi": "Mỗi thiết bị trong mạng có một địa chỉ IP riêng.",
+      "synonyms": []
+    }
+  ]
+}

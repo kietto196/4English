@@ -1,0 +1,217 @@
+{
+  "slug": "kids-toys-games",
+  "title": "Tiểu học: Đồ chơi & trò chơi",
+  "description": "Tên các đồ chơi, trò chơi và từ dùng khi vui chơi cùng bạn bè cho học sinh tiểu học.",
+  "category": "SCHOOL",
+  "level": "Tiểu học",
+  "topic": "Đồ chơi",
+  "emoji": "🧸",
+  "words": [
+    {
+      "term": "toy",
+      "phonetic": "/tɔɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ chơi",
+      "meaningEn": "a thing that children play with",
+      "example": "My little brother has many toys.",
+      "exampleVi": "Em trai mình có nhiều đồ chơi.",
+      "synonyms": []
+    },
+    {
+      "term": "doll",
+      "phonetic": "/dɒl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "búp bê",
+      "meaningEn": "a toy that looks like a small person",
+      "example": "My sister sleeps with her doll.",
+      "exampleVi": "Em gái mình ngủ cùng búp bê.",
+      "synonyms": []
+    },
+    {
+      "term": "ball",
+      "phonetic": "/bɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả bóng",
+      "meaningEn": "a round object that you throw, kick or hit",
+      "example": "Kick the ball to me!",
+      "exampleVi": "Đá bóng sang cho mình nào!",
+      "synonyms": []
+    },
+    {
+      "term": "kite",
+      "phonetic": "/kaɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con diều",
+      "meaningEn": "a toy that flies in the wind on a long string",
+      "example": "We fly a kite in the park.",
+      "exampleVi": "Chúng mình thả diều ở công viên.",
+      "synonyms": []
+    },
+    {
+      "term": "robot",
+      "phonetic": "/ˈrəʊbɒt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người máy, rô-bốt",
+      "meaningEn": "a machine that can move and do things like a person",
+      "example": "My robot can walk and talk.",
+      "exampleVi": "Rô-bốt của mình biết đi và biết nói.",
+      "synonyms": []
+    },
+    {
+      "term": "teddy bear",
+      "phonetic": "/ˈtedi beə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gấu bông",
+      "meaningEn": "a soft toy bear",
+      "example": "I hug my teddy bear every night.",
+      "exampleVi": "Tối nào mình cũng ôm gấu bông.",
+      "synonyms": []
+    },
+    {
+      "term": "puzzle",
+      "phonetic": "/ˈpʌzl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trò xếp hình, câu đố",
+      "meaningEn": "a game where you put small pieces together",
+      "example": "This puzzle has one hundred pieces.",
+      "exampleVi": "Bộ xếp hình này có một trăm mảnh.",
+      "synonyms": [
+        "jigsaw"
+      ]
+    },
+    {
+      "term": "block",
+      "phonetic": "/blɒk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khối gỗ, khối xếp hình",
+      "meaningEn": "a solid piece of wood or plastic for building",
+      "example": "Let's build a tower with blocks.",
+      "exampleVi": "Mình cùng xây tháp bằng các khối xếp hình nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "balloon",
+      "phonetic": "/bəˈluːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bóng bay",
+      "meaningEn": "a small rubber bag filled with air",
+      "example": "The red balloon flies up high.",
+      "exampleVi": "Quả bóng bay màu đỏ bay lên cao.",
+      "synonyms": []
+    },
+    {
+      "term": "skipping rope",
+      "phonetic": "/ˈskɪpɪŋ rəʊp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dây nhảy",
+      "meaningEn": "a rope that you jump over again and again",
+      "example": "Mai jumps with her skipping rope.",
+      "exampleVi": "Mai nhảy dây bằng sợi dây nhảy của bạn ấy.",
+      "synonyms": [
+        "jump rope"
+      ]
+    },
+    {
+      "term": "hide-and-seek",
+      "phonetic": "/ˌhaɪd ən ˈsiːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trốn tìm",
+      "meaningEn": "a game where one child looks for the others",
+      "example": "Let's play hide-and-seek in the garden.",
+      "exampleVi": "Mình chơi trốn tìm trong vườn nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "game",
+      "phonetic": "/ɡeɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trò chơi",
+      "meaningEn": "an activity with rules that you play for fun",
+      "example": "This game is very easy.",
+      "exampleVi": "Trò chơi này rất dễ.",
+      "synonyms": []
+    },
+    {
+      "term": "play",
+      "phonetic": "/pleɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chơi",
+      "meaningEn": "to do things for fun",
+      "example": "The children play football after school.",
+      "exampleVi": "Bọn trẻ chơi bóng đá sau giờ học.",
+      "synonyms": []
+    },
+    {
+      "term": "share",
+      "phonetic": "/ʃeə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chia sẻ, cho dùng chung",
+      "meaningEn": "to let someone use something with you",
+      "example": "Please share your toys with your friends.",
+      "exampleVi": "Hãy cho các bạn chơi chung đồ chơi nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "turn",
+      "phonetic": "/tɜːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lượt",
+      "meaningEn": "the time when it is your chance to play",
+      "example": "It's your turn now.",
+      "exampleVi": "Bây giờ đến lượt bạn.",
+      "synonyms": [
+        "go"
+      ]
+    },
+    {
+      "term": "fun",
+      "phonetic": "/fʌn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "niềm vui, sự vui vẻ",
+      "meaningEn": "enjoyment, a good time",
+      "example": "We have fun at the park.",
+      "exampleVi": "Chúng mình chơi vui ở công viên.",
+      "synonyms": []
+    },
+    {
+      "term": "favourite",
+      "phonetic": "/ˈfeɪvərɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "yêu thích nhất",
+      "meaningEn": "liked more than all the others",
+      "example": "Blue is my favourite colour.",
+      "exampleVi": "Màu xanh dương là màu mình thích nhất.",
+      "synonyms": []
+    },
+    {
+      "term": "slide",
+      "phonetic": "/slaɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cầu trượt",
+      "meaningEn": "a slope that children slide down for fun",
+      "example": "The kids go down the slide.",
+      "exampleVi": "Bọn trẻ trượt xuống cầu trượt.",
+      "synonyms": []
+    },
+    {
+      "term": "swing",
+      "phonetic": "/swɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xích đu",
+      "meaningEn": "a seat on ropes or chains that moves back and forth",
+      "example": "I sit on the swing and sing.",
+      "exampleVi": "Mình ngồi trên xích đu và hát.",
+      "synonyms": []
+    },
+    {
+      "term": "playground",
+      "phonetic": "/ˈpleɪɡraʊnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sân chơi",
+      "meaningEn": "an outdoor place where children play",
+      "example": "We run around the playground at break time.",
+      "exampleVi": "Giờ ra chơi chúng mình chạy quanh sân chơi.",
+      "synonyms": []
+    }
+  ]
+}

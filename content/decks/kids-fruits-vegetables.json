@@ -1,0 +1,215 @@
+{
+  "slug": "kids-fruits-vegetables",
+  "title": "Tiểu học: Rau củ & trái cây",
+  "description": "Tên các loại trái cây, rau củ quen thuộc và vị ngọt, chua cho học sinh tiểu học.",
+  "category": "SCHOOL",
+  "level": "Tiểu học",
+  "topic": "Trái cây",
+  "emoji": "🍎",
+  "words": [
+    {
+      "term": "apple",
+      "phonetic": "/ˈæpl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả táo",
+      "meaningEn": "a round fruit with red or green skin",
+      "example": "I eat an apple every day.",
+      "exampleVi": "Ngày nào mình cũng ăn một quả táo.",
+      "synonyms": []
+    },
+    {
+      "term": "banana",
+      "phonetic": "/bəˈnɑːnə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả chuối",
+      "meaningEn": "a long curved fruit with yellow skin",
+      "example": "The monkey eats a yellow banana.",
+      "exampleVi": "Chú khỉ ăn một quả chuối vàng.",
+      "synonyms": []
+    },
+    {
+      "term": "orange",
+      "phonetic": "/ˈɒrɪndʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả cam",
+      "meaningEn": "a round juicy fruit with thick orange skin",
+      "example": "Can I have an orange, please?",
+      "exampleVi": "Cho con xin một quả cam được không ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "mango",
+      "phonetic": "/ˈmæŋɡəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả xoài",
+      "meaningEn": "a sweet tropical fruit with yellow flesh",
+      "example": "My grandma has a mango tree.",
+      "exampleVi": "Bà mình có một cây xoài.",
+      "synonyms": []
+    },
+    {
+      "term": "grape",
+      "phonetic": "/ɡreɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả nho",
+      "meaningEn": "a small round fruit that grows in bunches",
+      "example": "These grapes are green and small.",
+      "exampleVi": "Những quả nho này xanh và nhỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "watermelon",
+      "phonetic": "/ˈwɔːtəmelən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dưa hấu",
+      "meaningEn": "a big green fruit that is red and juicy inside",
+      "example": "We eat watermelon at Tet.",
+      "exampleVi": "Chúng mình ăn dưa hấu vào dịp Tết.",
+      "synonyms": []
+    },
+    {
+      "term": "pineapple",
+      "phonetic": "/ˈpaɪnæpl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả dứa, quả thơm",
+      "meaningEn": "a big tropical fruit with rough skin and leaves on top",
+      "example": "A pineapple is yellow inside.",
+      "exampleVi": "Quả dứa có ruột màu vàng.",
+      "synonyms": []
+    },
+    {
+      "term": "coconut",
+      "phonetic": "/ˈkəʊkənʌt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả dừa",
+      "meaningEn": "a large brown nut with white flesh and juice inside",
+      "example": "Coconut water is cool and fresh.",
+      "exampleVi": "Nước dừa mát và tươi ngon.",
+      "synonyms": []
+    },
+    {
+      "term": "strawberry",
+      "phonetic": "/ˈstrɔːbəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả dâu tây",
+      "meaningEn": "a small red fruit with tiny seeds on its skin",
+      "example": "Strawberries are red and small.",
+      "exampleVi": "Dâu tây có màu đỏ và nhỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "lemon",
+      "phonetic": "/ˈlemən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả chanh vàng, quả chanh",
+      "meaningEn": "a yellow fruit with very sour juice",
+      "example": "Mum puts lemon in my tea.",
+      "exampleVi": "Mẹ cho chanh vào trà của mình.",
+      "synonyms": [
+        "lime"
+      ]
+    },
+    {
+      "term": "carrot",
+      "phonetic": "/ˈkærət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "củ cà rốt",
+      "meaningEn": "a long orange vegetable",
+      "example": "Rabbits like to eat carrots.",
+      "exampleVi": "Thỏ thích ăn cà rốt.",
+      "synonyms": []
+    },
+    {
+      "term": "potato",
+      "phonetic": "/pəˈteɪtəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "củ khoai tây",
+      "meaningEn": "a round vegetable that grows under the ground",
+      "example": "Mum cooks potatoes for dinner.",
+      "exampleVi": "Mẹ nấu khoai tây cho bữa tối.",
+      "synonyms": []
+    },
+    {
+      "term": "tomato",
+      "phonetic": "/təˈmɑːtəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả cà chua",
+      "meaningEn": "a soft red fruit used as a vegetable",
+      "example": "A tomato is red and round.",
+      "exampleVi": "Quả cà chua màu đỏ và tròn.",
+      "synonyms": []
+    },
+    {
+      "term": "corn",
+      "phonetic": "/kɔːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngô, bắp",
+      "meaningEn": "tall plants with yellow seeds that you can eat",
+      "example": "Dad buys hot corn for me.",
+      "exampleVi": "Bố mua ngô nóng cho mình.",
+      "synonyms": [
+        "maize"
+      ]
+    },
+    {
+      "term": "cabbage",
+      "phonetic": "/ˈkæbɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bắp cải",
+      "meaningEn": "a big round vegetable with green leaves",
+      "example": "Mum makes cabbage soup.",
+      "exampleVi": "Mẹ nấu canh bắp cải.",
+      "synonyms": []
+    },
+    {
+      "term": "onion",
+      "phonetic": "/ˈʌnjən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "củ hành",
+      "meaningEn": "a round vegetable with a strong smell",
+      "example": "Onions make me cry.",
+      "exampleVi": "Hành làm mình chảy nước mắt.",
+      "synonyms": []
+    },
+    {
+      "term": "cucumber",
+      "phonetic": "/ˈkjuːkʌmbə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả dưa chuột, dưa leo",
+      "meaningEn": "a long green vegetable that you eat raw",
+      "example": "I put cucumber in my salad.",
+      "exampleVi": "Mình cho dưa chuột vào món salad.",
+      "synonyms": []
+    },
+    {
+      "term": "pumpkin",
+      "phonetic": "/ˈpʌmpkɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả bí ngô",
+      "meaningEn": "a big round orange vegetable",
+      "example": "The pumpkin is big and orange.",
+      "exampleVi": "Quả bí ngô to và có màu cam.",
+      "synonyms": []
+    },
+    {
+      "term": "sweet",
+      "phonetic": "/swiːt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngọt",
+      "meaningEn": "tasting of sugar",
+      "example": "This cake is too sweet.",
+      "exampleVi": "Cái bánh này ngọt quá.",
+      "synonyms": []
+    },
+    {
+      "term": "sour",
+      "phonetic": "/ˈsaʊə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chua",
+      "meaningEn": "having a sharp taste like a lemon",
+      "example": "Green mangoes are sour.",
+      "exampleVi": "Xoài xanh có vị chua.",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "slug": "ielts-tourism",
+  "title": "IELTS: Du lịch",
+  "description": "Từ vựng về du lịch, tác động của du lịch và trải nghiệm văn hoá cho IELTS Writing Task 2 và Speaking.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 6.5",
+  "topic": "Du lịch",
+  "emoji": "🧳",
+  "words": [
+    {
+      "term": "mass tourism",
+      "phonetic": "/ˌmæs ˈtʊərɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "du lịch đại trà",
+      "meaningEn": "travel by very large numbers of people to the same places",
+      "example": "Mass tourism has damaged many beautiful beaches.",
+      "exampleVi": "Du lịch đại trà đã làm hư hại nhiều bãi biển đẹp.",
+      "synonyms": []
+    },
+    {
+      "term": "ecotourism",
+      "phonetic": "/ˈiːkəʊtʊərɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "du lịch sinh thái",
+      "meaningEn": "travel to natural areas that protects the environment",
+      "example": "Ecotourism can protect forests while creating jobs for local people.",
+      "exampleVi": "Du lịch sinh thái có thể bảo vệ rừng đồng thời tạo việc làm cho người dân địa phương.",
+      "synonyms": [
+        "green tourism"
+      ]
+    },
+    {
+      "term": "tourist attraction",
+      "phonetic": "/ˈtʊərɪst əˌtrækʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm thu hút khách du lịch",
+      "meaningEn": "a place that many tourists visit",
+      "example": "Ha Long Bay is the most famous tourist attraction in northern Vietnam.",
+      "exampleVi": "Vịnh Hạ Long là điểm du lịch nổi tiếng nhất miền Bắc Việt Nam.",
+      "synonyms": [
+        "sight",
+        "landmark"
+      ]
+    },
+    {
+      "term": "off the beaten track",
+      "phonetic": "/ɒf ðə ˌbiːtn ˈtræk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "xa xôi, ít người biết đến",
+      "meaningEn": "far away from places most people visit",
+      "example": "We prefer quiet villages that are off the beaten track.",
+      "exampleVi": "Chúng tôi thích những ngôi làng yên tĩnh, ít người biết đến.",
+      "synonyms": [
+        "remote"
+      ]
+    },
+    {
+      "term": "heritage site",
+      "phonetic": "/ˈherɪtɪdʒ saɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "di sản, khu di tích",
+      "meaningEn": "a place of great historical or cultural value",
+      "example": "Hoi An is a world heritage site visited by millions every year.",
+      "exampleVi": "Hội An là di sản thế giới đón hàng triệu lượt khách mỗi năm.",
+      "synonyms": []
+    },
+    {
+      "term": "hospitality",
+      "phonetic": "/ˌhɒspɪˈtæləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lòng hiếu khách",
+      "meaningEn": "friendly and generous treatment of guests",
+      "example": "Vietnamese people are known for their warm hospitality.",
+      "exampleVi": "Người Việt Nam nổi tiếng với lòng hiếu khách nồng hậu.",
+      "synonyms": [
+        "friendliness",
+        "welcome"
+      ]
+    },
+    {
+      "term": "sightseeing",
+      "phonetic": "/ˈsaɪtsiːɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc đi tham quan",
+      "meaningEn": "visiting interesting places as a tourist",
+      "example": "We spent the whole day sightseeing in Hue.",
+      "exampleVi": "Chúng tôi dành cả ngày đi tham quan ở Huế.",
+      "synonyms": [
+        "touring"
+      ]
+    },
+    {
+      "term": "backpacker",
+      "phonetic": "/ˈbækpækə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khách du lịch ba lô",
+      "meaningEn": "a person who travels cheaply with a backpack",
+      "example": "Backpackers often stay in cheap hostels in the Old Quarter.",
+      "exampleVi": "Khách du lịch ba lô thường ở các nhà nghỉ giá rẻ trong Phố Cổ.",
+      "synonyms": []
+    },
+    {
+      "term": "exotic",
+      "phonetic": "/ɪɡˈzɒtɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lạ, đến từ xứ khác",
+      "meaningEn": "unusual and interesting because it comes from far away",
+      "example": "Foreign tourists love tasting exotic fruits like durian and rambutan.",
+      "exampleVi": "Du khách nước ngoài thích nếm thử các loại trái cây lạ như sầu riêng và chôm chôm.",
+      "synonyms": [
+        "foreign",
+        "unusual"
+      ]
+    },
+    {
+      "term": "commercialise",
+      "phonetic": "/kəˈmɜːʃəlaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thương mại hoá",
+      "meaningEn": "to use something mainly to make money",
+      "example": "Some traditional festivals have been commercialised to attract tourists.",
+      "exampleVi": "Một số lễ hội truyền thống đã bị thương mại hoá để thu hút du khách.",
+      "synonyms": []
+    },
+    {
+      "term": "authentic",
+      "phonetic": "/ɔːˈθentɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chân thực, đích thực",
+      "meaningEn": "real and true, not a copy",
+      "example": "Many tourists want an authentic experience of local life.",
+      "exampleVi": "Nhiều du khách muốn có trải nghiệm chân thực về cuộc sống địa phương.",
+      "synonyms": [
+        "genuine",
+        "real"
+      ]
+    },
+    {
+      "term": "influx",
+      "phonetic": "/ˈɪnflʌks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dòng người đổ về",
+      "meaningEn": "the arrival of large numbers of people or things",
+      "example": "The sudden influx of tourists caused traffic jams in Da Lat.",
+      "exampleVi": "Dòng du khách đổ về đột ngột đã gây ùn tắc giao thông ở Đà Lạt.",
+      "synonyms": [
+        "flood",
+        "inflow"
+      ]
+    },
+    {
+      "term": "package holiday",
+      "phonetic": "/ˈpækɪdʒ ˌhɒlədeɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tour du lịch trọn gói",
+      "meaningEn": "a holiday with travel, hotel and meals sold together",
+      "example": "A package holiday usually includes flights, hotels and meals.",
+      "exampleVi": "Một tour du lịch trọn gói thường bao gồm vé máy bay, khách sạn và bữa ăn.",
+      "synonyms": [
+        "package tour"
+      ]
+    },
+    {
+      "term": "unspoilt",
+      "phonetic": "/ˌʌnˈspɔɪlt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "còn hoang sơ",
+      "meaningEn": "still beautiful and not changed by people",
+      "example": "The island still has many unspoilt beaches.",
+      "exampleVi": "Hòn đảo vẫn còn nhiều bãi biển hoang sơ.",
+      "synonyms": [
+        "pristine",
+        "untouched"
+      ]
+    },
+    {
+      "term": "seasonal",
+      "phonetic": "/ˈsiːzənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "theo mùa",
+      "meaningEn": "happening only at certain times of the year",
+      "example": "Many jobs in tourism are seasonal and poorly paid.",
+      "exampleVi": "Nhiều công việc trong ngành du lịch mang tính thời vụ và lương thấp.",
+      "synonyms": []
+    },
+    {
+      "term": "wanderlust",
+      "phonetic": "/ˈwɒndəlʌst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "niềm đam mê xê dịch",
+      "meaningEn": "a strong desire to travel",
+      "example": "Travel photos on social media fuel young people's wanderlust.",
+      "exampleVi": "Ảnh du lịch trên mạng xã hội khơi dậy niềm đam mê xê dịch của giới trẻ.",
+      "synonyms": []
+    },
+    {
+      "term": "broaden",
+      "phonetic": "/ˈbrɔːdn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mở rộng",
+      "meaningEn": "to make something wider or larger",
+      "example": "Travelling abroad helps young people broaden their horizons.",
+      "exampleVi": "Du lịch nước ngoài giúp người trẻ mở rộng tầm nhìn.",
+      "synonyms": [
+        "widen",
+        "expand"
+      ]
+    },
+    {
+      "term": "staycation",
+      "phonetic": "/steɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỳ nghỉ tại chỗ (không đi xa)",
+      "meaningEn": "a holiday spent at home or near home",
+      "example": "Many families chose a staycation instead of travelling abroad.",
+      "exampleVi": "Nhiều gia đình chọn nghỉ dưỡng gần nhà thay vì đi du lịch nước ngoài.",
+      "synonyms": []
+    },
+    {
+      "term": "tourist trap",
+      "phonetic": "/ˈtʊərɪst træp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nơi chặt chém khách du lịch",
+      "meaningEn": "a crowded place that charges tourists too much",
+      "example": "That restaurant near the lake is a tourist trap with terrible food.",
+      "exampleVi": "Nhà hàng gần hồ đó là nơi chặt chém du khách mà đồ ăn lại dở.",
+      "synonyms": []
+    },
+    {
+      "term": "overtourism",
+      "phonetic": "/ˌəʊvəˈtʊərɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình trạng quá tải du lịch",
+      "meaningEn": "too many tourists visiting a place, causing problems",
+      "example": "Overtourism has forced some cities to limit the number of visitors.",
+      "exampleVi": "Tình trạng quá tải du lịch đã buộc một số thành phố hạn chế lượng khách.",
+      "synonyms": []
+    }
+  ]
+}

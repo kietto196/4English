@@ -1,0 +1,250 @@
+{
+  "slug": "thpt-phrasal-verbs-2",
+  "title": "THPT: Cụm động từ hay thi 2",
+  "description": "Thêm 20 cụm động từ quen thuộc trong đề thi THPT, giúp làm tốt câu chọn từ và đọc hiểu.",
+  "category": "THPT",
+  "level": "Lớp 12",
+  "topic": "Cụm động từ",
+  "emoji": "🧷",
+  "words": [
+    {
+      "term": "bring up",
+      "phonetic": "/ˌbrɪŋ ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nuôi nấng, nêu ra (vấn đề)",
+      "meaningEn": "to care for a child until they are an adult",
+      "example": "My grandparents are bringing up my little cousin in the countryside.",
+      "exampleVi": "Ông bà tôi đang nuôi đứa em họ nhỏ ở quê.",
+      "synonyms": [
+        "raise",
+        "nurture"
+      ]
+    },
+    {
+      "term": "break out",
+      "phonetic": "/ˌbreɪk ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bùng nổ, bùng phát",
+      "meaningEn": "to start suddenly, often about fire, war or disease",
+      "example": "A fire can break out easily in old, crowded markets.",
+      "exampleVi": "Hoả hoạn có thể dễ dàng bùng phát ở những khu chợ cũ, đông đúc.",
+      "synonyms": [
+        "erupt"
+      ]
+    },
+    {
+      "term": "cut down on",
+      "phonetic": "/ˌkʌt ˈdaʊn ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cắt giảm",
+      "meaningEn": "to use or do less of something",
+      "example": "You should cut down on sugary drinks to stay healthy.",
+      "exampleVi": "Bạn nên uống ít đồ uống có đường để giữ sức khoẻ.",
+      "synonyms": [
+        "reduce"
+      ]
+    },
+    {
+      "term": "fall out with",
+      "phonetic": "/ˌfɔːl ˈaʊt wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cãi nhau, bất hoà với",
+      "meaningEn": "to argue with someone and stop being friendly",
+      "example": "I don't want to fall out with my best friend over such a small thing.",
+      "exampleVi": "Tôi không muốn cãi nhau với bạn thân chỉ vì chuyện nhỏ như vậy.",
+      "synonyms": [
+        "quarrel with"
+      ]
+    },
+    {
+      "term": "get on with",
+      "phonetic": "/ˌɡet ˈɒn wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "hoà hợp với, tiếp tục làm",
+      "meaningEn": "to have a friendly relationship with someone",
+      "example": "Hoa gets on with all her new classmates.",
+      "exampleVi": "Hoa hoà đồng với tất cả các bạn mới trong lớp.",
+      "synonyms": []
+    },
+    {
+      "term": "give in",
+      "phonetic": "/ˌɡɪv ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nhượng bộ, chịu thua",
+      "meaningEn": "to finally agree to something you were against",
+      "example": "Don't give in to pressure from friends to start smoking.",
+      "exampleVi": "Đừng chiều theo áp lực từ bạn bè mà bắt đầu hút thuốc.",
+      "synonyms": [
+        "surrender",
+        "yield"
+      ]
+    },
+    {
+      "term": "hand in",
+      "phonetic": "/ˌhænd ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nộp (bài)",
+      "meaningEn": "to give work to a teacher or person in charge",
+      "example": "Please hand in your essays before Friday.",
+      "exampleVi": "Các em hãy nộp bài luận trước thứ Sáu.",
+      "synonyms": [
+        "submit"
+      ]
+    },
+    {
+      "term": "hold up",
+      "phonetic": "/ˌhəʊld ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "làm chậm trễ, cản trở",
+      "meaningEn": "to delay someone or something",
+      "example": "Heavy traffic often holds up buses in Hanoi during rush hour.",
+      "exampleVi": "Giao thông đông đúc thường làm xe buýt ở Hà Nội bị chậm vào giờ cao điểm.",
+      "synonyms": [
+        "delay"
+      ]
+    },
+    {
+      "term": "pass away",
+      "phonetic": "/ˌpɑːs əˈweɪ/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "qua đời",
+      "meaningEn": "to die (a polite way to say it)",
+      "example": "My great-grandfather passed away peacefully at the age of ninety.",
+      "exampleVi": "Cụ ông tôi đã ra đi thanh thản ở tuổi chín mươi.",
+      "synonyms": [
+        "die"
+      ]
+    },
+    {
+      "term": "hand down",
+      "phonetic": "/ˌhænd ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "truyền lại (cho thế hệ sau)",
+      "meaningEn": "to give knowledge, objects or traditions to younger people",
+      "example": "The recipe for this cake has been handed down for three generations.",
+      "exampleVi": "Công thức làm món bánh này đã được truyền lại qua ba thế hệ.",
+      "synonyms": [
+        "pass down"
+      ]
+    },
+    {
+      "term": "pull down",
+      "phonetic": "/ˌpʊl ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "phá huỷ, phá dỡ (công trình)",
+      "meaningEn": "to destroy a building",
+      "example": "The old cinema was pulled down to make room for a shopping mall.",
+      "exampleVi": "Rạp chiếu phim cũ bị phá dỡ để lấy chỗ xây trung tâm thương mại.",
+      "synonyms": [
+        "demolish"
+      ]
+    },
+    {
+      "term": "put out",
+      "phonetic": "/ˌpʊt ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "dập tắt (lửa)",
+      "meaningEn": "to stop a fire from burning",
+      "example": "Firefighters worked all night to put out the fire.",
+      "exampleVi": "Lính cứu hoả làm việc suốt đêm để dập tắt đám cháy.",
+      "synonyms": [
+        "extinguish"
+      ]
+    },
+    {
+      "term": "run into",
+      "phonetic": "/ˌrʌn ˈɪntuː/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tình cờ gặp, gặp phải (khó khăn)",
+      "meaningEn": "to meet someone by chance",
+      "example": "I sometimes run into my old primary teacher at the market.",
+      "exampleVi": "Thỉnh thoảng tôi tình cờ gặp cô giáo cũ thời tiểu học ở chợ.",
+      "synonyms": [
+        "bump into"
+      ]
+    },
+    {
+      "term": "see off",
+      "phonetic": "/ˌsiː ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tiễn (ai đó)",
+      "meaningEn": "to go to a station or airport to say goodbye to someone",
+      "example": "The whole family went to the airport to see off my sister.",
+      "exampleVi": "Cả nhà ra sân bay tiễn chị tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "stand for",
+      "phonetic": "/ˈstænd fɔː/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "là viết tắt của, tượng trưng cho",
+      "meaningEn": "to be a short form of a longer name",
+      "example": "WHO stands for World Health Organization.",
+      "exampleVi": "WHO là viết tắt của Tổ chức Y tế Thế giới.",
+      "synonyms": [
+        "represent"
+      ]
+    },
+    {
+      "term": "brush up on",
+      "phonetic": "/ˌbrʌʃ ˈʌp ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "ôn lại, trau dồi lại",
+      "meaningEn": "to practise and improve a skill you have not used for a while",
+      "example": "I need to brush up on my grammar before the exam.",
+      "exampleVi": "Tôi cần ôn lại ngữ pháp trước kỳ thi.",
+      "synonyms": [
+        "revise",
+        "review"
+      ]
+    },
+    {
+      "term": "wear out",
+      "phonetic": "/ˌweər ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "làm mòn, làm kiệt sức",
+      "meaningEn": "to become old and unusable after a lot of use",
+      "example": "Cheap shoes wear out quickly if you walk a lot.",
+      "exampleVi": "Giày rẻ tiền rất nhanh mòn nếu bạn đi bộ nhiều.",
+      "synonyms": []
+    },
+    {
+      "term": "work out",
+      "phonetic": "/ˌwɜːk ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tìm ra (cách giải), tập thể dục",
+      "meaningEn": "to find the answer to a problem",
+      "example": "Can you help me work out the answer to this maths problem?",
+      "exampleVi": "Bạn giúp mình tìm ra đáp án bài toán này được không?",
+      "synonyms": [
+        "solve",
+        "figure out"
+      ]
+    },
+    {
+      "term": "drop out of",
+      "phonetic": "/ˌdrɒp ˈaʊt əv/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bỏ học, rời bỏ (khoá học)",
+      "meaningEn": "to leave school or a course before finishing",
+      "example": "Some students drop out of school to help their families earn money.",
+      "exampleVi": "Một số học sinh bỏ học để giúp gia đình kiếm tiền.",
+      "synonyms": [
+        "quit"
+      ]
+    },
+    {
+      "term": "give off",
+      "phonetic": "/ˌɡɪv ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "toả ra, phát ra (mùi, nhiệt, khí)",
+      "meaningEn": "to produce heat, light, a smell or a gas",
+      "example": "Old motorbikes give off a lot of harmful smoke.",
+      "exampleVi": "Xe máy cũ thải ra rất nhiều khói độc hại.",
+      "synonyms": [
+        "emit",
+        "release"
+      ]
+    }
+  ]
+}

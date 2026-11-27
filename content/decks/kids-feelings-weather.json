@@ -1,0 +1,221 @@
+{
+  "slug": "kids-feelings-weather",
+  "title": "Tiểu học: Cảm xúc & thời tiết",
+  "description": "Từ chỉ cảm xúc, cảm giác và thời tiết đơn giản giúp học sinh tiểu học nói về bản thân mỗi ngày.",
+  "category": "SCHOOL",
+  "level": "Tiểu học",
+  "topic": "Cảm xúc",
+  "emoji": "🌈",
+  "words": [
+    {
+      "term": "happy",
+      "phonetic": "/ˈhæpi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vui, vui vẻ",
+      "meaningEn": "feeling good and pleased",
+      "example": "I am happy today!",
+      "exampleVi": "Hôm nay mình rất vui!",
+      "synonyms": [
+        "glad"
+      ]
+    },
+    {
+      "term": "sad",
+      "phonetic": "/sæd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "buồn",
+      "meaningEn": "feeling unhappy",
+      "example": "Why are you sad?",
+      "exampleVi": "Sao bạn buồn thế?",
+      "synonyms": [
+        "unhappy"
+      ]
+    },
+    {
+      "term": "angry",
+      "phonetic": "/ˈæŋɡri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tức giận",
+      "meaningEn": "feeling very upset with someone",
+      "example": "Mum is angry because I'm late.",
+      "exampleVi": "Mẹ giận vì mình về muộn.",
+      "synonyms": [
+        "cross"
+      ]
+    },
+    {
+      "term": "scared",
+      "phonetic": "/skeəd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sợ, sợ hãi",
+      "meaningEn": "feeling afraid",
+      "example": "I am scared of the dark.",
+      "exampleVi": "Mình sợ bóng tối.",
+      "synonyms": [
+        "afraid"
+      ]
+    },
+    {
+      "term": "tired",
+      "phonetic": "/ˈtaɪəd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mệt",
+      "meaningEn": "needing rest or sleep",
+      "example": "I am tired after school.",
+      "exampleVi": "Mình mệt sau giờ học.",
+      "synonyms": []
+    },
+    {
+      "term": "hungry",
+      "phonetic": "/ˈhʌŋɡri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đói",
+      "meaningEn": "wanting to eat",
+      "example": "I'm hungry. Can I eat now?",
+      "exampleVi": "Con đói. Con ăn bây giờ được không ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "thirsty",
+      "phonetic": "/ˈθɜːsti/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khát",
+      "meaningEn": "wanting to drink",
+      "example": "I am thirsty. Can I have water?",
+      "exampleVi": "Con khát. Cho con xin nước được không ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "excited",
+      "phonetic": "/ɪkˈsaɪtɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "háo hức, phấn khích",
+      "meaningEn": "very happy because something good will happen",
+      "example": "I am so excited about my birthday!",
+      "exampleVi": "Mình rất háo hức vì sắp đến sinh nhật!",
+      "synonyms": []
+    },
+    {
+      "term": "bored",
+      "phonetic": "/bɔːd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chán",
+      "meaningEn": "not interested because there is nothing to do",
+      "example": "I am bored. Let's play a game.",
+      "exampleVi": "Mình chán quá. Mình chơi một trò nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "smile",
+      "phonetic": "/smaɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mỉm cười",
+      "meaningEn": "to make a happy face with your mouth",
+      "example": "Smile for the photo!",
+      "exampleVi": "Cười lên để chụp ảnh nào!",
+      "synonyms": []
+    },
+    {
+      "term": "cry",
+      "phonetic": "/kraɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khóc",
+      "meaningEn": "to have tears coming from your eyes",
+      "example": "The baby cries at night.",
+      "exampleVi": "Em bé khóc vào ban đêm.",
+      "synonyms": []
+    },
+    {
+      "term": "sunny",
+      "phonetic": "/ˈsʌni/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có nắng, nắng",
+      "meaningEn": "with a lot of bright sunshine",
+      "example": "It is sunny today.",
+      "exampleVi": "Hôm nay trời nắng.",
+      "synonyms": []
+    },
+    {
+      "term": "rainy",
+      "phonetic": "/ˈreɪni/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có mưa, mưa nhiều",
+      "meaningEn": "with a lot of rain",
+      "example": "I stay home on rainy days.",
+      "exampleVi": "Mình ở nhà vào những ngày mưa.",
+      "synonyms": [
+        "wet"
+      ]
+    },
+    {
+      "term": "cloudy",
+      "phonetic": "/ˈklaʊdi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhiều mây",
+      "meaningEn": "with many clouds in the sky",
+      "example": "It is cloudy this morning.",
+      "exampleVi": "Sáng nay trời nhiều mây.",
+      "synonyms": []
+    },
+    {
+      "term": "windy",
+      "phonetic": "/ˈwɪndi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhiều gió, có gió",
+      "meaningEn": "with a lot of wind",
+      "example": "It is windy. Let's fly a kite!",
+      "exampleVi": "Trời có gió. Mình đi thả diều nhé!",
+      "synonyms": []
+    },
+    {
+      "term": "hot",
+      "phonetic": "/hɒt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nóng",
+      "meaningEn": "having a high temperature",
+      "example": "It is very hot in summer.",
+      "exampleVi": "Mùa hè trời rất nóng.",
+      "synonyms": []
+    },
+    {
+      "term": "cold",
+      "phonetic": "/kəʊld/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lạnh",
+      "meaningEn": "having a low temperature",
+      "example": "It is cold today. Wear a coat.",
+      "exampleVi": "Hôm nay trời lạnh. Con mặc áo khoác vào nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "rainbow",
+      "phonetic": "/ˈreɪnbəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cầu vồng",
+      "meaningEn": "a curve of colours in the sky after rain",
+      "example": "Look! There is a rainbow!",
+      "exampleVi": "Nhìn kìa! Có cầu vồng!",
+      "synonyms": []
+    },
+    {
+      "term": "umbrella",
+      "phonetic": "/ʌmˈbrelə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái ô, cái dù",
+      "meaningEn": "a thing you hold over your head in the rain",
+      "example": "Take your umbrella. It's raining.",
+      "exampleVi": "Mang ô theo con nhé. Trời đang mưa.",
+      "synonyms": []
+    },
+    {
+      "term": "weather",
+      "phonetic": "/ˈweðə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời tiết",
+      "meaningEn": "how hot, cold, sunny or rainy it is outside",
+      "example": "What is the weather like today?",
+      "exampleVi": "Hôm nay thời tiết thế nào?",
+      "synonyms": []
+    }
+  ]
+}

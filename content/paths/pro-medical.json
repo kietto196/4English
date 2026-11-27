@@ -1,0 +1,32 @@
+{
+  "slug": "pro-medical",
+  "title": "Chuyên ngành Y khoa",
+  "exam": "Chuyên ngành",
+  "group": "WORK",
+  "difficulty": 4,
+  "description": "Tiếng Anh y khoa: giải phẫu, triệu chứng, bệnh viện, điều trị, điều dưỡng và xét nghiệm.",
+  "levelFrom": "B1",
+  "levelTo": "B2",
+  "emoji": "🩺",
+  "order": 53,
+  "stages": [
+    {
+      "title": "Cơ thể & bệnh",
+      "targetLevel": "B1",
+      "decks": [
+        "med-anatomy",
+        "med-symptoms-diseases",
+        "med-hospital"
+      ]
+    },
+    {
+      "title": "Điều trị & chăm sóc",
+      "targetLevel": "B2",
+      "decks": [
+        "med-treatment-drugs",
+        "med-nursing-care",
+        "med-lab-tests"
+      ]
+    }
+  ]
+}

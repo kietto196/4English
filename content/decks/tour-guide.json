@@ -1,0 +1,249 @@
+{
+  "slug": "tour-guide",
+  "title": "Du lịch: Hướng dẫn viên",
+  "description": "Từ vựng tiếng Anh cho hướng dẫn viên du lịch: lịch trình, điểm tham quan, di sản và chăm sóc đoàn khách.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Du lịch",
+  "emoji": "🗺️",
+  "words": [
+    {
+      "term": "itinerary",
+      "phonetic": "/aɪˈtɪnərəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lịch trình chuyến đi",
+      "meaningEn": "a detailed plan of a trip",
+      "example": "Our itinerary includes two days in Hoi An and one day in Hue.",
+      "exampleVi": "Lịch trình gồm hai ngày ở Hội An và một ngày ở Huế.",
+      "synonyms": [
+        "schedule",
+        "route"
+      ]
+    },
+    {
+      "term": "breathtaking",
+      "phonetic": "/ˈbreθteɪkɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đẹp ngoạn mục",
+      "meaningEn": "extremely beautiful or exciting",
+      "example": "The view from the top of Fansipan is breathtaking.",
+      "exampleVi": "Khung cảnh từ đỉnh Fansipan đẹp ngoạn mục.",
+      "synonyms": [
+        "stunning",
+        "spectacular"
+      ]
+    },
+    {
+      "term": "landmark",
+      "phonetic": "/ˈlændmɑːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "địa danh, công trình nổi bật",
+      "meaningEn": "a famous building or place that is easy to recognise",
+      "example": "The Japanese Covered Bridge is the most famous landmark in Hoi An.",
+      "exampleVi": "Chùa Cầu là địa danh nổi tiếng nhất ở Hội An.",
+      "synonyms": [
+        "sight"
+      ]
+    },
+    {
+      "term": "souvenir",
+      "phonetic": "/ˌsuːvəˈnɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quà lưu niệm",
+      "meaningEn": "something you buy to remember a place you visited",
+      "example": "You can buy silk lanterns as souvenirs at the night market.",
+      "exampleVi": "Quý khách có thể mua đèn lồng lụa làm quà lưu niệm ở chợ đêm.",
+      "synonyms": [
+        "keepsake",
+        "memento"
+      ]
+    },
+    {
+      "term": "dynasty",
+      "phonetic": "/ˈdɪnəsti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "triều đại",
+      "meaningEn": "a series of rulers from the same family",
+      "example": "The Nguyen dynasty built the Imperial City in Hue.",
+      "exampleVi": "Triều Nguyễn đã xây dựng Đại Nội ở Huế.",
+      "synonyms": []
+    },
+    {
+      "term": "excursion",
+      "phonetic": "/ɪkˈskɜːʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến tham quan ngắn",
+      "meaningEn": "a short trip made for pleasure, often by a group",
+      "example": "Tomorrow there is an optional excursion to the Cu Chi Tunnels.",
+      "exampleVi": "Ngày mai có chuyến tham quan tự chọn đến địa đạo Củ Chi.",
+      "synonyms": [
+        "outing",
+        "day trip"
+      ]
+    },
+    {
+      "term": "monument",
+      "phonetic": "/ˈmɒnjumənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tượng đài, công trình kỷ niệm",
+      "meaningEn": "a statue or building built to remember a person or event",
+      "example": "The monument in the square honours the heroes of the city.",
+      "exampleVi": "Tượng đài ở quảng trường tưởng nhớ các anh hùng của thành phố.",
+      "synonyms": [
+        "memorial"
+      ]
+    },
+    {
+      "term": "optional",
+      "phonetic": "/ˈɒpʃənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tự chọn, không bắt buộc",
+      "meaningEn": "that you can choose to do or not",
+      "example": "The kayaking activity is optional and costs extra.",
+      "exampleVi": "Hoạt động chèo thuyền kayak là tự chọn và tính thêm phí.",
+      "synonyms": [
+        "voluntary"
+      ]
+    },
+    {
+      "term": "meeting point",
+      "phonetic": "/ˈmiːtɪŋ pɔɪnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm tập trung",
+      "meaningEn": "a place where people agree to meet",
+      "example": "If you get lost, please go back to the meeting point by the gate.",
+      "exampleVi": "Nếu bị lạc, vui lòng quay lại điểm tập trung cạnh cổng.",
+      "synonyms": []
+    },
+    {
+      "term": "brochure",
+      "phonetic": "/ˈbrəʊʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tờ giới thiệu, sách quảng cáo",
+      "meaningEn": "a thin book with pictures and information about a place or service",
+      "example": "The brochure shows all the tours we offer this summer.",
+      "exampleVi": "Tờ giới thiệu liệt kê mọi tour chúng tôi có vào mùa hè này.",
+      "synonyms": [
+        "leaflet",
+        "pamphlet"
+      ]
+    },
+    {
+      "term": "local",
+      "phonetic": "/ˈləʊkl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "địa phương",
+      "meaningEn": "belonging to the area where you are",
+      "example": "Let's try some local food at this family restaurant.",
+      "exampleVi": "Mình cùng thử vài món ăn địa phương ở quán gia đình này nhé.",
+      "synonyms": [
+        "regional"
+      ]
+    },
+    {
+      "term": "guided tour",
+      "phonetic": "/ˌɡaɪdɪd ˈtʊə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến tham quan có hướng dẫn viên",
+      "meaningEn": "a visit to a place with a person who explains things",
+      "example": "The museum offers a free guided tour in English every morning.",
+      "exampleVi": "Bảo tàng có tour tham quan miễn phí với hướng dẫn tiếng Anh mỗi sáng.",
+      "synonyms": []
+    },
+    {
+      "term": "scenery",
+      "phonetic": "/ˈsiːnəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phong cảnh",
+      "meaningEn": "the natural beauty of an area, such as mountains and rivers",
+      "example": "The scenery in Ha Giang is amazing, so get your cameras ready.",
+      "exampleVi": "Phong cảnh ở Hà Giang tuyệt đẹp, nên hãy chuẩn bị máy ảnh.",
+      "synonyms": [
+        "landscape",
+        "view"
+      ]
+    },
+    {
+      "term": "commentary",
+      "phonetic": "/ˈkɒməntri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phần thuyết minh",
+      "meaningEn": "a spoken description of what people are seeing",
+      "example": "The guide gives a commentary in English during the boat trip.",
+      "exampleVi": "Hướng dẫn viên thuyết minh bằng tiếng Anh suốt chuyến đi thuyền.",
+      "synonyms": [
+        "narration"
+      ]
+    },
+    {
+      "term": "admission fee",
+      "phonetic": "/ədˈmɪʃn fiː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phí vào cửa",
+      "meaningEn": "the money you pay to enter a place",
+      "example": "The admission fee is included in the price of the tour.",
+      "exampleVi": "Phí vào cửa đã bao gồm trong giá tour.",
+      "synonyms": [
+        "entrance fee"
+      ]
+    },
+    {
+      "term": "ancient",
+      "phonetic": "/ˈeɪnʃənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cổ, cổ xưa",
+      "meaningEn": "very old, from a long time ago",
+      "example": "This ancient town has houses that are over 200 years old.",
+      "exampleVi": "Phố cổ này có những ngôi nhà hơn 200 năm tuổi.",
+      "synonyms": [
+        "old"
+      ]
+    },
+    {
+      "term": "homestay",
+      "phonetic": "/ˈhəʊmsteɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà dân cho khách ở",
+      "meaningEn": "a stay in the home of a local family",
+      "example": "Tonight we will sleep at a homestay in a Thai village.",
+      "exampleVi": "Tối nay chúng ta sẽ ngủ ở một homestay trong bản người Thái.",
+      "synonyms": []
+    },
+    {
+      "term": "traditional",
+      "phonetic": "/trəˈdɪʃənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "truyền thống",
+      "meaningEn": "following customs that have existed for a long time",
+      "example": "In the evening, we will watch a traditional water puppet show.",
+      "exampleVi": "Buổi tối, chúng ta sẽ xem múa rối nước truyền thống.",
+      "synonyms": [
+        "customary"
+      ]
+    },
+    {
+      "term": "headcount",
+      "phonetic": "/ˈhedkaʊnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc điểm danh, đếm số người",
+      "meaningEn": "the act of counting how many people are present",
+      "example": "I will do a quick headcount before the bus leaves.",
+      "exampleVi": "Tôi sẽ điểm danh nhanh trước khi xe chạy.",
+      "synonyms": [
+        "roll call"
+      ]
+    },
+    {
+      "term": "highlight",
+      "phonetic": "/ˈhaɪlaɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm nhấn, phần hấp dẫn nhất",
+      "meaningEn": "the best or most exciting part of something",
+      "example": "The highlight of the trip was the sunset cruise on the river.",
+      "exampleVi": "Điểm nhấn của chuyến đi là chuyến du thuyền ngắm hoàng hôn trên sông.",
+      "synonyms": [
+        "high point"
+      ]
+    }
+  ]
+}

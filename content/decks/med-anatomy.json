@@ -1,0 +1,222 @@
+{
+  "slug": "med-anatomy",
+  "title": "Y khoa: Giải phẫu cơ thể",
+  "description": "Từ vựng tiếng Anh về xương, cơ quan nội tạng và các hệ cơ thể dành cho sinh viên và nhân viên y tế.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Y khoa",
+  "emoji": "🫀",
+  "words": [
+    {
+      "term": "skull",
+      "phonetic": "/skʌl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hộp sọ",
+      "meaningEn": "the bone structure that forms the head",
+      "example": "The helmet protected his skull when he fell off the motorbike.",
+      "exampleVi": "Chiếc mũ bảo hiểm đã bảo vệ hộp sọ của anh ấy khi anh ngã xe máy.",
+      "synonyms": [
+        "cranium"
+      ]
+    },
+    {
+      "term": "spine",
+      "phonetic": "/spaɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cột sống",
+      "meaningEn": "the row of bones down the middle of the back",
+      "example": "Sitting badly at a desk all day can hurt your spine.",
+      "exampleVi": "Ngồi sai tư thế ở bàn làm việc cả ngày có thể gây hại cho cột sống.",
+      "synonyms": [
+        "backbone"
+      ]
+    },
+    {
+      "term": "rib",
+      "phonetic": "/rɪb/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xương sườn",
+      "meaningEn": "one of the curved bones around the chest",
+      "example": "The X-ray showed that two of his ribs were cracked.",
+      "exampleVi": "Phim chụp cho thấy hai xương sườn của anh ấy bị rạn.",
+      "synonyms": []
+    },
+    {
+      "term": "lung",
+      "phonetic": "/lʌŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phổi",
+      "meaningEn": "one of the two organs in the chest used for breathing",
+      "example": "Smoking seriously damages the lungs over time.",
+      "exampleVi": "Hút thuốc lá làm tổn hại nghiêm trọng phổi theo thời gian.",
+      "synonyms": []
+    },
+    {
+      "term": "liver",
+      "phonetic": "/ˈlɪvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gan",
+      "meaningEn": "the large organ that cleans the blood",
+      "example": "Drinking too much alcohol can damage your liver.",
+      "exampleVi": "Uống quá nhiều rượu bia có thể làm tổn thương gan.",
+      "synonyms": []
+    },
+    {
+      "term": "kidney",
+      "phonetic": "/ˈkɪdni/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thận",
+      "meaningEn": "one of two organs that remove waste from the blood and make urine",
+      "example": "Drinking enough water helps your kidneys work well.",
+      "exampleVi": "Uống đủ nước giúp thận của bạn hoạt động tốt.",
+      "synonyms": []
+    },
+    {
+      "term": "intestine",
+      "phonetic": "/ɪnˈtestɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ruột",
+      "meaningEn": "the long tube that carries food from the stomach",
+      "example": "Food passes from the stomach into the small intestine.",
+      "exampleVi": "Thức ăn đi từ dạ dày xuống ruột non.",
+      "synonyms": [
+        "bowel",
+        "gut"
+      ]
+    },
+    {
+      "term": "muscle",
+      "phonetic": "/ˈmʌsl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ, bắp thịt",
+      "meaningEn": "body tissue that contracts to produce movement",
+      "example": "Stretching before running helps prevent muscle injuries.",
+      "exampleVi": "Giãn cơ trước khi chạy giúp ngăn ngừa chấn thương cơ.",
+      "synonyms": []
+    },
+    {
+      "term": "joint",
+      "phonetic": "/dʒɔɪnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khớp",
+      "meaningEn": "a place where two bones meet",
+      "example": "Older patients often complain of pain in their joints.",
+      "exampleVi": "Bệnh nhân lớn tuổi thường kêu đau các khớp.",
+      "synonyms": []
+    },
+    {
+      "term": "vein",
+      "phonetic": "/veɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tĩnh mạch",
+      "meaningEn": "a blood vessel that carries blood back to the heart",
+      "example": "The nurse found a good vein on the back of my hand.",
+      "exampleVi": "Điều dưỡng tìm được một tĩnh mạch tốt ở mu bàn tay tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "artery",
+      "phonetic": "/ˈɑːtəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "động mạch",
+      "meaningEn": "a blood vessel that carries blood away from the heart",
+      "example": "Fatty food can slowly block the arteries.",
+      "exampleVi": "Đồ ăn nhiều mỡ có thể làm tắc động mạch dần dần.",
+      "synonyms": []
+    },
+    {
+      "term": "nerve",
+      "phonetic": "/nɜːv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dây thần kinh",
+      "meaningEn": "a fibre that carries messages between the brain and the body",
+      "example": "The accident damaged a nerve in her left arm.",
+      "exampleVi": "Vụ tai nạn làm tổn thương một dây thần kinh ở cánh tay trái của cô ấy.",
+      "synonyms": []
+    },
+    {
+      "term": "circulate",
+      "phonetic": "/ˈsɜːkjəleɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tuần hoàn, lưu thông",
+      "meaningEn": "to move around continuously inside a system",
+      "example": "The heart pumps blood so that it circulates around the body.",
+      "exampleVi": "Tim bơm máu để máu tuần hoàn khắp cơ thể.",
+      "synonyms": [
+        "flow"
+      ]
+    },
+    {
+      "term": "bladder",
+      "phonetic": "/ˈblædə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bàng quang",
+      "meaningEn": "the organ that stores urine",
+      "example": "Drink some water so your bladder is full before the scan.",
+      "exampleVi": "Hãy uống chút nước để bàng quang đầy trước khi siêu âm.",
+      "synonyms": []
+    },
+    {
+      "term": "pelvis",
+      "phonetic": "/ˈpelvɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xương chậu",
+      "meaningEn": "the wide bones at the bottom of the spine that join the legs",
+      "example": "She broke her pelvis in a traffic accident.",
+      "exampleVi": "Cô ấy bị gãy xương chậu trong một vụ tai nạn giao thông.",
+      "synonyms": []
+    },
+    {
+      "term": "abdomen",
+      "phonetic": "/ˈæbdəmən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bụng, ổ bụng",
+      "meaningEn": "the front part of the body between the chest and the hips",
+      "example": "The doctor pressed gently on the patient's abdomen.",
+      "exampleVi": "Bác sĩ ấn nhẹ lên bụng của bệnh nhân.",
+      "synonyms": [
+        "belly"
+      ]
+    },
+    {
+      "term": "tissue",
+      "phonetic": "/ˈtɪʃuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mô (cơ thể)",
+      "meaningEn": "a group of similar cells forming part of the body",
+      "example": "Burns can destroy the tissue under the skin.",
+      "exampleVi": "Bỏng có thể phá huỷ mô dưới da.",
+      "synonyms": []
+    },
+    {
+      "term": "organ",
+      "phonetic": "/ˈɔːɡən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ quan, nội tạng",
+      "meaningEn": "a part of the body with a particular job, such as the heart",
+      "example": "The heart is the organ that pumps blood.",
+      "exampleVi": "Tim là cơ quan bơm máu.",
+      "synonyms": []
+    },
+    {
+      "term": "digestive",
+      "phonetic": "/daɪˈdʒestɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) tiêu hoá",
+      "meaningEn": "relating to breaking down food in the body",
+      "example": "Eating too fast can cause digestive problems.",
+      "exampleVi": "Ăn quá nhanh có thể gây ra các vấn đề về tiêu hoá.",
+      "synonyms": []
+    },
+    {
+      "term": "respiratory",
+      "phonetic": "/rəˈspɪrətri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) hô hấp",
+      "meaningEn": "relating to breathing",
+      "example": "Air pollution in big cities causes many respiratory diseases.",
+      "exampleVi": "Ô nhiễm không khí ở các thành phố lớn gây ra nhiều bệnh hô hấp.",
+      "synonyms": []
+    }
+  ]
+}

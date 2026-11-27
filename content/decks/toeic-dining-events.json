@@ -1,0 +1,251 @@
+{
+  "slug": "toeic-dining-events",
+  "title": "TOEIC: Ăn uống & sự kiện",
+  "description": "Từ vựng TOEIC về nhà hàng, tiệc chiêu đãi, hội nghị và tổ chức sự kiện công ty.",
+  "category": "TOEIC",
+  "level": "TOEIC 750",
+  "topic": "Sự kiện",
+  "emoji": "🍽️",
+  "words": [
+    {
+      "term": "catering",
+      "phonetic": "/ˈkeɪtərɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dịch vụ cung cấp đồ ăn uống",
+      "meaningEn": "the work of providing food and drinks for events",
+      "example": "Who is handling the catering for the year-end party?",
+      "exampleVi": "Ai đang phụ trách đồ ăn uống cho tiệc tất niên?",
+      "synonyms": []
+    },
+    {
+      "term": "venue",
+      "phonetic": "/ˈvenjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "địa điểm tổ chức",
+      "meaningEn": "the place where an event happens",
+      "example": "The hotel ballroom is the perfect venue for the conference.",
+      "exampleVi": "Phòng tiệc của khách sạn là địa điểm lý tưởng cho hội nghị.",
+      "synonyms": [
+        "location",
+        "site"
+      ]
+    },
+    {
+      "term": "banquet",
+      "phonetic": "/ˈbæŋkwɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiệc lớn, yến tiệc",
+      "meaningEn": "a large formal meal for many people",
+      "example": "The awards banquet will be held on Saturday evening.",
+      "exampleVi": "Tiệc trao giải sẽ được tổ chức vào tối thứ Bảy.",
+      "synonyms": [
+        "feast",
+        "dinner"
+      ]
+    },
+    {
+      "term": "appetizer",
+      "phonetic": "/ˈæpɪtaɪzə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "món khai vị",
+      "meaningEn": "a small dish eaten before the main meal",
+      "example": "We ordered fresh spring rolls as an appetizer.",
+      "exampleVi": "Chúng tôi gọi gỏi cuốn làm món khai vị.",
+      "synonyms": [
+        "starter"
+      ]
+    },
+    {
+      "term": "beverage",
+      "phonetic": "/ˈbevərɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ uống",
+      "meaningEn": "a drink of any kind except water",
+      "example": "Hot and cold beverages are served in the lobby.",
+      "exampleVi": "Đồ uống nóng và lạnh được phục vụ ở sảnh.",
+      "synonyms": [
+        "drink"
+      ]
+    },
+    {
+      "term": "host",
+      "phonetic": "/həʊst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tổ chức, đăng cai",
+      "meaningEn": "to organize an event and invite guests",
+      "example": "Our company hosts a dinner for clients every December.",
+      "exampleVi": "Công ty chúng tôi tổ chức tiệc tối cho khách hàng vào mỗi tháng Mười Hai.",
+      "synonyms": [
+        "organize",
+        "hold"
+      ]
+    },
+    {
+      "term": "attendee",
+      "phonetic": "/ˌætenˈdiː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người tham dự",
+      "meaningEn": "a person who goes to a meeting or event",
+      "example": "Each attendee will receive a name badge at the entrance.",
+      "exampleVi": "Mỗi người tham dự sẽ nhận một thẻ tên ở lối vào.",
+      "synonyms": [
+        "participant",
+        "guest"
+      ]
+    },
+    {
+      "term": "register",
+      "phonetic": "/ˈredʒɪstə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đăng ký",
+      "meaningEn": "to put your name on an official list to take part in something",
+      "example": "Please register online before 15 May to get a seat.",
+      "exampleVi": "Vui lòng đăng ký trực tuyến trước ngày 15 tháng 5 để có chỗ ngồi.",
+      "synonyms": [
+        "sign up",
+        "enrol"
+      ]
+    },
+    {
+      "term": "cuisine",
+      "phonetic": "/kwɪˈziːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ẩm thực",
+      "meaningEn": "a style of cooking from a country or region",
+      "example": "The restaurant is famous for its traditional Hue cuisine.",
+      "exampleVi": "Nhà hàng nổi tiếng với ẩm thực Huế truyền thống.",
+      "synonyms": [
+        "cooking"
+      ]
+    },
+    {
+      "term": "buffet",
+      "phonetic": "/ˈbʊfeɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiệc tự chọn, buffet",
+      "meaningEn": "a meal where guests serve themselves from many dishes",
+      "example": "Breakfast is a buffet with both Asian and Western dishes.",
+      "exampleVi": "Bữa sáng là tiệc buffet với cả món Á lẫn món Âu.",
+      "synonyms": []
+    },
+    {
+      "term": "dietary",
+      "phonetic": "/ˈdaɪətəri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) chế độ ăn uống",
+      "meaningEn": "connected with the food a person eats or cannot eat",
+      "example": "Please tell us about any dietary needs, such as vegetarian meals.",
+      "exampleVi": "Vui lòng cho chúng tôi biết các yêu cầu về ăn uống, ví dụ như món chay.",
+      "synonyms": []
+    },
+    {
+      "term": "reception",
+      "phonetic": "/rɪˈsepʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiệc chiêu đãi",
+      "meaningEn": "a formal party to welcome someone or celebrate something",
+      "example": "A welcome reception will follow the opening speech.",
+      "exampleVi": "Tiệc chào mừng sẽ diễn ra sau bài phát biểu khai mạc.",
+      "synonyms": [
+        "party",
+        "gathering"
+      ]
+    },
+    {
+      "term": "keynote speaker",
+      "phonetic": "/ˌkiːnəʊt ˈspiːkə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "diễn giả chính",
+      "meaningEn": "the main speaker at a conference or event",
+      "example": "The keynote speaker talked about the future of online shopping.",
+      "exampleVi": "Diễn giả chính nói về tương lai của mua sắm trực tuyến.",
+      "synonyms": [
+        "main speaker"
+      ]
+    },
+    {
+      "term": "refreshments",
+      "phonetic": "/rɪˈfreʃmənts/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ ăn nhẹ và nước uống",
+      "meaningEn": "light food and drinks served at a meeting or event",
+      "example": "Light refreshments will be served during the break.",
+      "exampleVi": "Đồ ăn nhẹ và nước uống sẽ được phục vụ trong giờ giải lao.",
+      "synonyms": [
+        "snacks"
+      ]
+    },
+    {
+      "term": "gratuity",
+      "phonetic": "/ɡrəˈtjuːəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền boa, tiền phục vụ",
+      "meaningEn": "extra money given to a waiter for good service",
+      "example": "A 10 percent gratuity is added to the bill for large groups.",
+      "exampleVi": "Hoá đơn của nhóm đông khách được cộng thêm 10% tiền phục vụ.",
+      "synonyms": [
+        "tip",
+        "service charge"
+      ]
+    },
+    {
+      "term": "seating",
+      "phonetic": "/ˈsiːtɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chỗ ngồi",
+      "meaningEn": "the seats in a place or the way they are arranged",
+      "example": "Seating is limited, so please arrive early.",
+      "exampleVi": "Số chỗ ngồi có hạn, vì vậy vui lòng đến sớm.",
+      "synonyms": []
+    },
+    {
+      "term": "anniversary",
+      "phonetic": "/ˌænɪˈvɜːsəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lễ kỷ niệm, ngày kỷ niệm",
+      "meaningEn": "a date that is remembered because something happened on it in an earlier year",
+      "example": "The firm is celebrating its tenth anniversary with a party for all staff.",
+      "exampleVi": "Công ty đang kỷ niệm 10 năm thành lập bằng một bữa tiệc cho toàn thể nhân viên.",
+      "synonyms": []
+    },
+    {
+      "term": "organize",
+      "phonetic": "/ˈɔːɡənaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tổ chức, sắp xếp",
+      "meaningEn": "to plan and arrange an event",
+      "example": "She organized a farewell lunch for her manager.",
+      "exampleVi": "Cô ấy tổ chức một bữa trưa chia tay cho quản lý của mình.",
+      "synonyms": [
+        "arrange",
+        "plan"
+      ]
+    },
+    {
+      "term": "in advance",
+      "phonetic": "/ɪn ədˈvɑːns/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "trước, sớm",
+      "meaningEn": "before a particular time or event",
+      "example": "It is better to book a table in advance on weekends.",
+      "exampleVi": "Vào cuối tuần, tốt hơn là nên đặt bàn trước.",
+      "synonyms": [
+        "beforehand",
+        "ahead of time"
+      ]
+    },
+    {
+      "term": "gala",
+      "phonetic": "/ˈɡɑːlə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dạ tiệc, buổi lễ trang trọng",
+      "meaningEn": "a special public celebration or performance, often to raise money",
+      "example": "The charity gala raised over 500 million dong for local schools.",
+      "exampleVi": "Buổi dạ tiệc từ thiện đã quyên góp được hơn 500 triệu đồng cho các trường học địa phương.",
+      "synonyms": [
+        "celebration",
+        "festival"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "slug": "it-data-ai",
+  "title": "CNTT: Dữ liệu & trí tuệ nhân tạo",
+  "description": "Từ vựng về cơ sở dữ liệu, phân tích dữ liệu, học máy và các ứng dụng trí tuệ nhân tạo.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "CNTT",
+  "emoji": "🤖",
+  "words": [
+    {
+      "term": "dataset",
+      "phonetic": "/ˈdeɪtəset/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tập dữ liệu",
+      "meaningEn": "a collection of related data",
+      "example": "The team collected a dataset of ten thousand Vietnamese product reviews.",
+      "exampleVi": "Nhóm đã thu thập một tập dữ liệu gồm mười nghìn đánh giá sản phẩm bằng tiếng Việt.",
+      "synonyms": [
+        "data collection"
+      ]
+    },
+    {
+      "term": "database",
+      "phonetic": "/ˈdeɪtəbeɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ sở dữ liệu",
+      "meaningEn": "an organised store of data on a computer",
+      "example": "All customer orders are saved in the database.",
+      "exampleVi": "Mọi đơn hàng của khách đều được lưu trong cơ sở dữ liệu.",
+      "synonyms": []
+    },
+    {
+      "term": "query",
+      "phonetic": "/ˈkwɪəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "truy vấn",
+      "meaningEn": "a request for specific data from a database",
+      "example": "This query returns all orders from last month.",
+      "exampleVi": "Truy vấn này trả về tất cả đơn hàng của tháng trước.",
+      "synonyms": [
+        "request"
+      ]
+    },
+    {
+      "term": "big data",
+      "phonetic": "/ˌbɪɡ ˈdeɪtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dữ liệu lớn",
+      "meaningEn": "extremely large amounts of data that need special tools",
+      "example": "E-commerce companies use big data to suggest products to each shopper.",
+      "exampleVi": "Các công ty thương mại điện tử dùng dữ liệu lớn để gợi ý sản phẩm cho từng người mua.",
+      "synonyms": []
+    },
+    {
+      "term": "machine learning",
+      "phonetic": "/məˈʃiːn ˈlɜːnɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "học máy",
+      "meaningEn": "a way for computers to learn from data without fixed rules",
+      "example": "Banks use machine learning to spot unusual card payments.",
+      "exampleVi": "Các ngân hàng dùng học máy để phát hiện các giao dịch thẻ bất thường.",
+      "synonyms": []
+    },
+    {
+      "term": "artificial intelligence",
+      "phonetic": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trí tuệ nhân tạo",
+      "meaningEn": "computer systems that can do tasks needing human intelligence",
+      "example": "Artificial intelligence can now translate Vietnamese into English quite well.",
+      "exampleVi": "Trí tuệ nhân tạo giờ đây có thể dịch tiếng Việt sang tiếng Anh khá tốt.",
+      "synonyms": [
+        "AI"
+      ]
+    },
+    {
+      "term": "model",
+      "phonetic": "/ˈmɒdl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mô hình",
+      "meaningEn": "a program trained on data to make predictions",
+      "example": "The model guesses house prices based on size and location.",
+      "exampleVi": "Mô hình dự đoán giá nhà dựa trên diện tích và vị trí.",
+      "synonyms": []
+    },
+    {
+      "term": "train",
+      "phonetic": "/treɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "huấn luyện",
+      "meaningEn": "to teach a model using examples",
+      "example": "We trained the model on photos of rice plants to find diseases.",
+      "exampleVi": "Chúng tôi đã huấn luyện mô hình bằng ảnh cây lúa để phát hiện bệnh.",
+      "synonyms": [
+        "teach"
+      ]
+    },
+    {
+      "term": "accuracy",
+      "phonetic": "/ˈækjərəsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "độ chính xác",
+      "meaningEn": "how often results are correct",
+      "example": "The new model reached an accuracy of ninety-five percent.",
+      "exampleVi": "Mô hình mới đạt độ chính xác chín mươi lăm phần trăm.",
+      "synonyms": [
+        "precision",
+        "correctness"
+      ]
+    },
+    {
+      "term": "predict",
+      "phonetic": "/prɪˈdɪkt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "dự đoán",
+      "meaningEn": "to say what will happen in the future",
+      "example": "The system predicts which customers are likely to cancel.",
+      "exampleVi": "Hệ thống dự đoán những khách hàng nào có khả năng hủy dịch vụ.",
+      "synonyms": [
+        "forecast"
+      ]
+    },
+    {
+      "term": "visualisation",
+      "phonetic": "/ˌvɪʒuəlaɪˈzeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trực quan hóa",
+      "meaningEn": "showing data as charts or pictures",
+      "example": "A clear visualisation helps managers understand the numbers quickly.",
+      "exampleVi": "Một biểu đồ trực quan hóa rõ ràng giúp quản lý hiểu nhanh các con số.",
+      "synonyms": [
+        "chart"
+      ]
+    },
+    {
+      "term": "statistics",
+      "phonetic": "/stəˈtɪstɪks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thống kê",
+      "meaningEn": "the science of collecting and studying numbers",
+      "example": "You need basic statistics to become a data analyst.",
+      "exampleVi": "Bạn cần kiến thức thống kê cơ bản để trở thành chuyên viên phân tích dữ liệu.",
+      "synonyms": []
+    },
+    {
+      "term": "automate",
+      "phonetic": "/ˈɔːtəmeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tự động hóa",
+      "meaningEn": "to make a process work by itself without people",
+      "example": "We automated the monthly report, so nobody copies numbers by hand now.",
+      "exampleVi": "Chúng tôi đã tự động hóa báo cáo hằng tháng nên giờ không ai phải chép số liệu bằng tay.",
+      "synonyms": [
+        "mechanise"
+      ]
+    },
+    {
+      "term": "pattern",
+      "phonetic": "/ˈpætn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quy luật, mẫu hình",
+      "meaningEn": "a regular way in which something happens",
+      "example": "The data shows a clear pattern: sales rise before Tet every year.",
+      "exampleVi": "Dữ liệu cho thấy một quy luật rõ ràng: doanh số tăng trước Tết mỗi năm.",
+      "synonyms": [
+        "trend"
+      ]
+    },
+    {
+      "term": "anomaly",
+      "phonetic": "/əˈnɒməli/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm bất thường",
+      "meaningEn": "something that is different from what is normal",
+      "example": "The system flagged an anomaly when one shop reported ten times its usual sales.",
+      "exampleVi": "Hệ thống đánh dấu một điểm bất thường khi một cửa hàng báo doanh số gấp mười lần bình thường.",
+      "synonyms": [
+        "outlier",
+        "irregularity"
+      ]
+    },
+    {
+      "term": "neural network",
+      "phonetic": "/ˌnjʊərəl ˈnetwɜːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mạng nơ-ron",
+      "meaningEn": "a computer system modelled on the human brain",
+      "example": "A neural network can recognise faces in photos.",
+      "exampleVi": "Mạng nơ-ron có thể nhận diện khuôn mặt trong ảnh.",
+      "synonyms": []
+    },
+    {
+      "term": "chatbot",
+      "phonetic": "/ˈtʃætbɒt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trợ lý trò chuyện tự động",
+      "meaningEn": "a program that talks with people by text or voice",
+      "example": "The bank's chatbot answers simple questions at any time of day.",
+      "exampleVi": "Chatbot của ngân hàng trả lời các câu hỏi đơn giản vào bất kỳ giờ nào.",
+      "synonyms": [
+        "virtual assistant"
+      ]
+    },
+    {
+      "term": "real-time",
+      "phonetic": "/ˌrɪəl ˈtaɪm/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thời gian thực",
+      "meaningEn": "happening or updated immediately",
+      "example": "The ride-hailing app shows the real-time location of your driver.",
+      "exampleVi": "Ứng dụng gọi xe hiển thị vị trí thời gian thực của tài xế.",
+      "synonyms": [
+        "live"
+      ]
+    },
+    {
+      "term": "structured",
+      "phonetic": "/ˈstrʌktʃəd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có cấu trúc",
+      "meaningEn": "organised in a clear, fixed format",
+      "example": "Spreadsheets usually contain structured data in rows and columns.",
+      "exampleVi": "Bảng tính thường chứa dữ liệu có cấu trúc theo hàng và cột.",
+      "synonyms": [
+        "organised"
+      ]
+    },
+    {
+      "term": "extract",
+      "phonetic": "/ɪkˈstrækt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trích xuất",
+      "meaningEn": "to take out specific information from a larger source",
+      "example": "The tool extracts names and phone numbers from scanned forms.",
+      "exampleVi": "Công cụ trích xuất tên và số điện thoại từ các biểu mẫu đã quét.",
+      "synonyms": [
+        "pull out"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "slug": "restaurant-service",
+  "title": "Nhà hàng: Phục vụ",
+  "description": "Từ vựng tiếng Anh cho nhân viên phục vụ nhà hàng: đón khách, nhận món, giới thiệu món và thanh toán.",
+  "category": "PROFESSIONAL",
+  "level": "A2",
+  "topic": "Nhà hàng",
+  "emoji": "🍷",
+  "words": [
+    {
+      "term": "wine list",
+      "phonetic": "/ˈwaɪn lɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "danh sách rượu vang",
+      "meaningEn": "a list of the wines a restaurant sells",
+      "example": "Would you like to see our wine list before ordering?",
+      "exampleVi": "Quý khách có muốn xem danh sách rượu vang trước khi gọi món không ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "menu",
+      "phonetic": "/ˈmenjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thực đơn",
+      "meaningEn": "a list of the food and drinks a restaurant sells",
+      "example": "Here is the menu; today's special is grilled fish.",
+      "exampleVi": "Đây là thực đơn; món đặc biệt hôm nay là cá nướng.",
+      "synonyms": []
+    },
+    {
+      "term": "order",
+      "phonetic": "/ˈɔːdə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gọi món",
+      "meaningEn": "to ask for food or drinks in a restaurant",
+      "example": "Are you ready to order, or do you need a few more minutes?",
+      "exampleVi": "Anh chị đã sẵn sàng gọi món chưa, hay cần thêm vài phút?",
+      "synonyms": []
+    },
+    {
+      "term": "set menu",
+      "phonetic": "/ˌset ˈmenjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thực đơn trọn gói, set ăn",
+      "meaningEn": "a meal with fixed dishes at a fixed price",
+      "example": "Our lunch set menu has three dishes for 150,000 dong.",
+      "exampleVi": "Set ăn trưa của chúng tôi gồm ba món giá 150.000 đồng.",
+      "synonyms": [
+        "fixed menu"
+      ]
+    },
+    {
+      "term": "starter",
+      "phonetic": "/ˈstɑːtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "món khai vị",
+      "meaningEn": "a small dish eaten at the beginning of a meal",
+      "example": "For a starter, we have fresh spring rolls or soup.",
+      "exampleVi": "Món khai vị có gỏi cuốn hoặc súp.",
+      "synonyms": [
+        "appetiser"
+      ]
+    },
+    {
+      "term": "main course",
+      "phonetic": "/ˌmeɪn ˈkɔːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "món chính",
+      "meaningEn": "the largest and most important dish of a meal",
+      "example": "Your main course will be ready in about fifteen minutes.",
+      "exampleVi": "Món chính của quý khách sẽ có trong khoảng mười lăm phút.",
+      "synonyms": [
+        "entrée"
+      ]
+    },
+    {
+      "term": "side dish",
+      "phonetic": "/ˈsaɪd dɪʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "món ăn kèm",
+      "meaningEn": "a small amount of food served with the main dish",
+      "example": "Would you like rice or chips as a side dish?",
+      "exampleVi": "Quý khách muốn cơm hay khoai tây chiên làm món ăn kèm?",
+      "synonyms": [
+        "side"
+      ]
+    },
+    {
+      "term": "bill",
+      "phonetic": "/bɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoá đơn",
+      "meaningEn": "a piece of paper showing how much you must pay",
+      "example": "Excuse me, could we have the bill, please?",
+      "exampleVi": "Xin lỗi, cho chúng tôi xin hoá đơn được không?",
+      "synonyms": [
+        "check"
+      ]
+    },
+    {
+      "term": "tip",
+      "phonetic": "/tɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền boa, tiền típ",
+      "meaningEn": "extra money you give for good service",
+      "example": "The tourists left a generous tip for the friendly staff.",
+      "exampleVi": "Những vị khách du lịch để lại tiền boa hậu hĩnh cho nhân viên thân thiện.",
+      "synonyms": [
+        "gratuity"
+      ]
+    },
+    {
+      "term": "vegetarian",
+      "phonetic": "/ˌvedʒəˈteəriən/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chay, ăn chay",
+      "meaningEn": "without meat or fish",
+      "example": "We have three vegetarian dishes made with tofu and mushrooms.",
+      "exampleVi": "Chúng tôi có ba món chay làm từ đậu phụ và nấm.",
+      "synonyms": [
+        "meat-free"
+      ]
+    },
+    {
+      "term": "walk-in",
+      "phonetic": "/ˈwɔːk ɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khách vãng lai (không đặt trước)",
+      "meaningEn": "a customer who comes without booking a table",
+      "example": "We keep two tables free for walk-ins on busy nights.",
+      "exampleVi": "Chúng tôi để trống hai bàn cho khách vãng lai vào những tối đông khách.",
+      "synonyms": []
+    },
+    {
+      "term": "book a table",
+      "phonetic": "/ˌbʊk ə ˈteɪbl/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đặt bàn",
+      "meaningEn": "to arrange to have a table at a restaurant",
+      "example": "I'd like to book a table for four people at seven tonight.",
+      "exampleVi": "Tôi muốn đặt bàn cho bốn người lúc bảy giờ tối nay.",
+      "synonyms": [
+        "reserve a table"
+      ]
+    },
+    {
+      "term": "serve",
+      "phonetic": "/sɜːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phục vụ, dọn (món) lên",
+      "meaningEn": "to give food or drinks to customers",
+      "example": "We serve breakfast from six to ten every morning.",
+      "exampleVi": "Chúng tôi phục vụ bữa sáng từ sáu đến mười giờ mỗi sáng.",
+      "synonyms": []
+    },
+    {
+      "term": "napkin",
+      "phonetic": "/ˈnæpkɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khăn ăn",
+      "meaningEn": "a piece of cloth or paper for cleaning your mouth and hands",
+      "example": "Fold the napkins neatly and put them next to each plate.",
+      "exampleVi": "Gấp khăn ăn gọn gàng và đặt cạnh mỗi đĩa.",
+      "synonyms": [
+        "serviette"
+      ]
+    },
+    {
+      "term": "cutlery",
+      "phonetic": "/ˈkʌtləri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dao, dĩa, thìa (bộ đồ ăn)",
+      "meaningEn": "knives, forks and spoons used for eating",
+      "example": "Please check that the cutlery is clean before setting the table.",
+      "exampleVi": "Hãy kiểm tra dao dĩa đã sạch trước khi bày bàn.",
+      "synonyms": [
+        "silverware"
+      ]
+    },
+    {
+      "term": "refill",
+      "phonetic": "/ˈriːfɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự rót thêm, ly thêm",
+      "meaningEn": "another serving of a drink in the same glass",
+      "example": "Iced tea refills are free in our restaurant.",
+      "exampleVi": "Trà đá rót thêm được miễn phí ở nhà hàng chúng tôi.",
+      "synonyms": [
+        "top-up"
+      ]
+    },
+    {
+      "term": "takeaway",
+      "phonetic": "/ˈteɪkəweɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ mang đi",
+      "meaningEn": "food you buy at a restaurant and eat somewhere else",
+      "example": "Is this for here or is it a takeaway?",
+      "exampleVi": "Anh dùng tại đây hay mang đi ạ?",
+      "synonyms": [
+        "takeout"
+      ]
+    },
+    {
+      "term": "well done",
+      "phonetic": "/ˌwel ˈdʌn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chín kỹ (thịt)",
+      "meaningEn": "cooked completely, with no pink inside",
+      "example": "How would you like your steak, rare or well done?",
+      "exampleVi": "Quý khách muốn bít tết tái hay chín kỹ ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "clear the table",
+      "phonetic": "/ˌklɪə ðə ˈteɪbl/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "dọn bàn",
+      "meaningEn": "to take away the dirty plates after a meal",
+      "example": "Please clear the table quickly so the next guests can sit down.",
+      "exampleVi": "Hãy dọn bàn nhanh để khách tiếp theo có thể ngồi.",
+      "synonyms": []
+    },
+    {
+      "term": "split the bill",
+      "phonetic": "/ˌsplɪt ðə ˈbɪl/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chia tiền hoá đơn",
+      "meaningEn": "to share the cost of a meal between people",
+      "example": "We'd like to split the bill between the four of us.",
+      "exampleVi": "Chúng tôi muốn chia hoá đơn cho bốn người.",
+      "synonyms": [
+        "go Dutch"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "pro-it",
+  "title": "Chuyên ngành CNTT",
+  "exam": "Chuyên ngành",
+  "group": "WORK",
+  "difficulty": 3,
+  "description": "Từ vựng cho lập trình viên và dân IT: lập trình, mạng, phát triển phần mềm, dữ liệu, bảo mật, Agile.",
+  "levelFrom": "B1",
+  "levelTo": "B2",
+  "emoji": "💻",
+  "order": 52,
+  "stages": [
+    {
+      "title": "Nền tảng",
+      "targetLevel": "B1",
+      "decks": [
+        "it-programming",
+        "it-hardware-networks",
+        "it-workplace-agile"
+      ]
+    },
+    {
+      "title": "Chuyên sâu",
+      "targetLevel": "B2",
+      "decks": [
+        "it-software-development",
+        "it-data-ai",
+        "it-cybersecurity"
+      ]
+    }
+  ]
+}

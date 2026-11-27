@@ -1,0 +1,244 @@
+{
+  "slug": "c1-business-advanced",
+  "title": "C1: Kinh doanh nâng cao",
+  "description": "Từ vựng C1 về tài chính doanh nghiệp, đầu tư, sáp nhập và chiến lược kinh doanh.",
+  "category": "GENERAL",
+  "level": "C1",
+  "topic": "Kinh doanh",
+  "emoji": "🏦",
+  "words": [
+    {
+      "term": "acquisition",
+      "phonetic": "/ˌækwɪˈzɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự mua lại, sự thâu tóm",
+      "meaningEn": "the act of one company buying another",
+      "example": "The acquisition of the startup cost over fifty million dollars.",
+      "exampleVi": "Thương vụ mua lại công ty khởi nghiệp tốn hơn năm mươi triệu đô la.",
+      "synonyms": [
+        "takeover",
+        "purchase"
+      ]
+    },
+    {
+      "term": "merger",
+      "phonetic": "/ˈmɜːdʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự sáp nhập",
+      "meaningEn": "the joining of two companies into one",
+      "example": "The merger of the two banks created the country's largest lender.",
+      "exampleVi": "Việc sáp nhập hai ngân hàng đã tạo ra bên cho vay lớn nhất nước.",
+      "synonyms": [
+        "amalgamation"
+      ]
+    },
+    {
+      "term": "windfall",
+      "phonetic": "/ˈwɪndfɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản lợi bất ngờ",
+      "meaningEn": "an unexpected amount of money that you receive",
+      "example": "Rising oil prices brought a windfall for energy companies.",
+      "exampleVi": "Giá dầu tăng mang lại khoản lợi bất ngờ cho các công ty năng lượng.",
+      "synonyms": [
+        "bonanza"
+      ]
+    },
+    {
+      "term": "liquidity",
+      "phonetic": "/lɪˈkwɪdəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tính thanh khoản",
+      "meaningEn": "the ability to turn assets into cash quickly",
+      "example": "The company faced a liquidity crisis after sales fell sharply.",
+      "exampleVi": "Công ty rơi vào khủng hoảng thanh khoản sau khi doanh số giảm mạnh.",
+      "synonyms": []
+    },
+    {
+      "term": "shareholder",
+      "phonetic": "/ˈʃeəhəʊldə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cổ đông",
+      "meaningEn": "a person who owns shares in a company",
+      "example": "Every shareholder has the right to vote at the annual meeting.",
+      "exampleVi": "Mọi cổ đông đều có quyền biểu quyết tại đại hội thường niên.",
+      "synonyms": [
+        "stockholder"
+      ]
+    },
+    {
+      "term": "speculate",
+      "phonetic": "/ˈspekjuleɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đầu cơ, suy đoán",
+      "meaningEn": "to buy something hoping to sell it later for a profit",
+      "example": "Many people speculate on land, hoping prices will keep rising.",
+      "exampleVi": "Nhiều người đầu cơ đất đai với hy vọng giá sẽ tiếp tục tăng.",
+      "synonyms": [
+        "gamble"
+      ]
+    },
+    {
+      "term": "volatile",
+      "phonetic": "/ˈvɒlətaɪl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "biến động mạnh, bất ổn",
+      "meaningEn": "likely to change suddenly and unpredictably",
+      "example": "Cryptocurrency prices are extremely volatile.",
+      "exampleVi": "Giá tiền điện tử biến động cực kỳ mạnh.",
+      "synonyms": [
+        "unstable",
+        "unpredictable"
+      ]
+    },
+    {
+      "term": "venture capital",
+      "phonetic": "/ˌventʃə ˈkæpɪtl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vốn đầu tư mạo hiểm",
+      "meaningEn": "money invested in new companies with high risk and potential",
+      "example": "The app raised two million dollars in venture capital.",
+      "exampleVi": "Ứng dụng đã huy động được hai triệu đô la vốn đầu tư mạo hiểm.",
+      "synonyms": []
+    },
+    {
+      "term": "bankruptcy",
+      "phonetic": "/ˈbæŋkrʌptsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự phá sản",
+      "meaningEn": "the state of being unable to pay your debts",
+      "example": "The airline filed for bankruptcy during the pandemic.",
+      "exampleVi": "Hãng hàng không đã nộp đơn phá sản trong đại dịch.",
+      "synonyms": [
+        "insolvency"
+      ]
+    },
+    {
+      "term": "monopoly",
+      "phonetic": "/məˈnɒpəli/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự độc quyền",
+      "meaningEn": "complete control of a market by one company",
+      "example": "For years, one company had a monopoly on electricity supply.",
+      "exampleVi": "Trong nhiều năm, một công ty độc quyền cung cấp điện.",
+      "synonyms": []
+    },
+    {
+      "term": "lucrative",
+      "phonetic": "/ˈluːkrətɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sinh lời, béo bở",
+      "meaningEn": "producing a lot of money",
+      "example": "Selling coffee online turned out to be a lucrative business.",
+      "exampleVi": "Bán cà phê trực tuyến hoá ra lại là một công việc kinh doanh béo bở.",
+      "synonyms": [
+        "profitable"
+      ]
+    },
+    {
+      "term": "flagship",
+      "phonetic": "/ˈflæɡʃɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sản phẩm chủ lực, cửa hàng hàng đầu",
+      "meaningEn": "the most important product, store or service of a company",
+      "example": "The company opened its flagship store in District 1 last month.",
+      "exampleVi": "Công ty đã khai trương cửa hàng chủ lực tại Quận 1 vào tháng trước.",
+      "synonyms": []
+    },
+    {
+      "term": "downsizing",
+      "phonetic": "/ˈdaʊnsaɪzɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự cắt giảm nhân sự, thu hẹp quy mô",
+      "meaningEn": "reducing the number of employees to cut costs",
+      "example": "The factory's downsizing left two hundred workers without jobs.",
+      "exampleVi": "Việc cắt giảm nhân sự của nhà máy khiến hai trăm công nhân mất việc.",
+      "synonyms": [
+        "cutback",
+        "layoffs"
+      ]
+    },
+    {
+      "term": "niche",
+      "phonetic": "/niːʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thị trường ngách",
+      "meaningEn": "a small, specialised part of a market",
+      "example": "The brand found a profitable niche selling vegan snacks.",
+      "exampleVi": "Thương hiệu đó tìm được một thị trường ngách sinh lời là bán đồ ăn vặt thuần chay.",
+      "synonyms": []
+    },
+    {
+      "term": "subsidiary",
+      "phonetic": "/səbˈsɪdiəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công ty con",
+      "meaningEn": "a company that is controlled by a larger company",
+      "example": "The bank opened a subsidiary in Singapore last year.",
+      "exampleVi": "Ngân hàng đã mở một công ty con tại Singapore vào năm ngoái.",
+      "synonyms": [
+        "branch",
+        "affiliate"
+      ]
+    },
+    {
+      "term": "conglomerate",
+      "phonetic": "/kənˈɡlɒmərət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tập đoàn đa ngành",
+      "meaningEn": "a large company made up of many different businesses",
+      "example": "The conglomerate owns hotels, hospitals and a car factory.",
+      "exampleVi": "Tập đoàn đa ngành đó sở hữu khách sạn, bệnh viện và một nhà máy ô tô.",
+      "synonyms": [
+        "corporation"
+      ]
+    },
+    {
+      "term": "entrepreneurial",
+      "phonetic": "/ˌɒntrəprəˈnɜːriəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có tinh thần khởi nghiệp, thuộc về doanh nhân",
+      "meaningEn": "having the qualities needed to start new businesses",
+      "example": "Young people in Vietnam are becoming increasingly entrepreneurial.",
+      "exampleVi": "Giới trẻ Việt Nam ngày càng có tinh thần khởi nghiệp.",
+      "synonyms": [
+        "enterprising"
+      ]
+    },
+    {
+      "term": "stagnant",
+      "phonetic": "/ˈstæɡnənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "trì trệ, đình trệ",
+      "meaningEn": "not growing or developing",
+      "example": "Sales remained stagnant for most of the year.",
+      "exampleVi": "Doanh số vẫn trì trệ trong phần lớn thời gian của năm.",
+      "synonyms": [
+        "static",
+        "sluggish"
+      ]
+    },
+    {
+      "term": "profit margin",
+      "phonetic": "/ˈprɒfɪt ˌmɑːdʒɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biên lợi nhuận",
+      "meaningEn": "the difference between the cost of something and its selling price",
+      "example": "Rising rent has squeezed the restaurant's profit margin.",
+      "exampleVi": "Giá thuê tăng đã bóp hẹp biên lợi nhuận của nhà hàng.",
+      "synonyms": [
+        "margin"
+      ]
+    },
+    {
+      "term": "due diligence",
+      "phonetic": "/ˌdjuː ˈdɪlɪdʒəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự thẩm định, thẩm tra kỹ lưỡng",
+      "meaningEn": "careful checking of a company before an agreement or purchase",
+      "example": "Investors carried out due diligence before buying the company.",
+      "exampleVi": "Các nhà đầu tư đã tiến hành thẩm định trước khi mua lại công ty.",
+      "synonyms": []
+    }
+  ]
+}

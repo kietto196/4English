@@ -1,0 +1,38 @@
+{
+  "slug": "thpt-advanced",
+  "title": "THPT: Cụm từ & thành ngữ hay thi",
+  "exam": "THPT",
+  "group": "THPT",
+  "difficulty": 3,
+  "description": "Cụm động từ, thành ngữ, collocation, cấu tạo từ và từ vựng đọc hiểu thường gặp trong đề thi tốt nghiệp.",
+  "levelFrom": "Lớp 11",
+  "levelTo": "Lớp 12",
+  "emoji": "🎯",
+  "order": 21,
+  "stages": [
+    {
+      "title": "Cụm động từ",
+      "targetLevel": "Lớp 12",
+      "decks": [
+        "thpt-phrasal-verbs-1",
+        "thpt-phrasal-verbs-2"
+      ]
+    },
+    {
+      "title": "Thành ngữ & collocation",
+      "targetLevel": "Lớp 12",
+      "decks": [
+        "thpt-idioms",
+        "thpt-collocations"
+      ]
+    },
+    {
+      "title": "Cấu tạo từ & đọc hiểu",
+      "targetLevel": "Lớp 12",
+      "decks": [
+        "thpt-word-formation",
+        "thpt-reading-vocab"
+      ]
+    }
+  ]
+}

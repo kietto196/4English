@@ -11,27 +11,80 @@
     {
       "title": "Khởi động: những từ đầu tiên",
       "targetLevel": "A1",
-      "decks": ["common-greetings", "common-people-family", "common-numbers-quantity", "common-colors-shapes", "common-calendar", "common-function-words"]
+      "decks": [
+        "common-greetings",
+        "common-people-family",
+        "common-numbers-quantity",
+        "common-colors-shapes",
+        "common-calendar",
+        "common-function-words"
+      ]
     },
     {
       "title": "Bản thân & ngôi nhà",
       "targetLevel": "A1",
-      "decks": ["common-home-routine", "common-body", "common-clothes", "common-rooms-furniture", "common-weather", "common-animals"]
+      "decks": [
+        "common-home-routine",
+        "common-body",
+        "common-clothes",
+        "common-rooms-furniture",
+        "common-weather",
+        "common-animals"
+      ]
     },
     {
       "title": "Sinh hoạt hằng ngày",
       "targetLevel": "A2",
-      "decks": ["common-food-drink", "common-kitchen-cooking", "common-household-items", "common-personal-care", "common-health", "common-sports", "common-devices", "common-nature-plants"]
+      "decks": [
+        "common-food-drink",
+        "common-kitchen-cooking",
+        "common-household-items",
+        "common-personal-care",
+        "common-health",
+        "common-sports",
+        "common-devices",
+        "common-nature-plants"
+      ]
     },
     {
       "title": "Ra ngoài & giao lưu",
       "targetLevel": "A2",
-      "decks": ["common-places-time", "common-transport", "common-shopping-money", "common-town-directions", "common-travel-holiday", "common-school", "common-jobs", "common-hobbies", "common-entertainment", "common-movement-verbs", "common-opposites", "common-frequency-time"]
+      "decks": [
+        "common-places-time",
+        "common-transport",
+        "common-shopping-money",
+        "common-town-directions",
+        "common-travel-holiday",
+        "common-school",
+        "common-jobs",
+        "common-hobbies",
+        "common-entertainment",
+        "common-movement-verbs",
+        "common-opposites",
+        "common-frequency-time"
+      ]
     },
     {
       "title": "Diễn đạt tự nhiên",
       "targetLevel": "B1",
-      "decks": ["common-feelings-adjectives", "common-essential-verbs", "common-work-office", "common-communication", "common-internet", "common-celebrations", "common-social-life", "common-thinking-verbs", "common-phrasal-verbs-1", "common-phrasal-verbs-2", "common-adverbs-connectors", "common-describing-things", "common-abstract-nouns", "common-collocations"]
+      "decks": [
+        "common-feelings-adjectives",
+        "common-essential-verbs",
+        "common-work-office",
+        "common-communication",
+        "common-internet",
+        "common-celebrations",
+        "common-social-life",
+        "common-thinking-verbs",
+        "common-phrasal-verbs-1",
+        "common-phrasal-verbs-2",
+        "common-adverbs-connectors",
+        "common-describing-things",
+        "common-abstract-nouns",
+        "common-collocations"
+      ]
     }
-  ]
+  ],
+  "group": "LEVEL",
+  "difficulty": 1
 }

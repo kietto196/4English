@@ -1,0 +1,249 @@
+{
+  "slug": "b2-society-issues",
+  "title": "B2: Vấn đề xã hội",
+  "description": "Từ vựng trình độ B2 để nói và viết về các vấn đề xã hội như nghèo đói, bất bình đẳng và tội phạm.",
+  "category": "GENERAL",
+  "level": "B2",
+  "topic": "Xã hội",
+  "emoji": "🏛️",
+  "words": [
+    {
+      "term": "inequality",
+      "phonetic": "/ˌɪnɪˈkwɒləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bất bình đẳng",
+      "meaningEn": "an unfair situation where some people have more than others",
+      "example": "Income inequality between cities and villages is still a big problem.",
+      "exampleVi": "Bất bình đẳng thu nhập giữa thành thị và nông thôn vẫn là vấn đề lớn.",
+      "synonyms": [
+        "disparity",
+        "unfairness"
+      ]
+    },
+    {
+      "term": "poverty",
+      "phonetic": "/ˈpɒvəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nghèo đói",
+      "meaningEn": "the state of being very poor",
+      "example": "Education is one of the best ways to escape poverty.",
+      "exampleVi": "Giáo dục là một trong những cách tốt nhất để thoát nghèo.",
+      "synonyms": [
+        "hardship"
+      ]
+    },
+    {
+      "term": "discrimination",
+      "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự phân biệt đối xử",
+      "meaningEn": "treating people unfairly because of their race, gender, age, etc.",
+      "example": "The law protects workers from discrimination based on gender.",
+      "exampleVi": "Luật pháp bảo vệ người lao động khỏi sự phân biệt đối xử vì giới tính.",
+      "synonyms": [
+        "prejudice",
+        "bias"
+      ]
+    },
+    {
+      "term": "homelessness",
+      "phonetic": "/ˈhəʊmləsnəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình trạng vô gia cư",
+      "meaningEn": "the state of having no place to live",
+      "example": "Rising rents have led to more homelessness in big cities.",
+      "exampleVi": "Giá thuê nhà tăng đã dẫn đến tình trạng vô gia cư nhiều hơn ở các thành phố lớn.",
+      "synonyms": []
+    },
+    {
+      "term": "illiteracy",
+      "phonetic": "/ɪˈlɪtərəsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nạn mù chữ",
+      "meaningEn": "the inability to read or write",
+      "example": "Evening classes helped reduce illiteracy among adults in the village.",
+      "exampleVi": "Các lớp học buổi tối đã giúp giảm nạn mù chữ ở người lớn trong làng.",
+      "synonyms": []
+    },
+    {
+      "term": "crime rate",
+      "phonetic": "/ˈkraɪm ˌreɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tỉ lệ tội phạm",
+      "meaningEn": "the number of crimes in a place over a period of time",
+      "example": "Better street lighting helped reduce the crime rate in our area.",
+      "exampleVi": "Đèn đường tốt hơn đã giúp giảm tỉ lệ tội phạm ở khu vực chúng tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "overpopulation",
+      "phonetic": "/ˌəʊvəˌpɒpjuˈleɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự quá tải dân số",
+      "meaningEn": "a situation where too many people live in one place",
+      "example": "Overpopulation puts pressure on hospitals and schools in big cities.",
+      "exampleVi": "Quá tải dân số gây áp lực lên bệnh viện và trường học ở các thành phố lớn.",
+      "synonyms": [
+        "overcrowding"
+      ]
+    },
+    {
+      "term": "welfare",
+      "phonetic": "/ˈwelfeə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phúc lợi, sự an sinh",
+      "meaningEn": "help or money given to people in need; health and happiness",
+      "example": "The government spends more on welfare for elderly citizens each year.",
+      "exampleVi": "Chính phủ chi nhiều hơn cho phúc lợi của người cao tuổi mỗi năm.",
+      "synonyms": [
+        "well-being",
+        "social security"
+      ]
+    },
+    {
+      "term": "underprivileged",
+      "phonetic": "/ˌʌndəˈprɪvəlɪdʒd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thiệt thòi, có hoàn cảnh khó khăn",
+      "meaningEn": "having less money and fewer chances than most people",
+      "example": "The club teaches English for free to underprivileged children.",
+      "exampleVi": "Câu lạc bộ dạy tiếng Anh miễn phí cho trẻ em có hoàn cảnh khó khăn.",
+      "synonyms": [
+        "disadvantaged",
+        "deprived"
+      ]
+    },
+    {
+      "term": "human rights",
+      "phonetic": "/ˌhjuːmən ˈraɪts/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân quyền, quyền con người",
+      "meaningEn": "the basic rights that every person should have",
+      "example": "Access to clean water should be treated as one of our human rights.",
+      "exampleVi": "Việc được dùng nước sạch nên được xem là một trong những quyền con người.",
+      "synonyms": []
+    },
+    {
+      "term": "tackle",
+      "phonetic": "/ˈtækl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giải quyết, xử lý (vấn đề)",
+      "meaningEn": "to make an effort to deal with a difficult problem",
+      "example": "The city needs a clear plan to tackle traffic jams.",
+      "exampleVi": "Thành phố cần một kế hoạch rõ ràng để giải quyết nạn kẹt xe.",
+      "synonyms": [
+        "address",
+        "deal with"
+      ]
+    },
+    {
+      "term": "vulnerable",
+      "phonetic": "/ˈvʌlnərəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dễ bị tổn thương",
+      "meaningEn": "easily hurt or harmed",
+      "example": "Children and old people are the most vulnerable during floods.",
+      "exampleVi": "Trẻ em và người già là những người dễ bị tổn thương nhất khi lũ lụt.",
+      "synonyms": [
+        "at risk",
+        "defenceless"
+      ]
+    },
+    {
+      "term": "gender gap",
+      "phonetic": "/ˈdʒendə ˌɡæp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoảng cách giới",
+      "meaningEn": "a difference between men and women in pay, chances or treatment",
+      "example": "The gender gap in pay is still large in many industries.",
+      "exampleVi": "Khoảng cách giới về thu nhập vẫn còn lớn ở nhiều ngành.",
+      "synonyms": []
+    },
+    {
+      "term": "protest",
+      "phonetic": "/ˈprəʊtest/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc biểu tình, sự phản đối",
+      "meaningEn": "a public action showing strong disagreement",
+      "example": "Thousands of people joined a peaceful protest against plastic waste.",
+      "exampleVi": "Hàng nghìn người tham gia cuộc biểu tình ôn hoà phản đối rác thải nhựa.",
+      "synonyms": [
+        "demonstration"
+      ]
+    },
+    {
+      "term": "refugee",
+      "phonetic": "/ˌrefjuˈdʒiː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người tị nạn",
+      "meaningEn": "a person forced to leave their country because of war or danger",
+      "example": "The war forced millions of refugees to cross the border.",
+      "exampleVi": "Chiến tranh buộc hàng triệu người tị nạn phải vượt biên giới.",
+      "synonyms": [
+        "asylum seeker"
+      ]
+    },
+    {
+      "term": "bullying",
+      "phonetic": "/ˈbʊliɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bắt nạt",
+      "meaningEn": "hurting or frightening someone weaker, often again and again",
+      "example": "The school started a programme to stop online bullying.",
+      "exampleVi": "Nhà trường đã bắt đầu một chương trình nhằm chấm dứt bắt nạt trên mạng.",
+      "synonyms": [
+        "harassment"
+      ]
+    },
+    {
+      "term": "addiction",
+      "phonetic": "/əˈdɪkʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nghiện",
+      "meaningEn": "a strong need to do or use something that is harmful",
+      "example": "Smartphone addiction is becoming common among teenagers.",
+      "exampleVi": "Nghiện điện thoại thông minh đang trở nên phổ biến ở thanh thiếu niên.",
+      "synonyms": [
+        "dependence"
+      ]
+    },
+    {
+      "term": "awareness",
+      "phonetic": "/əˈweənəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhận thức, sự hiểu biết",
+      "meaningEn": "knowledge or understanding of a situation",
+      "example": "The campaign aims to raise awareness of road safety.",
+      "exampleVi": "Chiến dịch nhằm nâng cao nhận thức về an toàn giao thông.",
+      "synonyms": [
+        "understanding",
+        "consciousness"
+      ]
+    },
+    {
+      "term": "migrate",
+      "phonetic": "/maɪˈɡreɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "di cư",
+      "meaningEn": "to move to another place to live or work",
+      "example": "Many young people migrate from rural areas to cities to find jobs.",
+      "exampleVi": "Nhiều người trẻ di cư từ nông thôn lên thành phố để tìm việc.",
+      "synonyms": [
+        "move",
+        "relocate"
+      ]
+    },
+    {
+      "term": "justice",
+      "phonetic": "/ˈdʒʌstɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công lý, sự công bằng",
+      "meaningEn": "fair treatment of people according to the law",
+      "example": "The victims' families are still waiting for justice.",
+      "exampleVi": "Gia đình các nạn nhân vẫn đang chờ đợi công lý.",
+      "synonyms": [
+        "fairness"
+      ]
+    }
+  ]
+}

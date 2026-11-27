@@ -1,0 +1,229 @@
+{
+  "slug": "med-hospital",
+  "title": "Y khoa: Bệnh viện & khoa phòng",
+  "description": "Từ vựng tiếng Anh về khoa phòng, nhân sự và thủ tục trong bệnh viện như nhập viện, chuyển tuyến, xuất viện.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Y khoa",
+  "emoji": "🏥",
+  "words": [
+    {
+      "term": "ward",
+      "phonetic": "/wɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng bệnh, khu điều trị",
+      "meaningEn": "a large room in a hospital with beds for patients",
+      "example": "There are twelve beds in the children's ward.",
+      "exampleVi": "Có mười hai giường trong khu điều trị nhi.",
+      "synonyms": []
+    },
+    {
+      "term": "emergency room",
+      "phonetic": "/ɪˈmɜːdʒənsi ruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng cấp cứu",
+      "meaningEn": "the hospital department that treats urgent cases",
+      "example": "The emergency room is always busy on weekend nights.",
+      "exampleVi": "Phòng cấp cứu luôn đông vào các tối cuối tuần.",
+      "synonyms": [
+        "A&E",
+        "casualty"
+      ]
+    },
+    {
+      "term": "outpatient",
+      "phonetic": "/ˈaʊtpeɪʃnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bệnh nhân ngoại trú",
+      "meaningEn": "a patient who visits the hospital for treatment but does not stay overnight",
+      "example": "Outpatients must take a number and wait at the reception desk.",
+      "exampleVi": "Bệnh nhân ngoại trú phải lấy số và chờ ở quầy tiếp đón.",
+      "synonyms": []
+    },
+    {
+      "term": "inpatient",
+      "phonetic": "/ˈɪnpeɪʃnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bệnh nhân nội trú",
+      "meaningEn": "a patient who stays in hospital while receiving treatment",
+      "example": "Inpatients can have one family member stay with them at night.",
+      "exampleVi": "Bệnh nhân nội trú được có một người nhà ở lại cùng vào ban đêm.",
+      "synonyms": []
+    },
+    {
+      "term": "surgeon",
+      "phonetic": "/ˈsɜːdʒən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bác sĩ phẫu thuật",
+      "meaningEn": "a doctor who performs operations",
+      "example": "The surgeon explained the risks before the operation.",
+      "exampleVi": "Bác sĩ phẫu thuật giải thích các rủi ro trước ca mổ.",
+      "synonyms": []
+    },
+    {
+      "term": "pharmacy",
+      "phonetic": "/ˈfɑːməsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà thuốc, quầy thuốc",
+      "meaningEn": "a place where medicines are prepared and sold",
+      "example": "Take your prescription to the hospital pharmacy on the ground floor.",
+      "exampleVi": "Hãy mang đơn thuốc đến nhà thuốc bệnh viện ở tầng trệt.",
+      "synonyms": [
+        "chemist's",
+        "drugstore"
+      ]
+    },
+    {
+      "term": "ambulance",
+      "phonetic": "/ˈæmbjələns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe cứu thương",
+      "meaningEn": "a vehicle that takes sick or injured people to hospital",
+      "example": "In Vietnam, you call 115 for an ambulance.",
+      "exampleVi": "Ở Việt Nam, bạn gọi 115 để gọi xe cứu thương.",
+      "synonyms": []
+    },
+    {
+      "term": "stretcher",
+      "phonetic": "/ˈstretʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cáng",
+      "meaningEn": "a long piece of material on poles for carrying an injured person",
+      "example": "Two nurses carried the injured man on a stretcher.",
+      "exampleVi": "Hai điều dưỡng khiêng người bị thương trên cáng.",
+      "synonyms": []
+    },
+    {
+      "term": "wheelchair",
+      "phonetic": "/ˈwiːltʃeə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe lăn",
+      "meaningEn": "a chair with wheels for people who cannot walk",
+      "example": "The porter pushed the patient's wheelchair to the lift.",
+      "exampleVi": "Nhân viên vận chuyển đẩy xe lăn của bệnh nhân đến thang máy.",
+      "synonyms": []
+    },
+    {
+      "term": "paediatrics",
+      "phonetic": "/ˌpiːdiˈætrɪks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoa nhi, nhi khoa",
+      "meaningEn": "the branch of medicine that deals with children",
+      "example": "My sister works in paediatrics at a hospital in Hanoi.",
+      "exampleVi": "Chị tôi làm việc ở khoa nhi của một bệnh viện tại Hà Nội.",
+      "synonyms": []
+    },
+    {
+      "term": "cardiology",
+      "phonetic": "/ˌkɑːdiˈɒlədʒi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tim mạch học, khoa tim mạch",
+      "meaningEn": "the branch of medicine that deals with the heart",
+      "example": "He was sent to cardiology because of his chest pain.",
+      "exampleVi": "Anh ấy được chuyển sang khoa tim mạch vì đau ngực.",
+      "synonyms": []
+    },
+    {
+      "term": "intensive care unit",
+      "phonetic": "/ɪnˌtensɪv ˈkeə juːnɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoa hồi sức tích cực (ICU)",
+      "meaningEn": "a hospital unit for patients who are very seriously ill",
+      "example": "After the surgery, she spent three days in the intensive care unit.",
+      "exampleVi": "Sau ca phẫu thuật, cô ấy nằm ba ngày ở khoa hồi sức tích cực.",
+      "synonyms": [
+        "ICU"
+      ]
+    },
+    {
+      "term": "operating theatre",
+      "phonetic": "/ˈɒpəreɪtɪŋ ˌθɪətə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng mổ",
+      "meaningEn": "a room in a hospital where operations are done",
+      "example": "Nobody may enter the operating theatre without a mask.",
+      "exampleVi": "Không ai được vào phòng mổ mà không đeo khẩu trang.",
+      "synonyms": [
+        "operating room"
+      ]
+    },
+    {
+      "term": "admit",
+      "phonetic": "/ədˈmɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cho nhập viện, tiếp nhận",
+      "meaningEn": "to accept someone into a hospital for treatment",
+      "example": "The doctor decided to admit him for observation overnight.",
+      "exampleVi": "Bác sĩ quyết định cho anh ấy nhập viện để theo dõi qua đêm.",
+      "synonyms": []
+    },
+    {
+      "term": "discharge",
+      "phonetic": "/dɪsˈtʃɑːdʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cho xuất viện",
+      "meaningEn": "to officially allow a patient to leave hospital",
+      "example": "She will be discharged tomorrow if her fever goes down.",
+      "exampleVi": "Cô ấy sẽ được xuất viện vào ngày mai nếu hạ sốt.",
+      "synonyms": [
+        "release"
+      ]
+    },
+    {
+      "term": "referral",
+      "phonetic": "/rɪˈfɜːrəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giấy chuyển tuyến, sự giới thiệu",
+      "meaningEn": "the act of sending a patient to a specialist or another hospital",
+      "example": "You need a referral from the district hospital to use your health insurance here.",
+      "exampleVi": "Bạn cần giấy chuyển tuyến từ bệnh viện huyện để dùng bảo hiểm y tế ở đây.",
+      "synonyms": []
+    },
+    {
+      "term": "medical record",
+      "phonetic": "/ˈmedɪkl ˈrekɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hồ sơ bệnh án",
+      "meaningEn": "a document containing a patient's health history and treatment",
+      "example": "Please bring your medical record to every appointment.",
+      "exampleVi": "Vui lòng mang theo hồ sơ bệnh án mỗi lần tái khám.",
+      "synonyms": [
+        "health record"
+      ]
+    },
+    {
+      "term": "visiting hours",
+      "phonetic": "/ˈvɪzɪtɪŋ ˌaʊəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giờ thăm bệnh",
+      "meaningEn": "the times when people may visit patients in hospital",
+      "example": "Visiting hours are from 5 to 8 p.m. every day.",
+      "exampleVi": "Giờ thăm bệnh là từ 5 đến 8 giờ tối hằng ngày.",
+      "synonyms": []
+    },
+    {
+      "term": "specialist",
+      "phonetic": "/ˈspeʃəlɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bác sĩ chuyên khoa",
+      "meaningEn": "a doctor with expert knowledge of one area of medicine",
+      "example": "The GP sent her to a skin specialist.",
+      "exampleVi": "Bác sĩ đa khoa giới thiệu cô ấy đến bác sĩ chuyên khoa da liễu.",
+      "synonyms": [
+        "consultant"
+      ]
+    },
+    {
+      "term": "on duty",
+      "phonetic": "/ɒn ˈdjuːti/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đang trực, đang làm nhiệm vụ",
+      "meaningEn": "working at a particular time",
+      "example": "Only one doctor is on duty in the ward tonight.",
+      "exampleVi": "Đêm nay chỉ có một bác sĩ trực ở khoa.",
+      "synonyms": [
+        "on call"
+      ]
+    }
+  ]
+}

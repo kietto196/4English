@@ -1,0 +1,247 @@
+{
+  "slug": "office-feedback-teamwork",
+  "title": "Công sở: Phản hồi & làm việc nhóm",
+  "description": "Từ vựng để khen ngợi, góp ý và phối hợp hiệu quả với đồng nghiệp trong nhóm.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Làm việc nhóm",
+  "emoji": "🙌",
+  "words": [
+    {
+      "term": "praise",
+      "phonetic": "/preɪz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời khen ngợi",
+      "meaningEn": "words that show you think someone did well",
+      "example": "Our team got a lot of praise from the director.",
+      "exampleVi": "Nhóm chúng tôi nhận được nhiều lời khen từ giám đốc.",
+      "synonyms": [
+        "compliments"
+      ]
+    },
+    {
+      "term": "constructive",
+      "phonetic": "/kənˈstrʌktɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mang tính xây dựng",
+      "meaningEn": "helpful and meant to improve something",
+      "example": "Her constructive comments helped me improve my report.",
+      "exampleVi": "Những nhận xét mang tính xây dựng của chị ấy giúp tôi cải thiện báo cáo.",
+      "synonyms": [
+        "helpful",
+        "useful"
+      ]
+    },
+    {
+      "term": "teamwork",
+      "phonetic": "/ˈtiːmwɜːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tinh thần làm việc nhóm, sự phối hợp",
+      "meaningEn": "people working well together as a group",
+      "example": "Good teamwork helped us finish the project early.",
+      "exampleVi": "Sự phối hợp nhóm tốt giúp chúng tôi hoàn thành dự án sớm.",
+      "synonyms": [
+        "cooperation"
+      ]
+    },
+    {
+      "term": "take the lead",
+      "phonetic": "/ˌteɪk ðə ˈliːd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "dẫn dắt, đứng ra phụ trách",
+      "meaningEn": "to be in charge of a task or group",
+      "example": "Minh will take the lead on the new website project.",
+      "exampleVi": "Minh sẽ đứng ra phụ trách dự án trang web mới.",
+      "synonyms": [
+        "lead"
+      ]
+    },
+    {
+      "term": "accountable",
+      "phonetic": "/əˈkaʊntəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chịu trách nhiệm",
+      "meaningEn": "responsible for your actions and results",
+      "example": "Each team member is accountable for their own tasks.",
+      "exampleVi": "Mỗi thành viên chịu trách nhiệm về phần việc của mình.",
+      "synonyms": [
+        "responsible"
+      ]
+    },
+    {
+      "term": "great job",
+      "phonetic": "/ˌɡreɪt ˈdʒɒb/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "làm tốt lắm",
+      "meaningEn": "used to praise someone's work",
+      "example": "Great job on the presentation yesterday, Lan!",
+      "exampleVi": "Bài thuyết trình hôm qua em làm tốt lắm, Lan!",
+      "synonyms": [
+        "well done",
+        "nice work"
+      ]
+    },
+    {
+      "term": "room for improvement",
+      "phonetic": "/ˌruːm fər ɪmˈpruːvmənt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "vẫn còn chỗ cần cải thiện",
+      "meaningEn": "the possibility of making something better",
+      "example": "Your design is good, but there's still room for improvement.",
+      "exampleVi": "Thiết kế của bạn tốt, nhưng vẫn còn chỗ có thể cải thiện.",
+      "synonyms": []
+    },
+    {
+      "term": "strength",
+      "phonetic": "/streŋθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm mạnh",
+      "meaningEn": "a good quality or ability",
+      "example": "Your biggest strength is your attention to detail.",
+      "exampleVi": "Điểm mạnh lớn nhất của bạn là sự chú ý đến chi tiết.",
+      "synonyms": [
+        "strong point"
+      ]
+    },
+    {
+      "term": "weakness",
+      "phonetic": "/ˈwiːknəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm yếu",
+      "meaningEn": "a quality or skill that is not good enough",
+      "example": "Public speaking used to be my biggest weakness.",
+      "exampleVi": "Nói trước đám đông từng là điểm yếu lớn nhất của tôi.",
+      "synonyms": [
+        "weak point"
+      ]
+    },
+    {
+      "term": "support",
+      "phonetic": "/səˈpɔːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hỗ trợ, ủng hộ",
+      "meaningEn": "to help someone",
+      "example": "We always support each other when deadlines are tight.",
+      "exampleVi": "Chúng tôi luôn hỗ trợ nhau khi hạn chót gấp rút.",
+      "synonyms": [
+        "help",
+        "back up"
+      ]
+    },
+    {
+      "term": "touch base",
+      "phonetic": "/ˌtʌtʃ ˈbeɪs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "trao đổi nhanh, cập nhật với nhau",
+      "meaningEn": "to talk briefly to share news or check progress",
+      "example": "Let's touch base on Friday to check our progress.",
+      "exampleVi": "Thứ Sáu chúng ta trao đổi nhanh để kiểm tra tiến độ nhé.",
+      "synonyms": [
+        "check in"
+      ]
+    },
+    {
+      "term": "on track",
+      "phonetic": "/ˌɒn ˈtræk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đúng tiến độ",
+      "meaningEn": "making good progress as planned",
+      "example": "Is the project still on track to finish in June?",
+      "exampleVi": "Dự án vẫn đúng tiến độ để hoàn thành vào tháng Sáu chứ?",
+      "synonyms": [
+        "on schedule"
+      ]
+    },
+    {
+      "term": "keep up the good work",
+      "phonetic": "/ˌkiːp ʌp ðə ɡʊd ˈwɜːk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "cứ tiếp tục phát huy nhé",
+      "meaningEn": "used to encourage someone to keep doing well",
+      "example": "Your sales are rising every month, so keep up the good work!",
+      "exampleVi": "Doanh số của bạn tăng đều mỗi tháng, cứ tiếp tục phát huy nhé!",
+      "synonyms": []
+    },
+    {
+      "term": "pitch in",
+      "phonetic": "/ˌpɪtʃ ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chung tay, góp sức",
+      "meaningEn": "to join others and help with a task",
+      "example": "Everyone pitched in to finish the report on time.",
+      "exampleVi": "Mọi người cùng chung tay để hoàn thành báo cáo đúng hạn.",
+      "synonyms": [
+        "help out",
+        "chip in"
+      ]
+    },
+    {
+      "term": "conflict",
+      "phonetic": "/ˈkɒnflɪkt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mâu thuẫn, xung đột",
+      "meaningEn": "a serious disagreement between people",
+      "example": "The manager helped us solve the conflict calmly.",
+      "exampleVi": "Quản lý đã giúp chúng tôi giải quyết mâu thuẫn một cách bình tĩnh.",
+      "synonyms": [
+        "disagreement",
+        "argument"
+      ]
+    },
+    {
+      "term": "team player",
+      "phonetic": "/ˌtiːm ˈpleɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người có tinh thần đồng đội",
+      "meaningEn": "a person who works well with others in a group",
+      "example": "Hà is a real team player who always helps others.",
+      "exampleVi": "Hà là người có tinh thần đồng đội, luôn giúp đỡ người khác.",
+      "synonyms": []
+    },
+    {
+      "term": "two heads are better than one",
+      "phonetic": "/ˌtuː ˈhedz ə ˌbetə ðən ˈwʌn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "hai người cùng nghĩ thì tốt hơn",
+      "meaningEn": "working with someone else gives better results",
+      "example": "Let's work on it together, because two heads are better than one.",
+      "exampleVi": "Mình cùng làm nhé, vì hai người cùng nghĩ vẫn tốt hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "suggestion",
+      "phonetic": "/səˈdʒestʃən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gợi ý, đề xuất",
+      "meaningEn": "an idea or plan that you offer to others",
+      "example": "Do you have any suggestions for the next step?",
+      "exampleVi": "Bạn có gợi ý nào cho bước tiếp theo không?",
+      "synonyms": [
+        "idea",
+        "proposal"
+      ]
+    },
+    {
+      "term": "criticism",
+      "phonetic": "/ˈkrɪtɪsɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời phê bình, chỉ trích",
+      "meaningEn": "comments about what is wrong with something",
+      "example": "She takes criticism well and learns from her mistakes.",
+      "exampleVi": "Cô ấy tiếp nhận lời phê bình tốt và học hỏi từ sai lầm.",
+      "synonyms": [
+        "negative feedback"
+      ]
+    },
+    {
+      "term": "workload",
+      "phonetic": "/ˈwɜːkləʊd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khối lượng công việc",
+      "meaningEn": "the amount of work a person has to do",
+      "example": "Let's share the workload so nobody has to stay late.",
+      "exampleVi": "Chúng ta chia sẻ khối lượng công việc để không ai phải ở lại muộn.",
+      "synonyms": []
+    }
+  ]
+}

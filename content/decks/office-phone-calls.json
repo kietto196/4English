@@ -1,0 +1,233 @@
+{
+  "slug": "office-phone-calls",
+  "title": "Công sở: Gọi điện thoại",
+  "description": "Mẫu câu và từ vựng cơ bản để nghe, gọi và chuyển máy điện thoại lịch sự ở nơi làm việc.",
+  "category": "PROFESSIONAL",
+  "level": "A2",
+  "topic": "Điện thoại",
+  "emoji": "☎️",
+  "words": [
+    {
+      "term": "hold on",
+      "phonetic": "/ˌhəʊld ˈɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chờ máy, đợi một chút",
+      "meaningEn": "to wait for a short time on the phone",
+      "example": "Hold on a second, I'll get a pen.",
+      "exampleVi": "Chờ một chút, tôi đi lấy cây bút.",
+      "synonyms": [
+        "hang on",
+        "wait"
+      ]
+    },
+    {
+      "term": "put you through",
+      "phonetic": "/ˌpʊt juː ˈθruː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nối máy cho anh/chị",
+      "meaningEn": "to connect a caller to another person",
+      "example": "Please wait, I'll put you through to Ms Mai now.",
+      "exampleVi": "Xin chờ, tôi sẽ nối máy cho anh gặp chị Mai ngay.",
+      "synonyms": [
+        "connect you"
+      ]
+    },
+    {
+      "term": "take a message",
+      "phonetic": "/ˌteɪk ə ˈmesɪdʒ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ghi lại lời nhắn",
+      "meaningEn": "to write down information for someone who is not there",
+      "example": "She's out right now. Can I take a message?",
+      "exampleVi": "Hiện chị ấy đang ra ngoài. Tôi ghi lại lời nhắn nhé?",
+      "synonyms": []
+    },
+    {
+      "term": "call back",
+      "phonetic": "/ˌkɔːl ˈbæk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "gọi lại",
+      "meaningEn": "to phone someone again",
+      "example": "Can you call back after lunch, please?",
+      "exampleVi": "Anh có thể gọi lại sau giờ ăn trưa được không?",
+      "synonyms": [
+        "ring back",
+        "phone back"
+      ]
+    },
+    {
+      "term": "who's calling",
+      "phonetic": "/ˌhuːz ˈkɔːlɪŋ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ai đang gọi đấy ạ",
+      "meaningEn": "a polite way to ask for the caller's name",
+      "example": "May I ask who's calling, please?",
+      "exampleVi": "Cho tôi hỏi ai đang gọi đấy ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "extension",
+      "phonetic": "/ɪkˈstenʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "số máy lẻ",
+      "meaningEn": "one of many phone lines inside an office",
+      "example": "My extension number is two zero five.",
+      "exampleVi": "Số máy lẻ của tôi là hai không năm.",
+      "synonyms": []
+    },
+    {
+      "term": "leave a message",
+      "phonetic": "/ˌliːv ə ˈmesɪdʒ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "để lại lời nhắn",
+      "meaningEn": "to record or give information for someone who is not there",
+      "example": "Please leave a message after the beep.",
+      "exampleVi": "Vui lòng để lại lời nhắn sau tiếng bíp.",
+      "synonyms": []
+    },
+    {
+      "term": "the line is busy",
+      "phonetic": "/ðə ˌlaɪn ɪz ˈbɪzi/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "máy đang bận",
+      "meaningEn": "the person is already talking to someone else",
+      "example": "Sorry, the line is busy at the moment.",
+      "exampleVi": "Xin lỗi, hiện máy đang bận.",
+      "synonyms": [
+        "the line is engaged"
+      ]
+    },
+    {
+      "term": "on hold",
+      "phonetic": "/ɒn ˈhəʊld/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chờ máy (đang giữ máy)",
+      "meaningEn": "waiting on the phone until someone can talk to you",
+      "example": "Sorry to keep you on hold for so long.",
+      "exampleVi": "Xin lỗi vì đã để anh chờ máy lâu như vậy.",
+      "synonyms": []
+    },
+    {
+      "term": "speak up",
+      "phonetic": "/ˌspiːk ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nói to hơn",
+      "meaningEn": "to speak more loudly",
+      "example": "Could you speak up a little? I can't hear you.",
+      "exampleVi": "Anh có thể nói to hơn một chút không? Tôi không nghe rõ.",
+      "synonyms": []
+    },
+    {
+      "term": "could you repeat that",
+      "phonetic": "/kʊd juː rɪˈpiːt ðæt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "anh/chị có thể nhắc lại không",
+      "meaningEn": "a polite way to ask someone to say something again",
+      "example": "Sorry, could you repeat that more slowly, please?",
+      "exampleVi": "Xin lỗi, anh có thể nói lại chậm hơn được không?",
+      "synonyms": [
+        "pardon"
+      ]
+    },
+    {
+      "term": "switchboard",
+      "phonetic": "/ˈswɪtʃbɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tổng đài (của công ty)",
+      "meaningEn": "the central phone system that connects calls in a company",
+      "example": "Call the switchboard and ask for the HR department.",
+      "exampleVi": "Hãy gọi tổng đài và xin gặp phòng nhân sự.",
+      "synonyms": [
+        "operator"
+      ]
+    },
+    {
+      "term": "available",
+      "phonetic": "/əˈveɪləbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "rảnh, có thể nghe máy",
+      "meaningEn": "free to talk or meet",
+      "example": "I'm sorry, Mr Long isn't available right now.",
+      "exampleVi": "Xin lỗi, anh Long hiện không thể nghe máy.",
+      "synonyms": [
+        "free"
+      ]
+    },
+    {
+      "term": "bad connection",
+      "phonetic": "/ˌbæd kəˈnekʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đường truyền kém, sóng yếu",
+      "meaningEn": "a phone line where the sound is not clear",
+      "example": "Sorry, we have a bad connection. Can I call you again?",
+      "exampleVi": "Xin lỗi, sóng yếu quá. Tôi gọi lại cho anh nhé?",
+      "synonyms": [
+        "poor signal"
+      ]
+    },
+    {
+      "term": "wrong number",
+      "phonetic": "/ˌrɒŋ ˈnʌmbə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhầm số",
+      "meaningEn": "a phone number that is not the one you wanted",
+      "example": "Sorry, I think you have the wrong number.",
+      "exampleVi": "Xin lỗi, tôi nghĩ anh gọi nhầm số rồi.",
+      "synonyms": []
+    },
+    {
+      "term": "I'm calling about",
+      "phonetic": "/aɪm ˈkɔːlɪŋ əˌbaʊt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tôi gọi để hỏi về",
+      "meaningEn": "used to say why you are phoning",
+      "example": "Hi, I'm calling about the job advertisement on your website.",
+      "exampleVi": "Xin chào, tôi gọi để hỏi về tin tuyển dụng trên trang web của công ty.",
+      "synonyms": []
+    },
+    {
+      "term": "dial",
+      "phonetic": "/ˈdaɪəl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bấm số, quay số",
+      "meaningEn": "to press the numbers to make a phone call",
+      "example": "Dial zero to speak to the front desk.",
+      "exampleVi": "Bấm số không để nói chuyện với quầy lễ tân.",
+      "synonyms": []
+    },
+    {
+      "term": "get back to",
+      "phonetic": "/ˌɡet ˈbæk tə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "liên lạc lại, trả lời sau",
+      "meaningEn": "to contact someone later with an answer",
+      "example": "I'll get back to you by the end of the day.",
+      "exampleVi": "Tôi sẽ liên lạc lại với anh trước cuối ngày.",
+      "synonyms": [
+        "reply"
+      ]
+    },
+    {
+      "term": "thank you for calling",
+      "phonetic": "/ˈθæŋk juː fə ˈkɔːlɪŋ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "cảm ơn quý khách đã gọi",
+      "meaningEn": "a polite phrase used when answering business calls",
+      "example": "Thank you for calling Sunrise Travel. How can I help you?",
+      "exampleVi": "Cảm ơn quý khách đã gọi đến Sunrise Travel. Tôi có thể giúp gì ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "cut off",
+      "phonetic": "/ˌkʌt ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bị ngắt (cuộc gọi)",
+      "meaningEn": "to stop a phone call suddenly by accident",
+      "example": "Sorry, we got cut off. Let's try again.",
+      "exampleVi": "Xin lỗi, cuộc gọi vừa bị ngắt. Chúng ta thử lại nhé.",
+      "synonyms": [
+        "disconnect"
+      ]
+    }
+  ]
+}

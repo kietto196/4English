@@ -1,0 +1,242 @@
+{
+  "slug": "biz-accounting",
+  "title": "Kinh doanh: Kế toán",
+  "description": "Từ vựng tiếng Anh về kế toán: doanh thu, công nợ, sổ sách, thuế và báo cáo tài chính.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "Kế toán",
+  "emoji": "🧾",
+  "words": [
+    {
+      "term": "revenue",
+      "phonetic": "/ˈrevənjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "doanh thu",
+      "meaningEn": "the total money a business receives from sales",
+      "example": "The company's revenue grew by twenty percent last year.",
+      "exampleVi": "Doanh thu của công ty đã tăng hai mươi phần trăm vào năm ngoái.",
+      "synonyms": [
+        "income",
+        "sales"
+      ]
+    },
+    {
+      "term": "liability",
+      "phonetic": "/ˌlaɪəˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản nợ phải trả, nghĩa vụ tài chính",
+      "meaningEn": "money that a business owes to others",
+      "example": "Bank loans are recorded as liabilities in the company's books.",
+      "exampleVi": "Các khoản vay ngân hàng được ghi nhận là nợ phải trả trong sổ sách công ty.",
+      "synonyms": [
+        "debt"
+      ]
+    },
+    {
+      "term": "ledger",
+      "phonetic": "/ˈledʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sổ cái",
+      "meaningEn": "a book or file where all financial transactions are recorded",
+      "example": "Every payment must be entered in the general ledger.",
+      "exampleVi": "Mọi khoản thanh toán đều phải được ghi vào sổ cái tổng hợp.",
+      "synonyms": [
+        "account book"
+      ]
+    },
+    {
+      "term": "petty cash",
+      "phonetic": "/ˌpeti ˈkæʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quỹ tiền mặt nhỏ (chi tiêu vặt)",
+      "meaningEn": "a small amount of money kept in an office for small expenses",
+      "example": "We keep some petty cash for buying office snacks and stamps.",
+      "exampleVi": "Chúng tôi giữ một ít quỹ tiền mặt để mua đồ ăn vặt và tem cho văn phòng.",
+      "synonyms": []
+    },
+    {
+      "term": "reimburse",
+      "phonetic": "/ˌriːɪmˈbɜːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hoàn trả, bồi hoàn chi phí",
+      "meaningEn": "to pay back money that someone has spent",
+      "example": "The company will reimburse your taxi fares after the business trip.",
+      "exampleVi": "Công ty sẽ hoàn trả tiền taxi cho bạn sau chuyến công tác.",
+      "synonyms": [
+        "refund",
+        "repay"
+      ]
+    },
+    {
+      "term": "accounts payable",
+      "phonetic": "/əˌkaʊnts ˈpeɪəbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "các khoản phải trả",
+      "meaningEn": "money a company owes to its suppliers",
+      "example": "Accounts payable increased because we bought more raw materials.",
+      "exampleVi": "Các khoản phải trả tăng lên vì chúng tôi mua thêm nguyên vật liệu.",
+      "synonyms": [
+        "payables"
+      ]
+    },
+    {
+      "term": "accounts receivable",
+      "phonetic": "/əˌkaʊnts rɪˈsiːvəbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "các khoản phải thu",
+      "meaningEn": "money that customers owe to a company",
+      "example": "Our accounts receivable are high because many customers pay late.",
+      "exampleVi": "Các khoản phải thu của chúng tôi cao vì nhiều khách hàng trả chậm.",
+      "synonyms": [
+        "receivables"
+      ]
+    },
+    {
+      "term": "net profit",
+      "phonetic": "/ˌnet ˈprɒfɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lợi nhuận ròng",
+      "meaningEn": "the money left after all costs and taxes are paid",
+      "example": "After tax, our net profit was only three billion dong.",
+      "exampleVi": "Sau thuế, lợi nhuận ròng của chúng tôi chỉ còn ba tỷ đồng.",
+      "synonyms": [
+        "net income"
+      ]
+    },
+    {
+      "term": "gross",
+      "phonetic": "/ɡrəʊs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tổng, gộp (trước khi trừ)",
+      "meaningEn": "total, before tax or costs are taken away",
+      "example": "Her gross salary is fifteen million dong a month before tax.",
+      "exampleVi": "Lương gộp của cô ấy là mười lăm triệu đồng một tháng trước thuế.",
+      "synonyms": [
+        "total"
+      ]
+    },
+    {
+      "term": "cash flow",
+      "phonetic": "/ˈkæʃ fləʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dòng tiền",
+      "meaningEn": "the movement of money into and out of a business",
+      "example": "Poor cash flow is a common reason why small businesses fail.",
+      "exampleVi": "Dòng tiền kém là lý do phổ biến khiến các doanh nghiệp nhỏ thất bại.",
+      "synonyms": []
+    },
+    {
+      "term": "bookkeeping",
+      "phonetic": "/ˈbʊkkiːpɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc ghi chép sổ sách kế toán",
+      "meaningEn": "the job of keeping records of a business's money",
+      "example": "She does the bookkeeping for her family's restaurant every evening.",
+      "exampleVi": "Mỗi tối cô ấy ghi chép sổ sách cho nhà hàng của gia đình.",
+      "synonyms": [
+        "record keeping"
+      ]
+    },
+    {
+      "term": "reconcile",
+      "phonetic": "/ˈrekənsaɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đối chiếu, khớp số liệu",
+      "meaningEn": "to check that two sets of financial records match",
+      "example": "At the end of each month, we reconcile the bank statement with our records.",
+      "exampleVi": "Cuối mỗi tháng, chúng tôi đối chiếu sao kê ngân hàng với sổ sách.",
+      "synonyms": [
+        "match",
+        "balance"
+      ]
+    },
+    {
+      "term": "overheads",
+      "phonetic": "/ˈəʊvəhedz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chi phí chung, chi phí cố định vận hành",
+      "meaningEn": "regular costs of running a business, such as rent and electricity",
+      "example": "Moving to a smaller office helped us cut our overheads.",
+      "exampleVi": "Chuyển sang văn phòng nhỏ hơn đã giúp chúng tôi cắt giảm chi phí chung.",
+      "synonyms": [
+        "running costs"
+      ]
+    },
+    {
+      "term": "tax return",
+      "phonetic": "/ˈtæks rɪˌtɜːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tờ khai thuế",
+      "meaningEn": "a form on which you report your income to the tax office",
+      "example": "You must file your tax return before the end of March.",
+      "exampleVi": "Bạn phải nộp tờ khai thuế trước cuối tháng Ba.",
+      "synonyms": []
+    },
+    {
+      "term": "deduct",
+      "phonetic": "/dɪˈdʌkt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khấu trừ, trừ đi",
+      "meaningEn": "to take an amount away from a total",
+      "example": "Social insurance is deducted from your salary every month.",
+      "exampleVi": "Bảo hiểm xã hội được khấu trừ vào lương của bạn hằng tháng.",
+      "synonyms": [
+        "subtract"
+      ]
+    },
+    {
+      "term": "VAT",
+      "phonetic": "/ˌviː eɪ ˈtiː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuế giá trị gia tăng (GTGT)",
+      "meaningEn": "value added tax, a tax added to the price of goods and services",
+      "example": "All prices on the menu include ten percent VAT.",
+      "exampleVi": "Tất cả giá trong thực đơn đã bao gồm mười phần trăm thuế VAT.",
+      "synonyms": [
+        "value added tax"
+      ]
+    },
+    {
+      "term": "fixed cost",
+      "phonetic": "/ˌfɪkst ˈkɒst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chi phí cố định",
+      "meaningEn": "a cost that stays the same however much you produce or sell",
+      "example": "Rent is a fixed cost that we pay even when sales are slow.",
+      "exampleVi": "Tiền thuê nhà là chi phí cố định mà chúng tôi phải trả kể cả khi bán chậm.",
+      "synonyms": []
+    },
+    {
+      "term": "financial statement",
+      "phonetic": "/faɪˌnænʃl ˈsteɪtmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "báo cáo tài chính",
+      "meaningEn": "an official record of a company's financial activities",
+      "example": "The auditors found a small mistake in the financial statement for 2025.",
+      "exampleVi": "Kiểm toán viên phát hiện một lỗi nhỏ trong báo cáo tài chính năm 2025.",
+      "synonyms": [
+        "financial report"
+      ]
+    },
+    {
+      "term": "break even",
+      "phonetic": "/ˌbreɪk ˈiːvn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "hòa vốn",
+      "meaningEn": "to earn exactly as much money as you spend",
+      "example": "The new café expects to break even in its second year.",
+      "exampleVi": "Quán cà phê mới dự kiến sẽ hòa vốn vào năm thứ hai.",
+      "synonyms": []
+    },
+    {
+      "term": "quarterly",
+      "phonetic": "/ˈkwɔːtəli/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hằng quý",
+      "meaningEn": "happening every three months",
+      "example": "The finance team prepares a quarterly report for the board.",
+      "exampleVi": "Phòng tài chính chuẩn bị báo cáo hằng quý cho ban lãnh đạo.",
+      "synonyms": []
+    }
+  ]
+}

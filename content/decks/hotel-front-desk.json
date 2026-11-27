@@ -1,0 +1,240 @@
+{
+  "slug": "hotel-front-desk",
+  "title": "Khách sạn: Lễ tân",
+  "description": "Từ vựng tiếng Anh cho nhân viên lễ tân khách sạn: đặt phòng, nhận phòng, trả phòng và hỗ trợ khách.",
+  "category": "PROFESSIONAL",
+  "level": "A2",
+  "topic": "Khách sạn",
+  "emoji": "🛎️",
+  "words": [
+    {
+      "term": "booking",
+      "phonetic": "/ˈbʊkɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đặt phòng, sự đặt chỗ",
+      "meaningEn": "an arrangement to keep a room for someone",
+      "example": "Could I have your name to find your booking, please?",
+      "exampleVi": "Cho tôi xin tên của anh để tìm thông tin đặt phòng được không ạ?",
+      "synonyms": [
+        "reservation"
+      ]
+    },
+    {
+      "term": "check in",
+      "phonetic": "/ˌtʃek ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "làm thủ tục nhận phòng",
+      "meaningEn": "to arrive at a hotel and get your room key",
+      "example": "Guests can check in from two o'clock in the afternoon.",
+      "exampleVi": "Khách có thể nhận phòng từ hai giờ chiều.",
+      "synonyms": [
+        "register"
+      ]
+    },
+    {
+      "term": "check out",
+      "phonetic": "/ˌtʃek ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "làm thủ tục trả phòng",
+      "meaningEn": "to pay and leave a hotel at the end of your stay",
+      "example": "Please check out before twelve so we can clean the room.",
+      "exampleVi": "Vui lòng trả phòng trước mười hai giờ để chúng tôi dọn phòng.",
+      "synonyms": []
+    },
+    {
+      "term": "front desk",
+      "phonetic": "/ˌfrʌnt ˈdesk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quầy lễ tân",
+      "meaningEn": "the place near a hotel entrance where guests check in and ask for help",
+      "example": "Please leave your room key at the front desk when you go out.",
+      "exampleVi": "Vui lòng gửi chìa khoá phòng ở quầy lễ tân khi ra ngoài.",
+      "synonyms": [
+        "reception"
+      ]
+    },
+    {
+      "term": "twin room",
+      "phonetic": "/ˌtwɪn ˈruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng hai giường đơn",
+      "meaningEn": "a hotel room with two single beds",
+      "example": "My friend and I would like a twin room for three nights.",
+      "exampleVi": "Tôi và bạn muốn thuê một phòng hai giường đơn trong ba đêm.",
+      "synonyms": []
+    },
+    {
+      "term": "key card",
+      "phonetic": "/ˈkiː kɑːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thẻ khoá phòng, thẻ từ",
+      "meaningEn": "a plastic card used to open a hotel room door",
+      "example": "Here is your key card; your room is on the fifth floor.",
+      "exampleVi": "Đây là thẻ phòng của chị; phòng ở tầng năm.",
+      "synonyms": [
+        "room key"
+      ]
+    },
+    {
+      "term": "room rate",
+      "phonetic": "/ˈruːm reɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giá phòng",
+      "meaningEn": "the price of a hotel room for one night",
+      "example": "The room rate includes breakfast for two people.",
+      "exampleVi": "Giá phòng đã bao gồm bữa sáng cho hai người.",
+      "synonyms": [
+        "room price"
+      ]
+    },
+    {
+      "term": "lobby",
+      "phonetic": "/ˈlɒbi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sảnh khách sạn",
+      "meaningEn": "the large area near the entrance of a hotel",
+      "example": "Your tour guide will wait for you in the lobby at 8 a.m.",
+      "exampleVi": "Hướng dẫn viên sẽ đợi anh ở sảnh lúc 8 giờ sáng.",
+      "synonyms": [
+        "foyer",
+        "hall"
+      ]
+    },
+    {
+      "term": "wake-up call",
+      "phonetic": "/ˈweɪk ʌp kɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc gọi báo thức",
+      "meaningEn": "a phone call from the hotel to wake a guest up",
+      "example": "Would you like a wake-up call tomorrow morning?",
+      "exampleVi": "Sáng mai quý khách có muốn chúng tôi gọi báo thức không ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "double room",
+      "phonetic": "/ˌdʌbl ˈruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng đôi (một giường lớn)",
+      "meaningEn": "a hotel room with one large bed for two people",
+      "example": "I booked a double room with a sea view for my parents.",
+      "exampleVi": "Tôi đã đặt một phòng đôi hướng biển cho bố mẹ.",
+      "synonyms": []
+    },
+    {
+      "term": "fully booked",
+      "phonetic": "/ˌfʊli ˈbʊkt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "kín phòng, hết chỗ",
+      "meaningEn": "having no rooms or seats left",
+      "example": "The hotel is fully booked during the Lunar New Year holiday.",
+      "exampleVi": "Khách sạn kín phòng trong dịp nghỉ Tết Nguyên đán.",
+      "synonyms": [
+        "sold out"
+      ]
+    },
+    {
+      "term": "registration form",
+      "phonetic": "/ˌredʒɪˈstreɪʃn fɔːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phiếu đăng ký (lưu trú)",
+      "meaningEn": "a paper that guests fill in with their details when they arrive",
+      "example": "Please fill in this registration form and sign at the bottom.",
+      "exampleVi": "Vui lòng điền phiếu đăng ký này và ký ở cuối trang.",
+      "synonyms": []
+    },
+    {
+      "term": "porter",
+      "phonetic": "/ˈpɔːtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân viên khuân hành lý",
+      "meaningEn": "a hotel worker who carries guests' bags",
+      "example": "The porter will carry your suitcases up to the room.",
+      "exampleVi": "Nhân viên hành lý sẽ mang vali của chị lên phòng.",
+      "synonyms": [
+        "bellboy"
+      ]
+    },
+    {
+      "term": "identification",
+      "phonetic": "/aɪˌdentɪfɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giấy tờ tùy thân",
+      "meaningEn": "an official document that shows who you are",
+      "example": "May I see your passport or other identification, please?",
+      "exampleVi": "Cho tôi xem hộ chiếu hoặc giấy tờ tùy thân khác được không ạ?",
+      "synonyms": [
+        "ID"
+      ]
+    },
+    {
+      "term": "non-smoking",
+      "phonetic": "/ˌnɒn ˈsməʊkɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "không hút thuốc",
+      "meaningEn": "where people are not allowed to smoke",
+      "example": "All our rooms are non-smoking, but you can smoke in the garden.",
+      "exampleVi": "Tất cả phòng của chúng tôi đều cấm hút thuốc, nhưng quý khách có thể hút ở vườn.",
+      "synonyms": [
+        "smoke-free"
+      ]
+    },
+    {
+      "term": "confirm",
+      "phonetic": "/kənˈfɜːm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xác nhận",
+      "meaningEn": "to say or show that something is definite",
+      "example": "We will send an email to confirm your booking.",
+      "exampleVi": "Chúng tôi sẽ gửi email để xác nhận việc đặt phòng của anh.",
+      "synonyms": [
+        "verify"
+      ]
+    },
+    {
+      "term": "extend",
+      "phonetic": "/ɪkˈstend/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gia hạn, ở thêm",
+      "meaningEn": "to make a stay longer than planned",
+      "example": "I'd like to extend my stay for two more nights.",
+      "exampleVi": "Tôi muốn gia hạn thêm hai đêm nữa.",
+      "synonyms": [
+        "prolong"
+      ]
+    },
+    {
+      "term": "amenities",
+      "phonetic": "/əˈmiːnətiz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiện nghi, tiện ích",
+      "meaningEn": "useful features of a hotel, such as a pool or gym",
+      "example": "Our amenities include a swimming pool, a gym and a spa.",
+      "exampleVi": "Tiện ích của chúng tôi gồm hồ bơi, phòng gym và spa.",
+      "synonyms": [
+        "facilities"
+      ]
+    },
+    {
+      "term": "concierge",
+      "phonetic": "/ˈkɒnsieəʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân viên hỗ trợ khách (đặt vé, gọi xe, tư vấn)",
+      "meaningEn": "a hotel worker who helps guests with tickets, taxis and advice",
+      "example": "Ask the concierge if you need a taxi to the airport.",
+      "exampleVi": "Hãy hỏi nhân viên hỗ trợ khách nếu anh cần taxi ra sân bay.",
+      "synonyms": []
+    },
+    {
+      "term": "valuables",
+      "phonetic": "/ˈvæljuəblz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ có giá trị",
+      "meaningEn": "small things that are worth a lot of money, like jewellery or cash",
+      "example": "Please keep your valuables in the safe in your room.",
+      "exampleVi": "Quý khách vui lòng cất đồ có giá trị trong két sắt ở phòng.",
+      "synonyms": [
+        "belongings"
+      ]
+    }
+  ]
+}

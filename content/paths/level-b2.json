@@ -1,0 +1,32 @@
+{
+  "slug": "level-b2",
+  "title": "B2 — Trung cao cấp",
+  "exam": "CEFR",
+  "group": "LEVEL",
+  "difficulty": 3,
+  "description": "Từ vựng chủ đề xã hội, khoa học, kinh tế, truyền thông ở trình độ trung cao cấp.",
+  "levelFrom": "B2",
+  "levelTo": "B2",
+  "emoji": "🚀",
+  "order": 5,
+  "stages": [
+    {
+      "title": "Xã hội & con người",
+      "targetLevel": "B2",
+      "decks": [
+        "b2-society-issues",
+        "b2-personality-relationships",
+        "b2-media-communication"
+      ]
+    },
+    {
+      "title": "Công việc & tri thức",
+      "targetLevel": "B2",
+      "decks": [
+        "b2-work-career",
+        "b2-money-economy",
+        "b2-science-research"
+      ]
+    }
+  ]
+}

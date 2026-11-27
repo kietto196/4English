@@ -1,0 +1,46 @@
+{
+  "slug": "level-b1",
+  "title": "B1 — Trung cấp",
+  "exam": "CEFR",
+  "group": "LEVEL",
+  "difficulty": 2,
+  "description": "Diễn đạt tự nhiên hơn: cảm xúc, công việc, giao tiếp, cụm động từ và cụm từ cố định.",
+  "levelFrom": "B1",
+  "levelTo": "B1",
+  "emoji": "🌳",
+  "order": 4,
+  "stages": [
+    {
+      "title": "Chặng 1",
+      "targetLevel": "B1",
+      "decks": [
+        "common-feelings-adjectives",
+        "common-essential-verbs",
+        "common-work-office",
+        "common-communication",
+        "common-internet"
+      ]
+    },
+    {
+      "title": "Chặng 2",
+      "targetLevel": "B1",
+      "decks": [
+        "common-celebrations",
+        "common-social-life",
+        "common-thinking-verbs",
+        "common-phrasal-verbs-1",
+        "common-phrasal-verbs-2"
+      ]
+    },
+    {
+      "title": "Chặng 3",
+      "targetLevel": "B1",
+      "decks": [
+        "common-adverbs-connectors",
+        "common-describing-things",
+        "common-abstract-nouns",
+        "common-collocations"
+      ]
+    }
+  ]
+}

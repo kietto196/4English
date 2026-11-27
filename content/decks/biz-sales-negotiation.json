@@ -1,0 +1,251 @@
+{
+  "slug": "biz-sales-negotiation",
+  "title": "Kinh doanh: Bán hàng & đàm phán",
+  "description": "Từ vựng tiếng Anh cho nhân viên bán hàng: báo giá, chào hàng, chăm sóc khách và thương lượng điều khoản.",
+  "category": "PROFESSIONAL",
+  "level": "B1",
+  "topic": "Bán hàng",
+  "emoji": "🤝",
+  "words": [
+    {
+      "term": "quotation",
+      "phonetic": "/kwəʊˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bảng báo giá",
+      "meaningEn": "a document that tells a customer how much something will cost",
+      "example": "Could you send me a quotation for five hundred T-shirts?",
+      "exampleVi": "Anh có thể gửi tôi bảng báo giá cho năm trăm chiếc áo phông không?",
+      "synonyms": [
+        "quote",
+        "estimate"
+      ]
+    },
+    {
+      "term": "deal",
+      "phonetic": "/diːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thỏa thuận, giao dịch",
+      "meaningEn": "an agreement to buy, sell or do something",
+      "example": "We finally made a deal after three long meetings.",
+      "exampleVi": "Cuối cùng chúng tôi cũng đạt được thỏa thuận sau ba cuộc họp dài.",
+      "synonyms": [
+        "agreement",
+        "arrangement"
+      ]
+    },
+    {
+      "term": "client",
+      "phonetic": "/ˈklaɪənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khách hàng",
+      "meaningEn": "a person or company that pays for a service or product",
+      "example": "She visits her most important clients every month.",
+      "exampleVi": "Cô ấy đến thăm những khách hàng quan trọng nhất mỗi tháng.",
+      "synonyms": [
+        "customer"
+      ]
+    },
+    {
+      "term": "commission",
+      "phonetic": "/kəˈmɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền hoa hồng",
+      "meaningEn": "money paid to a salesperson for each item they sell",
+      "example": "Sales staff earn a five percent commission on every car they sell.",
+      "exampleVi": "Nhân viên bán hàng được hưởng năm phần trăm hoa hồng cho mỗi chiếc xe bán được.",
+      "synonyms": [
+        "bonus"
+      ]
+    },
+    {
+      "term": "lead",
+      "phonetic": "/liːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khách hàng tiềm năng, đầu mối",
+      "meaningEn": "information about a person who might buy your product",
+      "example": "The trade fair gave us more than two hundred new leads.",
+      "exampleVi": "Hội chợ thương mại mang lại cho chúng tôi hơn hai trăm khách hàng tiềm năng mới.",
+      "synonyms": [
+        "prospect"
+      ]
+    },
+    {
+      "term": "negotiable",
+      "phonetic": "/nɪˈɡəʊʃiəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có thể thương lượng",
+      "meaningEn": "able to be changed or agreed through discussion",
+      "example": "The price is negotiable if you buy more than a hundred units.",
+      "exampleVi": "Giá có thể thương lượng nếu bạn mua hơn một trăm sản phẩm.",
+      "synonyms": [
+        "open to discussion"
+      ]
+    },
+    {
+      "term": "offer",
+      "phonetic": "/ˈɒfə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời đề nghị, giá chào",
+      "meaningEn": "an amount of money or deal that someone suggests",
+      "example": "Their first offer was too low, so we politely said no.",
+      "exampleVi": "Lời đề nghị đầu tiên của họ quá thấp nên chúng tôi lịch sự từ chối.",
+      "synonyms": [
+        "bid",
+        "proposal"
+      ]
+    },
+    {
+      "term": "bargain",
+      "phonetic": "/ˈbɑːɡɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mặc cả, trả giá",
+      "meaningEn": "to discuss a price to try to make it lower",
+      "example": "Tourists often bargain with sellers at Ben Thanh Market.",
+      "exampleVi": "Du khách thường mặc cả với người bán ở chợ Bến Thành.",
+      "synonyms": [
+        "haggle"
+      ]
+    },
+    {
+      "term": "pitch",
+      "phonetic": "/pɪtʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài chào hàng, lời thuyết phục",
+      "meaningEn": "a short talk to persuade someone to buy something",
+      "example": "Her sales pitch was short, clear and very convincing.",
+      "exampleVi": "Bài chào hàng của cô ấy ngắn gọn, rõ ràng và rất thuyết phục.",
+      "synonyms": [
+        "presentation"
+      ]
+    },
+    {
+      "term": "objection",
+      "phonetic": "/əbˈdʒekʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự phản đối, lời từ chối",
+      "meaningEn": "a reason a person gives for not agreeing or not buying",
+      "example": "A good salesperson listens carefully to every objection from the customer.",
+      "exampleVi": "Một nhân viên bán hàng giỏi lắng nghe kỹ mọi lời phản đối của khách hàng.",
+      "synonyms": [
+        "concern"
+      ]
+    },
+    {
+      "term": "win-win",
+      "phonetic": "/ˌwɪn ˈwɪn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đôi bên cùng có lợi",
+      "meaningEn": "good for everyone involved",
+      "example": "We want a win-win solution that helps both companies.",
+      "exampleVi": "Chúng tôi muốn một giải pháp đôi bên cùng có lợi cho cả hai công ty.",
+      "synonyms": [
+        "mutually beneficial"
+      ]
+    },
+    {
+      "term": "terms",
+      "phonetic": "/tɜːmz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điều khoản, điều kiện",
+      "meaningEn": "the conditions of an agreement, such as price and payment",
+      "example": "In the end, both sides accepted the payment terms.",
+      "exampleVi": "Cuối cùng, cả hai bên đã chấp nhận các điều khoản thanh toán.",
+      "synonyms": [
+        "conditions"
+      ]
+    },
+    {
+      "term": "cold call",
+      "phonetic": "/ˈkəʊld kɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc gọi chào hàng (cho người chưa quen)",
+      "meaningEn": "a phone call to someone you do not know to try to sell them something",
+      "example": "Every cold call starts with a short, friendly introduction.",
+      "exampleVi": "Mỗi cuộc gọi chào hàng đều bắt đầu bằng một lời giới thiệu ngắn gọn, thân thiện.",
+      "synonyms": []
+    },
+    {
+      "term": "upsell",
+      "phonetic": "/ˈʌpsel/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bán thêm (sản phẩm đắt hơn)",
+      "meaningEn": "to persuade a customer to buy a more expensive or extra product",
+      "example": "The waiter tried to upsell us a bigger pizza and two drinks.",
+      "exampleVi": "Người phục vụ cố gắng mời chúng tôi mua chiếc pizza lớn hơn và hai ly nước.",
+      "synonyms": []
+    },
+    {
+      "term": "walk away",
+      "phonetic": "/ˌwɔːk əˈweɪ/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bỏ cuộc thương lượng, rút lui",
+      "meaningEn": "to stop discussing a deal and leave without agreeing",
+      "example": "If the price goes any higher, we will walk away.",
+      "exampleVi": "Nếu giá tăng thêm nữa, chúng tôi sẽ rút khỏi cuộc thương lượng.",
+      "synonyms": [
+        "pull out"
+      ]
+    },
+    {
+      "term": "flexible",
+      "phonetic": "/ˈfleksəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "linh hoạt",
+      "meaningEn": "able to change easily to suit a situation",
+      "example": "We can be flexible on the delivery date if you order more.",
+      "exampleVi": "Chúng tôi có thể linh hoạt về ngày giao hàng nếu bạn đặt nhiều hơn.",
+      "synonyms": [
+        "adaptable"
+      ]
+    },
+    {
+      "term": "proposal",
+      "phonetic": "/prəˈpəʊzl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản đề xuất, đề nghị",
+      "meaningEn": "a plan or suggestion, often written, for others to consider",
+      "example": "The manager read our proposal and asked for a few changes.",
+      "exampleVi": "Quản lý đã đọc bản đề xuất của chúng tôi và yêu cầu chỉnh sửa vài chỗ.",
+      "synonyms": [
+        "plan",
+        "suggestion"
+      ]
+    },
+    {
+      "term": "counterpart",
+      "phonetic": "/ˈkaʊntəpɑːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người đồng cấp (phía đối tác)",
+      "meaningEn": "a person with the same job or role in another company",
+      "example": "My Korean counterpart arrived early for the meeting.",
+      "exampleVi": "Người đồng cấp phía Hàn Quốc của tôi đến cuộc họp sớm.",
+      "synonyms": [
+        "equivalent"
+      ]
+    },
+    {
+      "term": "repeat customer",
+      "phonetic": "/rɪˌpiːt ˈkʌstəmə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khách hàng quen, khách mua lại",
+      "meaningEn": "a customer who buys from the same business again",
+      "example": "A repeat customer usually spends more than a new one.",
+      "exampleVi": "Một khách hàng quen thường chi tiêu nhiều hơn khách mới.",
+      "synonyms": [
+        "regular customer"
+      ]
+    },
+    {
+      "term": "after-sales service",
+      "phonetic": "/ˌɑːftə ˈseɪlz ˌsɜːvɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dịch vụ hậu mãi",
+      "meaningEn": "help given to customers after they have bought a product",
+      "example": "Good after-sales service keeps customers coming back.",
+      "exampleVi": "Dịch vụ hậu mãi tốt giúp khách hàng quay lại.",
+      "synonyms": [
+        "customer support"
+      ]
+    }
+  ]
+}

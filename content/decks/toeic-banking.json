@@ -1,0 +1,243 @@
+{
+  "slug": "toeic-banking",
+  "title": "TOEIC: Ngân hàng",
+  "description": "Từ vựng TOEIC về tài khoản, gửi và rút tiền, chuyển khoản, khoản vay và lãi suất.",
+  "category": "TOEIC",
+  "level": "TOEIC 750",
+  "topic": "Ngân hàng",
+  "emoji": "🏦",
+  "words": [
+    {
+      "term": "savings account",
+      "phonetic": "/ˈseɪvɪŋz əˌkaʊnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tài khoản tiết kiệm",
+      "meaningEn": "a bank account that pays interest on money you keep in it",
+      "example": "She opened a savings account for her daughter's education.",
+      "exampleVi": "Cô ấy mở một tài khoản tiết kiệm cho việc học của con gái.",
+      "synonyms": []
+    },
+    {
+      "term": "deposit",
+      "phonetic": "/dɪˈpɒzɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gửi tiền (vào tài khoản)",
+      "meaningEn": "to put money into a bank account",
+      "example": "I deposit part of my salary every month.",
+      "exampleVi": "Tôi gửi một phần lương vào ngân hàng mỗi tháng.",
+      "synonyms": [
+        "pay in"
+      ]
+    },
+    {
+      "term": "withdraw",
+      "phonetic": "/wɪðˈdrɔː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "rút tiền",
+      "meaningEn": "to take money out of a bank account",
+      "example": "You can withdraw cash at any of our ATMs without a fee.",
+      "exampleVi": "Bạn có thể rút tiền mặt tại bất kỳ cây ATM nào của chúng tôi mà không mất phí.",
+      "synonyms": [
+        "take out"
+      ]
+    },
+    {
+      "term": "loan",
+      "phonetic": "/ləʊn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản vay",
+      "meaningEn": "money that you borrow and must pay back with interest",
+      "example": "They took out a loan to expand their coffee shop.",
+      "exampleVi": "Họ vay một khoản tiền để mở rộng quán cà phê.",
+      "synonyms": [
+        "credit"
+      ]
+    },
+    {
+      "term": "interest rate",
+      "phonetic": "/ˈɪntrəst reɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lãi suất",
+      "meaningEn": "the percentage a bank charges or pays for money",
+      "example": "The bank raised its interest rate on home loans last week.",
+      "exampleVi": "Tuần trước ngân hàng đã tăng lãi suất cho vay mua nhà.",
+      "synonyms": []
+    },
+    {
+      "term": "transfer",
+      "phonetic": "/trænsˈfɜː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chuyển khoản, chuyển",
+      "meaningEn": "to move money from one account to another",
+      "example": "Please transfer the payment to our company account by Friday.",
+      "exampleVi": "Vui lòng chuyển khoản thanh toán vào tài khoản công ty chúng tôi trước thứ Sáu.",
+      "synonyms": [
+        "send"
+      ]
+    },
+    {
+      "term": "balance",
+      "phonetic": "/ˈbæləns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "số dư",
+      "meaningEn": "the amount of money in a bank account",
+      "example": "Check your balance before making a large purchase.",
+      "exampleVi": "Hãy kiểm tra số dư trước khi mua một món đồ đắt tiền.",
+      "synonyms": []
+    },
+    {
+      "term": "statement",
+      "phonetic": "/ˈsteɪtmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bảng sao kê",
+      "meaningEn": "a document showing all the money paid into and out of an account",
+      "example": "The bank sends me a monthly statement by email.",
+      "exampleVi": "Ngân hàng gửi bảng sao kê hằng tháng cho tôi qua email.",
+      "synonyms": []
+    },
+    {
+      "term": "teller",
+      "phonetic": "/ˈtelə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giao dịch viên (ngân hàng)",
+      "meaningEn": "a person who works at a bank counter and handles money",
+      "example": "The teller asked to see my ID card.",
+      "exampleVi": "Giao dịch viên yêu cầu xem căn cước của tôi.",
+      "synonyms": [
+        "cashier",
+        "clerk"
+      ]
+    },
+    {
+      "term": "mortgage",
+      "phonetic": "/ˈmɔːɡɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản vay thế chấp (mua nhà)",
+      "meaningEn": "a loan used to buy a house or flat",
+      "example": "It will take us twenty years to pay off our mortgage.",
+      "exampleVi": "Chúng tôi sẽ mất hai mươi năm để trả hết khoản vay mua nhà.",
+      "synonyms": [
+        "home loan"
+      ]
+    },
+    {
+      "term": "overdraft",
+      "phonetic": "/ˈəʊvədrɑːft/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản thấu chi",
+      "meaningEn": "money you spend that is more than what is in your account",
+      "example": "The bank charged me a fee for the overdraft.",
+      "exampleVi": "Ngân hàng tính phí tôi vì khoản thấu chi.",
+      "synonyms": []
+    },
+    {
+      "term": "currency",
+      "phonetic": "/ˈkʌrənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền tệ, ngoại tệ",
+      "meaningEn": "the system of money used in a country",
+      "example": "You can exchange foreign currency at the airport counter.",
+      "exampleVi": "Bạn có thể đổi ngoại tệ tại quầy ở sân bay.",
+      "synonyms": [
+        "money"
+      ]
+    },
+    {
+      "term": "transaction",
+      "phonetic": "/trænˈzækʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giao dịch",
+      "meaningEn": "a single act of buying, selling, paying or moving money",
+      "example": "Every online transaction requires a one-time password.",
+      "exampleVi": "Mỗi giao dịch trực tuyến đều cần một mật khẩu dùng một lần.",
+      "synonyms": [
+        "deal",
+        "payment"
+      ]
+    },
+    {
+      "term": "collateral",
+      "phonetic": "/kəˈlætərəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tài sản thế chấp, tài sản bảo đảm",
+      "meaningEn": "property promised to a lender if a loan is not paid back",
+      "example": "He used his house as collateral for the business loan.",
+      "exampleVi": "Anh ấy dùng căn nhà làm tài sản thế chấp cho khoản vay kinh doanh.",
+      "synonyms": [
+        "security",
+        "guarantee"
+      ]
+    },
+    {
+      "term": "repay",
+      "phonetic": "/rɪˈpeɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trả nợ, hoàn trả",
+      "meaningEn": "to pay back money that you borrowed",
+      "example": "Students must repay the loan within ten years of graduating.",
+      "exampleVi": "Sinh viên phải trả khoản vay trong vòng mười năm sau khi tốt nghiệp.",
+      "synonyms": [
+        "pay back"
+      ]
+    },
+    {
+      "term": "secure",
+      "phonetic": "/sɪˈkjʊə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "an toàn, bảo mật",
+      "meaningEn": "safe and protected from danger or theft",
+      "example": "Our mobile banking app is fast and secure.",
+      "exampleVi": "Ứng dụng ngân hàng di động của chúng tôi nhanh và an toàn.",
+      "synonyms": [
+        "safe",
+        "protected"
+      ]
+    },
+    {
+      "term": "exchange rate",
+      "phonetic": "/ɪksˈtʃeɪndʒ reɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tỉ giá hối đoái",
+      "meaningEn": "the value of one currency compared with another",
+      "example": "Check the exchange rate before you change dollars into dong.",
+      "exampleVi": "Hãy xem tỉ giá trước khi đổi đô la sang tiền đồng.",
+      "synonyms": []
+    },
+    {
+      "term": "debit card",
+      "phonetic": "/ˈdebɪt kɑːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thẻ ghi nợ",
+      "meaningEn": "a bank card that takes money straight from your account when you pay",
+      "example": "You can pay with a debit card at most supermarkets.",
+      "exampleVi": "Bạn có thể thanh toán bằng thẻ ghi nợ ở hầu hết các siêu thị.",
+      "synonyms": [
+        "bank card"
+      ]
+    },
+    {
+      "term": "apply for",
+      "phonetic": "/əˈplaɪ fɔː/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nộp đơn xin",
+      "meaningEn": "to make a formal request for something, such as a loan or card",
+      "example": "My parents applied for a loan to repair their house.",
+      "exampleVi": "Bố mẹ tôi đã nộp đơn vay tiền để sửa nhà.",
+      "synonyms": [
+        "request"
+      ]
+    },
+    {
+      "term": "electronically",
+      "phonetic": "/ɪˌlekˈtrɒnɪkli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "bằng phương thức điện tử",
+      "meaningEn": "by using computers or the internet",
+      "example": "Most customers now pay their bills electronically.",
+      "exampleVi": "Hầu hết khách hàng giờ thanh toán hoá đơn bằng phương thức điện tử.",
+      "synonyms": [
+        "online"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "slug": "thcs-grade7",
+  "title": "THCS: Từ vựng lớp 7",
+  "description": "Từ vựng lớp 7 về sở thích, sức khỏe, hoạt động cộng đồng, âm nhạc, ẩm thực, giao thông, phim ảnh và năng lượng.",
+  "category": "SCHOOL",
+  "level": "Lớp 7",
+  "topic": "Lớp 7",
+  "emoji": "7️⃣",
+  "words": [
+    {
+      "term": "cycle lane",
+      "phonetic": "/ˈsaɪkl leɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "làn đường dành cho xe đạp",
+      "meaningEn": "a part of a road only for bicycles",
+      "example": "There is a new cycle lane along the lake.",
+      "exampleVi": "Có một làn đường mới dành cho xe đạp dọc bờ hồ.",
+      "synonyms": [
+        "bike lane"
+      ]
+    },
+    {
+      "term": "unusual",
+      "phonetic": "/ʌnˈjuːʒuəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khác thường, lạ",
+      "meaningEn": "different from what is normal",
+      "example": "Collecting old keys is an unusual hobby.",
+      "exampleVi": "Sưu tầm chìa khóa cũ là một sở thích khác thường.",
+      "synonyms": [
+        "strange",
+        "uncommon"
+      ]
+    },
+    {
+      "term": "sunburn",
+      "phonetic": "/ˈsʌnbɜːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cháy nắng",
+      "meaningEn": "red, painful skin from too much sun",
+      "example": "Wear a hat at the beach to avoid sunburn.",
+      "exampleVi": "Hãy đội mũ khi ra biển để tránh bị cháy nắng.",
+      "synonyms": []
+    },
+    {
+      "term": "calorie",
+      "phonetic": "/ˈkæləri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ca-lo",
+      "meaningEn": "a unit that measures energy in food",
+      "example": "A can of soft drink has a lot of calories.",
+      "exampleVi": "Một lon nước ngọt chứa rất nhiều ca-lo.",
+      "synonyms": []
+    },
+    {
+      "term": "stay in shape",
+      "phonetic": "/steɪ ɪn ʃeɪp/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "giữ dáng, giữ thân hình khỏe mạnh",
+      "meaningEn": "to keep your body fit and healthy",
+      "example": "My brother stays in shape by playing football every afternoon.",
+      "exampleVi": "Anh tôi giữ dáng bằng cách chơi bóng đá mỗi chiều.",
+      "synonyms": [
+        "keep fit"
+      ]
+    },
+    {
+      "term": "volunteer",
+      "phonetic": "/ˌvɒlənˈtɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình nguyện viên",
+      "meaningEn": "a person who helps others without being paid",
+      "example": "The volunteers cleaned the beach on Sunday.",
+      "exampleVi": "Các tình nguyện viên đã dọn sạch bãi biển vào Chủ nhật.",
+      "synonyms": []
+    },
+    {
+      "term": "biogas",
+      "phonetic": "/ˈbaɪəʊɡæs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khí sinh học",
+      "meaningEn": "gas made from animal waste and plants, used as fuel",
+      "example": "Some farms in the countryside use biogas for cooking.",
+      "exampleVi": "Một số trang trại ở nông thôn dùng khí sinh học để nấu ăn.",
+      "synonyms": []
+    },
+    {
+      "term": "blood donor",
+      "phonetic": "/ˈblʌd ˌdəʊnə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người hiến máu",
+      "meaningEn": "a person who gives some of their blood to help others",
+      "example": "My father is a regular blood donor.",
+      "exampleVi": "Bố tôi là người hiến máu thường xuyên.",
+      "synonyms": []
+    },
+    {
+      "term": "instrument",
+      "phonetic": "/ˈɪnstrəmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhạc cụ, dụng cụ",
+      "meaningEn": "an object used to make music",
+      "example": "The guitar is the instrument I want to learn.",
+      "exampleVi": "Đàn ghi-ta là nhạc cụ tôi muốn học.",
+      "synonyms": []
+    },
+    {
+      "term": "puppet",
+      "phonetic": "/ˈpʌpɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con rối",
+      "meaningEn": "a toy person or animal that you move with strings or your hand",
+      "example": "Tourists love the water puppet show in Ha Noi.",
+      "exampleVi": "Du khách rất thích buổi biểu diễn múa rối nước ở Hà Nội.",
+      "synonyms": []
+    },
+    {
+      "term": "acne",
+      "phonetic": "/ˈækni/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mụn trứng cá",
+      "meaningEn": "small red spots on the face, common in teenagers",
+      "example": "Eating too much fried food may give you acne.",
+      "exampleVi": "Ăn quá nhiều đồ chiên có thể khiến bạn bị mụn.",
+      "synonyms": [
+        "spots"
+      ]
+    },
+    {
+      "term": "eggshell",
+      "phonetic": "/ˈeɡʃel/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vỏ trứng",
+      "meaningEn": "the hard outside part of an egg",
+      "example": "My sister paints tiny flowers on eggshells.",
+      "exampleVi": "Chị tôi vẽ những bông hoa nhỏ xíu lên vỏ trứng.",
+      "synonyms": []
+    },
+    {
+      "term": "traffic jam",
+      "phonetic": "/ˈtræfɪk dʒæm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tắc đường, kẹt xe",
+      "meaningEn": "a long line of vehicles that cannot move",
+      "example": "We were late because of a traffic jam on the bridge.",
+      "exampleVi": "Chúng tôi bị muộn vì tắc đường trên cầu.",
+      "synonyms": [
+        "congestion"
+      ]
+    },
+    {
+      "term": "traffic rule",
+      "phonetic": "/ˈtræfɪk ruːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "luật giao thông",
+      "meaningEn": "a law that people must obey on the road",
+      "example": "Riding on the pavement breaks a traffic rule.",
+      "exampleVi": "Đi xe trên vỉa hè là vi phạm luật giao thông.",
+      "synonyms": [
+        "traffic law"
+      ]
+    },
+    {
+      "term": "tofu",
+      "phonetic": "/ˈtəʊfuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đậu phụ",
+      "meaningEn": "a soft white food made from soya beans",
+      "example": "Fried tofu with tomato sauce is cheap and tasty.",
+      "exampleVi": "Đậu phụ sốt cà chua vừa rẻ vừa ngon.",
+      "synonyms": [
+        "bean curd"
+      ]
+    },
+    {
+      "term": "documentary",
+      "phonetic": "/ˌdɒkjuˈmentri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phim tài liệu",
+      "meaningEn": "a film or TV programme about real facts",
+      "example": "We watched a documentary about sea turtles.",
+      "exampleVi": "Chúng tôi đã xem một bộ phim tài liệu về rùa biển.",
+      "synonyms": []
+    },
+    {
+      "term": "gripping",
+      "phonetic": "/ˈɡrɪpɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hấp dẫn, lôi cuốn",
+      "meaningEn": "so exciting that you want to keep watching",
+      "example": "The ending of the film was really gripping.",
+      "exampleVi": "Đoạn kết của bộ phim thật sự lôi cuốn.",
+      "synonyms": [
+        "exciting",
+        "thrilling"
+      ]
+    },
+    {
+      "term": "carve",
+      "phonetic": "/kɑːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chạm khắc, tạc",
+      "meaningEn": "to cut wood or stone to make a shape",
+      "example": "My grandfather carves small wooden animals in his free time.",
+      "exampleVi": "Ông tôi chạm khắc những con vật gỗ nhỏ lúc rảnh rỗi.",
+      "synonyms": [
+        "sculpt"
+      ]
+    },
+    {
+      "term": "nuclear",
+      "phonetic": "/ˈnjuːkliə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc hạt nhân",
+      "meaningEn": "using the energy made by splitting atoms",
+      "example": "Nuclear energy is powerful but can be dangerous.",
+      "exampleVi": "Năng lượng hạt nhân rất mạnh nhưng có thể nguy hiểm.",
+      "synonyms": []
+    },
+    {
+      "term": "solar",
+      "phonetic": "/ˈsəʊlə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc về mặt trời",
+      "meaningEn": "from or using the sun",
+      "example": "Our school has solar panels on the roof.",
+      "exampleVi": "Trường tôi có tấm pin mặt trời trên mái nhà.",
+      "synonyms": []
+    }
+  ]
+}

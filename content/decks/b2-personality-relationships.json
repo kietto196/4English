@@ -1,0 +1,260 @@
+{
+  "slug": "b2-personality-relationships",
+  "title": "B2: Tính cách & mối quan hệ",
+  "description": "Từ vựng trình độ B2 để miêu tả tính cách con người và nói về các mối quan hệ.",
+  "category": "GENERAL",
+  "level": "B2",
+  "topic": "Tính cách",
+  "emoji": "🧠",
+  "words": [
+    {
+      "term": "trustworthy",
+      "phonetic": "/ˈtrʌstwɜːði/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đáng tin cậy",
+      "meaningEn": "able to be trusted",
+      "example": "I only lend money to friends who are trustworthy.",
+      "exampleVi": "Tôi chỉ cho những người bạn đáng tin cậy vay tiền.",
+      "synonyms": [
+        "reliable",
+        "dependable"
+      ]
+    },
+    {
+      "term": "stubborn",
+      "phonetic": "/ˈstʌbən/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bướng bỉnh, cứng đầu",
+      "meaningEn": "refusing to change your opinion",
+      "example": "My grandfather is too stubborn to see a doctor.",
+      "exampleVi": "Ông tôi quá cứng đầu nên không chịu đi khám bác sĩ.",
+      "synonyms": [
+        "obstinate"
+      ]
+    },
+    {
+      "term": "easy-going",
+      "phonetic": "/ˌiːzi ˈɡəʊɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dễ tính, thoải mái",
+      "meaningEn": "relaxed and not easily worried or annoyed",
+      "example": "My dad is very easy-going, so he rarely gets angry.",
+      "exampleVi": "Bố tôi rất dễ tính nên hiếm khi nổi giận.",
+      "synonyms": [
+        "laid-back",
+        "relaxed"
+      ]
+    },
+    {
+      "term": "sensitive",
+      "phonetic": "/ˈsensətɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhạy cảm",
+      "meaningEn": "easily upset or quick to notice others' feelings",
+      "example": "Be careful what you say; he is sensitive about his weight.",
+      "exampleVi": "Hãy cẩn thận lời nói; anh ấy nhạy cảm về cân nặng của mình.",
+      "synonyms": []
+    },
+    {
+      "term": "outgoing",
+      "phonetic": "/ˌaʊtˈɡəʊɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hướng ngoại, cởi mở",
+      "meaningEn": "friendly and enjoying meeting new people",
+      "example": "Mai is so outgoing that she made friends on her first day at school.",
+      "exampleVi": "Mai hướng ngoại đến mức có bạn ngay trong ngày đầu đi học.",
+      "synonyms": [
+        "sociable",
+        "extroverted"
+      ]
+    },
+    {
+      "term": "considerate",
+      "phonetic": "/kənˈsɪdərət/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chu đáo, biết nghĩ cho người khác",
+      "meaningEn": "thinking about other people's needs and feelings",
+      "example": "It was considerate of you to turn the music down while I studied.",
+      "exampleVi": "Bạn thật chu đáo khi vặn nhỏ nhạc lúc tôi đang học.",
+      "synonyms": [
+        "thoughtful"
+      ]
+    },
+    {
+      "term": "arrogant",
+      "phonetic": "/ˈærəɡənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "kiêu ngạo",
+      "meaningEn": "behaving as if you are better than others",
+      "example": "Nobody likes working with him because he is so arrogant.",
+      "exampleVi": "Không ai thích làm việc với anh ta vì anh ta quá kiêu ngạo.",
+      "synonyms": [
+        "proud",
+        "big-headed"
+      ]
+    },
+    {
+      "term": "bossy",
+      "phonetic": "/ˈbɒsi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hách dịch, thích ra lệnh",
+      "meaningEn": "always telling other people what to do",
+      "example": "Nobody wanted to work with Hung because he was too bossy in group projects.",
+      "exampleVi": "Không ai muốn làm cùng Hùng vì cậu ấy quá hách dịch trong các dự án nhóm.",
+      "synonyms": [
+        "domineering"
+      ]
+    },
+    {
+      "term": "get along with",
+      "phonetic": "/ˌɡet əˈlɒŋ wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "hoà hợp với, hợp tính với",
+      "meaningEn": "to have a friendly relationship with someone",
+      "example": "I get along with my roommate even though we have different habits.",
+      "exampleVi": "Tôi hợp với bạn cùng phòng dù chúng tôi có thói quen khác nhau.",
+      "synonyms": [
+        "get on with"
+      ]
+    },
+    {
+      "term": "argument",
+      "phonetic": "/ˈɑːɡjumənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc cãi vã, tranh luận",
+      "meaningEn": "an angry disagreement between people",
+      "example": "They had an argument about who should do the washing-up.",
+      "exampleVi": "Họ cãi nhau về chuyện ai phải rửa bát.",
+      "synonyms": [
+        "quarrel",
+        "row"
+      ]
+    },
+    {
+      "term": "betray",
+      "phonetic": "/bɪˈtreɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phản bội",
+      "meaningEn": "to hurt someone who trusts you, for example by lying",
+      "example": "I felt betrayed when my friend told everyone my secret.",
+      "exampleVi": "Tôi cảm thấy bị phản bội khi bạn tôi kể bí mật của tôi cho mọi người.",
+      "synonyms": [
+        "deceive"
+      ]
+    },
+    {
+      "term": "sincere",
+      "phonetic": "/sɪnˈsɪə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chân thành",
+      "meaningEn": "honest and meaning what you say",
+      "example": "Please accept my sincere apology for being late.",
+      "exampleVi": "Xin hãy nhận lời xin lỗi chân thành của tôi vì đã đến muộn.",
+      "synonyms": [
+        "genuine",
+        "honest"
+      ]
+    },
+    {
+      "term": "jealous",
+      "phonetic": "/ˈdʒeləs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ghen tị, ghen",
+      "meaningEn": "unhappy because someone has something you want",
+      "example": "She felt jealous when her best friend spent more time with someone else.",
+      "exampleVi": "Cô ấy thấy ghen tị khi bạn thân dành nhiều thời gian hơn cho người khác.",
+      "synonyms": [
+        "envious"
+      ]
+    },
+    {
+      "term": "sympathetic",
+      "phonetic": "/ˌsɪmpəˈθetɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "biết cảm thông",
+      "meaningEn": "showing that you understand and care about someone's problems",
+      "example": "My teacher was very sympathetic when I told her about my sick mother.",
+      "exampleVi": "Cô giáo rất cảm thông khi tôi kể với cô về mẹ bị ốm.",
+      "synonyms": [
+        "understanding",
+        "compassionate"
+      ]
+    },
+    {
+      "term": "rivalry",
+      "phonetic": "/ˈraɪvlri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự ganh đua, cạnh tranh",
+      "meaningEn": "a situation where people compete with each other",
+      "example": "There is a friendly rivalry between the two brothers at school.",
+      "exampleVi": "Có một sự ganh đua thân thiện giữa hai anh em ở trường.",
+      "synonyms": [
+        "competition"
+      ]
+    },
+    {
+      "term": "open-minded",
+      "phonetic": "/ˌəʊpən ˈmaɪndɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cởi mở, sẵn sàng tiếp thu",
+      "meaningEn": "willing to accept new ideas and opinions",
+      "example": "Travelling abroad made her more open-minded about other cultures.",
+      "exampleVi": "Đi du lịch nước ngoài giúp cô ấy cởi mở hơn với những nền văn hoá khác.",
+      "synonyms": [
+        "tolerant",
+        "broad-minded"
+      ]
+    },
+    {
+      "term": "mature",
+      "phonetic": "/məˈtʃʊə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chín chắn, trưởng thành",
+      "meaningEn": "behaving in a sensible way like an adult",
+      "example": "He is only sixteen, but he is very mature for his age.",
+      "exampleVi": "Cậu ấy mới mười sáu tuổi nhưng rất chín chắn so với tuổi.",
+      "synonyms": [
+        "grown-up",
+        "sensible"
+      ]
+    },
+    {
+      "term": "admire",
+      "phonetic": "/ədˈmaɪə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ngưỡng mộ",
+      "meaningEn": "to respect and like someone for what they do",
+      "example": "I really admire my mother for raising three children alone.",
+      "exampleVi": "Tôi thực sự ngưỡng mộ mẹ vì đã một mình nuôi ba đứa con.",
+      "synonyms": [
+        "look up to",
+        "respect"
+      ]
+    },
+    {
+      "term": "moody",
+      "phonetic": "/ˈmuːdi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tâm trạng thất thường",
+      "meaningEn": "often changing from happy to sad or angry",
+      "example": "Teenagers can be moody when they don't get enough sleep.",
+      "exampleVi": "Thanh thiếu niên có thể thất thường khi không ngủ đủ giấc.",
+      "synonyms": [
+        "temperamental"
+      ]
+    },
+    {
+      "term": "tolerant",
+      "phonetic": "/ˈtɒlərənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khoan dung, bao dung",
+      "meaningEn": "accepting other people's opinions or behaviour",
+      "example": "We should be tolerant of people whose beliefs differ from ours.",
+      "exampleVi": "Chúng ta nên khoan dung với những người có niềm tin khác mình.",
+      "synonyms": [
+        "accepting",
+        "patient"
+      ]
+    }
+  ]
+}

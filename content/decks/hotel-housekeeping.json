@@ -1,0 +1,241 @@
+{
+  "slug": "hotel-housekeeping",
+  "title": "Khách sạn: Buồng phòng",
+  "description": "Từ vựng tiếng Anh cho nhân viên buồng phòng: dọn phòng, giặt là, đồ dùng phòng và giao tiếp với khách.",
+  "category": "PROFESSIONAL",
+  "level": "A2",
+  "topic": "Khách sạn",
+  "emoji": "🧹",
+  "words": [
+    {
+      "term": "housekeeper",
+      "phonetic": "/ˈhaʊskiːpə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân viên buồng phòng",
+      "meaningEn": "a person whose job is to clean hotel rooms",
+      "example": "The housekeeper cleans about fifteen rooms every day.",
+      "exampleVi": "Nhân viên buồng phòng dọn khoảng mười lăm phòng mỗi ngày.",
+      "synonyms": [
+        "room attendant",
+        "maid"
+      ]
+    },
+    {
+      "term": "towel",
+      "phonetic": "/ˈtaʊəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khăn tắm, khăn lau",
+      "meaningEn": "a piece of soft cloth for drying your body",
+      "example": "Could you bring two more towels to room 305, please?",
+      "exampleVi": "Bạn mang thêm hai chiếc khăn tắm lên phòng 305 được không?",
+      "synonyms": []
+    },
+    {
+      "term": "pillowcase",
+      "phonetic": "/ˈpɪləʊkeɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vỏ gối",
+      "meaningEn": "a cloth cover for a pillow",
+      "example": "Change the pillowcases even if the guest stays only one night.",
+      "exampleVi": "Hãy thay vỏ gối kể cả khi khách chỉ ở một đêm.",
+      "synonyms": [
+        "pillow cover"
+      ]
+    },
+    {
+      "term": "bed sheet",
+      "phonetic": "/ˈbed ʃiːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ga trải giường",
+      "meaningEn": "a large piece of cloth that covers a mattress",
+      "example": "Please put a clean bed sheet on every bed.",
+      "exampleVi": "Vui lòng trải ga sạch lên mỗi giường.",
+      "synonyms": []
+    },
+    {
+      "term": "vacuum",
+      "phonetic": "/ˈvækjuːm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hút bụi",
+      "meaningEn": "to clean a floor with a machine that sucks up dirt",
+      "example": "I usually vacuum the carpet after I make the beds.",
+      "exampleVi": "Tôi thường hút bụi thảm sau khi dọn giường.",
+      "synonyms": [
+        "hoover"
+      ]
+    },
+    {
+      "term": "scrub",
+      "phonetic": "/skrʌb/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cọ rửa, chà",
+      "meaningEn": "to clean something by rubbing it hard with a brush",
+      "example": "She is scrubbing the bathtub with a stiff brush.",
+      "exampleVi": "Cô ấy đang cọ bồn tắm bằng bàn chải cứng.",
+      "synonyms": [
+        "rub"
+      ]
+    },
+    {
+      "term": "dust",
+      "phonetic": "/dʌst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phủi bụi, lau bụi",
+      "meaningEn": "to remove dust from furniture with a cloth",
+      "example": "Remember to dust the desk and the TV screen.",
+      "exampleVi": "Nhớ lau bụi bàn làm việc và màn hình TV nhé.",
+      "synonyms": [
+        "wipe"
+      ]
+    },
+    {
+      "term": "spotless",
+      "phonetic": "/ˈspɒtləs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sạch bong, sạch không tì vết",
+      "meaningEn": "completely clean",
+      "example": "The bathroom must be spotless before the next guest arrives.",
+      "exampleVi": "Phòng tắm phải sạch bong trước khi khách tiếp theo đến.",
+      "synonyms": [
+        "immaculate"
+      ]
+    },
+    {
+      "term": "laundry",
+      "phonetic": "/ˈlɔːndri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dịch vụ giặt là, đồ cần giặt",
+      "meaningEn": "clothes that need washing, or the service of washing them",
+      "example": "Put your dirty clothes in this bag for our laundry service.",
+      "exampleVi": "Quý khách để quần áo bẩn vào túi này để dùng dịch vụ giặt là.",
+      "synonyms": [
+        "washing"
+      ]
+    },
+    {
+      "term": "linen",
+      "phonetic": "/ˈlɪnɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ vải (ga, gối, khăn)",
+      "meaningEn": "sheets, pillowcases and towels used in a hotel",
+      "example": "We change the linen every day in all our rooms.",
+      "exampleVi": "Chúng tôi thay đồ vải hằng ngày ở tất cả các phòng.",
+      "synonyms": [
+        "bedding"
+      ]
+    },
+    {
+      "term": "toiletries",
+      "phonetic": "/ˈtɔɪlətriz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ dùng vệ sinh cá nhân",
+      "meaningEn": "things like soap, shampoo and toothpaste",
+      "example": "Free toiletries are in the basket next to the sink.",
+      "exampleVi": "Đồ dùng vệ sinh miễn phí ở trong giỏ cạnh bồn rửa.",
+      "synonyms": []
+    },
+    {
+      "term": "minibar",
+      "phonetic": "/ˈmɪnibɑː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tủ lạnh mini trong phòng",
+      "meaningEn": "a small fridge with drinks and snacks in a hotel room",
+      "example": "Check the minibar and write down what the guest used.",
+      "exampleVi": "Kiểm tra tủ lạnh mini và ghi lại những gì khách đã dùng.",
+      "synonyms": []
+    },
+    {
+      "term": "do not disturb",
+      "phonetic": "/ˌduː nɒt dɪˈstɜːb/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "xin đừng làm phiền",
+      "meaningEn": "a sign asking hotel staff not to enter the room",
+      "example": "There is a do not disturb sign on the door, so come back later.",
+      "exampleVi": "Cửa có treo biển xin đừng làm phiền, nên lát nữa quay lại nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "stain",
+      "phonetic": "/steɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vết bẩn, vết ố",
+      "meaningEn": "a dirty mark that is hard to remove",
+      "example": "There is a coffee stain on the carpet near the window.",
+      "exampleVi": "Có một vết cà phê trên thảm gần cửa sổ.",
+      "synonyms": [
+        "spot",
+        "mark"
+      ]
+    },
+    {
+      "term": "trolley",
+      "phonetic": "/ˈtrɒli/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe đẩy",
+      "meaningEn": "a small cart on wheels for carrying things",
+      "example": "Leave your cleaning trolley near the wall, not in the middle of the hall.",
+      "exampleVi": "Để xe đẩy dọn phòng sát tường, đừng để giữa hành lang.",
+      "synonyms": [
+        "cart"
+      ]
+    },
+    {
+      "term": "make the bed",
+      "phonetic": "/ˌmeɪk ðə ˈbed/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "dọn giường, trải giường",
+      "meaningEn": "to put the sheets and covers on a bed neatly",
+      "example": "It takes me about five minutes to make the bed.",
+      "exampleVi": "Tôi mất khoảng năm phút để dọn giường.",
+      "synonyms": []
+    },
+    {
+      "term": "bathrobe",
+      "phonetic": "/ˈbɑːθrəʊb/",
+      "partOfSpeech": "noun",
+      "meaningVi": "áo choàng tắm",
+      "meaningEn": "a soft loose coat you wear after a bath or shower",
+      "example": "Each room has two bathrobes and two pairs of slippers.",
+      "exampleVi": "Mỗi phòng có hai áo choàng tắm và hai đôi dép.",
+      "synonyms": [
+        "robe"
+      ]
+    },
+    {
+      "term": "lost and found",
+      "phonetic": "/ˌlɒst ənd ˈfaʊnd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nơi giữ đồ thất lạc",
+      "meaningEn": "a place where things that people have lost are kept",
+      "example": "We keep forgotten items in the lost and found for three months.",
+      "exampleVi": "Chúng tôi giữ đồ khách để quên ở nơi giữ đồ thất lạc trong ba tháng.",
+      "synonyms": []
+    },
+    {
+      "term": "sanitise",
+      "phonetic": "/ˈsænɪtaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khử trùng, làm vệ sinh sát khuẩn",
+      "meaningEn": "to clean something so that it has no germs",
+      "example": "Always sanitise the toilet and the door handles.",
+      "exampleVi": "Luôn khử trùng bồn cầu và tay nắm cửa.",
+      "synonyms": [
+        "disinfect",
+        "sterilise"
+      ]
+    },
+    {
+      "term": "duvet",
+      "phonetic": "/ˈduːveɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chăn bông, chăn lông vũ",
+      "meaningEn": "a thick soft cover filled with feathers for a bed",
+      "example": "There is an extra duvet in the wardrobe if you feel cold.",
+      "exampleVi": "Có thêm một chiếc chăn bông trong tủ quần áo nếu quý khách thấy lạnh.",
+      "synonyms": [
+        "quilt",
+        "comforter"
+      ]
+    }
+  ]
+}

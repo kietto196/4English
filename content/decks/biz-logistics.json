@@ -1,0 +1,240 @@
+{
+  "slug": "biz-logistics",
+  "title": "Kinh doanh: Logistics & kho vận",
+  "description": "Từ vựng tiếng Anh về logistics: kho bãi, tồn kho, chuỗi cung ứng, vận chuyển và giao hàng.",
+  "category": "PROFESSIONAL",
+  "level": "B2",
+  "topic": "Logistics",
+  "emoji": "🚚",
+  "words": [
+    {
+      "term": "warehouse",
+      "phonetic": "/ˈweəhaʊs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà kho, kho hàng",
+      "meaningEn": "a large building where goods are stored",
+      "example": "Our new warehouse in Binh Duong can store ten thousand pallets.",
+      "exampleVi": "Nhà kho mới của chúng tôi ở Bình Dương có thể chứa mười nghìn pallet.",
+      "synonyms": [
+        "storehouse",
+        "depot"
+      ]
+    },
+    {
+      "term": "stocktake",
+      "phonetic": "/ˈstɒkteɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đợt kiểm kê hàng hóa",
+      "meaningEn": "the act of counting all the goods a business has",
+      "example": "We do a full stocktake every Friday afternoon.",
+      "exampleVi": "Chúng tôi kiểm kê toàn bộ hàng hóa vào mỗi chiều thứ Sáu.",
+      "synonyms": [
+        "inventory check"
+      ]
+    },
+    {
+      "term": "pallet",
+      "phonetic": "/ˈpælət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "pallet, tấm kê hàng",
+      "meaningEn": "a flat wooden or plastic frame used for moving and storing goods",
+      "example": "The forklift lifted the pallet onto the back of the truck.",
+      "exampleVi": "Xe nâng đã nhấc tấm pallet lên thùng xe tải.",
+      "synonyms": []
+    },
+    {
+      "term": "freight forwarder",
+      "phonetic": "/ˈfreɪt ˌfɔːwədə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công ty giao nhận vận tải",
+      "meaningEn": "a company that arranges the transport of goods for other businesses",
+      "example": "Our freight forwarder booked space on a ship leaving next Monday.",
+      "exampleVi": "Công ty giao nhận của chúng tôi đã đặt chỗ trên con tàu khởi hành thứ Hai tới.",
+      "synonyms": [
+        "forwarding agent"
+      ]
+    },
+    {
+      "term": "supply chain",
+      "phonetic": "/səˈplaɪ tʃeɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuỗi cung ứng",
+      "meaningEn": "the series of steps and companies involved in making and delivering a product",
+      "example": "The flood in Thailand disrupted the supply chain for many car makers.",
+      "exampleVi": "Trận lũ ở Thái Lan đã làm gián đoạn chuỗi cung ứng của nhiều hãng ô tô.",
+      "synonyms": []
+    },
+    {
+      "term": "lead time",
+      "phonetic": "/ˈliːd taɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời gian chờ hàng, thời gian sản xuất giao hàng",
+      "meaningEn": "the time between ordering something and receiving it",
+      "example": "The lead time for this part is six weeks, so please order early.",
+      "exampleVi": "Thời gian chờ cho linh kiện này là sáu tuần, nên hãy đặt hàng sớm.",
+      "synonyms": []
+    },
+    {
+      "term": "tracking number",
+      "phonetic": "/ˈtrækɪŋ ˌnʌmbə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mã vận đơn, mã theo dõi",
+      "meaningEn": "a code that lets you follow a parcel during delivery",
+      "example": "Enter your tracking number on the website to see where your parcel is.",
+      "exampleVi": "Nhập mã vận đơn trên trang web để xem bưu kiện của bạn đang ở đâu.",
+      "synonyms": []
+    },
+    {
+      "term": "forklift",
+      "phonetic": "/ˈfɔːklɪft/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe nâng",
+      "meaningEn": "a small vehicle with two metal arms for lifting heavy goods",
+      "example": "Only trained workers are allowed to drive the forklift.",
+      "exampleVi": "Chỉ những công nhân đã được đào tạo mới được lái xe nâng.",
+      "synonyms": []
+    },
+    {
+      "term": "route",
+      "phonetic": "/ruːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tuyến đường, lộ trình",
+      "meaningEn": "the way taken to get from one place to another",
+      "example": "The driver chose a shorter route to avoid the traffic jam.",
+      "exampleVi": "Tài xế đã chọn một tuyến đường ngắn hơn để tránh kẹt xe.",
+      "synonyms": [
+        "path",
+        "way"
+      ]
+    },
+    {
+      "term": "carrier",
+      "phonetic": "/ˈkæriə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hãng vận chuyển, đơn vị vận tải",
+      "meaningEn": "a company that moves goods or passengers",
+      "example": "We compared prices from three carriers before signing the contract.",
+      "exampleVi": "Chúng tôi đã so sánh giá của ba hãng vận chuyển trước khi ký hợp đồng.",
+      "synonyms": [
+        "shipper",
+        "transporter"
+      ]
+    },
+    {
+      "term": "fleet",
+      "phonetic": "/fliːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đội xe, đội tàu",
+      "meaningEn": "a group of vehicles owned by one company",
+      "example": "The company has a fleet of fifty delivery trucks.",
+      "exampleVi": "Công ty có một đội gồm năm mươi xe tải giao hàng.",
+      "synonyms": []
+    },
+    {
+      "term": "out of stock",
+      "phonetic": "/ˌaʊt əv ˈstɒk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "hết hàng",
+      "meaningEn": "not available because all of it has been sold",
+      "example": "Sorry, this model is out of stock until next week.",
+      "exampleVi": "Xin lỗi, mẫu này hết hàng cho đến tuần sau.",
+      "synonyms": [
+        "sold out",
+        "unavailable"
+      ]
+    },
+    {
+      "term": "bottleneck",
+      "phonetic": "/ˈbɒtlnek/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm nghẽn, nút thắt cổ chai",
+      "meaningEn": "a point where work slows down because too much passes through it",
+      "example": "The packing area becomes a bottleneck during the Tet holiday season.",
+      "exampleVi": "Khu đóng gói trở thành điểm nghẽn vào mùa cao điểm Tết.",
+      "synonyms": [
+        "hold-up"
+      ]
+    },
+    {
+      "term": "load",
+      "phonetic": "/ləʊd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chất hàng, xếp hàng lên",
+      "meaningEn": "to put goods onto a vehicle or ship",
+      "example": "Workers loaded the boxes onto the truck before sunrise.",
+      "exampleVi": "Công nhân đã chất các thùng hàng lên xe tải trước khi mặt trời mọc.",
+      "synonyms": [
+        "pack"
+      ]
+    },
+    {
+      "term": "transit",
+      "phonetic": "/ˈtrænzɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quá trình vận chuyển, quá cảnh",
+      "meaningEn": "the process of moving goods or people from one place to another",
+      "example": "Two of the glass vases were broken in transit.",
+      "exampleVi": "Hai chiếc bình thủy tinh đã bị vỡ trong quá trình vận chuyển.",
+      "synonyms": [
+        "transport"
+      ]
+    },
+    {
+      "term": "cold chain",
+      "phonetic": "/ˈkəʊld tʃeɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuỗi cung ứng lạnh",
+      "meaningEn": "a system that keeps products cold from the factory to the customer",
+      "example": "Vaccines must stay in the cold chain from the factory to the clinic.",
+      "exampleVi": "Vắc-xin phải được giữ trong chuỗi lạnh từ nhà máy đến phòng khám.",
+      "synonyms": []
+    },
+    {
+      "term": "last-mile",
+      "phonetic": "/ˌlɑːst ˈmaɪl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chặng cuối (giao hàng)",
+      "meaningEn": "relating to the final step of delivery to the customer's door",
+      "example": "Last-mile delivery is the most expensive part of the whole journey.",
+      "exampleVi": "Giao hàng chặng cuối là phần tốn kém nhất của cả hành trình.",
+      "synonyms": []
+    },
+    {
+      "term": "replenish",
+      "phonetic": "/rɪˈplenɪʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bổ sung, làm đầy lại",
+      "meaningEn": "to fill something up again",
+      "example": "The supermarket replenishes its shelves every morning before opening.",
+      "exampleVi": "Siêu thị bổ sung hàng lên kệ mỗi sáng trước giờ mở cửa.",
+      "synonyms": [
+        "restock",
+        "refill"
+      ]
+    },
+    {
+      "term": "outsource",
+      "phonetic": "/ˈaʊtsɔːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thuê ngoài",
+      "meaningEn": "to pay another company to do part of your work",
+      "example": "Many small shops outsource their deliveries to logistics companies.",
+      "exampleVi": "Nhiều cửa hàng nhỏ thuê các công ty logistics lo việc giao hàng.",
+      "synonyms": [
+        "contract out"
+      ]
+    },
+    {
+      "term": "distribution centre",
+      "phonetic": "/ˌdɪstrɪˈbjuːʃn ˌsentə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trung tâm phân phối",
+      "meaningEn": "a large building where goods are sorted and sent to shops or customers",
+      "example": "Every parcel is sorted at a distribution centre near the airport.",
+      "exampleVi": "Mỗi bưu kiện được phân loại tại một trung tâm phân phối gần sân bay.",
+      "synonyms": [
+        "hub"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "slug": "c1-abstract-ideas",
+  "title": "C1: Khái niệm trừu tượng",
+  "description": "Từ vựng C1 để diễn đạt ý tưởng, khái niệm và bản chất của sự vật một cách tinh tế.",
+  "category": "GENERAL",
+  "level": "C1",
+  "topic": "Trừu tượng",
+  "emoji": "💭",
+  "words": [
+    {
+      "term": "notion",
+      "phonetic": "/ˈnəʊʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khái niệm, ý niệm, quan niệm",
+      "meaningEn": "an idea or belief about something",
+      "example": "The notion that money brings happiness is widely debated.",
+      "exampleVi": "Quan niệm cho rằng tiền mang lại hạnh phúc đang gây tranh cãi rộng rãi.",
+      "synonyms": [
+        "idea",
+        "concept"
+      ]
+    },
+    {
+      "term": "paradigm",
+      "phonetic": "/ˈpærədaɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mô hình, hệ hình",
+      "meaningEn": "a typical model or pattern of thinking",
+      "example": "Online learning has created a new paradigm in education.",
+      "exampleVi": "Học trực tuyến đã tạo ra một mô hình mới trong giáo dục.",
+      "synonyms": [
+        "model",
+        "framework"
+      ]
+    },
+    {
+      "term": "ambiguity",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự mơ hồ, sự nhập nhằng",
+      "meaningEn": "the quality of having more than one possible meaning",
+      "example": "The ambiguity of the contract caused months of arguments.",
+      "exampleVi": "Sự mơ hồ của bản hợp đồng đã gây ra nhiều tháng tranh cãi.",
+      "synonyms": [
+        "vagueness"
+      ]
+    },
+    {
+      "term": "coherent",
+      "phonetic": "/kəʊˈhɪərənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mạch lạc, chặt chẽ",
+      "meaningEn": "logical and clearly connected",
+      "example": "Her essay presents a coherent argument from start to finish.",
+      "exampleVi": "Bài luận của cô ấy trình bày một lập luận mạch lạc từ đầu đến cuối.",
+      "synonyms": [
+        "logical",
+        "consistent"
+      ]
+    },
+    {
+      "term": "inherent",
+      "phonetic": "/ɪnˈhɪərənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vốn có, cố hữu",
+      "meaningEn": "existing as a natural, permanent part of something",
+      "example": "Every investment carries some inherent risk.",
+      "exampleVi": "Mọi khoản đầu tư đều mang một mức rủi ro vốn có.",
+      "synonyms": [
+        "built-in",
+        "innate"
+      ]
+    },
+    {
+      "term": "intrinsic",
+      "phonetic": "/ɪnˈtrɪnsɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc bản chất, nội tại",
+      "meaningEn": "belonging to the basic nature of something",
+      "example": "Learning a language has intrinsic value beyond getting a better job.",
+      "exampleVi": "Học một ngôn ngữ có giá trị nội tại vượt xa việc kiếm được công việc tốt hơn.",
+      "synonyms": [
+        "essential",
+        "fundamental"
+      ]
+    },
+    {
+      "term": "abstraction",
+      "phonetic": "/æbˈstrækʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự trừu tượng, khái niệm trừu tượng",
+      "meaningEn": "a general idea not based on real, physical things",
+      "example": "Justice is an abstraction that is surprisingly hard to define.",
+      "exampleVi": "Công lý là một khái niệm trừu tượng khó định nghĩa đến bất ngờ.",
+      "synonyms": []
+    },
+    {
+      "term": "conceptualise",
+      "phonetic": "/kənˈseptʃuəlaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hình thành khái niệm, khái niệm hoá",
+      "meaningEn": "to form an idea of something in your mind",
+      "example": "Young children conceptualise time very differently from adults.",
+      "exampleVi": "Trẻ nhỏ hình dung về thời gian rất khác so với người lớn.",
+      "synonyms": [
+        "envisage"
+      ]
+    },
+    {
+      "term": "nuance",
+      "phonetic": "/ˈnjuːɑːns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sắc thái",
+      "meaningEn": "a very small difference in meaning, feeling or tone",
+      "example": "Good translators capture every nuance of the original text.",
+      "exampleVi": "Người dịch giỏi nắm bắt được mọi sắc thái của văn bản gốc.",
+      "synonyms": [
+        "subtlety",
+        "shade"
+      ]
+    },
+    {
+      "term": "tangible",
+      "phonetic": "/ˈtændʒəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hữu hình, cụ thể, rõ ràng",
+      "meaningEn": "real and able to be seen or measured",
+      "example": "The new policy has brought tangible benefits to farmers.",
+      "exampleVi": "Chính sách mới đã mang lại lợi ích rõ ràng cho nông dân.",
+      "synonyms": [
+        "concrete",
+        "real"
+      ]
+    },
+    {
+      "term": "essence",
+      "phonetic": "/ˈesns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản chất, cốt lõi",
+      "meaningEn": "the most important quality of something",
+      "example": "The essence of good teaching is patience.",
+      "exampleVi": "Cốt lõi của việc dạy học tốt là sự kiên nhẫn.",
+      "synonyms": [
+        "core",
+        "heart"
+      ]
+    },
+    {
+      "term": "perception",
+      "phonetic": "/pəˈsepʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhận thức, cách nhìn nhận",
+      "meaningEn": "the way you understand or think about something",
+      "example": "Social media can easily distort our perception of reality.",
+      "exampleVi": "Mạng xã hội có thể dễ dàng làm méo mó nhận thức của chúng ta về thực tế.",
+      "synonyms": [
+        "view",
+        "impression"
+      ]
+    },
+    {
+      "term": "paradox",
+      "phonetic": "/ˈpærədɒks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nghịch lý",
+      "meaningEn": "a situation or statement that seems impossible because it has opposite qualities",
+      "example": "It is a paradox that more choice can make people less happy.",
+      "exampleVi": "Thật nghịch lý khi nhiều lựa chọn hơn lại có thể khiến con người kém hạnh phúc hơn.",
+      "synonyms": [
+        "contradiction"
+      ]
+    },
+    {
+      "term": "underlying",
+      "phonetic": "/ˌʌndəˈlaɪɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cơ bản, tiềm ẩn, nằm bên dưới",
+      "meaningEn": "real but not immediately obvious",
+      "example": "We need to tackle the underlying causes of traffic jams.",
+      "exampleVi": "Chúng ta cần giải quyết những nguyên nhân sâu xa của nạn kẹt xe.",
+      "synonyms": [
+        "fundamental",
+        "root"
+      ]
+    },
+    {
+      "term": "manifest",
+      "phonetic": "/ˈmænɪfest/",
+      "partOfSpeech": "verb",
+      "meaningVi": "biểu lộ, thể hiện, biểu hiện",
+      "meaningEn": "to show something clearly",
+      "example": "Stress can manifest itself as headaches or poor sleep.",
+      "exampleVi": "Căng thẳng có thể biểu hiện qua chứng đau đầu hoặc mất ngủ.",
+      "synonyms": [
+        "show",
+        "display"
+      ]
+    },
+    {
+      "term": "dichotomy",
+      "phonetic": "/daɪˈkɒtəmi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự phân đôi, sự đối lập",
+      "meaningEn": "a division between two completely opposite things",
+      "example": "Many people see a false dichotomy between tradition and progress.",
+      "exampleVi": "Nhiều người nhìn thấy một sự đối lập sai lầm giữa truyền thống và tiến bộ.",
+      "synonyms": [
+        "division",
+        "split"
+      ]
+    },
+    {
+      "term": "transcend",
+      "phonetic": "/trænˈsend/",
+      "partOfSpeech": "verb",
+      "meaningVi": "vượt qua, vượt lên trên",
+      "meaningEn": "to go beyond the usual limits of something",
+      "example": "Good music transcends language and cultural barriers.",
+      "exampleVi": "Âm nhạc hay vượt qua rào cản ngôn ngữ và văn hoá.",
+      "synonyms": [
+        "surpass",
+        "go beyond"
+      ]
+    },
+    {
+      "term": "arbitrary",
+      "phonetic": "/ˈɑːbɪtrəri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tuỳ tiện, độc đoán",
+      "meaningEn": "based on chance or personal choice rather than reason",
+      "example": "The new school rules seemed arbitrary to many students.",
+      "exampleVi": "Nhiều học sinh thấy nội quy mới của trường có vẻ tuỳ tiện.",
+      "synonyms": [
+        "random",
+        "unreasonable"
+      ]
+    },
+    {
+      "term": "profound",
+      "phonetic": "/prəˈfaʊnd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sâu sắc, sâu xa",
+      "meaningEn": "very great or deeply felt",
+      "example": "The trip had a profound effect on how she viewed poverty.",
+      "exampleVi": "Chuyến đi đã ảnh hưởng sâu sắc đến cách cô ấy nhìn nhận sự nghèo đói.",
+      "synonyms": [
+        "deep",
+        "intense"
+      ]
+    },
+    {
+      "term": "inevitably",
+      "phonetic": "/ɪnˈevɪtəbli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "chắc chắn, không thể tránh khỏi",
+      "meaningEn": "in a way that cannot be avoided",
+      "example": "Rapid growth inevitably puts pressure on a city's infrastructure.",
+      "exampleVi": "Tăng trưởng nhanh chắc chắn sẽ gây áp lực lên cơ sở hạ tầng của thành phố.",
+      "synonyms": [
+        "unavoidably",
+        "necessarily"
+      ]
+    }
+  ]
+}

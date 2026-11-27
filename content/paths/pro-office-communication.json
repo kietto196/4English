@@ -1,0 +1,38 @@
+{
+  "slug": "pro-office-communication",
+  "title": "Giao tiếp công sở",
+  "exam": "Đi làm",
+  "group": "WORK",
+  "difficulty": 1,
+  "description": "Viết email, họp, thuyết trình, gọi điện, giao tiếp xã giao và làm việc nhóm bằng tiếng Anh.",
+  "levelFrom": "A2",
+  "levelTo": "B1",
+  "emoji": "💬",
+  "order": 50,
+  "stages": [
+    {
+      "title": "Giao tiếp hằng ngày",
+      "targetLevel": "A2",
+      "decks": [
+        "office-small-talk",
+        "office-phone-calls"
+      ]
+    },
+    {
+      "title": "Viết & họp",
+      "targetLevel": "B1",
+      "decks": [
+        "office-email-writing",
+        "office-meetings"
+      ]
+    },
+    {
+      "title": "Trình bày & phối hợp",
+      "targetLevel": "B1",
+      "decks": [
+        "office-presentations",
+        "office-feedback-teamwork"
+      ]
+    }
+  ]
+}

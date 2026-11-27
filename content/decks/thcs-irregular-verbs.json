@@ -1,0 +1,236 @@
+{
+  "slug": "thcs-irregular-verbs",
+  "title": "THCS: Động từ bất quy tắc thường gặp",
+  "description": "20 động từ bất quy tắc quen thuộc nhất ở THCS, kèm dạng quá khứ và quá khứ phân từ để ôn nhanh.",
+  "category": "SCHOOL",
+  "level": "Lớp 7",
+  "topic": "Động từ BQT",
+  "emoji": "🔁",
+  "words": [
+    {
+      "term": "begin",
+      "phonetic": "/bɪˈɡɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bắt đầu",
+      "meaningEn": "past: began, past participle: begun",
+      "example": "Our English class begins at seven o'clock.",
+      "exampleVi": "Lớp tiếng Anh của chúng tôi bắt đầu lúc bảy giờ.",
+      "synonyms": [
+        "start"
+      ]
+    },
+    {
+      "term": "break",
+      "phonetic": "/breɪk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm vỡ, làm gãy",
+      "meaningEn": "past: broke, past participle: broken",
+      "example": "Be careful or you will break the glass.",
+      "exampleVi": "Cẩn thận kẻo con làm vỡ cái cốc.",
+      "synonyms": [
+        "smash"
+      ]
+    },
+    {
+      "term": "bring",
+      "phonetic": "/brɪŋ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mang theo, đem đến",
+      "meaningEn": "past: brought, past participle: brought",
+      "example": "Please bring your dictionary to class tomorrow.",
+      "exampleVi": "Ngày mai các em hãy mang từ điển đến lớp.",
+      "synonyms": [
+        "take"
+      ]
+    },
+    {
+      "term": "build",
+      "phonetic": "/bɪld/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xây dựng",
+      "meaningEn": "past: built, past participle: built",
+      "example": "They are building a new library near my school.",
+      "exampleVi": "Họ đang xây một thư viện mới gần trường tôi.",
+      "synonyms": [
+        "construct"
+      ]
+    },
+    {
+      "term": "dig",
+      "phonetic": "/dɪɡ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đào, xới",
+      "meaningEn": "past: dug, past participle: dug",
+      "example": "Farmers dig small canals to bring water to the fields.",
+      "exampleVi": "Nông dân đào những con mương nhỏ để dẫn nước vào ruộng.",
+      "synonyms": []
+    },
+    {
+      "term": "choose",
+      "phonetic": "/tʃuːz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chọn, lựa chọn",
+      "meaningEn": "past: chose, past participle: chosen",
+      "example": "You can choose any book from the shelf.",
+      "exampleVi": "Em có thể chọn bất kỳ cuốn sách nào trên giá.",
+      "synonyms": [
+        "pick",
+        "select"
+      ]
+    },
+    {
+      "term": "drive",
+      "phonetic": "/draɪv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "lái xe",
+      "meaningEn": "past: drove, past participle: driven",
+      "example": "My father drives me to school when it rains.",
+      "exampleVi": "Bố chở tôi đi học bằng ô tô khi trời mưa.",
+      "synonyms": []
+    },
+    {
+      "term": "hide",
+      "phonetic": "/haɪd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trốn, giấu",
+      "meaningEn": "past: hid, past participle: hidden",
+      "example": "My little sister hides behind the door to scare me.",
+      "exampleVi": "Em gái tôi trốn sau cánh cửa để dọa tôi.",
+      "synonyms": [
+        "conceal"
+      ]
+    },
+    {
+      "term": "feel",
+      "phonetic": "/fiːl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cảm thấy",
+      "meaningEn": "past: felt, past participle: felt",
+      "example": "I feel happy when I help my friends.",
+      "exampleVi": "Tôi cảm thấy vui khi giúp đỡ bạn bè.",
+      "synonyms": []
+    },
+    {
+      "term": "forget",
+      "phonetic": "/fəˈɡet/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quên",
+      "meaningEn": "past: forgot, past participle: forgotten",
+      "example": "Don't forget to do your homework.",
+      "exampleVi": "Đừng quên làm bài tập về nhà nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "grow",
+      "phonetic": "/ɡrəʊ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trồng, lớn lên, phát triển",
+      "meaningEn": "past: grew, past participle: grown",
+      "example": "My grandparents grow vegetables in the garden.",
+      "exampleVi": "Ông bà tôi trồng rau trong vườn.",
+      "synonyms": [
+        "plant"
+      ]
+    },
+    {
+      "term": "hold",
+      "phonetic": "/həʊld/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cầm, nắm, tổ chức",
+      "meaningEn": "past: held, past participle: held",
+      "example": "Our school holds a sports day every November.",
+      "exampleVi": "Trường tôi tổ chức ngày hội thể thao vào mỗi tháng Mười Một.",
+      "synonyms": [
+        "organise"
+      ]
+    },
+    {
+      "term": "keep",
+      "phonetic": "/kiːp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giữ, giữ gìn",
+      "meaningEn": "past: kept, past participle: kept",
+      "example": "Please keep the classroom clean.",
+      "exampleVi": "Các em hãy giữ lớp học sạch sẽ.",
+      "synonyms": [
+        "maintain"
+      ]
+    },
+    {
+      "term": "lend",
+      "phonetic": "/lend/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cho mượn",
+      "meaningEn": "past: lent, past participle: lent",
+      "example": "Can you lend me your ruler, please?",
+      "exampleVi": "Bạn cho mình mượn cây thước được không?",
+      "synonyms": [
+        "loan"
+      ]
+    },
+    {
+      "term": "ride",
+      "phonetic": "/raɪd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đi (xe đạp, xe máy), cưỡi",
+      "meaningEn": "past: rode, past participle: ridden",
+      "example": "I ride my bike to school every day.",
+      "exampleVi": "Tôi đạp xe đến trường mỗi ngày.",
+      "synonyms": []
+    },
+    {
+      "term": "speak",
+      "phonetic": "/spiːk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nói",
+      "meaningEn": "past: spoke, past participle: spoken",
+      "example": "Mai speaks English very well.",
+      "exampleVi": "Mai nói tiếng Anh rất giỏi.",
+      "synonyms": [
+        "talk"
+      ]
+    },
+    {
+      "term": "teach",
+      "phonetic": "/tiːtʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "dạy",
+      "meaningEn": "past: taught, past participle: taught",
+      "example": "Mr Nam teaches us history.",
+      "exampleVi": "Thầy Nam dạy chúng tôi môn lịch sử.",
+      "synonyms": [
+        "instruct"
+      ]
+    },
+    {
+      "term": "blow",
+      "phonetic": "/bləʊ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thổi",
+      "meaningEn": "past: blew, past participle: blown",
+      "example": "The wind blows very hard in the storm season.",
+      "exampleVi": "Gió thổi rất mạnh vào mùa bão.",
+      "synonyms": []
+    },
+    {
+      "term": "shake",
+      "phonetic": "/ʃeɪk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "lắc, rung, bắt (tay)",
+      "meaningEn": "past: shook, past participle: shaken",
+      "example": "People shake hands when they meet for the first time.",
+      "exampleVi": "Người ta bắt tay khi gặp nhau lần đầu.",
+      "synonyms": []
+    },
+    {
+      "term": "freeze",
+      "phonetic": "/friːz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đóng băng, làm đông",
+      "meaningEn": "past: froze, past participle: frozen",
+      "example": "Water freezes at zero degrees Celsius.",
+      "exampleVi": "Nước đóng băng ở không độ C.",
+      "synonyms": []
+    }
+  ]
+}

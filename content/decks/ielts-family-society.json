@@ -1,0 +1,237 @@
+{
+  "slug": "ielts-family-society",
+  "title": "IELTS: Gia đình & xã hội",
+  "description": "Từ vựng về gia đình, các thế hệ và vấn đề xã hội cho IELTS Writing Task 2 và Speaking.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 6.5",
+  "topic": "Gia đình",
+  "emoji": "👪",
+  "words": [
+    {
+      "term": "patriarchal",
+      "phonetic": "/ˌpeɪtriˈɑːkl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "gia trưởng",
+      "meaningEn": "controlled by men, especially the father",
+      "example": "Traditional Vietnamese families were often patriarchal.",
+      "exampleVi": "Các gia đình Việt Nam truyền thống thường mang tính gia trưởng.",
+      "synonyms": [
+        "male-dominated"
+      ]
+    },
+    {
+      "term": "intergenerational",
+      "phonetic": "/ˌɪntədʒenəˈreɪʃənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "giữa các thế hệ, nhiều thế hệ",
+      "meaningEn": "involving people of different generations",
+      "example": "Intergenerational households are still common in rural Vietnam.",
+      "exampleVi": "Các hộ gia đình nhiều thế hệ vẫn còn phổ biến ở nông thôn Việt Nam.",
+      "synonyms": []
+    },
+    {
+      "term": "parental guidance",
+      "phonetic": "/pəˌrentl ˈɡaɪdns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự hướng dẫn của cha mẹ",
+      "meaningEn": "advice and control given by parents",
+      "example": "Teenagers still need parental guidance when using the internet.",
+      "exampleVi": "Thanh thiếu niên vẫn cần sự hướng dẫn của cha mẹ khi sử dụng internet.",
+      "synonyms": [
+        "parental supervision"
+      ]
+    },
+    {
+      "term": "dual-income",
+      "phonetic": "/ˌdjuːəl ˈɪnkʌm/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(gia đình) có hai nguồn thu nhập",
+      "meaningEn": "having two people who both earn money",
+      "example": "Dual-income families can often afford better schools for their children.",
+      "exampleVi": "Các gia đình có cả vợ lẫn chồng đi làm thường đủ khả năng cho con học trường tốt hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "childcare",
+      "phonetic": "/ˈtʃaɪldkeə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc trông trẻ",
+      "meaningEn": "the care of children while parents are working",
+      "example": "The cost of childcare in big cities is very high.",
+      "exampleVi": "Chi phí trông trẻ ở các thành phố lớn rất cao.",
+      "synonyms": [
+        "daycare"
+      ]
+    },
+    {
+      "term": "child-rearing",
+      "phonetic": "/ˈtʃaɪld rɪərɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc nuôi dạy con cái",
+      "meaningEn": "the process of bringing up children",
+      "example": "Grandparents in Vietnam often play a big part in child-rearing.",
+      "exampleVi": "Ở Việt Nam, ông bà thường đóng vai trò lớn trong việc nuôi dạy con cháu.",
+      "synonyms": [
+        "parenting"
+      ]
+    },
+    {
+      "term": "domestic violence",
+      "phonetic": "/dəˌmestɪk ˈvaɪələns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạo lực gia đình",
+      "meaningEn": "violent behaviour towards a partner or family member at home",
+      "example": "Domestic violence should never be treated as a private family matter.",
+      "exampleVi": "Bạo lực gia đình không bao giờ nên bị coi là chuyện riêng của gia đình.",
+      "synonyms": []
+    },
+    {
+      "term": "social cohesion",
+      "phonetic": "/ˌsəʊʃl kəʊˈhiːʒn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự gắn kết xã hội",
+      "meaningEn": "the connections and trust that keep a society together",
+      "example": "Strong families contribute greatly to social cohesion.",
+      "exampleVi": "Những gia đình vững mạnh góp phần lớn vào sự gắn kết xã hội.",
+      "synonyms": [
+        "solidarity"
+      ]
+    },
+    {
+      "term": "single-parent",
+      "phonetic": "/ˌsɪŋɡl ˈpeərənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(gia đình) đơn thân",
+      "meaningEn": "having only one parent living with the children",
+      "example": "Single-parent families often face financial difficulties.",
+      "exampleVi": "Các gia đình đơn thân thường gặp khó khăn về tài chính.",
+      "synonyms": []
+    },
+    {
+      "term": "divorce rate",
+      "phonetic": "/dɪˈvɔːs reɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tỉ lệ ly hôn",
+      "meaningEn": "the number of marriages that end in divorce",
+      "example": "The divorce rate has increased in recent decades.",
+      "exampleVi": "Tỉ lệ ly hôn đã tăng trong những thập kỷ gần đây.",
+      "synonyms": []
+    },
+    {
+      "term": "overprotective",
+      "phonetic": "/ˌəʊvəprəˈtektɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bảo bọc quá mức",
+      "meaningEn": "too eager to protect someone from harm",
+      "example": "Overprotective parents may stop children from becoming independent.",
+      "exampleVi": "Bố mẹ bảo bọc quá mức có thể cản trở con cái trở nên tự lập.",
+      "synonyms": []
+    },
+    {
+      "term": "pamper",
+      "phonetic": "/ˈpæmpə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nuông chiều",
+      "meaningEn": "to give someone too much care and comfort",
+      "example": "Some grandparents pamper their grandchildren with sweets and toys.",
+      "exampleVi": "Một số ông bà nuông chiều cháu bằng bánh kẹo và đồ chơi.",
+      "synonyms": [
+        "spoil",
+        "indulge"
+      ]
+    },
+    {
+      "term": "filial piety",
+      "phonetic": "/ˌfɪliəl ˈpaɪəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lòng hiếu thảo",
+      "meaningEn": "respect and care for your parents and ancestors",
+      "example": "Filial piety is a core value in Vietnamese culture.",
+      "exampleVi": "Lòng hiếu thảo là một giá trị cốt lõi trong văn hoá Việt Nam.",
+      "synonyms": []
+    },
+    {
+      "term": "dependent",
+      "phonetic": "/dɪˈpendənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người phụ thuộc",
+      "meaningEn": "a person who relies on someone else for money and support",
+      "example": "Workers with dependents can pay less income tax.",
+      "exampleVi": "Người lao động có người phụ thuộc có thể nộp ít thuế thu nhập hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "ageing population",
+      "phonetic": "/ˌeɪdʒɪŋ ˌpɒpjuˈleɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dân số già hoá",
+      "meaningEn": "a population with a growing share of old people",
+      "example": "An ageing population puts pressure on the pension system.",
+      "exampleVi": "Dân số già hoá gây áp lực lên hệ thống lương hưu.",
+      "synonyms": []
+    },
+    {
+      "term": "inequality",
+      "phonetic": "/ˌɪnɪˈkwɒləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bất bình đẳng",
+      "meaningEn": "an unfair difference between groups of people",
+      "example": "Gender inequality still exists in many workplaces.",
+      "exampleVi": "Bất bình đẳng giới vẫn còn tồn tại ở nhiều nơi làm việc.",
+      "synonyms": [
+        "disparity"
+      ]
+    },
+    {
+      "term": "role model",
+      "phonetic": "/ˈrəʊl ˌmɒdl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hình mẫu, tấm gương",
+      "meaningEn": "a person others admire and copy",
+      "example": "Parents should be a good role model for their children.",
+      "exampleVi": "Cha mẹ nên là tấm gương tốt cho con cái.",
+      "synonyms": [
+        "example"
+      ]
+    },
+    {
+      "term": "bond",
+      "phonetic": "/bɒnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự gắn kết, mối liên kết",
+      "meaningEn": "a close connection between people",
+      "example": "Eating dinner together strengthens the bond between family members.",
+      "exampleVi": "Cùng ăn tối giúp tăng cường sự gắn kết giữa các thành viên gia đình.",
+      "synonyms": [
+        "tie",
+        "connection"
+      ]
+    },
+    {
+      "term": "marginalised",
+      "phonetic": "/ˈmɑːdʒɪnəlaɪzd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bị gạt ra lề xã hội",
+      "meaningEn": "treated as unimportant and without power",
+      "example": "Charities help marginalised groups such as homeless people.",
+      "exampleVi": "Các tổ chức từ thiện giúp đỡ những nhóm yếu thế như người vô gia cư.",
+      "synonyms": [
+        "excluded",
+        "disadvantaged"
+      ]
+    },
+    {
+      "term": "neglect",
+      "phonetic": "/nɪˈɡlekt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bỏ bê, sao nhãng",
+      "meaningEn": "to fail to give enough care or attention",
+      "example": "Busy parents may neglect their children's emotional needs.",
+      "exampleVi": "Cha mẹ bận rộn có thể sao nhãng nhu cầu tình cảm của con cái.",
+      "synonyms": [
+        "ignore",
+        "overlook"
+      ]
+    }
+  ]
+}

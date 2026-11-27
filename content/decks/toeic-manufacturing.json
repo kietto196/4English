@@ -1,0 +1,256 @@
+{
+  "slug": "toeic-manufacturing",
+  "title": "TOEIC: Sản xuất & nhà máy",
+  "description": "Từ vựng TOEIC về nhà máy, dây chuyền sản xuất, kiểm tra chất lượng và bảo trì máy móc.",
+  "category": "TOEIC",
+  "level": "TOEIC 750",
+  "topic": "Sản xuất",
+  "emoji": "🏭",
+  "words": [
+    {
+      "term": "assembly line",
+      "phonetic": "/əˈsembli laɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dây chuyền lắp ráp",
+      "meaningEn": "a line of workers and machines that put a product together step by step",
+      "example": "The new assembly line can produce 500 motorbikes a day.",
+      "exampleVi": "Dây chuyền lắp ráp mới có thể sản xuất 500 chiếc xe máy mỗi ngày.",
+      "synonyms": [
+        "production line"
+      ]
+    },
+    {
+      "term": "defect",
+      "phonetic": "/ˈdiːfekt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lỗi, khuyết tật",
+      "meaningEn": "a fault or problem in something that was made",
+      "example": "Every product is checked for defects before it leaves the factory.",
+      "exampleVi": "Mọi sản phẩm đều được kiểm tra lỗi trước khi rời nhà máy.",
+      "synonyms": [
+        "flaw",
+        "fault"
+      ]
+    },
+    {
+      "term": "manufacture",
+      "phonetic": "/ˌmænjuˈfæktʃə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "sản xuất, chế tạo",
+      "meaningEn": "to make goods in large numbers, usually with machines",
+      "example": "The company manufactures rice cookers for export to Japan.",
+      "exampleVi": "Công ty sản xuất nồi cơm điện để xuất khẩu sang Nhật Bản.",
+      "synonyms": [
+        "produce",
+        "make"
+      ]
+    },
+    {
+      "term": "productivity",
+      "phonetic": "/ˌprɒdʌkˈtɪvəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "năng suất",
+      "meaningEn": "how much work or how many goods are produced in a period of time",
+      "example": "New training helped raise productivity at the plant by 15 percent.",
+      "exampleVi": "Đợt đào tạo mới giúp tăng năng suất của nhà máy thêm 15%.",
+      "synonyms": [
+        "efficiency",
+        "output"
+      ]
+    },
+    {
+      "term": "inspect",
+      "phonetic": "/ɪnˈspekt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kiểm tra, thanh tra",
+      "meaningEn": "to look at something closely to make sure it is correct or safe",
+      "example": "A safety officer inspects the machines every Monday morning.",
+      "exampleVi": "Một nhân viên an toàn kiểm tra máy móc vào mỗi sáng thứ Hai.",
+      "synonyms": [
+        "examine",
+        "check"
+      ]
+    },
+    {
+      "term": "warehouse",
+      "phonetic": "/ˈweəhaʊs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà kho",
+      "meaningEn": "a large building where goods are stored",
+      "example": "Finished goods are stored in a warehouse near the port.",
+      "exampleVi": "Thành phẩm được cất trong một nhà kho gần cảng.",
+      "synonyms": [
+        "storehouse"
+      ]
+    },
+    {
+      "term": "capacity",
+      "phonetic": "/kəˈpæsəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công suất, sức chứa",
+      "meaningEn": "the largest amount that a factory or machine can produce",
+      "example": "The plant is running at full capacity to meet holiday orders.",
+      "exampleVi": "Nhà máy đang chạy hết công suất để kịp các đơn hàng dịp lễ.",
+      "synonyms": []
+    },
+    {
+      "term": "machinery",
+      "phonetic": "/məˈʃiːnəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy móc (nói chung)",
+      "meaningEn": "machines as a group, especially large ones in a factory",
+      "example": "The factory spent millions on new machinery from Germany.",
+      "exampleVi": "Nhà máy đã chi hàng triệu đô cho máy móc mới từ Đức.",
+      "synonyms": [
+        "equipment"
+      ]
+    },
+    {
+      "term": "raw material",
+      "phonetic": "/ˌrɔː məˈtɪəriəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nguyên liệu thô",
+      "meaningEn": "a basic natural substance used to make products",
+      "example": "Cotton is the main raw material for this textile factory.",
+      "exampleVi": "Bông là nguyên liệu thô chính của nhà máy dệt này.",
+      "synonyms": []
+    },
+    {
+      "term": "quality control",
+      "phonetic": "/ˌkwɒləti kənˈtrəʊl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kiểm soát chất lượng",
+      "meaningEn": "the work of checking that products meet a required standard",
+      "example": "She works in quality control at a shoe factory in Binh Duong.",
+      "exampleVi": "Cô ấy làm bộ phận kiểm soát chất lượng ở một nhà máy giày tại Bình Dương.",
+      "synonyms": [
+        "quality assurance"
+      ]
+    },
+    {
+      "term": "automated",
+      "phonetic": "/ˈɔːtəmeɪtɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "được tự động hoá",
+      "meaningEn": "done by machines or computers instead of people",
+      "example": "Most of the packaging process is now fully automated.",
+      "exampleVi": "Phần lớn quy trình đóng gói giờ đã được tự động hoá hoàn toàn.",
+      "synonyms": [
+        "automatic"
+      ]
+    },
+    {
+      "term": "maintenance",
+      "phonetic": "/ˈmeɪntənəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bảo trì, bảo dưỡng",
+      "meaningEn": "the work of keeping machines or buildings in good condition",
+      "example": "The line will close on Sunday for routine maintenance.",
+      "exampleVi": "Dây chuyền sẽ dừng vào Chủ nhật để bảo trì định kỳ.",
+      "synonyms": [
+        "upkeep",
+        "servicing"
+      ]
+    },
+    {
+      "term": "shift",
+      "phonetic": "/ʃɪft/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ca làm việc",
+      "meaningEn": "a fixed period of work, such as day or night, in a factory",
+      "example": "Workers on the night shift receive extra pay.",
+      "exampleVi": "Công nhân làm ca đêm được nhận thêm tiền.",
+      "synonyms": []
+    },
+    {
+      "term": "assemble",
+      "phonetic": "/əˈsembl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "lắp ráp",
+      "meaningEn": "to put the parts of something together",
+      "example": "Workers assemble the smartphones by hand in a clean room.",
+      "exampleVi": "Công nhân lắp ráp điện thoại thông minh bằng tay trong phòng sạch.",
+      "synonyms": [
+        "put together",
+        "build"
+      ]
+    },
+    {
+      "term": "operate",
+      "phonetic": "/ˈɒpəreɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "vận hành, điều khiển",
+      "meaningEn": "to make a machine work",
+      "example": "Only trained staff are allowed to operate this machine.",
+      "exampleVi": "Chỉ nhân viên đã qua đào tạo mới được vận hành chiếc máy này.",
+      "synonyms": [
+        "run",
+        "work"
+      ]
+    },
+    {
+      "term": "component",
+      "phonetic": "/kəmˈpəʊnənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "linh kiện, bộ phận",
+      "meaningEn": "one of the parts that a machine or product is made of",
+      "example": "The factory imports electronic components from Korea.",
+      "exampleVi": "Nhà máy nhập khẩu linh kiện điện tử từ Hàn Quốc.",
+      "synonyms": [
+        "part",
+        "element"
+      ]
+    },
+    {
+      "term": "efficient",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hiệu quả, năng suất",
+      "meaningEn": "working well without wasting time, money or energy",
+      "example": "The new machines are more efficient and use less electricity.",
+      "exampleVi": "Máy mới hiệu quả hơn và tốn ít điện hơn.",
+      "synonyms": [
+        "productive"
+      ]
+    },
+    {
+      "term": "durable",
+      "phonetic": "/ˈdjʊərəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bền",
+      "meaningEn": "able to last a long time without breaking",
+      "example": "Customers choose our backpacks because they are light and durable.",
+      "exampleVi": "Khách hàng chọn ba lô của chúng tôi vì chúng nhẹ và bền.",
+      "synonyms": [
+        "long-lasting",
+        "sturdy"
+      ]
+    },
+    {
+      "term": "facility",
+      "phonetic": "/fəˈsɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ sở, nhà xưởng",
+      "meaningEn": "a building or place used for a particular activity, such as production",
+      "example": "The company is building a new production facility in Bac Ninh.",
+      "exampleVi": "Công ty đang xây một nhà xưởng sản xuất mới ở Bắc Ninh.",
+      "synonyms": [
+        "plant",
+        "site"
+      ]
+    },
+    {
+      "term": "simultaneously",
+      "phonetic": "/ˌsɪmlˈteɪniəsli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "đồng thời, cùng lúc",
+      "meaningEn": "at the same time",
+      "example": "The two production lines can run simultaneously.",
+      "exampleVi": "Hai dây chuyền sản xuất có thể chạy cùng lúc.",
+      "synonyms": [
+        "at the same time",
+        "concurrently"
+      ]
+    }
+  ]
+}
