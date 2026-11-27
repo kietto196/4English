@@ -2,7 +2,7 @@
 
 Web app học từ vựng bằng flashcard và lặp lại ngắt quãng (SRS), nhiều chế độ luyện tập, trò chơi, lộ trình theo kỳ thi và phần ngữ pháp.
 
-> Trạng thái: **Giai đoạn 1 — Khởi tạo** (đăng ký/đăng nhập, layout, schema DB). Xem kế hoạch đầy đủ trong [AGENTS.md](AGENTS.md) và các quyết định kỹ thuật trong [docs/DECISIONS.md](docs/DECISIONS.md).
+> Trạng thái: **Giai đoạn 2 — Nội dung & thư viện** (25 bộ từ, 4 lộ trình, thư viện, chi tiết bộ từ, phát âm, tìm kiếm). Xem kế hoạch đầy đủ trong [AGENTS.md](AGENTS.md) và các quyết định kỹ thuật trong [docs/DECISIONS.md](docs/DECISIONS.md).
 
 ## Công nghệ
 
@@ -16,6 +16,7 @@ Yêu cầu: Node.js ≥ 20.19 (khuyên dùng 22).
 npm install                 # tự chạy prisma generate
 cp .env.example .env        # rồi điền giá trị (xem bên dưới)
 npx prisma migrate dev      # tạo bảng
+npm run db:seed             # nạp 25 bộ từ + 4 lộ trình mẫu
 npm run dev                 # http://localhost:3000
 ```
 
@@ -53,6 +54,9 @@ Thiếu biến bắt buộc thì server dừng ngay khi khởi động và in ra
 | `npm run format` | Prettier |
 | `npm run db:migrate` | Tạo/áp migration khi sửa `prisma/schema.prisma` |
 | `npm run db:studio` | Mở Prisma Studio xem dữ liệu |
+| `npm run db:seed` | Nạp nội dung trong `content/` vào DB (chạy lại nhiều lần an toàn) |
+| `npm run content:check` | Kiểm tra chất lượng dữ liệu trong `content/` |
+| `npm run import:deck -- <file.csv>` | Nạp thêm một bộ từ hệ thống từ CSV |
 
 ## Deploy lên Vercel
 
@@ -64,7 +68,28 @@ Thiếu biến bắt buộc thì server dừng ngay khi khởi động và in ra
 5. Nếu bật Google OAuth: trong Google Cloud Console thêm redirect URI
    `https://<domain-cua-ban>/api/auth/callback/google`.
 
-Seed dữ liệu (từ giai đoạn 2): chạy `npx prisma db seed` ở máy local với `DATABASE_URL` trỏ tới DB production.
+**Dữ liệu mẫu được nạp tự động** mỗi lần deploy (bước `prisma db seed` trong `vercel-build`): sửa file trong `content/` rồi push là production cập nhật theo. Seed chỉ ghi phần thay đổi và không đụng tới tiến độ học của người dùng (trừ khi bạn xoá một từ khỏi file — tiến độ của từ đó sẽ mất theo).
+
+## Nội dung học (thư mục `content/`)
+
+```
+content/
+  decks/<slug>.json    bộ từ hệ thống (mỗi bộ 20 từ)
+  paths/<slug>.json    lộ trình: các chặng, mỗi chặng liệt kê slug bộ từ
+```
+
+Mỗi từ cần đủ: `term`, `phonetic` (IPA trong `/…/`), `partOfSpeech`, `meaningVi`, `example` (phải chứa đúng từ cần học hoặc dạng thêm s/es/ed/ing), `exampleVi`; tuỳ chọn `meaningEn`, `synonyms`. Chạy `npm run content:check` để kiểm tra trước khi commit — seed và test cũng chặn dữ liệu lỗi.
+
+### Thêm bộ từ bằng CSV
+
+```bash
+npm run import:deck -- tu-vung.csv --title "TOEIC: Ngân hàng" --category TOEIC --level "TOEIC 600" --save
+```
+
+- Dòng đầu là tiêu đề cột: `term, meaningVi, phonetic, partOfSpeech, example, exampleVi` (thêm `meaningEn`, `synonyms` cách nhau bởi `|` nếu muốn). Dán từ Excel (tab) hoặc CSV phẩy đều được.
+- Lỗi được báo theo từng dòng; từ trùng bị bỏ qua.
+- `--category`: TOEIC, IELTS_ACADEMIC, IELTS_GENERAL, THPT, COMMON_3000, TOPIC.
+- `--save` ghi thêm file JSON vào `content/decks/` để lần deploy sau tự nạp lên production.
 
 ## Cấu trúc thư mục
 
@@ -80,8 +105,14 @@ components/
 lib/
   i18n/vi.ts      toàn bộ chữ trên giao diện
   auth/           session (requireUser), server actions đăng nhập
+  content/        schema + kiểm tra + đồng bộ nội dung vào DB
+  data/           truy vấn đọc (Server Components)
+  actions/        server actions (ghi dữ liệu)
+  tts/            phát âm (Web Speech API + dictionaryapi.dev)
   db.ts           Prisma client (singleton)
   env.ts          kiểm tra biến môi trường
-prisma/           schema và migrations
+content/          bộ từ và lộ trình mẫu (JSON)
+prisma/           schema, migrations, seed.ts
+scripts/          check-content, import-deck
 auth.ts, auth.config.ts, proxy.ts   cấu hình Auth.js và proxy
 ```

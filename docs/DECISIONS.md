@@ -30,3 +30,18 @@ Ghi lại những chỗ AGENTS.md chưa nói rõ hoặc phải điều chỉnh t
 |---|---|---|
 | 18 | Đổi tên ứng dụng thành **4English** (logo "4E" nền gradient xanh lá → xanh dương). | Theo yêu cầu người dùng. Tên gói npm vẫn là `wordup` (không ảnh hưởng người dùng). |
 | 19 | Trang giới thiệu và trang đăng nhập/đăng ký dùng **theme thiên hà**: tinh vân, 3 lớp sao lấp lánh xoay chậm, sao băng, hệ mặt trời 3D (6 hành tinh quay quanh mặt trời, Trái Đất có mặt trăng, Sao Thổ có vành đai). Các trang này luôn ở chế độ tối. | Theo yêu cầu. Làm hoàn toàn bằng CSS (transform/opacity, không JS, không thư viện) để giữ Lighthouse cao; tắt chuyển động khi người dùng bật `prefers-reduced-motion`. Khu vực học sau đăng nhập giữ giao diện sạch, tập trung. |
+
+## Giai đoạn 2 — Nội dung & thư viện
+
+| # | Quyết định | Lý do |
+|---|---|---|
+| 20 | 25 bộ từ (TOEIC 7, IELTS 7, THPT 5, 3000 từ thông dụng 6), mỗi bộ 20 từ, IPA Anh–Anh (RP); 4 lộ trình. Chỉ 3 từ xuất hiện ở 2 bộ khác kỳ thi (applicant, qualification, innovative — TOEIC & THPT), chấp nhận được vì mỗi lộ trình học độc lập. | Mục 11. Nội dung tự soạn, được kiểm tra tự động. |
+| 21 | Kiểm tra dữ liệu bằng Zod (`lib/content/schema.ts`): IPA trong `/…/`, loại từ thuộc danh sách cho phép, câu ví dụ phải chứa từ (hoặc biến thể s/es/ed/ing/y→ies…, không tính dạng bất quy tắc), không trùng từ trong bộ. Cùng một hàm `findTerm` sẽ dùng cho chế độ "Điền từ vào câu". | Mục 11 + 6.6. |
+| 22 | **Seed tự chạy trong `vercel-build`**, chỉ ghi phần thay đổi. | Người dùng không phải tự chạy seed lên production; nội dung luôn khớp với `content/`. Nội dung lỗi sẽ làm build thất bại thay vì đưa dữ liệu hỏng lên. |
+| 23 | Tìm kiếm không dấu: cột `Word.searchText` (term + nghĩa, chữ thường, bỏ dấu, đ→d) tính lúc ghi; truy vấn `contains`. | Đơn giản, chạy được trên mọi Postgres (không cần extension `unaccent`). Đủ nhanh với vài nghìn từ. |
+| 24 | Bộ từ người dùng chỉ thấy: bộ hệ thống + bộ của chính mình (bỏ qua `isPublic` cho bộ người khác). | Ngoài phạm vi chia sẻ/cộng đồng. |
+| 25 | "Thêm vào bộ của tôi" ở trang tìm kiếm: nếu chưa có bộ tự tạo thì tự tạo bộ **"Từ đã lưu"**; nếu có thì chọn bộ. "Sao chép thành bộ của tôi" tạo bộ CUSTOM riêng tư. | Ít bấm nhất. |
+| 26 | Phát âm: Web Speech API theo giọng/tốc độ trong cài đặt; nếu trình duyệt không có giọng tiếng Anh thì lấy audio từ dictionaryapi.dev (chỉ với từ/cụm ngắn). | Mục 2. |
+| 27 | Thao tác trên từ (sao, tạm ẩn, đặt lại) tạo `CardProgress` ở trạng thái NEW nếu chưa có. | Không cần bảng riêng. |
+| 28 | Các nút Học/Ôn/Luyện tập/Chơi game đã trỏ đúng route; trang đích hiện "Sắp ra mắt" tới giai đoạn 3–4/8. | Mục 3. |
+| 29 | Local: `prisma dev` cần `SHADOW_DATABASE_URL` (cổng 51215) cho `migrate dev`. Prisma 7 không tự chạy `generate` sau migrate → chạy `npx prisma generate`. | Ghi chú môi trường dev. |
