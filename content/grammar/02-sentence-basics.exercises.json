@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "___ very cold in Sapa in winter.", "options": ["It is", "Is", "There is", "It has"], "answer": "It is", "explanation": "Nói về thời tiết phải có chủ ngữ giả 'It': It is very cold." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "My parents ___ teachers.", "options": ["is", "are", "am", "be"], "answer": "are", "explanation": "'My parents' số nhiều → are." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "___ a supermarket near my house.", "options": ["There is", "It has", "Have", "There are"], "answer": "There is", "explanation": "'a supermarket' số ít → There is (không dùng 'have' để nói 'có ở đâu')." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "She ___ tired after work.", "options": ["looks", "is look", "look", "looking"], "answer": "looks", "explanation": "Linking verb 'look' + tính từ; chủ ngữ số ít → looks." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "I ___ (not / be) hungry right now.", "answer": ["am not", "'m not"], "explanation": "Phủ định của to be với I: am not (I'm not)." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "___ (be) your brother at home?", "answer": ["Is"], "explanation": "Câu hỏi với to be: đảo Is lên trước chủ ngữ số ít." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "There ___ (be) many students in the library.", "answer": ["are"], "explanation": "'many students' số nhiều → There are." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Bạn tôi đã cho tôi mượn một cuốn sách.", "options": ["My friend", "lent", "me", "a book."], "answer": ["My friend lent me a book."], "explanation": "Mẫu S + V + O (người) + O (vật)." },
+  { "key": "wo-2", "type": "WORD_ORDER", "prompt": "Văn phòng của bạn ở đâu?", "options": ["Where", "is", "your", "office?"], "answer": ["Where is your office?"], "explanation": "Câu hỏi Wh- với to be: Wh- + is + S?" },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[My sister] [is] [work] [in a hospital].", "answer": { "index": 2, "fix": ["works"] }, "explanation": "Không dùng to be trước động từ thường ở hiện tại đơn: My sister works…  (hoặc 'is working')." },
+  { "key": "tr-1", "type": "TRANSFORM", "prompt": "They are from Korea.", "options": { "instruction": "Chuyển thành câu hỏi Yes/No", "start": "Are" }, "answer": ["Are they from Korea?"], "explanation": "Câu hỏi với to be: đảo are lên trước chủ ngữ." },
+  { "key": "match-1", "type": "MATCH", "prompt": "", "options": { "left": ["It is", "There are", "I am", "She has"], "right": ["ten o'clock now.", "two cats in the garden.", "a new student here.", "long black hair."] }, "explanation": "It is + thời gian; There are + danh từ số nhiều; I am + danh từ/tính từ; has = sở hữu." }
+]

@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "I waited for ___ hour at the airport.", "options": ["a", "an", "the", "(không dùng)"], "answer": "an", "explanation": "'hour' đọc là /aʊər/, bắt đầu bằng âm nguyên âm → an." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "My brother studies at ___ university in Japan.", "options": ["an", "a", "the", "(không dùng)"], "answer": "a", "explanation": "'university' đọc là /juː/ — âm phụ âm → a." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "___ Earth goes around the Sun.", "options": ["A", "An", "The", "(không dùng)"], "answer": "The", "explanation": "Vật duy nhất → the." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "I don't like ___ coffee. It's too bitter.", "options": ["a", "the", "an", "(không dùng)"], "answer": "(không dùng)", "explanation": "Nói về cà phê nói chung (không đếm được) → không dùng mạo từ." },
+  { "key": "mc-5", "type": "MULTIPLE_CHOICE", "prompt": "Can you play ___ guitar?", "options": ["a", "the", "an", "(không dùng)"], "answer": "the", "explanation": "Chơi nhạc cụ: play the + nhạc cụ." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "She is ___ honest person.", "answer": ["an"], "explanation": "'honest' có h câm, đọc /ˈɒnɪst/ → an." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "I bought a new phone. ___ phone has a great camera.", "answer": ["The"], "explanation": "Danh từ được nhắc lại lần hai → the." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "This is ___ best restaurant in town.", "answer": ["the"], "explanation": "So sánh nhất luôn đi với the." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Bố tôi là một bác sĩ ở bệnh viện này.", "options": ["My father", "is", "a doctor", "at", "this hospital."], "answer": ["My father is a doctor at this hospital."], "explanation": "Nói nghề nghiệp dùng a/an: a doctor." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[We] [usually] have [the lunch] [at noon].", "answer": { "index": 2, "fix": ["lunch"] }, "explanation": "Tên bữa ăn nói chung không dùng mạo từ: have lunch." },
+  { "key": "err-2", "type": "ERROR_CORRECTION", "prompt": "[She] [works] as [engineer] [in Da Nang].", "answer": { "index": 2, "fix": ["an engineer"] }, "explanation": "Danh từ đếm được số ít chỉ nghề nghiệp cần a/an: an engineer." },
+  { "key": "match-1", "type": "MATCH", "prompt": "Nối mạo từ phù hợp với cụm danh từ.", "options": { "left": ["a", "an", "the", "(không dùng)"], "right": ["European city", "MBA degree", "Pacific Ocean", "English and maths"] }, "explanation": "a European (/j/), an MBA (/em/), the + đại dương, không mạo từ với môn học." }
+]

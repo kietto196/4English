@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "Can you help ___ with this report?", "options": ["I", "me", "my", "mine"], "answer": "me", "explanation": "Sau động từ 'help' cần đại từ tân ngữ: me." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "The clients sent ___ feedback yesterday.", "options": ["they", "them", "their", "theirs"], "answer": "their", "explanation": "Trước danh từ 'feedback' cần tính từ sở hữu: their." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "This isn't my umbrella. Mine is black. Is it ___?", "options": ["your", "yours", "you", "yourself"], "answer": "yours", "explanation": "Đứng một mình cuối câu, không có danh từ theo sau → đại từ sở hữu: yours." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "The manager prepared the slides by ___.", "options": ["him", "his", "himself", "he"], "answer": "himself", "explanation": "'by + đại từ phản thân' = tự mình làm: by himself." },
+  { "key": "mc-5", "type": "MULTIPLE_CHOICE", "prompt": "The company has moved ___ head office to Ho Chi Minh City.", "options": ["it's", "its", "it", "their's"], "answer": "its", "explanation": "Tính từ sở hữu của 'it' là its (it's = it is)." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "Lan and I are neighbours. ___ live on the same street.", "answer": ["We"], "explanation": "'Lan and I' làm chủ ngữ → We." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "The ___ (children) toys are everywhere.", "answer": ["children's"], "explanation": "Số nhiều bất quy tắc không tận cùng -s → thêm 's: children's." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "Be careful! Don't cut ___ (you).", "answer": ["yourself"], "explanation": "Chủ ngữ ngầm (you) và tân ngữ là một → yourself." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Anh ấy là một người bạn cũ của tôi.", "options": ["He", "is", "an old friend", "of", "mine."], "answer": ["He is an old friend of mine."], "explanation": "Cấu trúc 'a friend of + đại từ sở hữu': a friend of mine." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[This secret] is [between] [you and I], [okay]?", "answer": { "index": 2, "fix": ["you and me"] }, "explanation": "Sau giới từ 'between' phải dùng tân ngữ: you and me." },
+  { "key": "tr-1", "type": "TRANSFORM", "prompt": "This is my laptop.", "options": { "instruction": "Viết lại dùng đại từ sở hữu", "start": "This laptop is" }, "answer": ["This laptop is mine."], "explanation": "my laptop = mine." },
+  { "key": "match-1", "type": "MATCH", "prompt": "", "options": { "left": ["she", "we", "they", "he"], "right": ["her / hers", "our / ours", "their / theirs", "his / his"] }, "explanation": "Mỗi đại từ chủ ngữ có tính từ sở hữu và đại từ sở hữu tương ứng." }
+]

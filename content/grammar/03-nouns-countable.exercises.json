@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "Could you give me some ___ about the course?", "options": ["informations", "information", "an information", "information's"], "answer": "information", "explanation": "'information' là danh từ không đếm được, không thêm -s và không dùng 'an'." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "How ___ money do you need?", "options": ["many", "much", "a lot", "few"], "answer": "much", "explanation": "'money' không đếm được → How much." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "The ___ are playing in the park.", "options": ["child", "childs", "children", "childrens"], "answer": "children", "explanation": "Số nhiều bất quy tắc của child là children." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "All the new ___ has arrived.", "options": ["equipments", "equipment", "an equipment", "piece equipment"], "answer": "equipment", "explanation": "'equipment' không đếm được; động từ 'has' cũng cho thấy chủ ngữ số ít." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "There are five ___ (box) on the table.", "answer": ["boxes"], "explanation": "Tận cùng -x thêm -es: boxes." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "Many ___ (city) in Asia are growing fast.", "answer": ["cities"], "explanation": "Phụ âm + y → bỏ y thêm -ies: cities." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "She gave me a useful piece of ___ (advice).", "answer": ["advice"], "explanation": "'a piece of' + danh từ không đếm được giữ nguyên: advice." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Bạn có bao nhiêu hành lý?", "options": ["How", "much", "luggage", "do", "you", "have?"], "answer": ["How much luggage do you have?"], "explanation": "'luggage' không đếm được → How much luggage." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[The] [news] [are] [very good] today.", "answer": { "index": 2, "fix": ["is"] }, "explanation": "'news' không đếm được, dù có -s vẫn đi với động từ số ít: is." },
+  { "key": "err-2", "type": "ERROR_CORRECTION", "prompt": "[Many] [people] [is] waiting [outside].", "answer": { "index": 2, "fix": ["are"] }, "explanation": "'people' là số nhiều → are." },
+  { "key": "tr-1", "type": "TRANSFORM", "prompt": "I have a lot of homework.", "options": { "instruction": "Đặt câu hỏi về số lượng với How", "start": "How" }, "answer": ["How much homework do you have?"], "explanation": "'homework' không đếm được → How much homework." },
+  { "key": "match-1", "type": "MATCH", "prompt": "Nối đơn vị với danh từ phù hợp.", "options": { "left": ["a bottle of", "a slice of", "a piece of", "a cup of"], "right": ["water", "bread", "furniture", "coffee"] }, "explanation": "Dùng đơn vị đo để đếm danh từ không đếm được." }
+]
