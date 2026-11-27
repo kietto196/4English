@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "You ___ smoke in the hospital. It's forbidden.", "options": ["don't have to", "mustn't", "shouldn't to", "may not to"], "answer": "mustn't", "explanation": "Bị cấm → mustn't." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "Tomorrow is a holiday, so we ___ go to work.", "options": ["mustn't", "don't have to", "can't", "shouldn't"], "answer": "don't have to", "explanation": "Không cần thiết (vì là ngày nghỉ) → don't have to." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "___ you tell me the way to the station, please?", "options": ["Must", "Should", "Could", "Might"], "answer": "Could", "explanation": "Yêu cầu lịch sự → Could you…?" },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "He has worked for 12 hours. He ___ be exhausted.", "options": ["must", "can't", "mustn't", "should"], "answer": "must", "explanation": "Suy luận chắc chắn dựa trên căn cứ → must be." },
+  { "key": "mc-5", "type": "MULTIPLE_CHOICE", "prompt": "Take an umbrella. It ___ rain later.", "options": ["must", "might", "has to", "can't"], "answer": "might", "explanation": "Khả năng không chắc chắn → might." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "You look ill. You ___ (should / see) a doctor.", "answer": ["should see"], "explanation": "Lời khuyên: should + V nguyên mẫu." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "When I was five, I ___ (can / ride) a bike.", "answer": ["could ride"], "explanation": "Khả năng trong quá khứ: could + V." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "In my country, you ___ (have to / be) 18 to drive a car.", "answer": ["have to be"], "explanation": "Quy định của luật → have to + V." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Tôi có thể ngồi ở đây không?", "options": ["May", "I", "sit", "here?"], "answer": ["May I sit here?"], "explanation": "Xin phép trang trọng: May + I + V?" },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[My sister] [can] [speaks] [three languages].", "answer": { "index": 2, "fix": ["speak"] }, "explanation": "Sau modal là V nguyên mẫu: can speak." },
+  { "key": "err-2", "type": "ERROR_CORRECTION", "prompt": "[Employees] [must to wear] [their ID cards] [at all times].", "answer": { "index": 1, "fix": ["must wear"] }, "explanation": "must không có 'to' phía sau: must wear." },
+  { "key": "match-1", "type": "MATCH", "prompt": "Nối động từ khuyết thiếu với ý nghĩa.", "options": { "left": ["should", "mustn't", "don't have to", "might"], "right": ["lời khuyên", "bị cấm", "không cần thiết", "có thể (không chắc)"] }, "explanation": "Phân biệt rõ mustn't (cấm) và don't have to (không cần)." }
+]

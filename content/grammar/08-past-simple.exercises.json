@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "We ___ to Phu Quoc last summer.", "options": ["go", "went", "have gone", "were go"], "answer": "went", "explanation": "'last summer' là thời điểm xác định trong quá khứ → quá khứ đơn: went." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "___ you see the email from HR yesterday?", "options": ["Do", "Did", "Were", "Have"], "answer": "Did", "explanation": "Câu hỏi quá khứ đơn với động từ thường: Did + S + V." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "The hotel staff ___ very helpful during our stay.", "options": ["was", "were", "are", "did"], "answer": "were", "explanation": "'staff' ở đây chỉ các nhân viên (số nhiều) và hành động trong quá khứ → were." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "She ___ the job because the salary was too low.", "options": ["didn't take", "didn't took", "not took", "wasn't take"], "answer": "didn't take", "explanation": "Phủ định: didn't + V nguyên mẫu (take)." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "I ___ (buy) this jacket in Hoi An.", "answer": ["bought"], "explanation": "buy là động từ bất quy tắc: buy → bought." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "They ___ (stop) at a café on the way home.", "answer": ["stopped"], "explanation": "stop: phụ âm–nguyên âm–phụ âm → gấp đôi p: stopped." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "Where ___ (you / be) last night?", "answer": ["were you"], "explanation": "Câu hỏi với to be quá khứ: Where were you?" },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Tôi đã không ngủ ngon tối qua.", "options": ["I", "didn't", "sleep", "well", "last night."], "answer": ["I didn't sleep well last night."], "explanation": "Phủ định: didn't + V nguyên mẫu." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[Did] [he] [called] you [last week]?", "answer": { "index": 2, "fix": ["call"] }, "explanation": "Sau 'Did', động từ trở về nguyên mẫu: call." },
+  { "key": "err-2", "type": "ERROR_CORRECTION", "prompt": "Two years [ago], my family [move] [to] [Can Tho].", "answer": { "index": 1, "fix": ["moved"] }, "explanation": "'two years ago' → quá khứ đơn: moved." },
+  { "key": "tr-1", "type": "TRANSFORM", "prompt": "She writes a blog post every week.", "options": { "instruction": "Chuyển sang quá khứ, thay 'every week' bằng 'last week'", "start": "She" }, "answer": ["She wrote a blog post last week."], "explanation": "write → wrote (bất quy tắc)." },
+  { "key": "match-1", "type": "MATCH", "prompt": "Nối động từ với dạng quá khứ.", "options": { "left": ["think", "take", "give", "study"], "right": ["thought", "took", "gave", "studied"] }, "explanation": "think, take, give là bất quy tắc; study → studied (phụ âm + y → -ied)." }
+]

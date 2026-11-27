@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "I was very ___ in the history lesson.", "options": ["interesting", "interested", "interest", "interestingly"], "answer": "interested", "explanation": "Cảm xúc của người → -ed: interested." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "The journey was long and ___.", "options": ["tired", "tiring", "tire", "tiredly"], "answer": "tiring", "explanation": "Tính chất gây mệt của chuyến đi → -ing: tiring." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "He did ___ in the interview and got the job.", "options": ["good", "well", "goodly", "better than"], "answer": "well", "explanation": "Bổ nghĩa cho động từ 'did' → trạng từ well." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "This coffee smells ___.", "options": ["wonderful", "wonderfully", "wonder", "wonderingly"], "answer": "wonderful", "explanation": "Sau linking verb 'smell' dùng tính từ." },
+  { "key": "mc-5", "type": "MULTIPLE_CHOICE", "prompt": "She bought a ___ bag.", "options": ["leather black small", "small black leather", "black small leather", "leather small black"], "answer": "small black leather", "explanation": "Kích cỡ → màu sắc → chất liệu: small black leather." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "Please drive ___ (careful). The road is wet.", "answer": ["carefully"], "explanation": "Bổ nghĩa cho 'drive' → carefully." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "She solved the problem ___ (easy).", "answer": ["easily"], "explanation": "easy → easily (-y → -ily)." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "The news was really ___ (shock).", "answer": ["shocking"], "explanation": "Mô tả tính chất của tin tức → shocking." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Họ sống trong một ngôi nhà cổ to đẹp.", "options": ["They", "live in", "a lovely", "big", "old", "house."], "answer": ["They live in a lovely big old house."], "explanation": "Ý kiến (lovely) → kích cỡ (big) → tuổi (old)." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[He] works [very hardly] [to support] [his family].", "answer": { "index": 1, "fix": ["very hard"] }, "explanation": "Trạng từ của hard là hard; hardly nghĩa là 'hầu như không'." },
+  { "key": "tr-1", "type": "TRANSFORM", "prompt": "She is a fluent speaker of Chinese.", "options": { "instruction": "Viết lại dùng trạng từ", "start": "She speaks" }, "answer": ["She speaks Chinese fluently."], "explanation": "fluent speaker = speaks fluently." },
+  { "key": "match-1", "type": "MATCH", "prompt": "Nối tính từ với trạng từ tương ứng.", "options": { "left": ["good", "fast", "happy", "gentle"], "right": ["well", "fast", "happily", "gently"] }, "explanation": "good → well; fast giữ nguyên; happy → happily; gentle → gently." }
+]

@@ -77,6 +77,12 @@ function qualityIssues(t: GrammarTopicFile): string[] {
       if (!e.options.includes(e.answer)) issues.push(`${e.key}: đáp án không nằm trong options`);
       if (new Set(e.options).size !== e.options.length) issues.push(`${e.key}: options bị trùng`);
     }
+    if (
+      e.type === "MATCH" &&
+      (new Set(e.options.left.map((s) => s.trim())).size !== e.options.left.length ||
+        new Set(e.options.right.map((s) => s.trim())).size !== e.options.right.length)
+    )
+      issues.push(`${e.key}: các vế nối bị trùng (dễ chấm sai)`);
     if (e.type === "WORD_ORDER" && normalizeAnswer(e.options.join(" ")) !== normalizeAnswer(e.answer[0]))
       issues.push(`${e.key}: các mảnh ghép lại không khớp answer[0]`);
     if (e.type === "ERROR_CORRECTION") {

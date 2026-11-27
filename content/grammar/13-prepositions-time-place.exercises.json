@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "The conference will be held ___ 15 October.", "options": ["in", "on", "at", "by"], "answer": "on", "explanation": "Ngày tháng cụ thể → on." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "I usually go jogging ___ the morning.", "options": ["in", "on", "at", "during"], "answer": "in", "explanation": "Buổi trong ngày → in the morning." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "Please return the books ___ next Tuesday at the latest.", "options": ["until", "by", "since", "in"], "answer": "by", "explanation": "Hạn chót (muộn nhất là) → by." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "The shop stays open ___ 10 p.m.", "options": ["by", "until", "at", "for"], "answer": "until", "explanation": "Kéo dài liên tục đến một thời điểm → until." },
+  { "key": "mc-5", "type": "MULTIPLE_CHOICE", "prompt": "Nobody spoke ___ the presentation.", "options": ["while", "during", "for", "since"], "answer": "during", "explanation": "during + danh từ (the presentation); while + mệnh đề." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "Let's meet ___ the bus station at six.", "answer": ["at"], "explanation": "Địa điểm cụ thể (điểm hẹn) → at." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "My apartment is ___ the tenth floor.", "answer": ["on"], "explanation": "Tầng nhà → on." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "She has lived ___ Singapore for two years.", "answer": ["in"], "explanation": "Thành phố, quốc gia → in." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Ngân hàng nằm đối diện bưu điện.", "options": ["The bank", "is", "opposite", "the post office."], "answer": ["The bank is opposite the post office."], "explanation": "opposite = đối diện." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "We [are going] [to visit] our grandparents [on next] [Sunday].", "answer": { "index": 2, "fix": ["next"] }, "explanation": "Không dùng giới từ trước 'next': next Sunday." },
+  { "key": "err-2", "type": "ERROR_CORRECTION", "prompt": "The [train] [leaves] [in] [6:45 a.m.].", "answer": { "index": 2, "fix": ["at"] }, "explanation": "Giờ cụ thể → at." },
+  { "key": "match-1", "type": "MATCH", "prompt": "Nối giới từ với cụm thời gian phù hợp.", "options": { "left": ["in", "on", "at", "for"], "right": ["the 21st century", "New Year's Day", "midnight", "three weeks"] }, "explanation": "in + thế kỷ; on + ngày; at + thời điểm; for + khoảng thời gian." }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "key": "mc-1",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "I ___ in this company since 2022.",
+    "options": [
+      "work",
+      "worked",
+      "have worked",
+      "am working"
+    ],
+    "answer": "have worked",
+    "explanation": "'since 2022' → việc kéo dài từ quá khứ đến nay → hiện tại hoàn thành."
+  },
+  {
+    "key": "mc-2",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "She ___ to Japan twice.",
+    "options": [
+      "has been",
+      "went",
+      "goes",
+      "is going"
+    ],
+    "answer": "has been",
+    "explanation": "Trải nghiệm không nói rõ thời điểm (twice) → has been."
+  },
+  {
+    "key": "mc-3",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "We ___ the contract last Friday.",
+    "options": [
+      "have signed",
+      "signed",
+      "has signed",
+      "sign"
+    ],
+    "answer": "signed",
+    "explanation": "'last Friday' là thời điểm xác định đã qua → quá khứ đơn."
+  },
+  {
+    "key": "mc-4",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "Sales have increased ___ the past six months.",
+    "options": [
+      "since",
+      "for",
+      "ago",
+      "in"
+    ],
+    "answer": "for",
+    "explanation": "'the past six months' là một khoảng thời gian → for."
+  },
+  {
+    "key": "mc-5",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "Has the courier arrived ___?",
+    "options": [
+      "already",
+      "yet",
+      "just",
+      "since"
+    ],
+    "answer": "yet",
+    "explanation": "'yet' dùng trong câu hỏi và phủ định, đứng cuối câu."
+  },
+  {
+    "key": "fill-1",
+    "type": "FILL_BLANK",
+    "prompt": "I ___ (just / finish) the report.",
+    "answer": [
+      "have just finished",
+      "'ve just finished"
+    ],
+    "explanation": "'just' (vừa mới) đứng giữa have và V3."
+  },
+  {
+    "key": "fill-2",
+    "type": "FILL_BLANK",
+    "prompt": "He ___ (never / eat) sushi before.",
+    "answer": [
+      "has never eaten",
+      "'s never eaten"
+    ],
+    "explanation": "Trải nghiệm với never: has never + V3 (eat → eaten)."
+  },
+  {
+    "key": "fill-3",
+    "type": "FILL_BLANK",
+    "prompt": "They have lived in Da Lat ___ they got married.",
+    "answer": [
+      "since"
+    ],
+    "explanation": "Sau chỗ trống là một mốc (khi họ cưới) → since."
+  },
+  {
+    "key": "wo-1",
+    "type": "WORD_ORDER",
+    "prompt": "Bạn đã bao giờ thử món này chưa?",
+    "options": [
+      "Have",
+      "you",
+      "ever",
+      "tried",
+      "this dish?"
+    ],
+    "answer": [
+      "Have you ever tried this dish?"
+    ],
+    "explanation": "Câu hỏi trải nghiệm: Have + S + ever + V3?"
+  },
+  {
+    "key": "err-1",
+    "type": "ERROR_CORRECTION",
+    "prompt": "I [have met] [him] [at a conference] [two years ago].",
+    "answer": {
+      "index": 0,
+      "fix": [
+        "met"
+      ]
+    },
+    "explanation": "'two years ago' là thời điểm xác định → quá khứ đơn: met."
+  },
+  {
+    "key": "tr-1",
+    "type": "TRANSFORM",
+    "prompt": "I started learning English five years ago.",
+    "options": {
+      "instruction": "Viết lại dùng hiện tại hoàn thành với for",
+      "start": "I have"
+    },
+    "answer": [
+      "I have learned English for five years.",
+      "I have learnt English for five years.",
+      "I have been learning English for five years."
+    ],
+    "explanation": "Bắt đầu 5 năm trước và vẫn tiếp tục → have learned … for five years."
+  },
+  {
+    "key": "match-1",
+    "type": "MATCH",
+    "prompt": "Nối dấu hiệu với nghĩa của nó.",
+    "options": {
+      "left": [
+        "just",
+        "yet",
+        "ever",
+        "since"
+      ],
+      "right": [
+        "vừa mới",
+        "chưa (cuối câu phủ định, câu hỏi)",
+        "đã từng bao giờ (câu hỏi)",
+        "kể từ (một mốc thời gian)"
+      ]
+    },
+    "explanation": "Các dấu hiệu thường gặp của thì hiện tại hoàn thành."
+  }
+]
