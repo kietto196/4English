@@ -5,7 +5,17 @@ import { Check, Volume2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { useSpeech } from "@/components/speech/speech-provider";
-import { getSavedVoiceName, loadVoices, pickVoice, rankVoices, setSavedVoiceName } from "@/lib/tts/speech";
+import {
+  getSavedVoiceName,
+  getVoiceSource,
+  isCloudEnabled,
+  loadVoices,
+  pickVoice,
+  rankVoices,
+  setSavedVoiceName,
+  setVoiceSource,
+  type VoiceSource,
+} from "@/lib/tts/speech";
 import { vi } from "@/lib/i18n/vi";
 import { cn } from "@/lib/utils";
 
@@ -17,14 +27,22 @@ export function VoiceSettingsButton({ className }: { className?: string }) {
   const [open, setOpen] = useState(false);
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [selected, setSelected] = useState<string | null>(null);
+  const [source, setSource] = useState<VoiceSource>("auto");
 
   useEffect(() => {
     if (!open) return;
     loadVoices().then((vs) => {
+      setSource(getVoiceSource());
       setVoices(rankVoices(vs, accent).slice(0, 12));
       setSelected(getSavedVoiceName() ?? pickVoice(vs, accent)?.name ?? null);
     });
   }, [open, accent]);
+
+  function chooseSource(src: VoiceSource) {
+    setSource(src);
+    setVoiceSource(src);
+    void say("Welcome");
+  }
 
   function choose(name: string) {
     setSelected(name);
@@ -46,11 +64,48 @@ export function VoiceSettingsButton({ className }: { className?: string }) {
         <Volume2 className="size-4" /> {Math.round(rate * 100)}%
       </button>
       <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent className="rounded-2xl sm:max-w-md">
+        <DialogContent className="max-h-[90dvh] overflow-y-auto rounded-2xl sm:max-w-md">
           <DialogHeader>
             <DialogTitle>{vi.voice.title}</DialogTitle>
             <DialogDescription>{vi.voice.description}</DialogDescription>
           </DialogHeader>
+
+          <div>
+            <p className="mb-2 text-sm font-medium">{vi.voice.source}</p>
+            <div className="grid gap-2">
+              {(["auto", "browser"] as const).map((src) => (
+                <button
+                  key={src}
+                  type="button"
+                  onClick={() => chooseSource(src)}
+                  aria-pressed={source === src}
+                  className={cn(
+                    "flex min-h-14 items-start gap-3 rounded-xl border px-3 py-2.5 text-left transition-colors",
+                    source === src ? "border-primary bg-primary/10" : "hover:bg-muted",
+                  )}
+                >
+                  <span
+                    className={cn(
+                      "mt-0.5 grid size-5 shrink-0 place-items-center rounded-full border-2",
+                      source === src
+                        ? "border-primary bg-primary text-primary-foreground"
+                        : "border-muted-foreground/40",
+                    )}
+                  >
+                    {source === src && <Check className="size-3" />}
+                  </span>
+                  <span>
+                    <span className="block text-sm font-semibold">{vi.voice.sources[src].title}</span>
+                    <span className="text-muted-foreground text-xs">
+                      {src === "auto" && isCloudEnabled()
+                        ? vi.voice.sources.autoCloud
+                        : vi.voice.sources[src].desc}
+                    </span>
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
 
           <div>
             <p className="mb-2 text-sm font-medium">{vi.voice.speed}</p>
@@ -77,7 +132,8 @@ export function VoiceSettingsButton({ className }: { className?: string }) {
           </div>
 
           <div>
-            <p className="mb-2 text-sm font-medium">{vi.voice.voice}</p>
+            <p className="mb-1 text-sm font-medium">{vi.voice.voice}</p>
+            <p className="text-muted-foreground mb-2 text-xs">{vi.voice.browserTip}</p>
             {voices.length === 0 ? (
               <p className="text-muted-foreground text-sm">{vi.voice.noVoices}</p>
             ) : (

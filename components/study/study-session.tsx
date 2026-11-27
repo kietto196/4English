@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { SessionHeader } from "@/components/study/session-header";
 import { IntroCard } from "@/components/study/intro-card";
@@ -15,6 +15,7 @@ import { gradeFromResult, type Grade } from "@/lib/srs";
 import { StudyEngine, type WordResult } from "@/lib/practice/session";
 import type { PoolWord, PracticeMode, SessionWord, StudyContext } from "@/lib/practice/types";
 import { playSfx } from "@/lib/sfx";
+import { prefetchAudio } from "@/lib/tts/speech";
 import { hashString, seededRandom } from "@/lib/random";
 import { vi } from "@/lib/i18n/vi";
 
@@ -29,7 +30,14 @@ type Props = {
 };
 
 export function StudySession({ context, mode, words, pool, exitHref, summaryTitle, actions }: Props) {
-  const { soundEffects } = useSpeech();
+  const { soundEffects, accent } = useSpeech();
+  // Tải trước bản ghi âm người thật của các từ trong phiên để bấm 🔊 là phát ngay.
+  useEffect(() => {
+    void prefetchAudio(
+      words.map((w) => w.term),
+      accent,
+    );
+  }, [words, accent]);
   // Bộ máy phiên là một object có trạng thái; mỗi lần thay đổi ta tăng `version` để render lại.
   const [engine] = useState(
     () =>

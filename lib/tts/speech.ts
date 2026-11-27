@@ -56,11 +56,16 @@ const PREFERRED_FEMALE = [
 const MALE_HINTS =
   /\b(male|alex|fred|daniel|tom|aaron|guy|davis|andrew|brian|christopher|eric|roger|steffan|ralph|junior|albert|bruce|arthur|oliver|ryan|thomas|george|reed|rocko|grandpa)\b/i;
 
+const NOVELTY =
+  /\b(compact|eloquence|novelty|albert|bad news|good news|bahh|bells|boing|bubbles|cellos|deranged|hysterical|jester|organ|superstar|trinoids|whisper|wobble|zarvox|grandma|grandpa|rocko|junior|ralph|fred)\b/i;
+
 /** Điểm chất lượng của một giọng cho accent mong muốn (cao hơn = tốt hơn). */
 export function scoreVoice(v: SpeechSynthesisVoice, accent: Accent): number {
   const lang = v.lang.replace("_", "-").toLowerCase();
   const name = v.name.toLowerCase();
   if (!lang.startsWith("en")) return -1;
+  // Giọng "vui"/hiệu ứng của macOS và giọng chất lượng thấp: loại hẳn.
+  if (NOVELTY.test(name)) return -1;
   let s = 0;
   if (lang === accent.toLowerCase()) s += 100;
   const idx = PREFERRED_FEMALE.findIndex((n) => name.includes(n));
@@ -68,8 +73,6 @@ export function scoreVoice(v: SpeechSynthesisVoice, accent: Accent): number {
   if (/natural|neural|online|premium|enhanced/.test(name)) s += 40;
   if (/female/.test(name)) s += 20;
   if (MALE_HINTS.test(name) && !/female/.test(name)) s -= 80;
-  if (/compact|eloquence|novelty|bad news|bells|bubbles|whisper|zarvox|trinoids|cellos|organ/.test(name))
-    s -= 200;
   if (v.localService) s += 2;
   return s;
 }
@@ -129,41 +132,98 @@ export function subscribeRate(cb: () => void) {
   };
 }
 
-const audioCache = new Map<string, string | null>();
+// ── Nguồn giọng ──
+// "auto": giọng người thật (từ điển) cho từ/cụm ngắn → giọng AI (nếu server bật) → giọng máy.
+// "browser": chỉ dùng giọng máy của trình duyệt (nhanh, không cần mạng).
+export type VoiceSource = "auto" | "browser";
+const SOURCE_KEY = "4e.voiceSource";
+let cloudEnabled = false;
 
-/** Tìm URL audio phát âm từ dictionaryapi.dev (miễn phí, không cần key). */
-export async function fetchDictionaryAudio(word: string, accent: Accent): Promise<string | null> {
+/** Server cho biết có giọng AI (OPENAI_API_KEY) hay không. */
+export function configureSpeech(opts: { cloud: boolean }) {
+  cloudEnabled = opts.cloud;
+}
+export const isCloudEnabled = () => cloudEnabled;
+export function getVoiceSource(): VoiceSource {
+  if (typeof window === "undefined") return "auto";
+  return safeGet(SOURCE_KEY) === "browser" ? "browser" : "auto";
+}
+export function setVoiceSource(src: VoiceSource) {
+  safeSet(SOURCE_KEY, src === "auto" ? null : src);
+}
+
+const audioCache = new Map<string, Promise<string | null>>();
+
+/** Tìm URL bản ghi âm người thật từ dictionaryapi.dev (miễn phí, không cần key). Có cache. */
+export function fetchDictionaryAudio(word: string, accent: Accent): Promise<string | null> {
   const key = `${word.toLowerCase()}|${accent}`;
-  if (audioCache.has(key)) return audioCache.get(key)!;
-  try {
-    const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`);
-    if (!res.ok) throw new Error(String(res.status));
-    const data = (await res.json()) as { phonetics?: { audio?: string }[] }[];
-    const urls = data
-      .flatMap((e) => e.phonetics ?? [])
-      .map((p) => p.audio)
-      .filter((u): u is string => !!u);
-    const tag = accent === "en-GB" ? "-uk" : "-us";
-    const url = urls.find((u) => u.includes(tag)) ?? urls[0] ?? null;
-    audioCache.set(key, url);
-    return url;
-  } catch {
-    audioCache.set(key, null);
-    return null;
+  const cached = audioCache.get(key);
+  if (cached) return cached;
+  const p = (async () => {
+    try {
+      const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`);
+      if (!res.ok) return null;
+      const data = (await res.json()) as { phonetics?: { audio?: string }[] }[];
+      const urls = data
+        .flatMap((e) => e.phonetics ?? [])
+        .map((p) => p.audio)
+        .filter((u): u is string => !!u);
+      const tag = accent === "en-GB" ? "-uk" : "-us";
+      // Ưu tiên đúng giọng; nếu không có thì vẫn dùng bản ghi người thật giọng khác (rõ hơn giọng máy).
+      return urls.find((u) => u.includes(tag)) ?? urls[0] ?? null;
+    } catch {
+      return null;
+    }
+  })();
+  audioCache.set(key, p);
+  return p;
+}
+
+/** Tải trước bản ghi âm cho danh sách từ (gọi khi bắt đầu phiên học) để bấm 🔊 là phát ngay. */
+export async function prefetchAudio(terms: string[], accent: Accent) {
+  if (typeof window === "undefined") return;
+  const short = terms.filter((t) => t.trim().split(/\s+/).length <= 3);
+  for (let i = 0; i < short.length; i += 4) {
+    await Promise.all(short.slice(i, i + 4).map((t) => fetchDictionaryAudio(t, accent)));
   }
 }
+
+const cloudUrl = (text: string, accent: Accent) => `/api/tts?${new URLSearchParams({ text, accent })}`;
 
 let currentAudio: HTMLAudioElement | null = null;
 
 function playUrl(url: string, rate: number): Promise<boolean> {
   return new Promise((resolve) => {
     currentAudio?.pause();
+    if (hasSynth()) window.speechSynthesis.cancel();
     const audio = new Audio(url);
-    audio.playbackRate = rate;
+    audio.playbackRate = rate; // trình duyệt giữ nguyên cao độ khi đổi tốc độ
     currentAudio = audio;
     audio.onended = () => resolve(true);
     audio.onerror = () => resolve(false);
     audio.play().catch(() => resolve(false));
+  });
+}
+
+function speakBrowser(
+  text: string,
+  accent: Accent,
+  rate: number,
+  voices: SpeechSynthesisVoice[],
+): Promise<boolean> {
+  const voice = pickVoice(voices, accent);
+  if (!hasSynth() || !voice) return Promise.resolve(false);
+  currentAudio?.pause();
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.voice = voice;
+  u.lang = voice.lang;
+  u.rate = rate;
+  u.pitch = 1;
+  return new Promise((resolve) => {
+    u.onend = () => resolve(true);
+    u.onerror = (e) => resolve(e.error === "interrupted" || e.error === "canceled");
+    window.speechSynthesis.speak(u);
   });
 }
 
@@ -173,29 +233,28 @@ export async function speak(text: string, opts: SpeakOptions = {}): Promise<bool
   const rate = Math.min(2, Math.max(0.5, opts.rate ?? 1));
   const trimmed = text.trim();
   if (!trimmed) return false;
+  const source = getVoiceSource();
+  const isShort = trimmed.split(/\s+/).length <= 3;
 
-  if (opts.audioUrl) {
-    if (await playUrl(opts.audioUrl, rate)) return true;
+  if (opts.audioUrl && (await playUrl(opts.audioUrl, rate))) return true;
+
+  if (source === "auto") {
+    // 1) Giọng người thật cho từ/cụm ngắn
+    if (isShort) {
+      const url = await fetchDictionaryAudio(trimmed, accent);
+      if (url && (await playUrl(url, rate))) return true;
+    }
+    // 2) Giọng AI tự nhiên (nếu server bật)
+    if (cloudEnabled && trimmed.length <= 300 && (await playUrl(cloudUrl(trimmed, accent), rate)))
+      return true;
   }
 
+  // 3) Giọng máy của trình duyệt
   const voices = cachedVoices.length ? cachedVoices : await loadVoices();
-  const voice = pickVoice(voices, accent);
-  if (hasSynth() && voice) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(trimmed);
-    u.voice = voice;
-    u.lang = voice.lang;
-    u.rate = rate;
-    u.pitch = 1;
-    return new Promise((resolve) => {
-      u.onend = () => resolve(true);
-      u.onerror = (e) => resolve(e.error === "interrupted" || e.error === "canceled");
-      window.speechSynthesis.speak(u);
-    });
-  }
+  if (await speakBrowser(trimmed, accent, rate, voices)) return true;
 
-  // Không có giọng tiếng Anh: thử file audio (chỉ hợp lý với từ/cụm ngắn).
-  if (trimmed.split(/\s+/).length <= 3) {
+  // Không có giọng máy tiếng Anh: thử bản ghi âm (kể cả khi đang chọn "browser")
+  if (isShort) {
     const url = await fetchDictionaryAudio(trimmed, accent);
     if (url) return playUrl(url, rate);
   }

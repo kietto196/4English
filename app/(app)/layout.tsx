@@ -3,6 +3,7 @@ import { AppSidebar } from "@/components/layout/app-sidebar";
 import { MobileNav } from "@/components/layout/mobile-nav";
 import { Topbar } from "@/components/layout/topbar";
 import { requireUser } from "@/lib/auth/session";
+import { isCloudTtsEnabled } from "@/lib/env";
 import { countDueCards } from "@/lib/data/progress";
 import { SIDEBAR_COOKIE } from "@/lib/nav";
 import { SpeechProvider } from "@/components/speech/speech-provider";
@@ -19,6 +20,7 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
       rate={user.speechRate}
       autoPlay={user.autoPlayAudio}
       soundEffects={user.soundEffects}
+      cloud={isCloudTtsEnabled()}
     >
       <div className="flex min-h-dvh">
         <AppSidebar dueCount={dueCount} defaultCollapsed={collapsed} />

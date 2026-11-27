@@ -13,6 +13,8 @@ const schema = z.object({
   OPENAI_API_KEY: z.string().optional(),
   ANTHROPIC_API_KEY: z.string().optional(),
   AI_DAILY_LIMIT: z.coerce.number().int().positive().default(20),
+  TTS_MODEL: z.string().optional(),
+  TTS_VOICE: z.string().optional(),
 });
 
 export type ServerEnv = z.infer<typeof schema>;
@@ -33,4 +35,9 @@ export function getServerEnv(source: Record<string, string | undefined> = proces
 
 export function isGoogleAuthEnabled(): boolean {
   return Boolean(process.env.AUTH_GOOGLE_ID && process.env.AUTH_GOOGLE_SECRET);
+}
+
+/** Giọng AI (OpenAI TTS) chỉ bật khi có OPENAI_API_KEY. */
+export function isCloudTtsEnabled(): boolean {
+  return Boolean(process.env.OPENAI_API_KEY);
 }

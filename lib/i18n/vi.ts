@@ -308,6 +308,20 @@ export const vi = {
     recommended: "khuyên dùng",
     test: "Nghe thử",
     noVoices: "Trình duyệt chưa có giọng tiếng Anh. App sẽ dùng file âm thanh mẫu khi có.",
+    source: "Nguồn giọng",
+    sources: {
+      auto: {
+        title: "Giọng người thật (khuyên dùng)",
+        desc: "Từ và cụm ngắn đọc bằng bản ghi âm người bản xứ; câu dài dùng giọng máy.",
+      },
+      browser: {
+        title: "Giọng máy của trình duyệt",
+        desc: "Nhanh, không cần mạng, nhưng có thể nghe như robot tuỳ máy.",
+      },
+      autoCloud: "Từ ngắn đọc bằng bản ghi âm người bản xứ; câu dài dùng giọng AI tự nhiên.",
+    },
+    browserTip:
+      "Giọng máy (dùng cho câu dài): hay nhất trên trình duyệt Edge (Aria, Jenny). Trên iPhone/Mac: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → tải giọng “Ava (Nâng cao)” rồi chọn ở đây.",
   },
 
   practice: {

@@ -1,7 +1,14 @@
 "use client";
 
-import { createContext, useCallback, useContext, useMemo, useSyncExternalStore } from "react";
-import { getSavedRate, setSavedRate, speak, subscribeRate, type Accent } from "@/lib/tts/speech";
+import { createContext, useCallback, useContext, useEffect, useMemo, useSyncExternalStore } from "react";
+import {
+  configureSpeech,
+  getSavedRate,
+  setSavedRate,
+  speak,
+  subscribeRate,
+  type Accent,
+} from "@/lib/tts/speech";
 
 type SpeechSettings = {
   accent: Accent;
@@ -28,14 +35,17 @@ export function SpeechProvider({
   rate,
   autoPlay,
   soundEffects = true,
+  cloud = false,
   children,
 }: {
+  cloud?: boolean;
   accent: string;
   rate: number;
   autoPlay: boolean;
   soundEffects?: boolean;
   children: React.ReactNode;
 }) {
+  useEffect(() => configureSpeech({ cloud }), [cloud]);
   const localRate = useSyncExternalStore(subscribeRate, getSavedRate, () => null);
   const setRate = useCallback((r: number) => setSavedRate(r), []);
 
