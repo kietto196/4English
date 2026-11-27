@@ -161,7 +161,10 @@ export const vi = {
     IELTS_ACADEMIC: "IELTS Academic",
     IELTS_GENERAL: "IELTS General",
     THPT: "THPT Quốc gia",
-    COMMON_3000: "3000 từ thông dụng",
+    COMMON_3000: "Thông dụng hằng ngày",
+    GENERAL: "Theo trình độ",
+    PROFESSIONAL: "Chuyên ngành",
+    SCHOOL: "THCS & Tiểu học",
     TOPIC: "Chủ đề",
     CUSTOM: "Tự tạo",
   } as Record<string, string>,
@@ -255,7 +258,7 @@ export const vi = {
 
   paths: {
     title: "Lộ trình học",
-    subtitle: "Học theo từng chặng, từ cơ bản đến nâng cao. Tất cả đều mở sẵn.",
+    subtitle: "Chọn lộ trình theo trình độ, kỳ thi hoặc ngành nghề. Tất cả đều mở sẵn, không khoá.",
     stages: (n: number) => `${n} chặng`,
     decks: (n: number) => `${n} bộ từ`,
     progress: (p: number) => `${p}% đã thuộc`,
@@ -267,6 +270,17 @@ export const vi = {
     stage: (n: number) => `Chặng ${n}`,
     open: "Xem lộ trình",
     backToPaths: "Tất cả lộ trình",
+    groupsNav: "Nhóm lộ trình",
+    pinnedSection: "Lộ trình đã ghim",
+    count: (n: number) => `${n} lộ trình`,
+    difficulty: "ĐỘ KHÓ",
+    vocabCount: (n: number) => `${n} từ vựng`,
+    completed: (p: number) => `${p}% hoàn thành`,
+    studySpaced: "Học ngắt quãng",
+    progressWords: (a: number, b: number) => `Tiến độ: ${a}/${b} từ`,
+    wordsUnit: "từ",
+    scrollLeft: "Cuộn sang trái",
+    scrollRight: "Cuộn sang phải",
   },
 
   search: {
