@@ -11,5 +11,7 @@ export default defineConfig({
   },
   datasource: {
     url: process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL || "",
+    // Chỉ cần khi chạy `prisma migrate dev` với `prisma dev` ở local (DB riêng để thử migration).
+    shadowDatabaseUrl: process.env.SHADOW_DATABASE_URL || undefined,
   },
 });
