@@ -39,6 +39,7 @@ Chọn một trong các cách:
 | `AUTH_URL` | | Chỉ cần ở local, vd. `http://localhost:3000` |
 | `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET` | | Có cả hai thì hiện nút "Tiếp tục với Google" |
 | `AI_PROVIDER`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `AI_DAILY_LIMIT` | | Tính năng AI (giai đoạn 9). Không có key thì ẩn |
+| `TTS_MODEL`, `TTS_VOICE` | | Giọng đọc AI tự nhiên (cần `OPENAI_API_KEY`). Mặc định `gpt-4o-mini-tts` / `nova` |
 
 Thiếu biến bắt buộc thì server dừng ngay khi khởi động và in ra danh sách biến cần đặt.
 

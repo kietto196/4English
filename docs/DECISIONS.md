@@ -71,3 +71,11 @@ Ghi lại những chỗ AGENTS.md chưa nói rõ hoặc phải điều chỉnh t
 | 43 | Thêm 3 loại bộ từ: GENERAL (theo trình độ B2/C1), PROFESSIONAL (chuyên ngành), SCHOOL (THCS & Tiểu học). Thêm 72 bộ × 20 từ, 19 lộ trình. Một bộ có thể nằm trong nhiều lộ trình (vd. bộ thông dụng A1 vừa ở "A1" vừa ở "Từ vựng thông dụng hằng ngày"). | Người dùng muốn nhiều chủ đề, nhiều bộ từ. |
 | 44 | Cho phép một số từ trùng giữa các bộ khác loại (vd. bộ Tiểu học trùng từ cơ bản với bộ Thông dụng); không trùng trong cùng một bộ/cùng loại. Tiến độ tính theo từng bộ. | Mỗi lộ trình độc lập, người học trẻ em cần từ cơ bản. |
 | 45 | Chế độ tối dùng nền **đen trung tính** (oklch 0.145, không ánh xanh), thẻ xám đậm, màu chủ đạo xanh lá sáng. | Người dùng thấy nền xanh khó chịu. |
+
+## Điều chỉnh theo yêu cầu (27/11/2026, lần 4) — giọng đọc dễ nghe hơn
+
+| # | Quyết định | Lý do |
+|---|---|---|
+| 46 | Phát âm theo 3 tầng: (1) **bản ghi âm người thật** từ dictionaryapi.dev cho từ/cụm ≤ 3 từ (ưu tiên giọng US, có thì dùng UK); (2) **giọng AI OpenAI** qua `/api/tts` khi có `OPENAI_API_KEY` (mặc định `gpt-4o-mini-tts`, giọng `nova`); (3) giọng máy của trình duyệt. Người dùng có thể chọn "chỉ giọng máy". | Giọng máy phụ thuộc thiết bị và thường nghe như robot. Bản ghi âm miễn phí, phủ khoảng 2/3 từ đơn. |
+| 47 | `/api/tts` yêu cầu đăng nhập, giới hạn 300 ký tự, trả `Cache-Control: public, s-maxage=1 năm` để CDN của Vercel cache — mỗi câu chỉ gọi API trả phí một lần cho mọi người dùng. Không có key → route trả 404, tính năng ẩn. | Mục 2: "Không gọi API trả phí nếu không có key". |
+| 48 | Phiên học tải trước bản ghi âm của các từ trong phiên; loại các giọng "vui"/hiệu ứng của macOS khỏi danh sách giọng. | Bấm 🔊 phát ngay, danh sách giọng gọn. |
