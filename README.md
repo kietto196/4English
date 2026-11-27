@@ -2,7 +2,7 @@
 
 Web app học từ vựng bằng flashcard và lặp lại ngắt quãng (SRS), nhiều chế độ luyện tập, trò chơi, lộ trình theo kỳ thi và phần ngữ pháp.
 
-> Trạng thái: giai đoạn 1–4 — 137 bộ từ (~2940 từ), 19 lộ trình chia 6 nhóm (Theo trình độ, THPT, IELTS, TOEIC, Người đi làm & Chuyên ngành, THCS & Tiểu học), thư viện, tìm kiếm, phát âm, **SRS**, phiên **Học từ mới**, **Ôn tập**, trang **Luyện tập** với 7 dạng bài. Xem kế hoạch đầy đủ trong [AGENTS.md](AGENTS.md) và các quyết định kỹ thuật trong [docs/DECISIONS.md](docs/DECISIONS.md).
+> Trạng thái: giai đoạn 1–5 (đã có tạo/sửa bộ từ, nhập/xuất CSV, Sổ tay) — 137 bộ từ (~2940 từ), 19 lộ trình chia 6 nhóm (Theo trình độ, THPT, IELTS, TOEIC, Người đi làm & Chuyên ngành, THCS & Tiểu học), thư viện, tìm kiếm, phát âm, **SRS**, phiên **Học từ mới**, **Ôn tập**, trang **Luyện tập** với 7 dạng bài. Xem kế hoạch đầy đủ trong [AGENTS.md](AGENTS.md) và các quyết định kỹ thuật trong [docs/DECISIONS.md](docs/DECISIONS.md).
 
 ## Công nghệ
 
@@ -81,7 +81,11 @@ content/
 
 Mỗi từ cần đủ: `term`, `phonetic` (IPA trong `/…/`), `partOfSpeech`, `meaningVi`, `example` (phải chứa đúng từ cần học hoặc dạng thêm s/es/ed/ing), `exampleVi`; tuỳ chọn `meaningEn`, `synonyms`. Chạy `npm run content:check` để kiểm tra trước khi commit — seed và test cũng chặn dữ liệu lỗi.
 
-### Thêm bộ từ bằng CSV
+### Người dùng tự tạo bộ từ
+
+Trong app: **Bộ từ của tôi → Tạo bộ từ**. Gõ từ tiếng Anh, app tự điền phiên âm và loại từ (từ dictionaryapi.dev); hoặc dán từ Excel/CSV ở tab *Nhập CSV / Excel*. Mỗi bộ có nút **Xuất CSV**.
+
+### Thêm bộ từ hệ thống bằng CSV (dành cho quản trị)
 
 ```bash
 npm run import:deck -- tu-vung.csv --title "TOEIC: Ngân hàng" --category TOEIC --level "TOEIC 600" --save
