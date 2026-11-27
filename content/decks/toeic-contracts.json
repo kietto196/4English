@@ -1,0 +1,279 @@
+{
+  "slug": "toeic-contracts",
+  "title": "TOEIC: Hợp đồng & pháp lý",
+  "description": "Từ vựng trang trọng về soạn thảo, đàm phán, gia hạn và chấm dứt hợp đồng, cùng các thuật ngữ pháp lý thông dụng.",
+  "category": "TOEIC",
+  "level": "TOEIC 750",
+  "topic": "Hợp đồng",
+  "emoji": "📝",
+  "words": [
+    {
+      "term": "clause",
+      "phonetic": "/klɔːz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điều khoản",
+      "meaningEn": "a particular section of a legal document",
+      "example": "Please read the cancellation clause carefully before you sign the agreement.",
+      "exampleVi": "Vui lòng đọc kỹ điều khoản huỷ bỏ trước khi ký thoả thuận.",
+      "synonyms": [
+        "provision",
+        "article",
+        "term"
+      ]
+    },
+    {
+      "term": "terminate",
+      "phonetic": "/ˈtɜːmɪneɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chấm dứt",
+      "meaningEn": "to officially end an agreement or arrangement",
+      "example": "Either party may terminate the contract with thirty days' written notice.",
+      "exampleVi": "Mỗi bên đều có thể chấm dứt hợp đồng nếu thông báo bằng văn bản trước ba mươi ngày.",
+      "synonyms": [
+        "end",
+        "cancel",
+        "discontinue"
+      ]
+    },
+    {
+      "term": "binding",
+      "phonetic": "/ˈbaɪndɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có tính ràng buộc",
+      "meaningEn": "that must be obeyed because of a legal agreement",
+      "example": "Once both sides sign, the agreement becomes legally binding.",
+      "exampleVi": "Khi cả hai bên đã ký, thoả thuận sẽ có giá trị ràng buộc về mặt pháp lý.",
+      "synonyms": [
+        "obligatory",
+        "enforceable"
+      ]
+    },
+    {
+      "term": "enforce",
+      "phonetic": "/ɪnˈfɔːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thi hành, buộc thực hiện",
+      "meaningEn": "to make sure that a law, rule or agreement is obeyed",
+      "example": "The landlord has the right to enforce the late payment penalty in the lease.",
+      "exampleVi": "Chủ nhà có quyền áp dụng khoản phạt trả chậm được ghi trong hợp đồng thuê.",
+      "synonyms": [
+        "apply",
+        "implement",
+        "impose"
+      ]
+    },
+    {
+      "term": "negotiate",
+      "phonetic": "/nɪˈɡəʊʃieɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đàm phán, thương lượng",
+      "meaningEn": "to discuss something in order to reach an agreement",
+      "example": "Our lawyers are negotiating better payment terms with the supplier.",
+      "exampleVi": "Các luật sư của chúng tôi đang đàm phán điều kiện thanh toán tốt hơn với nhà cung cấp.",
+      "synonyms": [
+        "bargain",
+        "discuss"
+      ]
+    },
+    {
+      "term": "amendment",
+      "phonetic": "/əˈmendmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự sửa đổi, bản bổ sung",
+      "meaningEn": "a change made to a legal document",
+      "example": "Any amendment to this contract must be approved in writing by both parties.",
+      "exampleVi": "Mọi sửa đổi đối với hợp đồng này phải được cả hai bên chấp thuận bằng văn bản.",
+      "synonyms": [
+        "revision",
+        "modification"
+      ]
+    },
+    {
+      "term": "compliance",
+      "phonetic": "/kəmˈplaɪəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tuân thủ",
+      "meaningEn": "the act of obeying a rule, law or agreement",
+      "example": "The audit confirmed our full compliance with local safety regulations.",
+      "exampleVi": "Đợt kiểm toán đã xác nhận chúng tôi tuân thủ đầy đủ các quy định an toàn địa phương.",
+      "synonyms": [
+        "adherence",
+        "conformity",
+        "observance"
+      ]
+    },
+    {
+      "term": "warranty",
+      "phonetic": "/ˈwɒrənti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bảo hành, giấy bảo hành",
+      "meaningEn": "a written promise to repair or replace a product if it fails",
+      "example": "The printer comes with a two-year warranty that covers parts and labour.",
+      "exampleVi": "Máy in được bảo hành hai năm, bao gồm cả linh kiện và công sửa chữa.",
+      "synonyms": [
+        "guarantee"
+      ]
+    },
+    {
+      "term": "breach",
+      "phonetic": "/briːtʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự vi phạm (hợp đồng, quy định)",
+      "meaningEn": "a failure to do what an agreement or law requires",
+      "example": "Late delivery of the goods would be a breach of our agreement.",
+      "exampleVi": "Việc giao hàng trễ sẽ là hành vi vi phạm thoả thuận của chúng ta.",
+      "synonyms": [
+        "violation",
+        "infringement"
+      ]
+    },
+    {
+      "term": "obligation",
+      "phonetic": "/ˌɒblɪˈɡeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nghĩa vụ",
+      "meaningEn": "something you must do because of a law, rule or promise",
+      "example": "The supplier has an obligation to replace any faulty equipment free of charge.",
+      "exampleVi": "Nhà cung cấp có nghĩa vụ thay thế miễn phí mọi thiết bị bị lỗi.",
+      "synonyms": [
+        "duty",
+        "commitment",
+        "responsibility"
+      ]
+    },
+    {
+      "term": "confidential",
+      "phonetic": "/ˌkɒnfɪˈdenʃl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bảo mật, tuyệt mật",
+      "meaningEn": "meant to be kept secret",
+      "example": "All information shared during the negotiations must remain strictly confidential.",
+      "exampleVi": "Mọi thông tin trao đổi trong quá trình đàm phán phải được giữ bí mật tuyệt đối.",
+      "synonyms": [
+        "private",
+        "secret",
+        "classified"
+      ]
+    },
+    {
+      "term": "renew",
+      "phonetic": "/rɪˈnjuː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gia hạn",
+      "meaningEn": "to extend the period of time for which an agreement is valid",
+      "example": "We decided to renew our service agreement with the cleaning company for two years.",
+      "exampleVi": "Chúng tôi quyết định gia hạn hợp đồng dịch vụ với công ty vệ sinh thêm hai năm.",
+      "synonyms": [
+        "extend",
+        "prolong"
+      ]
+    },
+    {
+      "term": "dispute",
+      "phonetic": "/dɪˈspjuːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tranh chấp",
+      "meaningEn": "a serious disagreement between two sides",
+      "example": "The two firms settled their dispute without going to court.",
+      "exampleVi": "Hai công ty đã giải quyết tranh chấp mà không cần ra toà.",
+      "synonyms": [
+        "conflict",
+        "disagreement"
+      ]
+    },
+    {
+      "term": "signatory",
+      "phonetic": "/ˈsɪɡnətri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bên ký kết, người ký",
+      "meaningEn": "a person or organisation that has signed an official agreement",
+      "example": "Each signatory will receive an original copy of the final contract.",
+      "exampleVi": "Mỗi bên ký kết sẽ nhận được một bản gốc của hợp đồng cuối cùng.",
+      "synonyms": [
+        "signer",
+        "party"
+      ]
+    },
+    {
+      "term": "expire",
+      "phonetic": "/ɪkˈspaɪə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hết hạn",
+      "meaningEn": "to come to the end of the period in which it is valid",
+      "example": "Our office lease expires at the end of December, so we must decide soon.",
+      "exampleVi": "Hợp đồng thuê văn phòng hết hạn vào cuối tháng Mười Hai, nên chúng ta phải sớm quyết định.",
+      "synonyms": [
+        "end",
+        "run out",
+        "lapse"
+      ]
+    },
+    {
+      "term": "legally",
+      "phonetic": "/ˈliːɡəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "về mặt pháp lý, hợp pháp",
+      "meaningEn": "in a way that is connected with or allowed by the law",
+      "example": "The manager is not legally allowed to sign contracts on behalf of the board.",
+      "exampleVi": "Về mặt pháp lý, người quản lý không được phép thay mặt hội đồng quản trị ký hợp đồng.",
+      "synonyms": [
+        "lawfully",
+        "officially"
+      ]
+    },
+    {
+      "term": "pursuant to",
+      "phonetic": "/pəˈsjuːənt tə/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "theo, căn cứ theo",
+      "meaningEn": "in accordance with a law, rule or agreement",
+      "example": "Pursuant to section four, the buyer must pay a deposit before delivery.",
+      "exampleVi": "Căn cứ theo mục bốn, bên mua phải đặt cọc trước khi giao hàng.",
+      "synonyms": [
+        "according to",
+        "under",
+        "in accordance with"
+      ]
+    },
+    {
+      "term": "abide by",
+      "phonetic": "/əˈbaɪd baɪ/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tuân theo, tôn trọng (quy định, thoả thuận)",
+      "meaningEn": "to accept and obey a rule, decision or agreement",
+      "example": "All contractors must abide by the terms set out in this document.",
+      "exampleVi": "Tất cả nhà thầu phải tuân theo các điều khoản được nêu trong tài liệu này.",
+      "synonyms": [
+        "comply with",
+        "follow",
+        "obey"
+      ]
+    },
+    {
+      "term": "draw up",
+      "phonetic": "/drɔː ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "soạn thảo (văn bản)",
+      "meaningEn": "to prepare and write a formal document",
+      "example": "Our legal team will draw up a new agreement by the end of the week.",
+      "exampleVi": "Nhóm pháp chế của chúng tôi sẽ soạn thảo một thoả thuận mới trước cuối tuần.",
+      "synonyms": [
+        "draft",
+        "prepare"
+      ]
+    },
+    {
+      "term": "null and void",
+      "phonetic": "/ˌnʌl ənd ˈvɔɪd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "vô hiệu, không còn giá trị pháp lý",
+      "meaningEn": "having no legal force or effect",
+      "example": "The contract will be null and void if it is not signed by both directors.",
+      "exampleVi": "Hợp đồng sẽ vô hiệu nếu không có chữ ký của cả hai giám đốc.",
+      "synonyms": [
+        "invalid",
+        "void"
+      ]
+    }
+  ]
+}

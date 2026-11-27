@@ -1,0 +1,211 @@
+{
+  "slug": "thpt-science-technology",
+  "title": "THPT: Khoa học & công nghệ",
+  "description": "Từ vựng về phát minh, nghiên cứu khoa học, thiết bị và trí tuệ nhân tạo thường gặp trong đề thi THPT Quốc gia.",
+  "category": "THPT",
+  "level": "Lớp 11",
+  "topic": "Khoa học",
+  "emoji": "🔬",
+  "words": [
+    {
+      "term": "invention",
+      "phonetic": "/ɪnˈvenʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phát minh, sự phát minh",
+      "meaningEn": "something new that someone has designed or created",
+      "example": "The telephone was one of the most important inventions in history.",
+      "exampleVi": "Điện thoại là một trong những phát minh quan trọng nhất trong lịch sử.",
+      "synonyms": ["creation", "innovation"]
+    },
+    {
+      "term": "invent",
+      "phonetic": "/ɪnˈvent/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phát minh, sáng chế",
+      "meaningEn": "to design or create something that did not exist before",
+      "example": "Two students invented a machine that turns rubbish into fuel.",
+      "exampleVi": "Hai học sinh đã sáng chế ra một chiếc máy biến rác thành nhiên liệu.",
+      "synonyms": ["create", "devise"]
+    },
+    {
+      "term": "discovery",
+      "phonetic": "/dɪˈskʌvəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự khám phá, phát hiện",
+      "meaningEn": "the act of finding something that was not known before",
+      "example": "The discovery of penicillin saved millions of lives.",
+      "exampleVi": "Việc phát hiện ra penicillin đã cứu sống hàng triệu người.",
+      "synonyms": ["finding", "breakthrough"]
+    },
+    {
+      "term": "experiment",
+      "phonetic": "/ɪkˈsperɪmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thí nghiệm",
+      "meaningEn": "a scientific test to find out what happens",
+      "example": "We did an experiment to see how plants react to light.",
+      "exampleVi": "Chúng tôi làm một thí nghiệm để xem cây phản ứng thế nào với ánh sáng.",
+      "synonyms": ["test", "trial"]
+    },
+    {
+      "term": "laboratory",
+      "phonetic": "/ləˈbɒrətri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng thí nghiệm",
+      "meaningEn": "a room or building used for scientific work",
+      "example": "Our school has just opened a new chemistry laboratory.",
+      "exampleVi": "Trường chúng tôi vừa khai trương một phòng thí nghiệm hoá học mới.",
+      "synonyms": ["lab"]
+    },
+    {
+      "term": "researcher",
+      "phonetic": "/rɪˈsɜːtʃə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà nghiên cứu",
+      "meaningEn": "a person who studies a subject to find new facts",
+      "example": "A team of researchers is testing a new vaccine.",
+      "exampleVi": "Một nhóm các nhà nghiên cứu đang thử nghiệm một loại vắc-xin mới.",
+      "synonyms": ["scientist", "investigator"]
+    },
+    {
+      "term": "breakthrough",
+      "phonetic": "/ˈbreɪkθruː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bước đột phá",
+      "meaningEn": "an important new discovery or development",
+      "example": "Scientists have made a breakthrough in cancer treatment.",
+      "exampleVi": "Các nhà khoa học đã đạt được một bước đột phá trong điều trị ung thư.",
+      "synonyms": ["advance", "discovery"]
+    },
+    {
+      "term": "artificial intelligence",
+      "phonetic": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trí tuệ nhân tạo",
+      "meaningEn": "computer systems that can do tasks needing human intelligence",
+      "example": "Artificial intelligence can help doctors read medical images faster.",
+      "exampleVi": "Trí tuệ nhân tạo có thể giúp bác sĩ đọc ảnh y khoa nhanh hơn.",
+      "synonyms": ["AI", "machine intelligence"]
+    },
+    {
+      "term": "robot",
+      "phonetic": "/ˈrəʊbɒt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người máy, rô-bốt",
+      "meaningEn": "a machine that can do tasks automatically",
+      "example": "In some restaurants, a robot brings food to the tables.",
+      "exampleVi": "Ở một số nhà hàng, rô-bốt mang đồ ăn ra bàn cho khách.",
+      "synonyms": ["android", "machine"]
+    },
+    {
+      "term": "device",
+      "phonetic": "/dɪˈvaɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thiết bị, dụng cụ",
+      "meaningEn": "a machine or tool made for a particular purpose",
+      "example": "Please turn off all electronic devices during the exam.",
+      "exampleVi": "Vui lòng tắt tất cả các thiết bị điện tử trong giờ thi.",
+      "synonyms": ["gadget", "appliance", "tool"]
+    },
+    {
+      "term": "innovative",
+      "phonetic": "/ˈɪnəveɪtɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đổi mới, sáng tạo",
+      "meaningEn": "using new methods or ideas",
+      "example": "The company is famous for its innovative smartphone designs.",
+      "exampleVi": "Công ty này nổi tiếng với những thiết kế điện thoại thông minh sáng tạo.",
+      "synonyms": ["creative", "original", "inventive"]
+    },
+    {
+      "term": "advanced",
+      "phonetic": "/ədˈvɑːnst/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tiên tiến, hiện đại",
+      "meaningEn": "modern and highly developed",
+      "example": "The hospital uses advanced equipment to treat heart disease.",
+      "exampleVi": "Bệnh viện sử dụng thiết bị tiên tiến để điều trị bệnh tim.",
+      "synonyms": ["modern", "sophisticated"]
+    },
+    {
+      "term": "digital",
+      "phonetic": "/ˈdɪdʒɪtl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "kỹ thuật số",
+      "meaningEn": "using computer technology and electronic data",
+      "example": "Many students now read digital textbooks on their tablets.",
+      "exampleVi": "Nhiều học sinh hiện nay đọc sách giáo khoa điện tử trên máy tính bảng.",
+      "synonyms": ["electronic", "online"]
+    },
+    {
+      "term": "develop",
+      "phonetic": "/dɪˈveləp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phát triển, xây dựng",
+      "meaningEn": "to create or improve something over time",
+      "example": "Engineers are developing cars that can drive themselves.",
+      "exampleVi": "Các kỹ sư đang phát triển những chiếc ô tô có thể tự lái.",
+      "synonyms": ["create", "design", "build"]
+    },
+    {
+      "term": "application",
+      "phonetic": "/ˌæplɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ứng dụng, sự áp dụng",
+      "meaningEn": "a computer program; the practical use of something",
+      "example": "This application helps you learn new words every day.",
+      "exampleVi": "Ứng dụng này giúp bạn học từ mới mỗi ngày.",
+      "synonyms": ["app", "program", "use"]
+    },
+    {
+      "term": "communicate",
+      "phonetic": "/kəˈmjuːnɪkeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giao tiếp, liên lạc",
+      "meaningEn": "to share information or ideas with others",
+      "example": "Smartphones let us communicate with friends all over the world.",
+      "exampleVi": "Điện thoại thông minh cho phép chúng ta liên lạc với bạn bè khắp thế giới.",
+      "synonyms": ["contact", "connect"]
+    },
+    {
+      "term": "space exploration",
+      "phonetic": "/speɪs ˌekspləˈreɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thám hiểm không gian",
+      "meaningEn": "the use of technology to discover outer space",
+      "example": "Space exploration has given us satellites and better weather forecasts.",
+      "exampleVi": "Thám hiểm không gian đã mang lại cho chúng ta vệ tinh và dự báo thời tiết chính xác hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "scientifically",
+      "phonetic": "/ˌsaɪənˈtɪfɪkli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "một cách khoa học",
+      "meaningEn": "in a way that is based on science",
+      "example": "The new medicine has been scientifically tested on thousands of patients.",
+      "exampleVi": "Loại thuốc mới đã được thử nghiệm một cách khoa học trên hàng nghìn bệnh nhân.",
+      "synonyms": ["systematically"]
+    },
+    {
+      "term": "come up with",
+      "phonetic": "/kʌm ˈʌp wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nghĩ ra, nảy ra (ý tưởng)",
+      "meaningEn": "to think of an idea or plan",
+      "example": "Our group needs to come up with an idea for the science fair.",
+      "exampleVi": "Nhóm chúng tôi cần nghĩ ra một ý tưởng cho hội thi khoa học.",
+      "synonyms": ["think of", "devise"]
+    },
+    {
+      "term": "replace",
+      "phonetic": "/rɪˈpleɪs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thay thế",
+      "meaningEn": "to take the place of something or someone",
+      "example": "Some people worry that machines will replace human workers.",
+      "exampleVi": "Một số người lo rằng máy móc sẽ thay thế người lao động.",
+      "synonyms": ["substitute", "take over"]
+    }
+  ]
+}

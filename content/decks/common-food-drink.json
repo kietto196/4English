@@ -1,0 +1,211 @@
+{
+  "slug": "common-food-drink",
+  "title": "Thông dụng: Đồ ăn & thức uống",
+  "description": "Từ vựng thông dụng về món ăn, đồ uống, hương vị, nấu nướng và gọi món ở nhà hàng.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Ẩm thực",
+  "emoji": "🍜",
+  "words": [
+    {
+      "term": "delicious",
+      "phonetic": "/dɪˈlɪʃəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngon",
+      "meaningEn": "having a very pleasant taste",
+      "example": "My grandmother makes delicious spring rolls every Tet holiday.",
+      "exampleVi": "Bà tôi làm món nem rán rất ngon vào mỗi dịp Tết.",
+      "synonyms": ["tasty"]
+    },
+    {
+      "term": "breakfast",
+      "phonetic": "/ˈbrekfəst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bữa sáng",
+      "meaningEn": "the first meal of the day",
+      "example": "I often have sticky rice for breakfast on my way to work.",
+      "exampleVi": "Tôi hay ăn xôi buổi sáng trên đường đi làm.",
+      "synonyms": []
+    },
+    {
+      "term": "vegetable",
+      "phonetic": "/ˈvedʒtəbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "rau, rau củ",
+      "meaningEn": "a plant or part of a plant eaten as food",
+      "example": "Children should eat more green vegetables every day.",
+      "exampleVi": "Trẻ em nên ăn nhiều rau xanh hơn mỗi ngày.",
+      "synonyms": []
+    },
+    {
+      "term": "noodles",
+      "phonetic": "/ˈnuːdlz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mì, bún, phở (sợi)",
+      "meaningEn": "long thin strips of food made from flour or rice",
+      "example": "On cold days, a bowl of hot noodles is perfect.",
+      "exampleVi": "Những ngày lạnh, một bát mì nóng là tuyệt nhất.",
+      "synonyms": []
+    },
+    {
+      "term": "spicy",
+      "phonetic": "/ˈspaɪsi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cay",
+      "meaningEn": "having a strong, hot flavour",
+      "example": "This chilli sauce is too spicy for my little sister.",
+      "exampleVi": "Tương ớt này quá cay đối với em gái tôi.",
+      "synonyms": ["hot"]
+    },
+    {
+      "term": "sweet",
+      "phonetic": "/swiːt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngọt",
+      "meaningEn": "tasting of sugar",
+      "example": "Southern dishes are often a little sweet.",
+      "exampleVi": "Món ăn miền Nam thường hơi ngọt.",
+      "synonyms": ["sugary"]
+    },
+    {
+      "term": "salty",
+      "phonetic": "/ˈsɔːlti/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mặn",
+      "meaningEn": "tasting of salt or containing a lot of salt",
+      "example": "The soup is a bit salty, so add some water.",
+      "exampleVi": "Canh hơi mặn, cho thêm chút nước vào nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "bitter",
+      "phonetic": "/ˈbɪtə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đắng",
+      "meaningEn": "having a strong, sharp taste that is not sweet",
+      "example": "Many people love bitter melon soup, but I don't.",
+      "exampleVi": "Nhiều người thích canh khổ qua, nhưng tôi thì không.",
+      "synonyms": []
+    },
+    {
+      "term": "fry",
+      "phonetic": "/fraɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "rán, chiên",
+      "meaningEn": "to cook food in hot oil",
+      "example": "My dad fries eggs with spring onions for breakfast.",
+      "exampleVi": "Bố tôi chiên trứng với hành lá cho bữa sáng.",
+      "synonyms": []
+    },
+    {
+      "term": "boil",
+      "phonetic": "/bɔɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "luộc, đun sôi",
+      "meaningEn": "to heat liquid until it bubbles; to cook food in very hot water",
+      "example": "We usually boil the chicken for the family altar.",
+      "exampleVi": "Nhà tôi thường luộc gà để cúng.",
+      "synonyms": []
+    },
+    {
+      "term": "recipe",
+      "phonetic": "/ˈresəpi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công thức nấu ăn",
+      "meaningEn": "a set of instructions for cooking a dish",
+      "example": "Can you share your recipe for beef pho with me?",
+      "exampleVi": "Bạn chia sẻ cho mình công thức nấu phở bò được không?",
+      "synonyms": []
+    },
+    {
+      "term": "ingredient",
+      "phonetic": "/ɪnˈɡriːdiənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nguyên liệu, thành phần",
+      "meaningEn": "one of the foods used to make a dish",
+      "example": "Fish sauce is an important ingredient in Vietnamese cooking.",
+      "exampleVi": "Nước mắm là nguyên liệu quan trọng trong ẩm thực Việt.",
+      "synonyms": ["component"]
+    },
+    {
+      "term": "snack",
+      "phonetic": "/snæk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ ăn vặt, bữa ăn nhẹ",
+      "meaningEn": "a small amount of food eaten between meals",
+      "example": "Students often buy a quick snack outside the school gate.",
+      "exampleVi": "Học sinh hay mua đồ ăn vặt trước cổng trường.",
+      "synonyms": []
+    },
+    {
+      "term": "dessert",
+      "phonetic": "/dɪˈzɜːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "món tráng miệng",
+      "meaningEn": "sweet food eaten at the end of a meal",
+      "example": "We had sweet soup for dessert after dinner.",
+      "exampleVi": "Ăn tối xong cả nhà ăn chè tráng miệng.",
+      "synonyms": ["pudding"]
+    },
+    {
+      "term": "bottle",
+      "phonetic": "/ˈbɒtl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chai, lọ",
+      "meaningEn": "a glass or plastic container for liquids",
+      "example": "I always bring a bottle of water when I go out.",
+      "exampleVi": "Tôi luôn mang theo một chai nước khi ra ngoài.",
+      "synonyms": []
+    },
+    {
+      "term": "juice",
+      "phonetic": "/dʒuːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nước ép (trái cây)",
+      "meaningEn": "the liquid that comes from fruit or vegetables",
+      "example": "A glass of fresh orange juice costs twenty thousand dong here.",
+      "exampleVi": "Ở đây một ly nước cam tươi giá hai mươi nghìn đồng.",
+      "synonyms": []
+    },
+    {
+      "term": "hungry",
+      "phonetic": "/ˈhʌŋɡri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đói",
+      "meaningEn": "wanting or needing food",
+      "example": "I'm so hungry because I skipped lunch today.",
+      "exampleVi": "Tôi đói lắm vì hôm nay bỏ bữa trưa.",
+      "synonyms": ["starving"]
+    },
+    {
+      "term": "order",
+      "phonetic": "/ˈɔːdə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gọi món, đặt hàng",
+      "meaningEn": "to ask for food or drinks in a restaurant or café",
+      "example": "Let's order two iced milk coffees and a plate of fried rice.",
+      "exampleVi": "Mình gọi hai ly cà phê sữa đá và một đĩa cơm chiên nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "bill",
+      "phonetic": "/bɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoá đơn, phiếu tính tiền",
+      "meaningEn": "a piece of paper showing how much you must pay",
+      "example": "Excuse me, could we have the bill, please?",
+      "exampleVi": "Anh ơi, cho chúng tôi tính tiền nhé.",
+      "synonyms": ["check"]
+    },
+    {
+      "term": "full",
+      "phonetic": "/fʊl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "no (bụng), đầy",
+      "meaningEn": "having eaten enough; containing as much as possible",
+      "example": "No more rice for me, thanks. I'm really full.",
+      "exampleVi": "Thôi con không ăn thêm cơm đâu, con no lắm rồi.",
+      "synonyms": ["satisfied"]
+    }
+  ]
+}

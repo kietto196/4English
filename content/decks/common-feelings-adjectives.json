@@ -1,0 +1,211 @@
+{
+  "slug": "common-feelings-adjectives",
+  "title": "Thông dụng: Cảm xúc & tính từ",
+  "description": "Các tính từ thông dụng để diễn tả cảm xúc, tâm trạng và nhận xét về sự vật, sự việc.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Cảm xúc",
+  "emoji": "😊",
+  "words": [
+    {
+      "term": "anxious",
+      "phonetic": "/ˈæŋkʃəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lo lắng, bồn chồn",
+      "meaningEn": "worried because you think something bad might happen",
+      "example": "Many students feel anxious before the national high school exam.",
+      "exampleVi": "Nhiều học sinh cảm thấy lo lắng trước kỳ thi tốt nghiệp THPT.",
+      "synonyms": ["worried", "uneasy"]
+    },
+    {
+      "term": "grateful",
+      "phonetic": "/ˈɡreɪtfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "biết ơn",
+      "meaningEn": "feeling thankful for something someone has done",
+      "example": "I am grateful to my teachers for their patience and support.",
+      "exampleVi": "Tôi biết ơn thầy cô vì sự kiên nhẫn và giúp đỡ của họ.",
+      "synonyms": ["thankful", "appreciative"]
+    },
+    {
+      "term": "disappointed",
+      "phonetic": "/ˌdɪsəˈpɔɪntɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thất vọng",
+      "meaningEn": "sad because something was not as good as you hoped",
+      "example": "The fans were disappointed when our team lost in the final.",
+      "exampleVi": "Người hâm mộ thất vọng khi đội nhà thua ở trận chung kết.",
+      "synonyms": ["let down"]
+    },
+    {
+      "term": "embarrassed",
+      "phonetic": "/ɪmˈbærəst/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "xấu hổ, ngượng ngùng",
+      "meaningEn": "feeling shy or uncomfortable in front of other people",
+      "example": "I felt embarrassed when I called my teacher by the wrong name.",
+      "exampleVi": "Tôi thấy ngượng khi gọi nhầm tên cô giáo.",
+      "synonyms": ["ashamed", "awkward"]
+    },
+    {
+      "term": "excited",
+      "phonetic": "/ɪkˈsaɪtɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hào hứng, phấn khích",
+      "meaningEn": "very happy and enthusiastic about something",
+      "example": "The children are excited about receiving lucky money at Tet.",
+      "exampleVi": "Bọn trẻ háo hức được nhận lì xì dịp Tết.",
+      "synonyms": ["thrilled", "eager"]
+    },
+    {
+      "term": "nervous",
+      "phonetic": "/ˈnɜːvəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hồi hộp, căng thẳng",
+      "meaningEn": "slightly afraid or worried about something you have to do",
+      "example": "She was so nervous before her first job interview.",
+      "exampleVi": "Cô ấy rất hồi hộp trước buổi phỏng vấn xin việc đầu tiên.",
+      "synonyms": ["tense", "jittery"]
+    },
+    {
+      "term": "relaxed",
+      "phonetic": "/rɪˈlækst/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thư thái, thoải mái",
+      "meaningEn": "calm and not worried",
+      "example": "I feel relaxed when I sit by the beach in Nha Trang.",
+      "exampleVi": "Tôi thấy thư thái khi ngồi bên bờ biển Nha Trang.",
+      "synonyms": ["calm", "at ease"]
+    },
+    {
+      "term": "proud",
+      "phonetic": "/praʊd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tự hào",
+      "meaningEn": "pleased about something you or someone close to you has done",
+      "example": "My parents were very proud when I got into university.",
+      "exampleVi": "Bố mẹ tôi rất tự hào khi tôi đỗ đại học.",
+      "synonyms": []
+    },
+    {
+      "term": "lonely",
+      "phonetic": "/ˈləʊnli/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cô đơn",
+      "meaningEn": "unhappy because you are alone or have no friends",
+      "example": "He felt lonely during his first months studying abroad.",
+      "exampleVi": "Anh ấy thấy cô đơn trong những tháng đầu du học.",
+      "synonyms": ["alone", "isolated"]
+    },
+    {
+      "term": "confused",
+      "phonetic": "/kənˈfjuːzd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bối rối, khó hiểu",
+      "meaningEn": "not able to understand something clearly",
+      "example": "I'm confused about the difference between these two tenses.",
+      "exampleVi": "Tôi bối rối về sự khác nhau giữa hai thì này.",
+      "synonyms": ["puzzled", "unsure"]
+    },
+    {
+      "term": "frightened",
+      "phonetic": "/ˈfraɪtnd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sợ hãi, hoảng sợ",
+      "meaningEn": "afraid or scared",
+      "example": "My little brother is frightened of the loud thunder.",
+      "exampleVi": "Em trai tôi sợ tiếng sấm to.",
+      "synonyms": ["scared", "afraid"]
+    },
+    {
+      "term": "upset",
+      "phonetic": "/ʌpˈset/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "buồn bực, khó chịu",
+      "meaningEn": "unhappy or worried because something bad has happened",
+      "example": "She was upset because she lost her new phone on the bus.",
+      "exampleVi": "Cô ấy buồn vì làm mất điện thoại mới trên xe buýt.",
+      "synonyms": ["unhappy", "distressed"]
+    },
+    {
+      "term": "jealous",
+      "phonetic": "/ˈdʒeləs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ghen tị, ghen",
+      "meaningEn": "unhappy because someone has something you want",
+      "example": "I'm a little jealous of my friend's trip to Japan.",
+      "exampleVi": "Tôi hơi ghen tị với chuyến đi Nhật của bạn mình.",
+      "synonyms": ["envious"]
+    },
+    {
+      "term": "delighted",
+      "phonetic": "/dɪˈlaɪtɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "rất vui mừng, hài lòng",
+      "meaningEn": "very pleased",
+      "example": "We were delighted to hear that you are getting married.",
+      "exampleVi": "Chúng tôi rất vui khi biết tin bạn sắp kết hôn.",
+      "synonyms": ["pleased", "overjoyed"]
+    },
+    {
+      "term": "annoyed",
+      "phonetic": "/əˈnɔɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bực mình, khó chịu",
+      "meaningEn": "slightly angry",
+      "example": "I get annoyed when people play loud music late at night.",
+      "exampleVi": "Tôi bực mình khi có người mở nhạc to lúc khuya.",
+      "synonyms": ["irritated"]
+    },
+    {
+      "term": "exhausted",
+      "phonetic": "/ɪɡˈzɔːstɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "kiệt sức, mệt lả",
+      "meaningEn": "extremely tired",
+      "example": "After a twelve-hour bus ride, we were completely exhausted.",
+      "exampleVi": "Sau chuyến xe khách mười hai tiếng, chúng tôi mệt rã rời.",
+      "synonyms": ["worn out", "tired"]
+    },
+    {
+      "term": "comfortable",
+      "phonetic": "/ˈkʌmftəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thoải mái, dễ chịu",
+      "meaningEn": "making you feel physically relaxed; feeling at ease",
+      "example": "These sandals are cheap but very comfortable.",
+      "exampleVi": "Đôi dép này rẻ nhưng đi rất êm chân.",
+      "synonyms": ["cosy"]
+    },
+    {
+      "term": "terrible",
+      "phonetic": "/ˈterəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "kinh khủng, rất tệ",
+      "meaningEn": "very bad or unpleasant",
+      "example": "The storm caused terrible floods in the central provinces.",
+      "exampleVi": "Cơn bão gây ra lũ lụt khủng khiếp ở các tỉnh miền Trung.",
+      "synonyms": ["awful", "dreadful"]
+    },
+    {
+      "term": "amazing",
+      "phonetic": "/əˈmeɪzɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tuyệt vời, đáng kinh ngạc",
+      "meaningEn": "very surprising or very good",
+      "example": "The view from the top of Fansipan is amazing.",
+      "exampleVi": "Khung cảnh từ đỉnh Fansipan thật tuyệt vời.",
+      "synonyms": ["incredible", "wonderful"]
+    },
+    {
+      "term": "peaceful",
+      "phonetic": "/ˈpiːsfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "yên bình, thanh bình",
+      "meaningEn": "quiet and calm, without noise or trouble",
+      "example": "Early mornings by Hoan Kiem Lake are cool and peaceful.",
+      "exampleVi": "Sáng sớm bên hồ Hoàn Kiếm mát mẻ và yên bình.",
+      "synonyms": ["calm", "quiet"]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "toeic-office",
+  "title": "TOEIC: Văn phòng",
+  "description": "Từ vựng thường gặp nơi công sở: đồng nghiệp, cuộc họp, giấy tờ và công việc hằng ngày trong văn phòng.",
+  "category": "TOEIC",
+  "level": "TOEIC 450",
+  "topic": "Văn phòng",
+  "emoji": "🏢",
+  "words": [
+    {
+      "term": "deadline",
+      "phonetic": "/ˈdedlaɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hạn chót",
+      "meaningEn": "the latest time by which something must be finished",
+      "example": "We must submit the sales report before the deadline on Friday afternoon.",
+      "exampleVi": "Chúng ta phải nộp báo cáo doanh số trước hạn chót vào chiều thứ Sáu.",
+      "synonyms": ["due date", "time limit"]
+    },
+    {
+      "term": "colleague",
+      "phonetic": "/ˈkɒliːɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồng nghiệp",
+      "meaningEn": "a person you work with",
+      "example": "My colleagues in the accounting department helped me prepare the budget.",
+      "exampleVi": "Các đồng nghiệp ở phòng kế toán đã giúp tôi chuẩn bị ngân sách.",
+      "synonyms": ["co-worker", "associate"]
+    },
+    {
+      "term": "supervisor",
+      "phonetic": "/ˈsuːpəvaɪzə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người giám sát, cấp trên trực tiếp",
+      "meaningEn": "a person who oversees the work of others",
+      "example": "Please ask your supervisor to approve the request before Monday.",
+      "exampleVi": "Vui lòng nhờ cấp trên của bạn duyệt yêu cầu trước thứ Hai.",
+      "synonyms": ["manager", "boss"]
+    },
+    {
+      "term": "agenda",
+      "phonetic": "/əˈdʒendə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chương trình nghị sự, nội dung cuộc họp",
+      "meaningEn": "a list of topics to be discussed at a meeting",
+      "example": "The first item on today's agenda is the new parking policy.",
+      "exampleVi": "Mục đầu tiên trong nội dung cuộc họp hôm nay là quy định mới về bãi đỗ xe.",
+      "synonyms": ["schedule", "programme"]
+    },
+    {
+      "term": "photocopier",
+      "phonetic": "/ˈfəʊtəʊkɒpiə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy photocopy",
+      "meaningEn": "a machine that makes paper copies of documents",
+      "example": "The photocopier on the third floor is out of paper again.",
+      "exampleVi": "Máy photocopy ở tầng ba lại hết giấy rồi.",
+      "synonyms": ["copier", "copy machine"]
+    },
+    {
+      "term": "stationery",
+      "phonetic": "/ˈsteɪʃənri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "văn phòng phẩm",
+      "meaningEn": "paper, pens and other materials used for writing",
+      "example": "Our team orders stationery such as pens and folders every month.",
+      "exampleVi": "Nhóm chúng tôi đặt văn phòng phẩm như bút và bìa hồ sơ mỗi tháng.",
+      "synonyms": ["office supplies"]
+    },
+    {
+      "term": "memo",
+      "phonetic": "/ˈmeməʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thông báo nội bộ, bản ghi nhớ",
+      "meaningEn": "a short written message sent to people within an organisation",
+      "example": "The director sent a memo about the new dress code to all staff.",
+      "exampleVi": "Giám đốc đã gửi thông báo nội bộ về quy định trang phục mới cho toàn bộ nhân viên.",
+      "synonyms": ["memorandum", "note"]
+    },
+    {
+      "term": "schedule",
+      "phonetic": "/ˈʃedjuːl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "lên lịch, sắp xếp thời gian",
+      "meaningEn": "to arrange for something to happen at a particular time",
+      "example": "Could you schedule a meeting with the design team for Thursday morning?",
+      "exampleVi": "Bạn có thể sắp xếp một cuộc họp với nhóm thiết kế vào sáng thứ Năm không?",
+      "synonyms": ["arrange", "plan", "book"]
+    },
+    {
+      "term": "postpone",
+      "phonetic": "/pəˈspəʊn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hoãn lại",
+      "meaningEn": "to move an event to a later time",
+      "example": "The training session has been postponed until next week because of the storm.",
+      "exampleVi": "Buổi đào tạo đã được hoãn sang tuần sau vì cơn bão.",
+      "synonyms": ["delay", "put off"]
+    },
+    {
+      "term": "assign",
+      "phonetic": "/əˈsaɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giao, phân công",
+      "meaningEn": "to give someone a task or job to do",
+      "example": "The manager assigned each team member a different part of the project.",
+      "exampleVi": "Quản lý đã giao cho mỗi thành viên trong nhóm một phần khác nhau của dự án.",
+      "synonyms": ["allocate", "delegate"]
+    },
+    {
+      "term": "submit",
+      "phonetic": "/səbˈmɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nộp, trình",
+      "meaningEn": "to formally give a document to someone for consideration",
+      "example": "All expense forms must be submitted to the finance office by noon.",
+      "exampleVi": "Tất cả phiếu chi phí phải được nộp cho phòng tài chính trước buổi trưa.",
+      "synonyms": ["hand in", "turn in"]
+    },
+    {
+      "term": "file",
+      "phonetic": "/faɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "sắp xếp, lưu trữ (hồ sơ)",
+      "meaningEn": "to put documents in order so they can be found easily",
+      "example": "Please file these invoices in the cabinet next to the reception desk.",
+      "exampleVi": "Vui lòng xếp những hoá đơn này vào tủ hồ sơ cạnh quầy lễ tân.",
+      "synonyms": ["store", "organise"]
+    },
+    {
+      "term": "extension",
+      "phonetic": "/ɪkˈstenʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "số máy lẻ, sự gia hạn",
+      "meaningEn": "an internal telephone line; extra time allowed",
+      "example": "You can reach the IT help desk at extension 254.",
+      "exampleVi": "Bạn có thể liên hệ bộ phận hỗ trợ IT qua số máy lẻ 254.",
+      "synonyms": []
+    },
+    {
+      "term": "cubicle",
+      "phonetic": "/ˈkjuːbɪkl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ô làm việc (có vách ngăn)",
+      "meaningEn": "a small partly enclosed work space in an office",
+      "example": "The new intern will sit in the empty cubicle near the window.",
+      "exampleVi": "Thực tập sinh mới sẽ ngồi ở ô làm việc còn trống gần cửa sổ.",
+      "synonyms": ["workstation", "booth"]
+    },
+    {
+      "term": "punctual",
+      "phonetic": "/ˈpʌŋktʃuəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đúng giờ",
+      "meaningEn": "arriving or doing something at the expected time",
+      "example": "Our clients appreciate that we are always punctual for appointments.",
+      "exampleVi": "Khách hàng đánh giá cao việc chúng tôi luôn đến các cuộc hẹn đúng giờ.",
+      "synonyms": ["on time", "prompt"]
+    },
+    {
+      "term": "urgent",
+      "phonetic": "/ˈɜːdʒənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khẩn cấp, gấp",
+      "meaningEn": "needing attention immediately",
+      "example": "I have an urgent message for Ms. Lee from the head office.",
+      "exampleVi": "Tôi có một tin nhắn khẩn từ trụ sở chính gửi cho cô Lee.",
+      "synonyms": ["pressing", "critical"]
+    },
+    {
+      "term": "efficiently",
+      "phonetic": "/ɪˈfɪʃntli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "một cách hiệu quả",
+      "meaningEn": "in a way that achieves results without wasting time or effort",
+      "example": "The new software helps us process customer orders more efficiently.",
+      "exampleVi": "Phần mềm mới giúp chúng tôi xử lý đơn hàng của khách hiệu quả hơn.",
+      "synonyms": ["effectively", "productively"]
+    },
+    {
+      "term": "fill in",
+      "phonetic": "/fɪl ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "làm thay, thế chỗ (tạm thời)",
+      "meaningEn": "to do someone's job for a short time while they are away",
+      "example": "Could you fill in for me at the front desk while I have lunch?",
+      "exampleVi": "Bạn có thể trực thay tôi ở quầy lễ tân trong lúc tôi đi ăn trưa không?",
+      "synonyms": ["cover", "stand in"]
+    },
+    {
+      "term": "hand out",
+      "phonetic": "/hænd ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "phát, phân phát",
+      "meaningEn": "to give something to each person in a group",
+      "example": "The assistant will hand out copies of the report at the start of the meeting.",
+      "exampleVi": "Trợ lý sẽ phát bản sao báo cáo khi bắt đầu cuộc họp.",
+      "synonyms": ["distribute", "give out"]
+    },
+    {
+      "term": "in charge of",
+      "phonetic": "/ɪn ˈtʃɑːdʒ əv/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "phụ trách, chịu trách nhiệm",
+      "meaningEn": "having control of or responsibility for something",
+      "example": "Mr. Tanaka is in charge of ordering supplies for the whole department.",
+      "exampleVi": "Ông Tanaka phụ trách việc đặt mua vật tư cho cả phòng.",
+      "synonyms": ["responsible for"]
+    }
+  ]
+}

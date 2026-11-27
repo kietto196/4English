@@ -1,0 +1,268 @@
+{
+  "slug": "thpt-family-life",
+  "title": "THPT: Gia đình & lối sống",
+  "description": "Từ vựng lớp 10 về vai trò trong gia đình, việc nhà, lối sống và khoảng cách thế hệ.",
+  "category": "THPT",
+  "level": "Lớp 10",
+  "topic": "Gia đình",
+  "emoji": "👨‍👩‍👧",
+  "words": [
+    {
+      "term": "household chores",
+      "phonetic": "/ˌhaʊshəʊld ˈtʃɔːz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "việc nhà, công việc gia đình",
+      "meaningEn": "regular jobs done at home, such as cleaning and cooking",
+      "example": "In my family, everyone shares the household chores equally.",
+      "exampleVi": "Trong gia đình tôi, mọi người chia đều việc nhà cho nhau.",
+      "synonyms": [
+        "housework",
+        "domestic tasks"
+      ]
+    },
+    {
+      "term": "breadwinner",
+      "phonetic": "/ˈbredwɪnə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trụ cột kinh tế, người kiếm tiền nuôi gia đình",
+      "meaningEn": "the person who earns most of the money a family needs",
+      "example": "My mother has been the main breadwinner since my father lost his job.",
+      "exampleVi": "Mẹ tôi là trụ cột kinh tế chính từ khi bố tôi mất việc.",
+      "synonyms": [
+        "earner",
+        "provider"
+      ]
+    },
+    {
+      "term": "homemaker",
+      "phonetic": "/ˈhəʊmmeɪkə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người nội trợ",
+      "meaningEn": "a person who stays at home to look after the house and family",
+      "example": "My aunt chose to be a homemaker and take care of her three children.",
+      "exampleVi": "Dì tôi chọn làm nội trợ để chăm sóc ba đứa con.",
+      "synonyms": [
+        "housewife",
+        "househusband"
+      ]
+    },
+    {
+      "term": "upbringing",
+      "phonetic": "/ˈʌpbrɪŋɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nuôi dạy, giáo dưỡng",
+      "meaningEn": "the way a child is cared for and taught while growing up",
+      "example": "She had a strict upbringing, so she rarely went out with friends at night.",
+      "exampleVi": "Cô ấy được nuôi dạy nghiêm khắc nên hiếm khi đi chơi với bạn vào buổi tối.",
+      "synonyms": [
+        "raising",
+        "education"
+      ]
+    },
+    {
+      "term": "responsibility",
+      "phonetic": "/rɪˌspɒnsəˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trách nhiệm",
+      "meaningEn": "a duty to take care of something or someone",
+      "example": "Doing chores teaches children a sense of responsibility from an early age.",
+      "exampleVi": "Làm việc nhà dạy trẻ tinh thần trách nhiệm từ khi còn nhỏ.",
+      "synonyms": [
+        "duty",
+        "obligation"
+      ]
+    },
+    {
+      "term": "take out the rubbish",
+      "phonetic": "/ˌteɪk aʊt ðə ˈrʌbɪʃ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đổ rác, mang rác đi vứt",
+      "meaningEn": "to carry the household waste outside to be collected",
+      "example": "It is my brother's job to take out the rubbish every evening.",
+      "exampleVi": "Đổ rác mỗi tối là việc của em trai tôi.",
+      "synonyms": [
+        "take out the trash"
+      ]
+    },
+    {
+      "term": "do the laundry",
+      "phonetic": "/ˌduː ðə ˈlɔːndri/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "giặt giũ quần áo",
+      "meaningEn": "to wash clothes, sheets and towels",
+      "example": "I usually do the laundry on Sunday mornings while my sister irons.",
+      "exampleVi": "Tôi thường giặt quần áo vào sáng Chủ nhật trong khi chị tôi là đồ.",
+      "synonyms": [
+        "wash the clothes"
+      ]
+    },
+    {
+      "term": "housework",
+      "phonetic": "/ˈhaʊswɜːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc nội trợ, việc nhà",
+      "meaningEn": "work such as cleaning, washing and cooking that is done at home",
+      "example": "Nowadays many fathers do as much housework as mothers.",
+      "exampleVi": "Ngày nay nhiều ông bố làm việc nhà nhiều ngang các bà mẹ.",
+      "synonyms": [
+        "chores",
+        "homemaking"
+      ]
+    },
+    {
+      "term": "nuclear family",
+      "phonetic": "/ˌnjuːkliə ˈfæməli/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "gia đình hạt nhân (bố mẹ và con cái)",
+      "meaningEn": "a family consisting of two parents and their children only",
+      "example": "In big cities, the nuclear family is becoming more common than living with grandparents.",
+      "exampleVi": "Ở các thành phố lớn, gia đình hạt nhân ngày càng phổ biến hơn việc sống cùng ông bà.",
+      "synonyms": []
+    },
+    {
+      "term": "sibling",
+      "phonetic": "/ˈsɪblɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "anh chị em ruột",
+      "meaningEn": "a brother or sister",
+      "example": "I have two siblings, an older brother and a younger sister.",
+      "exampleVi": "Tôi có hai anh chị em ruột, một anh trai và một em gái.",
+      "synonyms": [
+        "brother",
+        "sister"
+      ]
+    },
+    {
+      "term": "grocery",
+      "phonetic": "/ˈɡrəʊsəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thực phẩm và đồ dùng hằng ngày, tạp hoá",
+      "meaningEn": "food and other things bought regularly for the home",
+      "example": "My father usually buys the groceries at the supermarket on his way home.",
+      "exampleVi": "Bố tôi thường mua thực phẩm ở siêu thị trên đường về nhà.",
+      "synonyms": [
+        "provisions",
+        "food shopping"
+      ]
+    },
+    {
+      "term": "obedient",
+      "phonetic": "/əˈbiːdiənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vâng lời, ngoan ngoãn",
+      "meaningEn": "willing to do what you are told to do",
+      "example": "In the past, children were expected to be obedient and never argue with adults.",
+      "exampleVi": "Ngày xưa, trẻ con được kỳ vọng phải vâng lời và không bao giờ cãi người lớn.",
+      "synonyms": [
+        "dutiful",
+        "well-behaved"
+      ]
+    },
+    {
+      "term": "bond",
+      "phonetic": "/bɒnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự gắn bó, mối liên kết",
+      "meaningEn": "a close feeling or connection between people",
+      "example": "Cooking dinner together helps to strengthen the bond between family members.",
+      "exampleVi": "Cùng nấu bữa tối giúp tăng cường sự gắn bó giữa các thành viên trong gia đình.",
+      "synonyms": [
+        "connection",
+        "tie",
+        "relationship"
+      ]
+    },
+    {
+      "term": "conflict",
+      "phonetic": "/ˈkɒnflɪkt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự xung đột, mâu thuẫn",
+      "meaningEn": "a serious disagreement or argument",
+      "example": "Conflicts between teenagers and parents often happen over phone use and curfews.",
+      "exampleVi": "Mâu thuẫn giữa con tuổi teen và cha mẹ thường xảy ra vì chuyện dùng điện thoại và giờ về nhà.",
+      "synonyms": [
+        "disagreement",
+        "dispute",
+        "argument"
+      ]
+    },
+    {
+      "term": "respect",
+      "phonetic": "/rɪˈspekt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tôn trọng, kính trọng",
+      "meaningEn": "to have a good opinion of someone and treat them politely",
+      "example": "Parents should respect their children's opinions, even when they disagree.",
+      "exampleVi": "Cha mẹ nên tôn trọng ý kiến của con cái, kể cả khi họ không đồng tình.",
+      "synonyms": [
+        "honour",
+        "value",
+        "look up to"
+      ]
+    },
+    {
+      "term": "get along with",
+      "phonetic": "/ˌɡet əˈlɒŋ wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "hoà thuận với, hợp với",
+      "meaningEn": "to have a friendly relationship with someone",
+      "example": "I get along with my younger sister, although we sometimes fight over the TV.",
+      "exampleVi": "Tôi hoà thuận với em gái, dù đôi khi chúng tôi tranh nhau cái tivi.",
+      "synonyms": [
+        "get on with",
+        "be on good terms with"
+      ]
+    },
+    {
+      "term": "lifestyle",
+      "phonetic": "/ˈlaɪfstaɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lối sống",
+      "meaningEn": "the way a person or group lives",
+      "example": "Eating fast food every day is part of an unhealthy lifestyle.",
+      "exampleVi": "Ăn đồ ăn nhanh mỗi ngày là một phần của lối sống không lành mạnh.",
+      "synonyms": [
+        "way of life"
+      ]
+    },
+    {
+      "term": "independent",
+      "phonetic": "/ˌɪndɪˈpendənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "độc lập, tự lập",
+      "meaningEn": "able to look after yourself without help from others",
+      "example": "Living away from home for university made me much more independent.",
+      "exampleVi": "Sống xa nhà để học đại học đã giúp tôi tự lập hơn rất nhiều.",
+      "synonyms": [
+        "self-reliant",
+        "self-sufficient"
+      ]
+    },
+    {
+      "term": "supportive",
+      "phonetic": "/səˈpɔːtɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "luôn ủng hộ, động viên",
+      "meaningEn": "giving help and encouragement",
+      "example": "My parents were very supportive when I decided to study art.",
+      "exampleVi": "Bố mẹ tôi rất ủng hộ khi tôi quyết định học mỹ thuật.",
+      "synonyms": [
+        "encouraging",
+        "helpful"
+      ]
+    },
+    {
+      "term": "equally",
+      "phonetic": "/ˈiːkwəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "như nhau, công bằng",
+      "meaningEn": "in the same way or to the same degree",
+      "example": "My parents believe that sons and daughters should be treated equally.",
+      "exampleVi": "Bố mẹ tôi tin rằng con trai và con gái nên được đối xử như nhau.",
+      "synonyms": [
+        "fairly",
+        "evenly"
+      ]
+    }
+  ]
+}

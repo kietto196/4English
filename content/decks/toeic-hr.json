@@ -1,0 +1,211 @@
+{
+  "slug": "toeic-hr",
+  "title": "TOEIC: Nhân sự & tuyển dụng",
+  "description": "Từ vựng về tuyển dụng, phỏng vấn, lương thưởng, đánh giá và thăng chức trong môi trường doanh nghiệp.",
+  "category": "TOEIC",
+  "level": "TOEIC 600",
+  "topic": "Nhân sự",
+  "emoji": "🧑‍💼",
+  "words": [
+    {
+      "term": "applicant",
+      "phonetic": "/ˈæplɪkənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người nộp đơn, ứng viên",
+      "meaningEn": "a person who formally applies for a job",
+      "example": "More than two hundred applicants applied for the marketing assistant position.",
+      "exampleVi": "Hơn hai trăm người đã nộp đơn cho vị trí trợ lý marketing.",
+      "synonyms": ["candidate", "job seeker"]
+    },
+    {
+      "term": "candidate",
+      "phonetic": "/ˈkændɪdət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ứng viên",
+      "meaningEn": "a person being considered for a job",
+      "example": "The strongest candidate will be invited to a second interview next week.",
+      "exampleVi": "Ứng viên sáng giá nhất sẽ được mời phỏng vấn vòng hai vào tuần sau.",
+      "synonyms": ["applicant", "nominee"]
+    },
+    {
+      "term": "recruit",
+      "phonetic": "/rɪˈkruːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tuyển dụng",
+      "meaningEn": "to find new people to join a company",
+      "example": "We are recruiting experienced engineers for our new factory in Bac Ninh.",
+      "exampleVi": "Chúng tôi đang tuyển kỹ sư có kinh nghiệm cho nhà máy mới ở Bắc Ninh.",
+      "synonyms": ["hire", "enlist"]
+    },
+    {
+      "term": "qualification",
+      "phonetic": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bằng cấp, trình độ chuyên môn",
+      "meaningEn": "an official record of training or skills needed for a job",
+      "example": "Applicants must have a degree or an equivalent qualification in finance.",
+      "exampleVi": "Ứng viên phải có bằng đại học hoặc bằng cấp tương đương về tài chính.",
+      "synonyms": ["credential", "certificate"]
+    },
+    {
+      "term": "promote",
+      "phonetic": "/prəˈməʊt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thăng chức, đề bạt",
+      "meaningEn": "to move someone to a higher position at work",
+      "example": "Ms. Nguyen was promoted to regional manager after five years with the firm.",
+      "exampleVi": "Chị Nguyễn được thăng chức lên quản lý khu vực sau năm năm làm việc ở công ty.",
+      "synonyms": ["upgrade", "advance"]
+    },
+    {
+      "term": "resign",
+      "phonetic": "/rɪˈzaɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "từ chức, xin nghỉ việc",
+      "meaningEn": "to officially leave your job",
+      "example": "He resigned from his position to start his own consulting business.",
+      "exampleVi": "Anh ấy đã xin nghỉ việc để mở công ty tư vấn riêng.",
+      "synonyms": ["quit", "step down"]
+    },
+    {
+      "term": "probation",
+      "phonetic": "/prəˈbeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời gian thử việc",
+      "meaningEn": "a trial period at the start of a new job",
+      "example": "All new employees go through a two-month probation before signing a full contract.",
+      "exampleVi": "Mọi nhân viên mới đều trải qua hai tháng thử việc trước khi ký hợp đồng chính thức.",
+      "synonyms": ["trial period"]
+    },
+    {
+      "term": "payroll",
+      "phonetic": "/ˈpeɪrəʊl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bảng lương, việc trả lương",
+      "meaningEn": "the list of employees and the wages paid to them",
+      "example": "Please contact the payroll department if your salary is incorrect.",
+      "exampleVi": "Vui lòng liên hệ bộ phận tính lương nếu lương của bạn bị sai.",
+      "synonyms": ["salary list"]
+    },
+    {
+      "term": "benefit",
+      "phonetic": "/ˈbenɪfɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phúc lợi, quyền lợi",
+      "meaningEn": "an extra advantage given to employees in addition to pay",
+      "example": "The position offers good benefits, including health insurance and paid holidays.",
+      "exampleVi": "Vị trí này có phúc lợi tốt, bao gồm bảo hiểm y tế và ngày nghỉ có lương.",
+      "synonyms": ["perk", "allowance"]
+    },
+    {
+      "term": "orientation",
+      "phonetic": "/ˌɔːriənˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi định hướng, hội nhập nhân viên mới",
+      "meaningEn": "training that introduces new staff to a company",
+      "example": "New staff will attend an orientation session on their first morning.",
+      "exampleVi": "Nhân viên mới sẽ tham dự buổi định hướng vào sáng ngày làm việc đầu tiên.",
+      "synonyms": ["induction", "onboarding"]
+    },
+    {
+      "term": "experienced",
+      "phonetic": "/ɪkˈspɪəriənst/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có kinh nghiệm",
+      "meaningEn": "having skill or knowledge from doing something for a long time",
+      "example": "We need an experienced accountant who can work with minimal supervision.",
+      "exampleVi": "Chúng tôi cần một kế toán có kinh nghiệm, có thể làm việc mà không cần giám sát nhiều.",
+      "synonyms": ["skilled", "seasoned"]
+    },
+    {
+      "term": "eligible",
+      "phonetic": "/ˈelɪdʒəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đủ điều kiện, đủ tư cách",
+      "meaningEn": "meeting the requirements to have or do something",
+      "example": "Employees become eligible for a bonus after one full year of service.",
+      "exampleVi": "Nhân viên đủ điều kiện nhận thưởng sau khi làm việc tròn một năm.",
+      "synonyms": ["qualified", "entitled"]
+    },
+    {
+      "term": "evaluate",
+      "phonetic": "/ɪˈvæljueɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đánh giá",
+      "meaningEn": "to judge the quality or performance of someone or something",
+      "example": "Managers evaluate each employee's performance at the end of the year.",
+      "exampleVi": "Các quản lý đánh giá hiệu suất làm việc của từng nhân viên vào cuối năm.",
+      "synonyms": ["assess", "review", "appraise"]
+    },
+    {
+      "term": "personnel",
+      "phonetic": "/ˌpɜːsəˈnel/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân sự, toàn bộ nhân viên",
+      "meaningEn": "the people who work for an organisation",
+      "example": "Only authorised personnel are allowed to enter the server room.",
+      "exampleVi": "Chỉ nhân viên được cấp phép mới được vào phòng máy chủ.",
+      "synonyms": ["staff", "workforce"]
+    },
+    {
+      "term": "vacancy",
+      "phonetic": "/ˈveɪkənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vị trí còn trống",
+      "meaningEn": "a job that is available for someone to do",
+      "example": "There are currently two vacancies in our customer service team.",
+      "exampleVi": "Hiện có hai vị trí còn trống trong nhóm chăm sóc khách hàng của chúng tôi.",
+      "synonyms": ["opening", "position"]
+    },
+    {
+      "term": "hire",
+      "phonetic": "/ˈhaɪə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thuê, tuyển (người)",
+      "meaningEn": "to give someone a job",
+      "example": "The restaurant plans to hire ten more waiters before the holiday season.",
+      "exampleVi": "Nhà hàng dự định tuyển thêm mười nhân viên phục vụ trước mùa lễ.",
+      "synonyms": ["employ", "take on"]
+    },
+    {
+      "term": "full-time",
+      "phonetic": "/ˌfʊl ˈtaɪm/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "toàn thời gian",
+      "meaningEn": "working the whole of a normal working week",
+      "example": "After her internship, she was offered a full-time position in the legal team.",
+      "exampleVi": "Sau kỳ thực tập, cô ấy được mời làm vị trí toàn thời gian trong nhóm pháp chế.",
+      "synonyms": ["permanent"]
+    },
+    {
+      "term": "temporarily",
+      "phonetic": "/ˈtemprərəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "tạm thời",
+      "meaningEn": "for a limited period of time only",
+      "example": "Mr. Park will temporarily manage the sales team while the director is on leave.",
+      "exampleVi": "Ông Park sẽ tạm thời quản lý nhóm kinh doanh trong lúc giám đốc nghỉ phép.",
+      "synonyms": ["provisionally", "briefly"]
+    },
+    {
+      "term": "lay off",
+      "phonetic": "/leɪ ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cho nghỉ việc, sa thải (do cắt giảm)",
+      "meaningEn": "to stop employing workers because there is not enough work",
+      "example": "The factory may lay off fifty workers if orders continue to fall.",
+      "exampleVi": "Nhà máy có thể cho năm mươi công nhân nghỉ việc nếu đơn hàng tiếp tục giảm.",
+      "synonyms": ["dismiss", "make redundant"]
+    },
+    {
+      "term": "take over",
+      "phonetic": "/teɪk ˈəʊvə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tiếp quản, đảm nhận",
+      "meaningEn": "to begin to do a job that someone else was doing",
+      "example": "Ms. Ito will take over the project when Mr. Brown retires in March.",
+      "exampleVi": "Bà Ito sẽ tiếp quản dự án khi ông Brown nghỉ hưu vào tháng Ba.",
+      "synonyms": ["assume", "succeed"]
+    }
+  ]
+}

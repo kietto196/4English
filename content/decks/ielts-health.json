@@ -1,0 +1,211 @@
+{
+  "slug": "ielts-health",
+  "title": "IELTS: Sức khoẻ",
+  "description": "Từ vựng thông dụng về dinh dưỡng, bệnh tật, lối sống và chăm sóc sức khoẻ cho chủ đề Health trong IELTS.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 5.0",
+  "topic": "Sức khoẻ",
+  "emoji": "🩺",
+  "words": [
+    {
+      "term": "obesity",
+      "phonetic": "/əʊˈbiːsəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bệnh béo phì",
+      "meaningEn": "the condition of being very overweight",
+      "example": "Childhood obesity has become a serious problem in many cities.",
+      "exampleVi": "Béo phì ở trẻ em đã trở thành một vấn đề nghiêm trọng ở nhiều thành phố.",
+      "synonyms": []
+    },
+    {
+      "term": "nutrition",
+      "phonetic": "/njuˈtrɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dinh dưỡng, sự nuôi dưỡng",
+      "meaningEn": "the food your body needs to stay healthy and grow",
+      "example": "Good nutrition in the first years of life is vital for brain development.",
+      "exampleVi": "Dinh dưỡng tốt trong những năm đầu đời rất quan trọng cho sự phát triển của não.",
+      "synonyms": ["nourishment"]
+    },
+    {
+      "term": "balanced diet",
+      "phonetic": "/ˌbælənst ˈdaɪət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chế độ ăn cân bằng",
+      "meaningEn": "a diet with the right amounts of different kinds of food",
+      "example": "A balanced diet includes plenty of vegetables, fruit and whole grains.",
+      "exampleVi": "Một chế độ ăn cân bằng gồm nhiều rau, trái cây và ngũ cốc nguyên hạt.",
+      "synonyms": ["healthy diet"]
+    },
+    {
+      "term": "sedentary",
+      "phonetic": "/ˈsedntri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ít vận động, ngồi nhiều",
+      "meaningEn": "involving a lot of sitting and little physical activity",
+      "example": "Office workers with a sedentary lifestyle should exercise after work.",
+      "exampleVi": "Nhân viên văn phòng có lối sống ít vận động nên tập thể dục sau giờ làm.",
+      "synonyms": ["inactive"]
+    },
+    {
+      "term": "symptom",
+      "phonetic": "/ˈsɪmptəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "triệu chứng",
+      "meaningEn": "a sign that someone has an illness",
+      "example": "Common symptoms of the flu include fever, headache and a sore throat.",
+      "exampleVi": "Các triệu chứng thường gặp của cúm gồm sốt, đau đầu và đau họng.",
+      "synonyms": ["sign", "indication"]
+    },
+    {
+      "term": "prevent",
+      "phonetic": "/prɪˈvent/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ngăn ngừa, phòng ngừa",
+      "meaningEn": "to stop something from happening",
+      "example": "Washing your hands regularly helps prevent the spread of disease.",
+      "exampleVi": "Rửa tay thường xuyên giúp ngăn ngừa bệnh lây lan.",
+      "synonyms": ["avoid", "stop"]
+    },
+    {
+      "term": "infection",
+      "phonetic": "/ɪnˈfekʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nhiễm trùng, bệnh truyền nhiễm",
+      "meaningEn": "a disease caused by bacteria or a virus entering the body",
+      "example": "The doctor gave him antibiotics to treat the infection.",
+      "exampleVi": "Bác sĩ đã cho anh ấy thuốc kháng sinh để điều trị nhiễm trùng.",
+      "synonyms": []
+    },
+    {
+      "term": "immune system",
+      "phonetic": "/ɪˈmjuːn ˌsɪstəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hệ miễn dịch",
+      "meaningEn": "the system in the body that fights disease",
+      "example": "Getting enough sleep keeps your immune system strong.",
+      "exampleVi": "Ngủ đủ giấc giúp hệ miễn dịch của bạn khoẻ mạnh.",
+      "synonyms": []
+    },
+    {
+      "term": "recover",
+      "phonetic": "/rɪˈkʌvə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hồi phục, bình phục",
+      "meaningEn": "to become healthy again after an illness or injury",
+      "example": "Most patients recover fully within two weeks of the operation.",
+      "exampleVi": "Hầu hết bệnh nhân hồi phục hoàn toàn trong vòng hai tuần sau ca phẫu thuật.",
+      "synonyms": ["get better", "heal"]
+    },
+    {
+      "term": "mental health",
+      "phonetic": "/ˌmentl ˈhelθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sức khoẻ tinh thần",
+      "meaningEn": "the condition of a person's mind and emotions",
+      "example": "Schools should do more to support the mental health of teenagers.",
+      "exampleVi": "Nhà trường nên làm nhiều hơn để hỗ trợ sức khoẻ tinh thần của thanh thiếu niên.",
+      "synonyms": ["wellbeing"]
+    },
+    {
+      "term": "regularly",
+      "phonetic": "/ˈreɡjələli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thường xuyên, đều đặn",
+      "meaningEn": "often, or at the same time each day, week or month",
+      "example": "People who exercise regularly tend to sleep better at night.",
+      "exampleVi": "Những người tập thể dục đều đặn thường ngủ ngon hơn vào ban đêm.",
+      "synonyms": ["frequently", "routinely"]
+    },
+    {
+      "term": "treatment",
+      "phonetic": "/ˈtriːtmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự điều trị, phương pháp chữa trị",
+      "meaningEn": "medical care given to someone who is ill or injured",
+      "example": "Early treatment can greatly improve the chances of survival.",
+      "exampleVi": "Điều trị sớm có thể làm tăng đáng kể cơ hội sống sót.",
+      "synonyms": ["therapy", "care"]
+    },
+    {
+      "term": "vaccine",
+      "phonetic": "/ˈvæksiːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vắc xin",
+      "meaningEn": "a substance given to protect people against a disease",
+      "example": "The new vaccine is free for children under five.",
+      "exampleVi": "Loại vắc xin mới được tiêm miễn phí cho trẻ em dưới năm tuổi.",
+      "synonyms": []
+    },
+    {
+      "term": "chronic",
+      "phonetic": "/ˈkrɒnɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mãn tính, kinh niên",
+      "meaningEn": "lasting for a long time or keeps coming back",
+      "example": "Diabetes is a chronic disease that requires careful management.",
+      "exampleVi": "Tiểu đường là bệnh mãn tính đòi hỏi phải kiểm soát cẩn thận.",
+      "synonyms": ["long-term", "persistent"]
+    },
+    {
+      "term": "life expectancy",
+      "phonetic": "/ˈlaɪf ɪkˌspektənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tuổi thọ trung bình",
+      "meaningEn": "the average number of years a person is expected to live",
+      "example": "Life expectancy has increased thanks to better healthcare and hygiene.",
+      "exampleVi": "Tuổi thọ trung bình đã tăng lên nhờ chăm sóc y tế và vệ sinh tốt hơn.",
+      "synonyms": ["lifespan"]
+    },
+    {
+      "term": "work out",
+      "phonetic": "/ˌwɜːk ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tập thể dục, tập luyện",
+      "meaningEn": "to do physical exercise to stay fit",
+      "example": "I try to work out at the gym three times a week.",
+      "exampleVi": "Tôi cố gắng tập ở phòng gym ba lần một tuần.",
+      "synonyms": ["exercise", "train"]
+    },
+    {
+      "term": "junk food",
+      "phonetic": "/ˈdʒʌŋk fuːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ ăn vặt, đồ ăn không tốt cho sức khoẻ",
+      "meaningEn": "food that is high in fat, sugar or salt and low in nutrients",
+      "example": "Advertising junk food to children should be strictly controlled.",
+      "exampleVi": "Việc quảng cáo đồ ăn vặt cho trẻ em cần được kiểm soát chặt chẽ.",
+      "synonyms": ["fast food"]
+    },
+    {
+      "term": "harmful",
+      "phonetic": "/ˈhɑːmfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có hại, gây hại",
+      "meaningEn": "causing damage or injury",
+      "example": "Smoking is harmful not only to smokers but also to people around them.",
+      "exampleVi": "Hút thuốc có hại không chỉ cho người hút mà còn cho những người xung quanh.",
+      "synonyms": ["damaging", "dangerous"]
+    },
+    {
+      "term": "cut down on",
+      "phonetic": "/ˌkʌt ˈdaʊn ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cắt giảm, bớt (dùng thứ gì)",
+      "meaningEn": "to eat, drink or use less of something",
+      "example": "Doctors advise people to cut down on sugar and salt.",
+      "exampleVi": "Bác sĩ khuyên mọi người nên ăn bớt đường và muối.",
+      "synonyms": ["reduce"]
+    },
+    {
+      "term": "physically",
+      "phonetic": "/ˈfɪzɪkli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "về mặt thể chất",
+      "meaningEn": "in a way that relates to the body",
+      "example": "Children who are physically active usually do better at school.",
+      "exampleVi": "Trẻ em năng vận động thường học tốt hơn ở trường.",
+      "synonyms": ["bodily"]
+    }
+  ]
+}

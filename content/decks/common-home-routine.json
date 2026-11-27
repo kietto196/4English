@@ -1,0 +1,211 @@
+{
+  "slug": "common-home-routine",
+  "title": "Thông dụng: Nhà cửa & sinh hoạt",
+  "description": "Từ vựng cơ bản về các phòng, đồ dùng trong nhà và những việc sinh hoạt hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Sinh hoạt",
+  "emoji": "🏡",
+  "words": [
+    {
+      "term": "kitchen",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà bếp",
+      "meaningEn": "the room where food is cooked",
+      "example": "My mother is cooking fish soup in the kitchen.",
+      "exampleVi": "Mẹ tôi đang nấu canh cá trong bếp.",
+      "synonyms": []
+    },
+    {
+      "term": "bedroom",
+      "phonetic": "/ˈbedruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng ngủ",
+      "meaningEn": "a room used for sleeping",
+      "example": "I share a small bedroom with my younger brother.",
+      "exampleVi": "Tôi ở chung một phòng ngủ nhỏ với em trai.",
+      "synonyms": []
+    },
+    {
+      "term": "bathroom",
+      "phonetic": "/ˈbɑːθruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng tắm, nhà vệ sinh",
+      "meaningEn": "a room with a toilet, a shower or a bath",
+      "example": "Our bathroom is next to the kitchen on the ground floor.",
+      "exampleVi": "Phòng tắm nhà tôi nằm cạnh bếp ở tầng trệt.",
+      "synonyms": ["toilet"]
+    },
+    {
+      "term": "living room",
+      "phonetic": "/ˈlɪvɪŋ ruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng khách",
+      "meaningEn": "the main room in a house where people relax",
+      "example": "The whole family watches TV together in the living room.",
+      "exampleVi": "Cả nhà cùng xem ti vi trong phòng khách.",
+      "synonyms": ["lounge", "sitting room"]
+    },
+    {
+      "term": "sofa",
+      "phonetic": "/ˈsəʊfə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ghế sofa, ghế dài có đệm",
+      "meaningEn": "a long soft seat for two or more people",
+      "example": "My cat likes to sleep on the sofa all afternoon.",
+      "exampleVi": "Con mèo nhà tôi thích ngủ trên ghế sofa cả buổi chiều.",
+      "synonyms": ["couch"]
+    },
+    {
+      "term": "fridge",
+      "phonetic": "/frɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tủ lạnh",
+      "meaningEn": "a machine that keeps food and drinks cold",
+      "example": "Please put the milk back in the fridge.",
+      "exampleVi": "Con cất sữa lại vào tủ lạnh nhé.",
+      "synonyms": ["refrigerator"]
+    },
+    {
+      "term": "pillow",
+      "phonetic": "/ˈpɪləʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái gối",
+      "meaningEn": "a soft cushion for your head in bed",
+      "example": "I can't sleep well without my own pillow.",
+      "exampleVi": "Không có chiếc gối của mình thì tôi ngủ không ngon.",
+      "synonyms": ["cushion"]
+    },
+    {
+      "term": "towel",
+      "phonetic": "/ˈtaʊəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khăn tắm, khăn lau",
+      "meaningEn": "a piece of cloth for drying your body",
+      "example": "Don't forget to hang your wet towel outside in the sun.",
+      "exampleVi": "Nhớ phơi khăn ướt ra ngoài nắng nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "floor",
+      "phonetic": "/flɔː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sàn nhà, tầng (nhà)",
+      "meaningEn": "the surface you walk on inside a room; a level of a building",
+      "example": "We usually sit on the floor to eat dinner together.",
+      "exampleVi": "Nhà tôi thường ngồi dưới sàn ăn tối cùng nhau.",
+      "synonyms": ["storey"]
+    },
+    {
+      "term": "roof",
+      "phonetic": "/ruːf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mái nhà",
+      "meaningEn": "the top covering of a building",
+      "example": "The rain is so heavy that our roof is leaking.",
+      "exampleVi": "Mưa to quá nên mái nhà tôi bị dột.",
+      "synonyms": []
+    },
+    {
+      "term": "neighbour",
+      "phonetic": "/ˈneɪbə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hàng xóm",
+      "meaningEn": "a person who lives near you",
+      "example": "Our neighbour often gives us mangoes from her garden.",
+      "exampleVi": "Cô hàng xóm hay cho nhà tôi xoài trong vườn.",
+      "synonyms": []
+    },
+    {
+      "term": "wake up",
+      "phonetic": "/weɪk ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "thức dậy, đánh thức",
+      "meaningEn": "to stop sleeping",
+      "example": "I wake up at six o'clock every morning to go jogging.",
+      "exampleVi": "Sáng nào tôi cũng dậy lúc sáu giờ để chạy bộ.",
+      "synonyms": ["get up", "awaken"]
+    },
+    {
+      "term": "get dressed",
+      "phonetic": "/ɡet ˈdrest/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "mặc quần áo",
+      "meaningEn": "to put your clothes on",
+      "example": "My son needs ten minutes to get dressed for school.",
+      "exampleVi": "Con trai tôi cần mười phút để mặc đồ đi học.",
+      "synonyms": []
+    },
+    {
+      "term": "take a shower",
+      "phonetic": "/teɪk ə ˈʃaʊə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tắm vòi sen, đi tắm",
+      "meaningEn": "to wash your body under running water",
+      "example": "I always take a shower after playing football.",
+      "exampleVi": "Đá bóng xong là tôi luôn đi tắm.",
+      "synonyms": ["have a shower"]
+    },
+    {
+      "term": "brush",
+      "phonetic": "/brʌʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chải, đánh (răng)",
+      "meaningEn": "to clean or tidy something with a brush",
+      "example": "Remember to brush your teeth before going to bed.",
+      "exampleVi": "Nhớ đánh răng trước khi đi ngủ nhé.",
+      "synonyms": ["scrub"]
+    },
+    {
+      "term": "sweep",
+      "phonetic": "/swiːp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quét (nhà, sân)",
+      "meaningEn": "to clean a floor with a broom",
+      "example": "My grandfather sweeps the yard every morning.",
+      "exampleVi": "Sáng nào ông tôi cũng quét sân.",
+      "synonyms": []
+    },
+    {
+      "term": "laundry",
+      "phonetic": "/ˈlɔːndri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quần áo cần giặt, việc giặt giũ",
+      "meaningEn": "clothes that need washing or have just been washed",
+      "example": "I do the laundry on Sunday afternoons.",
+      "exampleVi": "Tôi giặt đồ vào các chiều Chủ nhật.",
+      "synonyms": ["washing"]
+    },
+    {
+      "term": "tidy",
+      "phonetic": "/ˈtaɪdi/",
+      "partOfSpeech": "verb",
+      "meaningVi": "dọn dẹp, sắp xếp gọn gàng",
+      "meaningEn": "to make a place neat by putting things in order",
+      "example": "Please tidy your room before your grandparents arrive.",
+      "exampleVi": "Con dọn phòng cho gọn trước khi ông bà đến nhé.",
+      "synonyms": ["clean up", "organise"]
+    },
+    {
+      "term": "switch off",
+      "phonetic": "/swɪtʃ ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tắt (điện, thiết bị)",
+      "meaningEn": "to stop a machine or light by pressing a switch",
+      "example": "Don't forget to switch off the fan when you leave.",
+      "exampleVi": "Ra khỏi phòng nhớ tắt quạt nhé.",
+      "synonyms": ["turn off"]
+    },
+    {
+      "term": "rubbish",
+      "phonetic": "/ˈrʌbɪʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "rác",
+      "meaningEn": "things you throw away because they are no longer wanted",
+      "example": "We put the rubbish outside before the truck comes at night.",
+      "exampleVi": "Nhà tôi để rác ra ngoài trước khi xe rác tới vào buổi tối.",
+      "synonyms": ["trash", "waste"]
+    }
+  ]
+}

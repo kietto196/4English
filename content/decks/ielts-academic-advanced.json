@@ -1,0 +1,284 @@
+{
+  "slug": "ielts-academic-advanced",
+  "title": "IELTS: Học thuật nâng cao",
+  "description": "Từ vựng học thuật cao cấp giúp lập luận chặt chẽ và nâng điểm Lexical Resource trong IELTS Writing Task 2.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 8.0+",
+  "topic": "Học thuật",
+  "emoji": "🧠",
+  "words": [
+    {
+      "term": "jeopardise",
+      "phonetic": "/ˈdʒepədaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gây nguy hại, đe doạ",
+      "meaningEn": "to put something at risk of being harmed or lost",
+      "example": "Relying too heavily on one industry could jeopardise the country's economic stability.",
+      "exampleVi": "Phụ thuộc quá nhiều vào một ngành có thể đe doạ sự ổn định kinh tế của đất nước.",
+      "synonyms": [
+        "endanger",
+        "threaten",
+        "imperil"
+      ]
+    },
+    {
+      "term": "curtail",
+      "phonetic": "/kɜːˈteɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cắt giảm, hạn chế",
+      "meaningEn": "to reduce or limit something",
+      "example": "Governments should curtail the use of private cars in crowded city centres.",
+      "exampleVi": "Chính phủ nên hạn chế việc sử dụng ô tô cá nhân ở các trung tâm thành phố đông đúc.",
+      "synonyms": [
+        "restrict",
+        "limit",
+        "cut back"
+      ]
+    },
+    {
+      "term": "detrimental",
+      "phonetic": "/ˌdetrɪˈmentl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có hại, gây tổn hại",
+      "meaningEn": "causing harm or damage",
+      "example": "Excessive screen time may have a detrimental effect on children's concentration.",
+      "exampleVi": "Dùng thiết bị điện tử quá nhiều có thể gây hại cho khả năng tập trung của trẻ.",
+      "synonyms": [
+        "harmful",
+        "damaging",
+        "adverse"
+      ]
+    },
+    {
+      "term": "ubiquitous",
+      "phonetic": "/juːˈbɪkwɪtəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có mặt khắp nơi, phổ biến",
+      "meaningEn": "seeming to be everywhere at the same time",
+      "example": "Plastic packaging has become ubiquitous, from supermarkets to street food stalls.",
+      "exampleVi": "Bao bì nhựa đã xuất hiện ở khắp nơi, từ siêu thị đến các quầy hàng rong.",
+      "synonyms": [
+        "omnipresent",
+        "pervasive",
+        "widespread"
+      ]
+    },
+    {
+      "term": "paramount",
+      "phonetic": "/ˈpærəmaʊnt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tối quan trọng, hàng đầu",
+      "meaningEn": "more important than anything else",
+      "example": "When designing new cities, the safety of residents should be paramount.",
+      "exampleVi": "Khi thiết kế các thành phố mới, sự an toàn của cư dân phải được đặt lên hàng đầu.",
+      "synonyms": [
+        "supreme",
+        "foremost",
+        "crucial"
+      ]
+    },
+    {
+      "term": "proliferation",
+      "phonetic": "/prəˌlɪfəˈreɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự gia tăng nhanh chóng, sự lan tràn",
+      "meaningEn": "a rapid increase in the number or amount of something",
+      "example": "The proliferation of fake news online has damaged public trust in the media.",
+      "exampleVi": "Sự lan tràn của tin giả trên mạng đã làm tổn hại niềm tin của công chúng vào truyền thông.",
+      "synonyms": [
+        "spread",
+        "surge",
+        "multiplication"
+      ]
+    },
+    {
+      "term": "invariably",
+      "phonetic": "/ɪnˈveəriəbli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "luôn luôn, lúc nào cũng vậy",
+      "meaningEn": "always, without exception",
+      "example": "Large construction projects invariably cost more than their original budgets.",
+      "exampleVi": "Các dự án xây dựng lớn lúc nào cũng tốn kém hơn ngân sách ban đầu.",
+      "synonyms": [
+        "always",
+        "consistently",
+        "without fail"
+      ]
+    },
+    {
+      "term": "arguably",
+      "phonetic": "/ˈɑːɡjuəbli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "có thể nói rằng, có lẽ",
+      "meaningEn": "used to say that something can be supported with good reasons",
+      "example": "Education is arguably the most powerful tool for reducing poverty in the long term.",
+      "exampleVi": "Có thể nói giáo dục là công cụ mạnh mẽ nhất để giảm nghèo về lâu dài.",
+      "synonyms": [
+        "possibly",
+        "conceivably"
+      ]
+    },
+    {
+      "term": "undermine",
+      "phonetic": "/ˌʌndəˈmaɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm suy yếu, phá hoại dần",
+      "meaningEn": "to gradually make something weaker or less effective",
+      "example": "Frequent changes in policy can undermine investors' confidence in the economy.",
+      "exampleVi": "Việc chính sách thay đổi thường xuyên có thể làm suy yếu niềm tin của nhà đầu tư vào nền kinh tế.",
+      "synonyms": [
+        "weaken",
+        "erode",
+        "sabotage"
+      ]
+    },
+    {
+      "term": "disparity",
+      "phonetic": "/dɪˈspærəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự chênh lệch, khác biệt lớn",
+      "meaningEn": "a large and often unfair difference between things or groups",
+      "example": "There is still a huge disparity in income between urban and rural workers.",
+      "exampleVi": "Vẫn còn một sự chênh lệch thu nhập rất lớn giữa lao động thành thị và nông thôn.",
+      "synonyms": [
+        "gap",
+        "inequality",
+        "imbalance"
+      ]
+    },
+    {
+      "term": "pragmatic",
+      "phonetic": "/præɡˈmætɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thực tế, thực dụng",
+      "meaningEn": "dealing with problems in a sensible, practical way",
+      "example": "A pragmatic solution would be to tax sugary drinks rather than ban them.",
+      "exampleVi": "Một giải pháp thực tế là đánh thuế đồ uống có đường thay vì cấm chúng.",
+      "synonyms": [
+        "practical",
+        "realistic",
+        "sensible"
+      ]
+    },
+    {
+      "term": "counterproductive",
+      "phonetic": "/ˌkaʊntəprəˈdʌktɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "phản tác dụng",
+      "meaningEn": "having the opposite effect to the one intended",
+      "example": "Punishing students too harshly can be counterproductive and reduce their motivation.",
+      "exampleVi": "Phạt học sinh quá nặng có thể phản tác dụng và làm giảm động lực của các em.",
+      "synonyms": [
+        "self-defeating",
+        "unhelpful"
+      ]
+    },
+    {
+      "term": "conducive",
+      "phonetic": "/kənˈdjuːsɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có lợi cho, tạo điều kiện cho",
+      "meaningEn": "providing the right conditions for something to happen",
+      "example": "A quiet, well-lit classroom is more conducive to learning than a noisy one.",
+      "exampleVi": "Một lớp học yên tĩnh, đủ ánh sáng thuận lợi cho việc học hơn một lớp ồn ào.",
+      "synonyms": [
+        "favourable",
+        "beneficial"
+      ]
+    },
+    {
+      "term": "scrutinise",
+      "phonetic": "/ˈskruːtənaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xem xét kỹ lưỡng",
+      "meaningEn": "to examine something very carefully",
+      "example": "Journalists should scrutinise government spending to ensure public money is not wasted.",
+      "exampleVi": "Nhà báo nên xem xét kỹ chi tiêu của chính phủ để đảm bảo tiền công không bị lãng phí.",
+      "synonyms": [
+        "examine",
+        "inspect",
+        "analyse"
+      ]
+    },
+    {
+      "term": "consensus",
+      "phonetic": "/kənˈsensəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đồng thuận",
+      "meaningEn": "general agreement among a group of people",
+      "example": "There is a broad scientific consensus that human activity is warming the planet.",
+      "exampleVi": "Giới khoa học có sự đồng thuận rộng rãi rằng hoạt động của con người đang làm Trái Đất nóng lên.",
+      "synonyms": [
+        "agreement",
+        "accord"
+      ]
+    },
+    {
+      "term": "notwithstanding",
+      "phonetic": "/ˌnɒtwɪθˈstændɪŋ/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "mặc dù, bất chấp",
+      "meaningEn": "despite something",
+      "example": "Notwithstanding its high cost, renewable energy is a sound long-term investment.",
+      "exampleVi": "Mặc dù chi phí cao, năng lượng tái tạo vẫn là một khoản đầu tư dài hạn đúng đắn.",
+      "synonyms": [
+        "despite",
+        "in spite of",
+        "regardless of"
+      ]
+    },
+    {
+      "term": "whereas",
+      "phonetic": "/ˌweərˈæz/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "trong khi (đó), ngược lại",
+      "meaningEn": "used to compare or contrast two facts",
+      "example": "Older people tend to read printed newspapers, whereas teenagers get news from social media.",
+      "exampleVi": "Người lớn tuổi thường đọc báo in, trong khi thanh thiếu niên nhận tin tức từ mạng xã hội.",
+      "synonyms": [
+        "while",
+        "whilst"
+      ]
+    },
+    {
+      "term": "by and large",
+      "phonetic": "/ˌbaɪ ən ˈlɑːdʒ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nhìn chung, nói chung",
+      "meaningEn": "on the whole; generally",
+      "example": "By and large, the benefits of international tourism outweigh its drawbacks.",
+      "exampleVi": "Nhìn chung, lợi ích của du lịch quốc tế lớn hơn những mặt hạn chế của nó.",
+      "synonyms": [
+        "on the whole",
+        "overall",
+        "generally"
+      ]
+    },
+    {
+      "term": "unprecedented",
+      "phonetic": "/ʌnˈpresɪdentɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chưa từng có tiền lệ",
+      "meaningEn": "never having happened or existed before",
+      "example": "The country experienced an unprecedented heatwave that broke every temperature record.",
+      "exampleVi": "Đất nước đã trải qua một đợt nắng nóng chưa từng có, phá vỡ mọi kỷ lục nhiệt độ.",
+      "synonyms": [
+        "unparalleled",
+        "unheard-of",
+        "extraordinary"
+      ]
+    },
+    {
+      "term": "double-edged sword",
+      "phonetic": "/ˌdʌbl edʒd ˈsɔːd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "con dao hai lưỡi",
+      "meaningEn": "something that has both advantages and disadvantages",
+      "example": "Social media is a double-edged sword for young people seeking information.",
+      "exampleVi": "Mạng xã hội là con dao hai lưỡi đối với những người trẻ tìm kiếm thông tin.",
+      "synonyms": [
+        "mixed blessing"
+      ]
+    }
+  ]
+}

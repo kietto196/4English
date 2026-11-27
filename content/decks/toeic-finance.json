@@ -1,0 +1,258 @@
+{
+  "slug": "toeic-finance",
+  "title": "TOEIC: Tài chính & kế toán",
+  "description": "Từ vựng về doanh thu, chi phí, hoá đơn, kiểm toán và báo cáo tài chính thường gặp trong đề TOEIC.",
+  "category": "TOEIC",
+  "level": "TOEIC 750",
+  "topic": "Tài chính",
+  "emoji": "💰",
+  "words": [
+    {
+      "term": "turnover",
+      "phonetic": "/ˈtɜːnəʊvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "doanh thu, tổng doanh số",
+      "meaningEn": "the total amount of money a business takes in a period",
+      "example": "The firm's annual turnover exceeded fifty million dollars for the first time.",
+      "exampleVi": "Doanh thu hằng năm của công ty lần đầu tiên vượt mức năm mươi triệu đô la.",
+      "synonyms": [
+        "revenue",
+        "sales"
+      ]
+    },
+    {
+      "term": "expenditure",
+      "phonetic": "/ɪkˈspendɪtʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản chi tiêu, sự chi tiêu",
+      "meaningEn": "the total amount of money spent",
+      "example": "Management asked every department to reduce its expenditure on travel.",
+      "exampleVi": "Ban lãnh đạo yêu cầu mọi phòng ban cắt giảm chi tiêu cho việc đi lại.",
+      "synonyms": [
+        "spending",
+        "outlay"
+      ]
+    },
+    {
+      "term": "audit",
+      "phonetic": "/ˈɔːdɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kiểm toán",
+      "meaningEn": "to officially examine financial records to check they are correct",
+      "example": "An external firm will audit our accounts at the end of the year.",
+      "exampleVi": "Một công ty bên ngoài sẽ kiểm toán sổ sách của chúng ta vào cuối năm.",
+      "synonyms": [
+        "inspect",
+        "examine"
+      ]
+    },
+    {
+      "term": "allocate",
+      "phonetic": "/ˈæləkeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phân bổ, cấp cho",
+      "meaningEn": "to give an amount of money or resources for a particular purpose",
+      "example": "The board decided to allocate more funds to staff training next year.",
+      "exampleVi": "Hội đồng quản trị quyết định phân bổ thêm ngân sách cho việc đào tạo nhân viên vào năm sau.",
+      "synonyms": [
+        "assign",
+        "distribute"
+      ]
+    },
+    {
+      "term": "invoice",
+      "phonetic": "/ˈɪnvɔɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoá đơn",
+      "meaningEn": "a document listing goods or services and the amount to be paid",
+      "example": "Please send the invoice to our accounts department by Friday.",
+      "exampleVi": "Vui lòng gửi hoá đơn cho phòng kế toán của chúng tôi trước thứ Sáu.",
+      "synonyms": [
+        "bill"
+      ]
+    },
+    {
+      "term": "remittance",
+      "phonetic": "/rɪˈmɪtns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản tiền chuyển, sự chuyển tiền thanh toán",
+      "meaningEn": "a sum of money sent as payment",
+      "example": "Please include the invoice number with your remittance.",
+      "exampleVi": "Vui lòng ghi kèm số hoá đơn khi chuyển tiền thanh toán.",
+      "synonyms": [
+        "payment",
+        "transfer"
+      ]
+    },
+    {
+      "term": "deficit",
+      "phonetic": "/ˈdefɪsɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự thâm hụt, khoản thiếu hụt",
+      "meaningEn": "the amount by which spending is greater than income",
+      "example": "The branch reported a small deficit after the costly renovation.",
+      "exampleVi": "Chi nhánh báo cáo thâm hụt nhỏ sau đợt cải tạo tốn kém.",
+      "synonyms": [
+        "shortfall"
+      ]
+    },
+    {
+      "term": "surplus",
+      "phonetic": "/ˈsɜːpləs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thặng dư, phần dư",
+      "meaningEn": "an amount of money left over after needs have been met",
+      "example": "Thanks to strong sales, the firm ended the year with a surplus.",
+      "exampleVi": "Nhờ doanh số tốt, công ty kết thúc năm với khoản thặng dư.",
+      "synonyms": [
+        "excess",
+        "profit"
+      ]
+    },
+    {
+      "term": "fiscal",
+      "phonetic": "/ˈfɪskl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) tài chính, tài khoá",
+      "meaningEn": "relating to money, taxes or the financial year",
+      "example": "Our fiscal year begins in April and ends in March.",
+      "exampleVi": "Năm tài chính của chúng tôi bắt đầu vào tháng Tư và kết thúc vào tháng Ba.",
+      "synonyms": [
+        "financial"
+      ]
+    },
+    {
+      "term": "asset",
+      "phonetic": "/ˈæset/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tài sản",
+      "meaningEn": "something valuable that a company or person owns",
+      "example": "The factory and its equipment are the company's most valuable assets.",
+      "exampleVi": "Nhà máy và thiết bị là những tài sản giá trị nhất của công ty.",
+      "synonyms": [
+        "property",
+        "resource"
+      ]
+    },
+    {
+      "term": "equity",
+      "phonetic": "/ˈekwəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vốn chủ sở hữu, cổ phần",
+      "meaningEn": "the value of a company that belongs to its owners or shareholders",
+      "example": "The founders still hold most of the equity in the company.",
+      "exampleVi": "Các nhà sáng lập vẫn nắm giữ phần lớn vốn chủ sở hữu của công ty.",
+      "synonyms": [
+        "shares",
+        "capital"
+      ]
+    },
+    {
+      "term": "dividend",
+      "phonetic": "/ˈdɪvɪdend/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cổ tức",
+      "meaningEn": "a share of a company's profits paid to its shareholders",
+      "example": "Shareholders will receive a higher dividend because profits were strong.",
+      "exampleVi": "Cổ đông sẽ nhận cổ tức cao hơn vì lợi nhuận tăng mạnh.",
+      "synonyms": []
+    },
+    {
+      "term": "depreciation",
+      "phonetic": "/dɪˌpriːʃiˈeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự khấu hao, sự mất giá",
+      "meaningEn": "a decrease in the value of something over time",
+      "example": "The accountant calculated the depreciation of the delivery vans.",
+      "exampleVi": "Kế toán đã tính khấu hao cho các xe tải giao hàng.",
+      "synonyms": [
+        "devaluation"
+      ]
+    },
+    {
+      "term": "profitable",
+      "phonetic": "/ˈprɒfɪtəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có lãi, sinh lời",
+      "meaningEn": "making or likely to make a profit",
+      "example": "The new product line became profitable within its first six months.",
+      "exampleVi": "Dòng sản phẩm mới đã có lãi chỉ trong sáu tháng đầu.",
+      "synonyms": [
+        "lucrative",
+        "rewarding"
+      ]
+    },
+    {
+      "term": "forecast",
+      "phonetic": "/ˈfɔːkɑːst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "dự báo, dự đoán",
+      "meaningEn": "to say what is likely to happen in the future, based on information",
+      "example": "Analysts are forecasting a slight drop in sales next quarter.",
+      "exampleVi": "Các nhà phân tích dự báo doanh số sẽ giảm nhẹ trong quý tới.",
+      "synonyms": [
+        "predict",
+        "project"
+      ]
+    },
+    {
+      "term": "outstanding",
+      "phonetic": "/aʊtˈstændɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chưa thanh toán, còn tồn đọng",
+      "meaningEn": "not yet paid or dealt with",
+      "example": "We must settle all outstanding bills before the audit begins.",
+      "exampleVi": "Chúng ta phải thanh toán hết các hoá đơn còn nợ trước khi đợt kiểm toán bắt đầu.",
+      "synonyms": [
+        "unpaid",
+        "overdue"
+      ]
+    },
+    {
+      "term": "annually",
+      "phonetic": "/ˈænjuəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "hằng năm, mỗi năm một lần",
+      "meaningEn": "once a year or every year",
+      "example": "Salaries at the bank are reviewed annually in January.",
+      "exampleVi": "Lương ở ngân hàng được xem xét lại mỗi năm một lần vào tháng Một.",
+      "synonyms": [
+        "yearly"
+      ]
+    },
+    {
+      "term": "balance sheet",
+      "phonetic": "/ˈbæləns ʃiːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bảng cân đối kế toán",
+      "meaningEn": "a financial statement showing what a company owns and owes",
+      "example": "Investors studied the balance sheet carefully before making a decision.",
+      "exampleVi": "Các nhà đầu tư đã xem kỹ bảng cân đối kế toán trước khi quyết định.",
+      "synonyms": []
+    },
+    {
+      "term": "write off",
+      "phonetic": "/ˌraɪt ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "xoá sổ (khoản nợ), ghi nhận là tổn thất",
+      "meaningEn": "to officially accept that a debt will not be paid",
+      "example": "The firm had to write off several debts from clients that went bankrupt.",
+      "exampleVi": "Công ty đã phải xoá sổ nhiều khoản nợ của những khách hàng bị phá sản.",
+      "synonyms": [
+        "cancel"
+      ]
+    },
+    {
+      "term": "accountant",
+      "phonetic": "/əˈkaʊntənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kế toán viên",
+      "meaningEn": "a person whose job is to keep or check financial records",
+      "example": "Our accountant prepares the tax documents every spring.",
+      "exampleVi": "Kế toán của chúng tôi chuẩn bị hồ sơ thuế vào mỗi mùa xuân.",
+      "synonyms": [
+        "bookkeeper"
+      ]
+    }
+  ]
+}

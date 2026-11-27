@@ -1,0 +1,256 @@
+{
+  "slug": "toeic-travel",
+  "title": "TOEIC: Du lịch & công tác",
+  "description": "Từ vựng về chuyến bay, khách sạn, đặt chỗ và chi phí đi công tác thường gặp trong đề thi TOEIC.",
+  "category": "TOEIC",
+  "level": "TOEIC 450",
+  "topic": "Du lịch",
+  "emoji": "✈️",
+  "words": [
+    {
+      "term": "itinerary",
+      "phonetic": "/aɪˈtɪnərəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lịch trình chuyến đi",
+      "meaningEn": "a detailed plan of a journey",
+      "example": "The travel agent emailed me the itinerary for my trip to Singapore.",
+      "exampleVi": "Đại lý du lịch đã gửi email cho tôi lịch trình chuyến đi Singapore.",
+      "synonyms": [
+        "travel plan",
+        "route"
+      ]
+    },
+    {
+      "term": "boarding pass",
+      "phonetic": "/ˈbɔːdɪŋ pɑːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thẻ lên máy bay",
+      "meaningEn": "a card that allows a passenger to get on a plane",
+      "example": "Please show your boarding pass and passport at the gate.",
+      "exampleVi": "Vui lòng xuất trình thẻ lên máy bay và hộ chiếu tại cửa ra máy bay.",
+      "synonyms": []
+    },
+    {
+      "term": "luggage",
+      "phonetic": "/ˈlʌɡɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lý",
+      "meaningEn": "the bags and cases a traveller carries",
+      "example": "Each passenger may bring one piece of carry-on luggage free of charge.",
+      "exampleVi": "Mỗi hành khách được mang miễn phí một kiện hành lý xách tay.",
+      "synonyms": [
+        "baggage",
+        "bags"
+      ]
+    },
+    {
+      "term": "reservation",
+      "phonetic": "/ˌrezəˈveɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đặt chỗ, đặt trước",
+      "meaningEn": "an arrangement to keep a room, seat or table for someone",
+      "example": "I would like to confirm my hotel reservation for three nights.",
+      "exampleVi": "Tôi muốn xác nhận việc đặt phòng khách sạn của mình trong ba đêm.",
+      "synonyms": [
+        "booking"
+      ]
+    },
+    {
+      "term": "departure",
+      "phonetic": "/dɪˈpɑːtʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự khởi hành, chuyến đi",
+      "meaningEn": "the act of leaving, especially at the start of a journey",
+      "example": "Passengers should arrive at the airport two hours before departure.",
+      "exampleVi": "Hành khách nên có mặt ở sân bay hai tiếng trước giờ khởi hành.",
+      "synonyms": [
+        "leaving",
+        "takeoff"
+      ]
+    },
+    {
+      "term": "destination",
+      "phonetic": "/ˌdestɪˈneɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm đến",
+      "meaningEn": "the place someone is travelling to",
+      "example": "Da Nang has become a popular destination for business conferences.",
+      "exampleVi": "Đà Nẵng đã trở thành điểm đến được ưa chuộng cho các hội nghị doanh nghiệp.",
+      "synonyms": [
+        "end point"
+      ]
+    },
+    {
+      "term": "accommodation",
+      "phonetic": "/əˌkɒməˈdeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chỗ ở",
+      "meaningEn": "a place to stay, such as a hotel room",
+      "example": "The company will pay for your accommodation during the training course.",
+      "exampleVi": "Công ty sẽ chi trả chỗ ở cho bạn trong suốt khoá đào tạo.",
+      "synonyms": [
+        "lodging",
+        "housing"
+      ]
+    },
+    {
+      "term": "fare",
+      "phonetic": "/feə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giá vé, tiền vé",
+      "meaningEn": "the money paid for a journey on public transport",
+      "example": "Train fares to the city centre will rise slightly next month.",
+      "exampleVi": "Giá vé tàu vào trung tâm thành phố sẽ tăng nhẹ vào tháng sau.",
+      "synonyms": [
+        "ticket price"
+      ]
+    },
+    {
+      "term": "delay",
+      "phonetic": "/dɪˈleɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trì hoãn, làm chậm trễ",
+      "meaningEn": "to make something happen later than planned",
+      "example": "Our flight to Tokyo was delayed for two hours due to heavy fog.",
+      "exampleVi": "Chuyến bay đi Tokyo của chúng tôi bị hoãn hai tiếng vì sương mù dày đặc.",
+      "synonyms": [
+        "hold up",
+        "postpone"
+      ]
+    },
+    {
+      "term": "commute",
+      "phonetic": "/kəˈmjuːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đi lại (giữa nhà và nơi làm việc)",
+      "meaningEn": "to travel regularly between home and work",
+      "example": "Many employees commute to the office by train because parking is expensive.",
+      "exampleVi": "Nhiều nhân viên đi làm bằng tàu hoả vì phí gửi xe đắt đỏ.",
+      "synonyms": [
+        "travel"
+      ]
+    },
+    {
+      "term": "book",
+      "phonetic": "/bʊk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đặt (vé, phòng, chỗ)",
+      "meaningEn": "to arrange to have a seat, room or ticket in advance",
+      "example": "I booked a window seat on the morning flight to Hanoi.",
+      "exampleVi": "Tôi đã đặt một ghế cạnh cửa sổ trên chuyến bay buổi sáng ra Hà Nội.",
+      "synonyms": [
+        "reserve"
+      ]
+    },
+    {
+      "term": "cancel",
+      "phonetic": "/ˈkænsl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "huỷ bỏ",
+      "meaningEn": "to decide that a planned event or arrangement will not happen",
+      "example": "You can cancel your booking without a fee up to 24 hours in advance.",
+      "exampleVi": "Bạn có thể huỷ đặt chỗ miễn phí nếu báo trước tối thiểu 24 giờ.",
+      "synonyms": [
+        "call off",
+        "scrap"
+      ]
+    },
+    {
+      "term": "aisle",
+      "phonetic": "/aɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lối đi (giữa các hàng ghế)",
+      "meaningEn": "a passage between rows of seats",
+      "example": "I prefer an aisle seat so I can stand up easily during long flights.",
+      "exampleVi": "Tôi thích ghế cạnh lối đi để dễ đứng dậy trong những chuyến bay dài.",
+      "synonyms": [
+        "passageway"
+      ]
+    },
+    {
+      "term": "round-trip",
+      "phonetic": "/ˌraʊnd ˈtrɪp/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khứ hồi",
+      "meaningEn": "including the journey to a place and back again",
+      "example": "A round-trip ticket is usually cheaper than buying two one-way tickets.",
+      "exampleVi": "Vé khứ hồi thường rẻ hơn so với mua hai vé một chiều.",
+      "synonyms": [
+        "return"
+      ]
+    },
+    {
+      "term": "check in",
+      "phonetic": "/tʃek ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "làm thủ tục (nhận phòng, lên máy bay)",
+      "meaningEn": "to register at a hotel or airport when you arrive",
+      "example": "Guests can check in at the front desk from two o'clock in the afternoon.",
+      "exampleVi": "Khách có thể làm thủ tục nhận phòng tại quầy lễ tân từ hai giờ chiều.",
+      "synonyms": [
+        "register"
+      ]
+    },
+    {
+      "term": "jet lag",
+      "phonetic": "/ˈdʒet læɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mệt mỏi do lệch múi giờ",
+      "meaningEn": "tiredness after a long flight across different time zones",
+      "example": "She arrived a day early to recover from jet lag before the conference.",
+      "exampleVi": "Cô ấy đến sớm một ngày để hồi phục sau khi bị lệch múi giờ trước hội nghị.",
+      "synonyms": []
+    },
+    {
+      "term": "overseas",
+      "phonetic": "/ˌəʊvəˈsiːz/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ở nước ngoài, ra nước ngoài",
+      "meaningEn": "in or to a foreign country",
+      "example": "Our sales director travels overseas at least twice a month.",
+      "exampleVi": "Giám đốc kinh doanh của chúng tôi đi nước ngoài ít nhất hai lần mỗi tháng.",
+      "synonyms": [
+        "abroad"
+      ]
+    },
+    {
+      "term": "complimentary",
+      "phonetic": "/ˌkɒmplɪˈmentri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "miễn phí, tặng kèm",
+      "meaningEn": "given free of charge",
+      "example": "The hotel offers complimentary breakfast and Wi-Fi to all guests.",
+      "exampleVi": "Khách sạn tặng kèm bữa sáng và Wi-Fi miễn phí cho tất cả khách lưu trú.",
+      "synonyms": [
+        "free",
+        "courtesy"
+      ]
+    },
+    {
+      "term": "expense",
+      "phonetic": "/ɪkˈspens/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chi phí, khoản chi",
+      "meaningEn": "money spent on something, often for work",
+      "example": "Keep all your receipts so you can claim travel expenses later.",
+      "exampleVi": "Hãy giữ lại mọi hoá đơn để sau này bạn có thể thanh toán chi phí đi lại.",
+      "synonyms": [
+        "cost",
+        "expenditure"
+      ]
+    },
+    {
+      "term": "layover",
+      "phonetic": "/ˈleɪəʊvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời gian quá cảnh, chờ nối chuyến",
+      "meaningEn": "a short stop between two parts of a journey",
+      "example": "We have a three-hour layover in Bangkok before flying to Paris.",
+      "exampleVi": "Chúng tôi phải chờ nối chuyến ba tiếng ở Bangkok trước khi bay sang Paris.",
+      "synonyms": [
+        "stopover",
+        "connection"
+      ]
+    }
+  ]
+}

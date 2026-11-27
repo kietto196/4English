@@ -1,0 +1,15 @@
+{
+  "slug": "common-3000",
+  "title": "3000 từ thông dụng",
+  "exam": "Thông dụng",
+  "description": "Những từ tiếng Anh dùng nhiều nhất trong đời sống hằng ngày, chia theo tần suất và chủ đề.",
+  "levelFrom": "A1",
+  "levelTo": "B1",
+  "emoji": "🌱",
+  "order": 4,
+  "stages": [
+    { "title": "1 – 1000: Cơ bản nhất", "targetLevel": "A1", "decks": ["common-people-family", "common-home-routine"] },
+    { "title": "1001 – 2000: Đời sống", "targetLevel": "A2", "decks": ["common-food-drink", "common-places-time"] },
+    { "title": "2001 – 3000: Diễn đạt", "targetLevel": "B1", "decks": ["common-feelings-adjectives", "common-essential-verbs"] }
+  ]
+}

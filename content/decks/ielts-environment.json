@@ -1,0 +1,251 @@
+{
+  "slug": "ielts-environment",
+  "title": "IELTS: Môi trường",
+  "description": "Từ vựng học thuật về biến đổi khí hậu, ô nhiễm và bảo tồn thiên nhiên cho mục tiêu IELTS 6.5.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 6.5",
+  "topic": "Môi trường",
+  "emoji": "🌍",
+  "words": [
+    {
+      "term": "fossil fuel",
+      "phonetic": "/ˈfɒsl ˌfjuːəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhiên liệu hoá thạch",
+      "meaningEn": "a fuel such as coal, oil or gas formed from ancient plants and animals",
+      "example": "Our dependence on fossil fuel for electricity must end within a generation.",
+      "exampleVi": "Sự phụ thuộc của chúng ta vào nhiên liệu hoá thạch để sản xuất điện phải chấm dứt trong vòng một thế hệ.",
+      "synonyms": []
+    },
+    {
+      "term": "afforestation",
+      "phonetic": "/əˌfɒrɪˈsteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự trồng rừng (trên đất chưa có rừng)",
+      "meaningEn": "the planting of trees on land in order to create a forest",
+      "example": "Large-scale afforestation could absorb a significant amount of carbon dioxide.",
+      "exampleVi": "Trồng rừng trên quy mô lớn có thể hấp thụ một lượng đáng kể khí CO2.",
+      "synonyms": [
+        "tree planting"
+      ]
+    },
+    {
+      "term": "greenhouse gas",
+      "phonetic": "/ˌɡriːnhaʊs ˈɡæs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khí nhà kính",
+      "meaningEn": "a gas that traps heat in the atmosphere, such as carbon dioxide",
+      "example": "Agriculture produces a surprising share of the world's greenhouse gas output.",
+      "exampleVi": "Nông nghiệp tạo ra một tỉ lệ đáng ngạc nhiên trong tổng lượng khí nhà kính của thế giới.",
+      "synonyms": []
+    },
+    {
+      "term": "biodegradable",
+      "phonetic": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có thể phân huỷ sinh học",
+      "meaningEn": "able to be broken down naturally by bacteria",
+      "example": "Supermarkets are replacing plastic bags with biodegradable alternatives.",
+      "exampleVi": "Các siêu thị đang thay túi nhựa bằng những loại túi có thể tự phân huỷ.",
+      "synonyms": [
+        "compostable"
+      ]
+    },
+    {
+      "term": "curb",
+      "phonetic": "/kɜːb/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kiềm chế, hạn chế",
+      "meaningEn": "to control or limit something harmful",
+      "example": "Stricter regulations are needed to curb air pollution in major cities.",
+      "exampleVi": "Cần có quy định chặt chẽ hơn để hạn chế ô nhiễm không khí ở các thành phố lớn.",
+      "synonyms": [
+        "restrain",
+        "limit"
+      ]
+    },
+    {
+      "term": "deplete",
+      "phonetic": "/dɪˈpliːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm cạn kiệt",
+      "meaningEn": "to reduce the amount of something until little is left",
+      "example": "Overfishing has severely depleted fish stocks in the region.",
+      "exampleVi": "Đánh bắt quá mức đã làm cạn kiệt nghiêm trọng nguồn cá trong khu vực.",
+      "synonyms": [
+        "exhaust",
+        "use up"
+      ]
+    },
+    {
+      "term": "toxic",
+      "phonetic": "/ˈtɒksɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "độc hại",
+      "meaningEn": "poisonous and harmful to living things",
+      "example": "Toxic waste from mines has poisoned rivers in the area.",
+      "exampleVi": "Chất thải độc hại từ các mỏ đã đầu độc những con sông trong vùng.",
+      "synonyms": [
+        "poisonous",
+        "hazardous"
+      ]
+    },
+    {
+      "term": "contaminate",
+      "phonetic": "/kənˈtæmɪneɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm ô nhiễm, làm nhiễm bẩn",
+      "meaningEn": "to make something dirty or poisonous by adding a harmful substance",
+      "example": "Chemicals from the factory contaminated the local water supply.",
+      "exampleVi": "Hoá chất từ nhà máy đã làm ô nhiễm nguồn nước của địa phương.",
+      "synonyms": [
+        "pollute",
+        "poison"
+      ]
+    },
+    {
+      "term": "extinction",
+      "phonetic": "/ɪkˈstɪŋkʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tuyệt chủng",
+      "meaningEn": "the situation in which a species no longer exists",
+      "example": "Without urgent action, many amphibians face extinction within decades.",
+      "exampleVi": "Nếu không hành động khẩn cấp, nhiều loài lưỡng cư sẽ đối mặt với tuyệt chủng trong vài thập kỷ.",
+      "synonyms": [
+        "dying out"
+      ]
+    },
+    {
+      "term": "vulnerable",
+      "phonetic": "/ˈvʌlnərəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dễ bị tổn thương, dễ bị ảnh hưởng",
+      "meaningEn": "easily harmed or affected by something",
+      "example": "Low-lying coastal communities are especially vulnerable to rising seas.",
+      "exampleVi": "Các cộng đồng ven biển ở vùng trũng đặc biệt dễ bị ảnh hưởng bởi nước biển dâng.",
+      "synonyms": [
+        "exposed",
+        "susceptible"
+      ]
+    },
+    {
+      "term": "ozone layer",
+      "phonetic": "/ˈəʊzəʊn ˌleɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tầng ô-dôn",
+      "meaningEn": "a layer of gas high above the Earth that blocks harmful sunlight",
+      "example": "The ban on certain chemicals has allowed the ozone layer to slowly recover.",
+      "exampleVi": "Lệnh cấm một số hoá chất đã giúp tầng ô-dôn dần phục hồi.",
+      "synonyms": []
+    },
+    {
+      "term": "carbon neutral",
+      "phonetic": "/ˌkɑːbən ˈnjuːtrəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "trung hoà carbon",
+      "meaningEn": "producing no net carbon dioxide, often by balancing emissions with savings",
+      "example": "The airline has promised to become carbon neutral by 2050.",
+      "exampleVi": "Hãng hàng không đã cam kết đạt trung hoà carbon vào năm 2050.",
+      "synonyms": [
+        "net zero"
+      ]
+    },
+    {
+      "term": "phase out",
+      "phonetic": "/ˌfeɪz ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "loại bỏ dần",
+      "meaningEn": "to gradually stop using or producing something",
+      "example": "Several countries plan to phase out coal power by the end of the decade.",
+      "exampleVi": "Một số quốc gia dự định loại bỏ dần điện than trước cuối thập kỷ này.",
+      "synonyms": [
+        "eliminate gradually"
+      ]
+    },
+    {
+      "term": "irreversible",
+      "phonetic": "/ˌɪrɪˈvɜːsəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "không thể đảo ngược, không thể cứu vãn",
+      "meaningEn": "impossible to change back to a previous state",
+      "example": "Scientists warn that some damage to coral reefs may already be irreversible.",
+      "exampleVi": "Các nhà khoa học cảnh báo rằng một số tổn hại đối với rạn san hô có thể đã không thể đảo ngược.",
+      "synonyms": [
+        "permanent",
+        "irreparable"
+      ]
+    },
+    {
+      "term": "degradation",
+      "phonetic": "/ˌdeɡrəˈdeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự suy thoái, sự xuống cấp",
+      "meaningEn": "the process of something becoming worse in quality",
+      "example": "Intensive farming has led to serious soil degradation in some areas.",
+      "exampleVi": "Canh tác thâm canh đã dẫn đến tình trạng thoái hoá đất nghiêm trọng ở một số khu vực.",
+      "synonyms": [
+        "deterioration",
+        "decline"
+      ]
+    },
+    {
+      "term": "desertification",
+      "phonetic": "/dɪˌzɜːtɪfɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự sa mạc hoá",
+      "meaningEn": "the process by which fertile land becomes desert",
+      "example": "Overgrazing and drought have accelerated desertification in parts of Africa.",
+      "exampleVi": "Chăn thả quá mức và hạn hán đã đẩy nhanh quá trình sa mạc hoá ở nhiều vùng của châu Phi.",
+      "synonyms": []
+    },
+    {
+      "term": "offset",
+      "phonetic": "/ˈɒfset/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bù đắp, bù trừ",
+      "meaningEn": "to balance the effect of something with an opposite effect",
+      "example": "Some companies plant trees to offset the emissions from their factories.",
+      "exampleVi": "Một số công ty trồng cây để bù đắp lượng khí thải từ nhà máy của họ.",
+      "synonyms": [
+        "counterbalance",
+        "compensate for"
+      ]
+    },
+    {
+      "term": "sea level",
+      "phonetic": "/ˈsiː ˌlevl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mực nước biển",
+      "meaningEn": "the average height of the sea's surface",
+      "example": "A rise in sea level threatens to flood the Mekong Delta.",
+      "exampleVi": "Mực nước biển dâng cao đe doạ nhấn chìm vùng đồng bằng sông Cửu Long.",
+      "synonyms": []
+    },
+    {
+      "term": "drastically",
+      "phonetic": "/ˈdræstɪkli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "mạnh mẽ, quyết liệt, đáng kể",
+      "meaningEn": "in a sudden and extreme way",
+      "example": "Global emissions must fall drastically if we are to limit warming.",
+      "exampleVi": "Lượng khí thải toàn cầu phải giảm mạnh nếu chúng ta muốn hạn chế sự nóng lên.",
+      "synonyms": [
+        "dramatically",
+        "radically"
+      ]
+    },
+    {
+      "term": "landfill",
+      "phonetic": "/ˈlændfɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bãi chôn lấp rác",
+      "meaningEn": "a place where waste is buried under the ground",
+      "example": "Recycling more household waste would reduce the pressure on landfills.",
+      "exampleVi": "Tái chế nhiều rác thải sinh hoạt hơn sẽ giảm áp lực cho các bãi chôn lấp.",
+      "synonyms": [
+        "rubbish dump",
+        "tip"
+      ]
+    }
+  ]
+}

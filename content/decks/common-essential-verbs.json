@@ -1,0 +1,211 @@
+{
+  "slug": "common-essential-verbs",
+  "title": "Thông dụng: Động từ thiết yếu",
+  "description": "Các động từ và cụm động từ thiết yếu dùng hằng ngày trong giao tiếp, học tập và công việc.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Động từ",
+  "emoji": "🏃",
+  "words": [
+    {
+      "term": "look after",
+      "phonetic": "/lʊk ˈɑːftə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chăm sóc, trông nom",
+      "meaningEn": "to take care of someone or something",
+      "example": "My grandmother looks after my baby sister while my parents work.",
+      "exampleVi": "Bà tôi trông em gái nhỏ khi bố mẹ đi làm.",
+      "synonyms": ["take care of", "care for"]
+    },
+    {
+      "term": "find out",
+      "phonetic": "/faɪnd ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tìm ra, phát hiện, biết được",
+      "meaningEn": "to discover a fact or piece of information",
+      "example": "Can you find out what time the train leaves for Hue?",
+      "exampleVi": "Bạn tìm hiểu giúp mình mấy giờ tàu đi Huế chạy nhé?",
+      "synonyms": ["discover", "learn"]
+    },
+    {
+      "term": "give up",
+      "phonetic": "/ɡɪv ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "từ bỏ, bỏ cuộc",
+      "meaningEn": "to stop trying or stop doing something",
+      "example": "Learning English is hard, but don't give up.",
+      "exampleVi": "Học tiếng Anh khó thật, nhưng đừng bỏ cuộc.",
+      "synonyms": ["quit", "abandon"]
+    },
+    {
+      "term": "pick up",
+      "phonetic": "/pɪk ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đón (ai), nhặt lên",
+      "meaningEn": "to collect someone or something; to lift something up",
+      "example": "My dad picks up my brother from school at five o'clock.",
+      "exampleVi": "Bố tôi đón em trai ở trường lúc năm giờ.",
+      "synonyms": ["collect", "fetch"]
+    },
+    {
+      "term": "turn down",
+      "phonetic": "/tɜːn ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "vặn nhỏ, từ chối",
+      "meaningEn": "to reduce the volume or heat; to refuse an offer",
+      "example": "Please turn down the TV, the baby is sleeping.",
+      "exampleVi": "Vặn nhỏ ti vi giúp mình, em bé đang ngủ.",
+      "synonyms": ["lower", "refuse"]
+    },
+    {
+      "term": "look forward to",
+      "phonetic": "/lʊk ˈfɔːwəd tə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "mong chờ, trông đợi",
+      "meaningEn": "to feel happy about something that is going to happen",
+      "example": "I'm looking forward to the summer holiday at the beach.",
+      "exampleVi": "Tôi đang rất mong kỳ nghỉ hè ở biển.",
+      "synonyms": ["anticipate"]
+    },
+    {
+      "term": "run out of",
+      "phonetic": "/rʌn ˈaʊt əv/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "hết, cạn (thứ gì)",
+      "meaningEn": "to use all of something so there is none left",
+      "example": "We are running out of rice, so please buy some more.",
+      "exampleVi": "Nhà sắp hết gạo rồi, con mua thêm nhé.",
+      "synonyms": ["use up"]
+    },
+    {
+      "term": "set up",
+      "phonetic": "/set ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "thành lập, lắp đặt, sắp xếp",
+      "meaningEn": "to start a business or organisation; to prepare equipment",
+      "example": "My cousin wants to set up a small coffee shop in Da Lat.",
+      "exampleVi": "Anh họ tôi muốn mở một quán cà phê nhỏ ở Đà Lạt.",
+      "synonyms": ["establish", "start"]
+    },
+    {
+      "term": "borrow",
+      "phonetic": "/ˈbɒrəʊ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mượn, vay",
+      "meaningEn": "to take something from someone and promise to return it",
+      "example": "Can I borrow your motorbike for an hour?",
+      "exampleVi": "Cho mình mượn xe máy một tiếng được không?",
+      "synonyms": []
+    },
+    {
+      "term": "explain",
+      "phonetic": "/ɪkˈspleɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giải thích",
+      "meaningEn": "to make something clear and easy to understand",
+      "example": "Our teacher explains grammar rules with simple examples.",
+      "exampleVi": "Cô giáo giải thích ngữ pháp bằng những ví dụ đơn giản.",
+      "synonyms": ["clarify", "describe"]
+    },
+    {
+      "term": "decide",
+      "phonetic": "/dɪˈsaɪd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quyết định",
+      "meaningEn": "to choose something after thinking about it",
+      "example": "We decided to travel to Ha Long Bay by train.",
+      "exampleVi": "Chúng tôi quyết định đi vịnh Hạ Long bằng tàu hoả.",
+      "synonyms": ["choose", "determine"]
+    },
+    {
+      "term": "improve",
+      "phonetic": "/ɪmˈpruːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cải thiện, tiến bộ",
+      "meaningEn": "to become better or make something better",
+      "example": "Reading every day can improve your vocabulary quickly.",
+      "exampleVi": "Đọc sách mỗi ngày có thể giúp bạn tăng vốn từ nhanh chóng.",
+      "synonyms": ["enhance", "get better"]
+    },
+    {
+      "term": "remember",
+      "phonetic": "/rɪˈmembə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhớ, ghi nhớ",
+      "meaningEn": "to keep something in your mind or bring it back to mind",
+      "example": "Do you remember the name of that restaurant in Hoi An?",
+      "exampleVi": "Bạn có nhớ tên nhà hàng ở Hội An đó không?",
+      "synonyms": ["recall"]
+    },
+    {
+      "term": "forget",
+      "phonetic": "/fəˈɡet/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quên",
+      "meaningEn": "to be unable to remember something",
+      "example": "My father often forgets where he puts his glasses.",
+      "exampleVi": "Bố tôi hay quên để kính ở đâu.",
+      "synonyms": []
+    },
+    {
+      "term": "suggest",
+      "phonetic": "/səˈdʒest/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gợi ý, đề nghị",
+      "meaningEn": "to mention an idea or plan for others to consider",
+      "example": "I suggest going to Vung Tau this weekend.",
+      "exampleVi": "Mình đề nghị cuối tuần này đi Vũng Tàu.",
+      "synonyms": ["propose", "recommend"]
+    },
+    {
+      "term": "arrive",
+      "phonetic": "/əˈraɪv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đến, tới nơi",
+      "meaningEn": "to reach a place",
+      "example": "The flight from Hanoi arrives in Saigon at nine.",
+      "exampleVi": "Chuyến bay từ Hà Nội đến Sài Gòn lúc chín giờ.",
+      "synonyms": ["reach", "get to"]
+    },
+    {
+      "term": "carry",
+      "phonetic": "/ˈkæri/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mang, vác, chở",
+      "meaningEn": "to hold something and take it somewhere",
+      "example": "Street vendors carry heavy baskets of fruit on their shoulders.",
+      "exampleVi": "Những người bán hàng rong gánh những gánh trái cây nặng trên vai.",
+      "synonyms": ["bring", "transport"]
+    },
+    {
+      "term": "share",
+      "phonetic": "/ʃeə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chia sẻ, dùng chung",
+      "meaningEn": "to have or use something together with others",
+      "example": "Vietnamese families usually share dishes at the dinner table.",
+      "exampleVi": "Các gia đình Việt thường ăn chung các món trên mâm cơm.",
+      "synonyms": []
+    },
+    {
+      "term": "avoid",
+      "phonetic": "/əˈvɔɪd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tránh, né",
+      "meaningEn": "to keep away from something or stop it from happening",
+      "example": "I leave home early to avoid the morning traffic jams.",
+      "exampleVi": "Tôi đi làm sớm để tránh kẹt xe buổi sáng.",
+      "synonyms": ["prevent", "escape"]
+    },
+    {
+      "term": "depend on",
+      "phonetic": "/dɪˈpend ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "phụ thuộc vào, tuỳ thuộc vào",
+      "meaningEn": "to be decided by something; to need someone for support",
+      "example": "Our plans for tomorrow depend on the weather.",
+      "exampleVi": "Kế hoạch ngày mai của chúng tôi còn tuỳ vào thời tiết.",
+      "synonyms": ["rely on"]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "common-people-family",
+  "title": "Thông dụng: Con người & gia đình",
+  "description": "Những từ cơ bản nhất về thành viên gia đình, ngoại hình và tính cách, dành cho người mới bắt đầu.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Con người",
+  "emoji": "🧑",
+  "words": [
+    {
+      "term": "family",
+      "phonetic": "/ˈfæməli/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gia đình",
+      "meaningEn": "a group of parents, children and other relatives",
+      "example": "There are five people in my family.",
+      "exampleVi": "Gia đình tôi có năm người.",
+      "synonyms": ["household", "relatives"]
+    },
+    {
+      "term": "parent",
+      "phonetic": "/ˈpeərənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cha hoặc mẹ, phụ huynh",
+      "meaningEn": "a mother or a father",
+      "example": "My parents work in a hospital.",
+      "exampleVi": "Bố mẹ tôi làm việc ở bệnh viện.",
+      "synonyms": []
+    },
+    {
+      "term": "mother",
+      "phonetic": "/ˈmʌðə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mẹ",
+      "meaningEn": "a female parent",
+      "example": "My mother cooks dinner every evening.",
+      "exampleVi": "Mẹ tôi nấu bữa tối mỗi buổi chiều.",
+      "synonyms": ["mum", "mom"]
+    },
+    {
+      "term": "father",
+      "phonetic": "/ˈfɑːðə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bố, cha",
+      "meaningEn": "a male parent",
+      "example": "My father takes me to school by motorbike.",
+      "exampleVi": "Bố chở tôi đến trường bằng xe máy.",
+      "synonyms": ["dad"]
+    },
+    {
+      "term": "brother",
+      "phonetic": "/ˈbrʌðə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "anh trai, em trai",
+      "meaningEn": "a boy or man with the same parents as you",
+      "example": "I have one older brother and no sisters.",
+      "exampleVi": "Tôi có một anh trai và không có chị em gái nào.",
+      "synonyms": []
+    },
+    {
+      "term": "sister",
+      "phonetic": "/ˈsɪstə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chị gái, em gái",
+      "meaningEn": "a girl or woman with the same parents as you",
+      "example": "My little sister is six years old.",
+      "exampleVi": "Em gái tôi sáu tuổi.",
+      "synonyms": []
+    },
+    {
+      "term": "son",
+      "phonetic": "/sʌn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con trai",
+      "meaningEn": "a male child of a parent",
+      "example": "Their son plays football after school.",
+      "exampleVi": "Con trai họ chơi bóng đá sau giờ học.",
+      "synonyms": []
+    },
+    {
+      "term": "daughter",
+      "phonetic": "/ˈdɔːtə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con gái",
+      "meaningEn": "a female child of a parent",
+      "example": "Mr Nam has two daughters.",
+      "exampleVi": "Ông Nam có hai cô con gái.",
+      "synonyms": []
+    },
+    {
+      "term": "grandmother",
+      "phonetic": "/ˈɡrænmʌðə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bà (nội, ngoại)",
+      "meaningEn": "the mother of your father or mother",
+      "example": "My grandmother tells us stories at night.",
+      "exampleVi": "Bà kể chuyện cho chúng tôi nghe vào buổi tối.",
+      "synonyms": ["grandma", "granny"]
+    },
+    {
+      "term": "husband",
+      "phonetic": "/ˈhʌzbənd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chồng",
+      "meaningEn": "the man a woman is married to",
+      "example": "Her husband is a teacher.",
+      "exampleVi": "Chồng cô ấy là giáo viên.",
+      "synonyms": []
+    },
+    {
+      "term": "wife",
+      "phonetic": "/waɪf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vợ",
+      "meaningEn": "the woman a man is married to",
+      "example": "He goes shopping with his wife on Sundays.",
+      "exampleVi": "Anh ấy đi mua sắm cùng vợ vào các ngày Chủ nhật.",
+      "synonyms": []
+    },
+    {
+      "term": "friend",
+      "phonetic": "/frend/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn, bạn bè",
+      "meaningEn": "a person you know well and like",
+      "example": "Lan is my best friend at school.",
+      "exampleVi": "Lan là bạn thân nhất của tôi ở trường.",
+      "synonyms": ["mate", "pal"]
+    },
+    {
+      "term": "hair",
+      "phonetic": "/heə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tóc",
+      "meaningEn": "the thin threads that grow on your head",
+      "example": "My sister has long black hair.",
+      "exampleVi": "Chị tôi có mái tóc đen dài.",
+      "synonyms": []
+    },
+    {
+      "term": "tall",
+      "phonetic": "/tɔːl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cao",
+      "meaningEn": "having a greater height than most people",
+      "example": "My father is very tall.",
+      "exampleVi": "Bố tôi rất cao.",
+      "synonyms": ["high"]
+    },
+    {
+      "term": "young",
+      "phonetic": "/jʌŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "trẻ, non trẻ",
+      "meaningEn": "not old; in the early part of life",
+      "example": "My aunt looks young for her age.",
+      "exampleVi": "Dì tôi trông trẻ hơn so với tuổi.",
+      "synonyms": ["youthful"]
+    },
+    {
+      "term": "kind",
+      "phonetic": "/kaɪnd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tốt bụng, tử tế",
+      "meaningEn": "caring and helpful to other people",
+      "example": "Our neighbour is a kind old man.",
+      "exampleVi": "Hàng xóm của chúng tôi là một ông cụ tốt bụng.",
+      "synonyms": ["nice", "caring"]
+    },
+    {
+      "term": "friendly",
+      "phonetic": "/ˈfrendli/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thân thiện",
+      "meaningEn": "behaving in a pleasant and kind way",
+      "example": "The new student is quiet but friendly.",
+      "exampleVi": "Bạn học sinh mới ít nói nhưng thân thiện.",
+      "synonyms": ["warm", "nice"]
+    },
+    {
+      "term": "look like",
+      "phonetic": "/ˈlʊk laɪk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "trông giống",
+      "meaningEn": "to be similar in appearance to someone",
+      "example": "People say I look like my mother.",
+      "exampleVi": "Mọi người nói tôi trông giống mẹ.",
+      "synonyms": ["resemble"]
+    },
+    {
+      "term": "love",
+      "phonetic": "/lʌv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "yêu, thương, rất thích",
+      "meaningEn": "to have very strong warm feelings for someone",
+      "example": "I love my grandparents very much.",
+      "exampleVi": "Tôi rất yêu ông bà của mình.",
+      "synonyms": ["adore", "care for"]
+    },
+    {
+      "term": "together",
+      "phonetic": "/təˈɡeðə(r)/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "cùng nhau",
+      "meaningEn": "with each other",
+      "example": "We always have dinner together at weekends.",
+      "exampleVi": "Cuối tuần, cả nhà tôi luôn ăn tối cùng nhau.",
+      "synonyms": ["jointly"]
+    }
+  ]
+}

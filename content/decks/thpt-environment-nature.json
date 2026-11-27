@@ -1,0 +1,211 @@
+{
+  "slug": "thpt-environment-nature",
+  "title": "THPT: Môi trường & thiên nhiên",
+  "description": "Từ vựng về ô nhiễm, biến đổi khí hậu, động vật hoang dã và bảo vệ môi trường cho kỳ thi THPT Quốc gia.",
+  "category": "THPT",
+  "level": "Lớp 11",
+  "topic": "Thiên nhiên",
+  "emoji": "🌿",
+  "words": [
+    {
+      "term": "endangered",
+      "phonetic": "/ɪnˈdeɪndʒəd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có nguy cơ tuyệt chủng",
+      "meaningEn": "at risk of disappearing completely",
+      "example": "The government has created a park to protect endangered animals.",
+      "exampleVi": "Chính phủ đã lập một khu bảo tồn để bảo vệ các loài động vật có nguy cơ tuyệt chủng.",
+      "synonyms": ["threatened"]
+    },
+    {
+      "term": "pollution",
+      "phonetic": "/pəˈluːʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự ô nhiễm",
+      "meaningEn": "harmful substances in the air, water or soil",
+      "example": "Air pollution in big cities is getting worse every winter.",
+      "exampleVi": "Ô nhiễm không khí ở các thành phố lớn ngày càng tệ hơn vào mỗi mùa đông.",
+      "synonyms": ["contamination"]
+    },
+    {
+      "term": "pollute",
+      "phonetic": "/pəˈluːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm ô nhiễm",
+      "meaningEn": "to make air, water or land dirty and harmful",
+      "example": "Factories should not be allowed to pollute the river.",
+      "exampleVi": "Không nên để các nhà máy làm ô nhiễm dòng sông.",
+      "synonyms": ["contaminate", "poison"]
+    },
+    {
+      "term": "climate change",
+      "phonetic": "/ˈklaɪmət tʃeɪndʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biến đổi khí hậu",
+      "meaningEn": "long-term changes in the Earth's weather patterns",
+      "example": "Climate change is causing more floods in the Mekong Delta.",
+      "exampleVi": "Biến đổi khí hậu đang gây ra nhiều trận lũ hơn ở đồng bằng sông Cửu Long.",
+      "synonyms": ["global warming"]
+    },
+    {
+      "term": "habitat",
+      "phonetic": "/ˈhæbɪtæt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "môi trường sống",
+      "meaningEn": "the natural home of an animal or plant",
+      "example": "Cutting down forests destroys the habitat of many birds.",
+      "exampleVi": "Việc chặt phá rừng huỷ hoại môi trường sống của nhiều loài chim.",
+      "synonyms": ["home", "environment"]
+    },
+    {
+      "term": "wildlife",
+      "phonetic": "/ˈwaɪldlaɪf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "động vật hoang dã, đời sống hoang dã",
+      "meaningEn": "animals and plants living in natural conditions",
+      "example": "The national park is home to a rich variety of wildlife.",
+      "exampleVi": "Vườn quốc gia là nơi sinh sống của rất nhiều loài động vật hoang dã.",
+      "synonyms": ["fauna", "nature"]
+    },
+    {
+      "term": "extinct",
+      "phonetic": "/ɪkˈstɪŋkt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tuyệt chủng",
+      "meaningEn": "no longer existing anywhere",
+      "example": "Some species may become extinct if we do not act now.",
+      "exampleVi": "Một số loài có thể bị tuyệt chủng nếu chúng ta không hành động ngay.",
+      "synonyms": ["vanished", "lost"]
+    },
+    {
+      "term": "deforestation",
+      "phonetic": "/diːˌfɒrɪˈsteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nạn phá rừng",
+      "meaningEn": "the cutting down of trees over a large area",
+      "example": "Deforestation makes landslides more likely in the rainy season.",
+      "exampleVi": "Nạn phá rừng khiến sạt lở đất dễ xảy ra hơn vào mùa mưa.",
+      "synonyms": ["logging", "clearing"]
+    },
+    {
+      "term": "conservation",
+      "phonetic": "/ˌkɒnsəˈveɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bảo tồn",
+      "meaningEn": "the protection of nature and natural resources",
+      "example": "The project focuses on the conservation of sea turtles.",
+      "exampleVi": "Dự án tập trung vào việc bảo tồn rùa biển.",
+      "synonyms": ["protection", "preservation"]
+    },
+    {
+      "term": "recycle",
+      "phonetic": "/ˌriːˈsaɪkl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tái chế",
+      "meaningEn": "to treat used materials so they can be used again",
+      "example": "Our school recycles plastic bottles and old paper.",
+      "exampleVi": "Trường chúng tôi tái chế chai nhựa và giấy cũ.",
+      "synonyms": ["reuse", "reprocess"]
+    },
+    {
+      "term": "renewable",
+      "phonetic": "/rɪˈnjuːəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có thể tái tạo",
+      "meaningEn": "able to be replaced naturally and used again",
+      "example": "Solar and wind power are renewable sources of energy.",
+      "exampleVi": "Năng lượng mặt trời và gió là các nguồn năng lượng tái tạo.",
+      "synonyms": ["sustainable"]
+    },
+    {
+      "term": "carbon footprint",
+      "phonetic": "/ˌkɑːbən ˈfʊtprɪnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lượng khí thải carbon (do một người, tổ chức tạo ra)",
+      "meaningEn": "the amount of carbon dioxide a person or activity produces",
+      "example": "Cycling to school is an easy way to reduce your carbon footprint.",
+      "exampleVi": "Đạp xe đến trường là cách đơn giản để giảm lượng khí thải carbon của bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "emission",
+      "phonetic": "/iˈmɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khí thải, sự thải ra",
+      "meaningEn": "gas or other substance sent into the air",
+      "example": "Electric buses can cut emissions in crowded city centres.",
+      "exampleVi": "Xe buýt điện có thể cắt giảm khí thải ở những trung tâm thành phố đông đúc.",
+      "synonyms": ["discharge", "release"]
+    },
+    {
+      "term": "drought",
+      "phonetic": "/draʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hạn hán",
+      "meaningEn": "a long period with little or no rain",
+      "example": "The long drought left many rice fields dry and cracked.",
+      "exampleVi": "Đợt hạn hán kéo dài khiến nhiều cánh đồng lúa khô nứt.",
+      "synonyms": ["dry spell"]
+    },
+    {
+      "term": "natural disaster",
+      "phonetic": "/ˌnætʃrəl dɪˈzɑːstə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thiên tai",
+      "meaningEn": "a sudden event in nature that causes great damage",
+      "example": "Storms are the most common natural disaster in central Vietnam.",
+      "exampleVi": "Bão là loại thiên tai phổ biến nhất ở miền Trung Việt Nam.",
+      "synonyms": ["catastrophe"]
+    },
+    {
+      "term": "ecosystem",
+      "phonetic": "/ˈiːkəʊsɪstəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hệ sinh thái",
+      "meaningEn": "all the living things in an area and how they affect each other",
+      "example": "Plastic waste is damaging the ocean ecosystem.",
+      "exampleVi": "Rác thải nhựa đang gây hại cho hệ sinh thái đại dương.",
+      "synonyms": ["environment"]
+    },
+    {
+      "term": "biodiversity",
+      "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đa dạng sinh học",
+      "meaningEn": "the variety of plants and animals in a place",
+      "example": "Coral reefs have some of the highest biodiversity on Earth.",
+      "exampleVi": "Các rạn san hô là một trong những nơi có đa dạng sinh học cao nhất Trái Đất.",
+      "synonyms": []
+    },
+    {
+      "term": "environmentally friendly",
+      "phonetic": "/ɪnˌvaɪrənˌmentəli ˈfrendli/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thân thiện với môi trường",
+      "meaningEn": "not harmful to the natural world",
+      "example": "Paper straws are more environmentally friendly than plastic ones.",
+      "exampleVi": "Ống hút giấy thân thiện với môi trường hơn ống hút nhựa.",
+      "synonyms": ["eco-friendly", "green"]
+    },
+    {
+      "term": "cut down",
+      "phonetic": "/kʌt ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chặt (cây), cắt giảm",
+      "meaningEn": "to make a tree fall by cutting it; to reduce",
+      "example": "Local people are not allowed to cut down trees in this forest.",
+      "exampleVi": "Người dân địa phương không được phép chặt cây trong khu rừng này.",
+      "synonyms": ["fell", "reduce"]
+    },
+    {
+      "term": "sustainable",
+      "phonetic": "/səˈsteɪnəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bền vững",
+      "meaningEn": "able to continue without harming the environment",
+      "example": "Farmers are learning more sustainable ways to grow rice.",
+      "exampleVi": "Nông dân đang học những cách trồng lúa bền vững hơn.",
+      "synonyms": ["eco-friendly", "renewable"]
+    }
+  ]
+}

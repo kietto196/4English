@@ -1,0 +1,270 @@
+{
+  "slug": "toeic-marketing",
+  "title": "TOEIC: Marketing & bán hàng",
+  "description": "Từ vựng về quảng cáo, chiến dịch, khách hàng, giá cả và doanh số thường gặp trong phần đọc TOEIC.",
+  "category": "TOEIC",
+  "level": "TOEIC 600",
+  "topic": "Marketing",
+  "emoji": "📣",
+  "words": [
+    {
+      "term": "advertise",
+      "phonetic": "/ˈædvətaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quảng cáo",
+      "meaningEn": "to tell the public about a product or service to encourage people to buy it",
+      "example": "The company advertises its new smartphones on social media and television.",
+      "exampleVi": "Công ty quảng cáo dòng điện thoại mới trên mạng xã hội và truyền hình.",
+      "synonyms": [
+        "promote",
+        "publicise"
+      ]
+    },
+    {
+      "term": "campaign",
+      "phonetic": "/kæmˈpeɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chiến dịch",
+      "meaningEn": "a planned series of activities to achieve a goal",
+      "example": "Our summer advertising campaign increased online sales by twenty percent.",
+      "exampleVi": "Chiến dịch quảng cáo mùa hè đã giúp doanh số trực tuyến tăng hai mươi phần trăm.",
+      "synonyms": [
+        "drive",
+        "promotion"
+      ]
+    },
+    {
+      "term": "consumer",
+      "phonetic": "/kənˈsjuːmə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người tiêu dùng",
+      "meaningEn": "a person who buys goods or services for their own use",
+      "example": "Young consumers increasingly prefer to shop through mobile apps.",
+      "exampleVi": "Người tiêu dùng trẻ ngày càng thích mua sắm qua ứng dụng di động.",
+      "synonyms": [
+        "customer",
+        "buyer",
+        "shopper"
+      ]
+    },
+    {
+      "term": "survey",
+      "phonetic": "/ˈsɜːveɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc khảo sát",
+      "meaningEn": "a set of questions asked to many people to learn their opinions",
+      "example": "According to our latest survey, most customers want faster delivery.",
+      "exampleVi": "Theo khảo sát mới nhất của chúng tôi, phần lớn khách hàng muốn giao hàng nhanh hơn.",
+      "synonyms": [
+        "poll",
+        "questionnaire"
+      ]
+    },
+    {
+      "term": "launch",
+      "phonetic": "/lɔːntʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ra mắt, tung ra (sản phẩm)",
+      "meaningEn": "to introduce a new product to the public",
+      "example": "The firm will launch its new energy drink in supermarkets next spring.",
+      "exampleVi": "Công ty sẽ tung ra loại nước tăng lực mới tại các siêu thị vào mùa xuân tới.",
+      "synonyms": [
+        "release",
+        "introduce",
+        "roll out"
+      ]
+    },
+    {
+      "term": "competitor",
+      "phonetic": "/kəmˈpetɪtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đối thủ cạnh tranh",
+      "meaningEn": "a company that sells similar products to another",
+      "example": "Our prices are lower than those of our main competitors.",
+      "exampleVi": "Giá của chúng tôi thấp hơn giá của các đối thủ cạnh tranh chính.",
+      "synonyms": [
+        "rival",
+        "opponent"
+      ]
+    },
+    {
+      "term": "discount",
+      "phonetic": "/ˈdɪskaʊnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự giảm giá, chiết khấu",
+      "meaningEn": "an amount taken off the usual price",
+      "example": "Members receive a fifteen percent discount on all items this weekend.",
+      "exampleVi": "Hội viên được giảm giá mười lăm phần trăm cho mọi mặt hàng vào cuối tuần này.",
+      "synonyms": [
+        "price cut",
+        "reduction"
+      ]
+    },
+    {
+      "term": "slogan",
+      "phonetic": "/ˈsləʊɡən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khẩu hiệu (quảng cáo)",
+      "meaningEn": "a short, memorable phrase used in advertising",
+      "example": "The agency created a catchy slogan for our new line of sports drinks.",
+      "exampleVi": "Công ty quảng cáo đã sáng tạo một khẩu hiệu dễ nhớ cho dòng nước uống thể thao mới của chúng tôi.",
+      "synonyms": [
+        "tagline",
+        "motto"
+      ]
+    },
+    {
+      "term": "target",
+      "phonetic": "/ˈtɑːɡɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhắm đến, hướng tới (đối tượng)",
+      "meaningEn": "to aim a product or message at a particular group",
+      "example": "This advertisement targets university students who live away from home.",
+      "exampleVi": "Mẫu quảng cáo này nhắm đến sinh viên đại học sống xa nhà.",
+      "synonyms": [
+        "aim at",
+        "focus on"
+      ]
+    },
+    {
+      "term": "brand",
+      "phonetic": "/brænd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thương hiệu, nhãn hiệu",
+      "meaningEn": "a name or symbol that identifies a company's products",
+      "example": "Building a strong brand takes years of consistent quality and service.",
+      "exampleVi": "Xây dựng một thương hiệu mạnh cần nhiều năm duy trì chất lượng và dịch vụ ổn định.",
+      "synonyms": [
+        "label",
+        "trademark"
+      ]
+    },
+    {
+      "term": "merchandise",
+      "phonetic": "/ˈmɜːtʃəndaɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hàng hoá",
+      "meaningEn": "goods that are bought and sold",
+      "example": "Damaged merchandise can be returned within thirty days with a receipt.",
+      "exampleVi": "Hàng hoá bị hư hỏng có thể được trả lại trong vòng ba mươi ngày kèm hoá đơn.",
+      "synonyms": [
+        "goods",
+        "products",
+        "stock"
+      ]
+    },
+    {
+      "term": "affordable",
+      "phonetic": "/əˈfɔːdəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "giá cả phải chăng",
+      "meaningEn": "cheap enough for most people to buy",
+      "example": "The new model is designed to be affordable for first-time buyers.",
+      "exampleVi": "Mẫu mới được thiết kế với giá phải chăng cho những người lần đầu mua.",
+      "synonyms": [
+        "inexpensive",
+        "reasonable",
+        "budget"
+      ]
+    },
+    {
+      "term": "retailer",
+      "phonetic": "/ˈriːteɪlə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà bán lẻ",
+      "meaningEn": "a business that sells goods directly to the public",
+      "example": "Several large retailers have agreed to stock our organic snacks.",
+      "exampleVi": "Một số nhà bán lẻ lớn đã đồng ý bày bán đồ ăn vặt hữu cơ của chúng tôi.",
+      "synonyms": [
+        "seller",
+        "store"
+      ]
+    },
+    {
+      "term": "persuade",
+      "phonetic": "/pəˈsweɪd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thuyết phục",
+      "meaningEn": "to make someone agree to do something by giving reasons",
+      "example": "Good packaging can persuade shoppers to try an unfamiliar product.",
+      "exampleVi": "Bao bì đẹp có thể thuyết phục người mua dùng thử một sản phẩm lạ.",
+      "synonyms": [
+        "convince",
+        "influence"
+      ]
+    },
+    {
+      "term": "innovative",
+      "phonetic": "/ˈɪnəvətɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đổi mới, sáng tạo",
+      "meaningEn": "using new methods or ideas",
+      "example": "The agency is known for its innovative approach to online advertising.",
+      "exampleVi": "Công ty quảng cáo này nổi tiếng với cách tiếp cận sáng tạo trong quảng cáo trực tuyến.",
+      "synonyms": [
+        "creative",
+        "original",
+        "inventive"
+      ]
+    },
+    {
+      "term": "demand",
+      "phonetic": "/dɪˈmɑːnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhu cầu",
+      "meaningEn": "the desire of customers to buy a product",
+      "example": "Demand for electric scooters has grown rapidly in large cities.",
+      "exampleVi": "Nhu cầu về xe máy điện đã tăng nhanh ở các thành phố lớn.",
+      "synonyms": [
+        "need",
+        "market"
+      ]
+    },
+    {
+      "term": "exclusively",
+      "phonetic": "/ɪkˈskluːsɪvli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "độc quyền, chỉ riêng",
+      "meaningEn": "only for one person, group or place",
+      "example": "The limited edition shoes are sold exclusively on our website.",
+      "exampleVi": "Mẫu giày phiên bản giới hạn chỉ được bán độc quyền trên trang web của chúng tôi.",
+      "synonyms": [
+        "only",
+        "solely"
+      ]
+    },
+    {
+      "term": "promotional",
+      "phonetic": "/prəˈməʊʃənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) khuyến mãi, quảng bá",
+      "meaningEn": "intended to advertise a product or event",
+      "example": "We handed out promotional flyers at the shopping mall last weekend.",
+      "exampleVi": "Cuối tuần trước chúng tôi đã phát tờ rơi quảng cáo tại trung tâm thương mại.",
+      "synonyms": [
+        "advertising",
+        "marketing"
+      ]
+    },
+    {
+      "term": "sell out",
+      "phonetic": "/sel ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bán hết sạch",
+      "meaningEn": "to sell all of a product so that none is left",
+      "example": "Tickets for the product launch event usually sell out within an hour.",
+      "exampleVi": "Vé dự sự kiện ra mắt sản phẩm thường bán hết trong vòng một giờ.",
+      "synonyms": []
+    },
+    {
+      "term": "market share",
+      "phonetic": "/ˌmɑːkɪt ˈʃeə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thị phần",
+      "meaningEn": "the percentage of total sales in a market that a company has",
+      "example": "The company hopes to increase its market share in Southeast Asia this year.",
+      "exampleVi": "Công ty hy vọng tăng thị phần tại Đông Nam Á trong năm nay.",
+      "synonyms": []
+    }
+  ]
+}

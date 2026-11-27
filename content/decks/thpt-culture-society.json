@@ -1,0 +1,211 @@
+{
+  "slug": "thpt-culture-society",
+  "title": "THPT: Văn hoá & xã hội",
+  "description": "Từ vựng về lễ hội, phong tục, di sản và hoạt động tình nguyện thường gặp trong đề thi THPT Quốc gia.",
+  "category": "THPT",
+  "level": "Lớp 10",
+  "topic": "Văn hoá",
+  "emoji": "🎎",
+  "words": [
+    {
+      "term": "festival",
+      "phonetic": "/ˈfestɪvl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lễ hội",
+      "meaningEn": "a special day or period of celebration",
+      "example": "The village holds a boat festival every spring.",
+      "exampleVi": "Ngôi làng tổ chức lễ hội đua thuyền vào mỗi mùa xuân.",
+      "synonyms": ["celebration", "carnival"]
+    },
+    {
+      "term": "tradition",
+      "phonetic": "/trəˈdɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "truyền thống",
+      "meaningEn": "a custom or belief passed down from one generation to the next",
+      "example": "Giving lucky money at Tet is a tradition in my family.",
+      "exampleVi": "Lì xì vào dịp Tết là truyền thống của gia đình tôi.",
+      "synonyms": ["custom", "convention"]
+    },
+    {
+      "term": "custom",
+      "phonetic": "/ˈkʌstəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phong tục, tập quán",
+      "meaningEn": "a usual way of behaving in a society",
+      "example": "It is a local custom to take off your shoes before entering a house.",
+      "exampleVi": "Cởi giày trước khi vào nhà là một phong tục của người dân nơi đây.",
+      "synonyms": ["practice", "habit"]
+    },
+    {
+      "term": "heritage",
+      "phonetic": "/ˈherɪtɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "di sản",
+      "meaningEn": "the history, buildings and traditions of a country that are valued",
+      "example": "Hoi An is a famous example of Vietnam's cultural heritage.",
+      "exampleVi": "Hội An là một ví dụ nổi tiếng về di sản văn hoá của Việt Nam.",
+      "synonyms": ["legacy", "inheritance"]
+    },
+    {
+      "term": "ancestor",
+      "phonetic": "/ˈænsestə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tổ tiên, ông bà xưa",
+      "meaningEn": "a family member who lived a long time ago",
+      "example": "Many Vietnamese families worship their ancestors at home.",
+      "exampleVi": "Nhiều gia đình Việt Nam thờ cúng tổ tiên tại nhà.",
+      "synonyms": ["forefather", "forebear"]
+    },
+    {
+      "term": "worship",
+      "phonetic": "/ˈwɜːʃɪp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thờ cúng, tôn thờ",
+      "meaningEn": "to show respect and love for a god or spirit",
+      "example": "People in this village worship a hero who protected them long ago.",
+      "exampleVi": "Người dân trong làng thờ một vị anh hùng đã bảo vệ họ từ xa xưa.",
+      "synonyms": ["honour", "revere"]
+    },
+    {
+      "term": "ceremony",
+      "phonetic": "/ˈserəməni/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nghi lễ, buổi lễ",
+      "meaningEn": "a formal public event with special actions",
+      "example": "The opening ceremony of the festival started with a drum performance.",
+      "exampleVi": "Lễ khai mạc lễ hội bắt đầu bằng một màn biểu diễn trống.",
+      "synonyms": ["ritual", "rite"]
+    },
+    {
+      "term": "preserve",
+      "phonetic": "/prɪˈzɜːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bảo tồn, gìn giữ",
+      "meaningEn": "to keep something in its original state",
+      "example": "Young people should help preserve traditional music.",
+      "exampleVi": "Giới trẻ nên chung tay gìn giữ âm nhạc truyền thống.",
+      "synonyms": ["protect", "conserve", "maintain"]
+    },
+    {
+      "term": "diversity",
+      "phonetic": "/daɪˈvɜːsəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đa dạng",
+      "meaningEn": "the state of including many different types of people or things",
+      "example": "Vietnam is proud of the diversity of its ethnic groups.",
+      "exampleVi": "Việt Nam tự hào về sự đa dạng của các dân tộc.",
+      "synonyms": ["variety", "range"]
+    },
+    {
+      "term": "identity",
+      "phonetic": "/aɪˈdentəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản sắc, danh tính",
+      "meaningEn": "the qualities that make a person or group different from others",
+      "example": "Language plays an important role in national identity.",
+      "exampleVi": "Ngôn ngữ đóng vai trò quan trọng trong bản sắc dân tộc.",
+      "synonyms": ["character", "individuality"]
+    },
+    {
+      "term": "volunteer",
+      "phonetic": "/ˌvɒlənˈtɪə(r)/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tình nguyện, xung phong",
+      "meaningEn": "to offer to do something without being paid",
+      "example": "My sister volunteers at a children's hospital every weekend.",
+      "exampleVi": "Chị gái tôi làm tình nguyện ở bệnh viện nhi vào mỗi cuối tuần.",
+      "synonyms": ["offer"]
+    },
+    {
+      "term": "charity",
+      "phonetic": "/ˈtʃærəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tổ chức từ thiện, lòng từ thiện",
+      "meaningEn": "an organisation that collects money to help people in need",
+      "example": "Our class raised money for a charity that builds schools.",
+      "exampleVi": "Lớp chúng tôi quyên góp tiền cho một tổ chức từ thiện chuyên xây trường học.",
+      "synonyms": ["foundation"]
+    },
+    {
+      "term": "donate",
+      "phonetic": "/dəʊˈneɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quyên góp, hiến tặng",
+      "meaningEn": "to give money or goods to help others",
+      "example": "Students donated books and warm clothes to the mountain school.",
+      "exampleVi": "Học sinh đã quyên góp sách và áo ấm cho ngôi trường vùng cao.",
+      "synonyms": ["contribute", "give"]
+    },
+    {
+      "term": "community",
+      "phonetic": "/kəˈmjuːnəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cộng đồng",
+      "meaningEn": "the people who live in the same area or share interests",
+      "example": "The new library has become a meeting place for the whole community.",
+      "exampleVi": "Thư viện mới đã trở thành nơi gặp gỡ của cả cộng đồng.",
+      "synonyms": ["society", "neighbourhood"]
+    },
+    {
+      "term": "disadvantaged",
+      "phonetic": "/ˌdɪsədˈvɑːntɪdʒd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thiệt thòi, có hoàn cảnh khó khăn",
+      "meaningEn": "having less money and fewer chances than others",
+      "example": "The club teaches English to disadvantaged children for free.",
+      "exampleVi": "Câu lạc bộ dạy tiếng Anh miễn phí cho trẻ em có hoàn cảnh khó khăn.",
+      "synonyms": ["underprivileged", "poor"]
+    },
+    {
+      "term": "generation gap",
+      "phonetic": "/ˌdʒenəˈreɪʃn ɡæp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoảng cách thế hệ",
+      "meaningEn": "the difference in ideas between young and older people",
+      "example": "Talking openly can help families reduce the generation gap.",
+      "exampleVi": "Trò chuyện cởi mở có thể giúp các gia đình thu hẹp khoảng cách thế hệ.",
+      "synonyms": []
+    },
+    {
+      "term": "extended family",
+      "phonetic": "/ɪkˌstendɪd ˈfæməli/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gia đình nhiều thế hệ, đại gia đình",
+      "meaningEn": "a family that includes grandparents, aunts, uncles and cousins",
+      "example": "I grew up in an extended family with my grandparents and cousins.",
+      "exampleVi": "Tôi lớn lên trong một đại gia đình có cả ông bà và anh chị em họ.",
+      "synonyms": []
+    },
+    {
+      "term": "respectful",
+      "phonetic": "/rɪˈspektfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lễ phép, tôn trọng",
+      "meaningEn": "showing politeness and respect to others",
+      "example": "Children are taught to be respectful to older people.",
+      "exampleVi": "Trẻ em được dạy phải lễ phép với người lớn tuổi.",
+      "synonyms": ["polite", "courteous"]
+    },
+    {
+      "term": "take part in",
+      "phonetic": "/teɪk ˈpɑːt ɪn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tham gia",
+      "meaningEn": "to join an activity or event",
+      "example": "Thousands of visitors take part in the lantern festival each year.",
+      "exampleVi": "Hằng năm có hàng nghìn du khách tham gia lễ hội đèn lồng.",
+      "synonyms": ["participate in", "join"]
+    },
+    {
+      "term": "traditionally",
+      "phonetic": "/trəˈdɪʃənəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "theo truyền thống",
+      "meaningEn": "according to old customs",
+      "example": "Traditionally, families make banh chung together before Tet.",
+      "exampleVi": "Theo truyền thống, các gia đình cùng nhau gói bánh chưng trước Tết.",
+      "synonyms": ["customarily", "conventionally"]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "slug": "ielts-general-everyday",
+  "title": "IELTS General: Đời sống & công việc",
+  "description": "Từ vựng về thuê nhà, dịch vụ hằng ngày và thư từ công việc, rất hữu ích cho IELTS General Writing Task 1 và Listening.",
+  "category": "IELTS_GENERAL",
+  "level": "IELTS General",
+  "topic": "Đời sống",
+  "emoji": "🏠",
+  "words": [
+    {
+      "term": "landlord",
+      "phonetic": "/ˈlændlɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chủ nhà (cho thuê)",
+      "meaningEn": "a person who rents out a house, flat or room",
+      "example": "I wrote to my landlord to ask him to repair the broken heater.",
+      "exampleVi": "Tôi đã viết thư cho chủ nhà nhờ ông ấy sửa máy sưởi bị hỏng.",
+      "synonyms": [
+        "property owner",
+        "lessor"
+      ]
+    },
+    {
+      "term": "tenant",
+      "phonetic": "/ˈtenənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người thuê nhà",
+      "meaningEn": "a person who pays rent to live in a property",
+      "example": "The previous tenants left the flat clean and in good condition.",
+      "exampleVi": "Những người thuê trước đã để lại căn hộ sạch sẽ và còn tốt.",
+      "synonyms": [
+        "renter",
+        "occupant"
+      ]
+    },
+    {
+      "term": "deposit",
+      "phonetic": "/dɪˈpɒzɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền đặt cọc",
+      "meaningEn": "money paid in advance that is returned if nothing is damaged",
+      "example": "You will get your deposit back when you move out, provided nothing is damaged.",
+      "exampleVi": "Bạn sẽ được trả lại tiền cọc khi chuyển đi, miễn là không có gì bị hư hỏng.",
+      "synonyms": [
+        "down payment",
+        "security"
+      ]
+    },
+    {
+      "term": "lease",
+      "phonetic": "/liːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hợp đồng thuê",
+      "meaningEn": "a legal agreement to rent a property for a fixed period",
+      "example": "We signed a twelve-month lease on a small flat near the station.",
+      "exampleVi": "Chúng tôi đã ký hợp đồng thuê mười hai tháng cho một căn hộ nhỏ gần nhà ga.",
+      "synonyms": [
+        "rental agreement",
+        "tenancy"
+      ]
+    },
+    {
+      "term": "utility",
+      "phonetic": "/juːˈtɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dịch vụ tiện ích (điện, nước, ga)",
+      "meaningEn": "a basic service such as electricity, gas or water",
+      "example": "The rent is six hundred pounds a month, and utilities are included.",
+      "exampleVi": "Tiền thuê là sáu trăm bảng một tháng, đã bao gồm điện nước.",
+      "synonyms": [
+        "service",
+        "bill"
+      ]
+    },
+    {
+      "term": "furnished",
+      "phonetic": "/ˈfɜːnɪʃt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có sẵn đồ đạc",
+      "meaningEn": "already containing furniture",
+      "example": "As a student, I preferred a furnished room so I didn't need to buy a bed.",
+      "exampleVi": "Là sinh viên, tôi thích phòng có sẵn đồ đạc để không phải mua giường.",
+      "synonyms": [
+        "fitted out",
+        "equipped"
+      ]
+    },
+    {
+      "term": "maintenance",
+      "phonetic": "/ˈmeɪntənəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bảo trì, bảo dưỡng",
+      "meaningEn": "the work of keeping a building or machine in good condition",
+      "example": "Please contact the maintenance team if the lift stops working again.",
+      "exampleVi": "Vui lòng liên hệ đội bảo trì nếu thang máy lại ngừng hoạt động.",
+      "synonyms": [
+        "upkeep",
+        "repair"
+      ]
+    },
+    {
+      "term": "move in",
+      "phonetic": "/ˌmuːv ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "dọn vào ở",
+      "meaningEn": "to start living in a new home",
+      "example": "We are planning to move in at the beginning of next month.",
+      "exampleVi": "Chúng tôi dự định dọn vào ở vào đầu tháng tới.",
+      "synonyms": [
+        "settle in"
+      ]
+    },
+    {
+      "term": "complaint",
+      "phonetic": "/kəmˈpleɪnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời phàn nàn, đơn khiếu nại",
+      "meaningEn": "a statement saying that something is wrong or not satisfactory",
+      "example": "I am writing to make a complaint about the noise from the restaurant downstairs.",
+      "exampleVi": "Tôi viết thư này để khiếu nại về tiếng ồn từ nhà hàng ở tầng dưới.",
+      "synonyms": [
+        "grievance",
+        "objection"
+      ]
+    },
+    {
+      "term": "refund",
+      "phonetic": "/ˈriːfʌnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền hoàn lại",
+      "meaningEn": "money that is given back to a customer",
+      "example": "The shop offered me a full refund because the jacket was torn.",
+      "exampleVi": "Cửa hàng đã hoàn lại toàn bộ tiền cho tôi vì chiếc áo khoác bị rách.",
+      "synonyms": [
+        "reimbursement",
+        "repayment"
+      ]
+    },
+    {
+      "term": "faulty",
+      "phonetic": "/ˈfɔːlti/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bị lỗi, hỏng",
+      "meaningEn": "not working properly",
+      "example": "The washing machine I bought last week turned out to be faulty.",
+      "exampleVi": "Chiếc máy giặt tôi mua tuần trước hoá ra bị lỗi.",
+      "synonyms": [
+        "defective",
+        "broken"
+      ]
+    },
+    {
+      "term": "reference",
+      "phonetic": "/ˈrefrəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thư giới thiệu, người tiến cử",
+      "meaningEn": "a letter describing someone's character and ability, used when applying for a job",
+      "example": "My former manager agreed to write me a reference for the new job.",
+      "exampleVi": "Quản lý cũ của tôi đồng ý viết thư giới thiệu cho công việc mới của tôi.",
+      "synonyms": [
+        "recommendation",
+        "testimonial"
+      ]
+    },
+    {
+      "term": "estate agent",
+      "phonetic": "/ɪˈsteɪt eɪdʒənt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "người môi giới nhà đất",
+      "meaningEn": "a person or company that arranges the renting or selling of homes",
+      "example": "The estate agent showed us three flats in the same building.",
+      "exampleVi": "Người môi giới nhà đất đã dẫn chúng tôi xem ba căn hộ trong cùng một toà nhà.",
+      "synonyms": [
+        "letting agent",
+        "realtor"
+      ]
+    },
+    {
+      "term": "shift",
+      "phonetic": "/ʃɪft/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ca làm việc",
+      "meaningEn": "a period of time worked by a group of employees",
+      "example": "Nurses at the hospital often work twelve-hour night shifts.",
+      "exampleVi": "Y tá ở bệnh viện thường làm ca đêm kéo dài mười hai tiếng.",
+      "synonyms": [
+        "work period",
+        "rota"
+      ]
+    },
+    {
+      "term": "notice",
+      "phonetic": "/ˈnəʊtɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thông báo trước (nghỉ việc, chuyển nhà)",
+      "meaningEn": "a formal warning that you intend to end an agreement, such as a job or tenancy",
+      "example": "Tenants must give one month's notice before they leave the flat.",
+      "exampleVi": "Người thuê phải báo trước một tháng trước khi rời căn hộ.",
+      "synonyms": [
+        "warning",
+        "notification"
+      ]
+    },
+    {
+      "term": "apologise",
+      "phonetic": "/əˈpɒlədʒaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xin lỗi",
+      "meaningEn": "to say that you are sorry for something",
+      "example": "I must apologise for missing the meeting on Monday morning.",
+      "exampleVi": "Tôi phải xin lỗi vì đã vắng mặt trong cuộc họp sáng thứ Hai.",
+      "synonyms": [
+        "say sorry"
+      ]
+    },
+    {
+      "term": "inconvenience",
+      "phonetic": "/ˌɪnkənˈviːniəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bất tiện, phiền phức",
+      "meaningEn": "trouble or difficulty caused to someone",
+      "example": "We are sorry for any inconvenience caused by the water being turned off.",
+      "exampleVi": "Chúng tôi xin lỗi vì mọi bất tiện do việc cắt nước gây ra.",
+      "synonyms": [
+        "trouble",
+        "disruption",
+        "bother"
+      ]
+    },
+    {
+      "term": "sincerely",
+      "phonetic": "/sɪnˈsɪəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "chân thành; (Yours sincerely) trân trọng",
+      "meaningEn": "in an honest and genuine way; used to end a formal letter",
+      "example": "I sincerely hope that this problem can be solved as soon as possible.",
+      "exampleVi": "Tôi chân thành mong rằng vấn đề này có thể được giải quyết càng sớm càng tốt.",
+      "synonyms": [
+        "genuinely",
+        "truly"
+      ]
+    },
+    {
+      "term": "sort out",
+      "phonetic": "/ˌsɔːt ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "giải quyết, thu xếp",
+      "meaningEn": "to deal with a problem successfully",
+      "example": "Could you please sort out the problem with my internet connection this week?",
+      "exampleVi": "Anh có thể giải quyết sự cố kết nối mạng của tôi trong tuần này được không?",
+      "synonyms": [
+        "resolve",
+        "fix",
+        "deal with"
+      ]
+    },
+    {
+      "term": "get in touch",
+      "phonetic": "/ˌɡet ɪn ˈtʌtʃ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "liên lạc, liên hệ",
+      "meaningEn": "to contact someone by phone, email or letter",
+      "example": "If you have any questions, please get in touch with our customer service team.",
+      "exampleVi": "Nếu có bất kỳ câu hỏi nào, vui lòng liên hệ với đội chăm sóc khách hàng của chúng tôi.",
+      "synonyms": [
+        "contact",
+        "reach out"
+      ]
+    }
+  ]
+}

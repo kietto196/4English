@@ -1,0 +1,269 @@
+{
+  "slug": "ielts-technology",
+  "title": "IELTS: Công nghệ",
+  "description": "Từ vựng chủ đề công nghệ, trí tuệ nhân tạo và đời sống số, thường gặp trong IELTS Speaking và Writing band 6.5.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 6.5",
+  "topic": "Công nghệ",
+  "emoji": "💻",
+  "words": [
+    {
+      "term": "innovation",
+      "phonetic": "/ˌɪnəˈveɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đổi mới, sáng kiến",
+      "meaningEn": "a new idea, method or invention",
+      "example": "Constant innovation is what keeps technology companies ahead of their competitors.",
+      "exampleVi": "Đổi mới liên tục là điều giúp các công ty công nghệ đi trước đối thủ.",
+      "synonyms": [
+        "invention",
+        "novelty"
+      ]
+    },
+    {
+      "term": "automation",
+      "phonetic": "/ˌɔːtəˈmeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tự động hoá",
+      "meaningEn": "the use of machines or computers to do work previously done by people",
+      "example": "Automation has replaced many repetitive jobs in car factories.",
+      "exampleVi": "Tự động hoá đã thay thế nhiều công việc lặp đi lặp lại trong các nhà máy ô tô.",
+      "synonyms": [
+        "mechanisation"
+      ]
+    },
+    {
+      "term": "obsolete",
+      "phonetic": "/ˈɒbsəliːt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lỗi thời, không còn được dùng",
+      "meaningEn": "no longer used because something newer has replaced it",
+      "example": "Fax machines became almost obsolete once email spread to every office.",
+      "exampleVi": "Máy fax gần như trở nên lỗi thời khi email phổ biến ở mọi văn phòng.",
+      "synonyms": [
+        "outdated",
+        "outmoded"
+      ]
+    },
+    {
+      "term": "cutting-edge",
+      "phonetic": "/ˌkʌtɪŋ ˈedʒ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tân tiến nhất, tiên tiến",
+      "meaningEn": "the most modern and advanced",
+      "example": "The hospital has invested in cutting-edge equipment for cancer diagnosis.",
+      "exampleVi": "Bệnh viện đã đầu tư vào thiết bị tân tiến nhất để chẩn đoán ung thư.",
+      "synonyms": [
+        "state-of-the-art",
+        "advanced"
+      ]
+    },
+    {
+      "term": "encryption",
+      "phonetic": "/ɪnˈkrɪpʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự mã hoá (dữ liệu)",
+      "meaningEn": "the process of turning information into a secret code to protect it",
+      "example": "Strong encryption prevents hackers from reading your private messages.",
+      "exampleVi": "Mã hoá mạnh ngăn tin tặc đọc được tin nhắn riêng tư của bạn.",
+      "synonyms": [
+        "encoding",
+        "coding"
+      ]
+    },
+    {
+      "term": "digitise",
+      "phonetic": "/ˈdɪdʒɪtaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "số hoá",
+      "meaningEn": "to convert information into a digital form",
+      "example": "The national library is digitising thousands of old newspapers for online readers.",
+      "exampleVi": "Thư viện quốc gia đang số hoá hàng nghìn tờ báo cũ cho độc giả trực tuyến.",
+      "synonyms": [
+        "computerise"
+      ]
+    },
+    {
+      "term": "surveillance",
+      "phonetic": "/səˈveɪləns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự giám sát, theo dõi",
+      "meaningEn": "the careful watching of people, often by cameras or authorities",
+      "example": "Some citizens worry that surveillance cameras on every street invade their privacy.",
+      "exampleVi": "Một số người dân lo rằng camera giám sát trên mọi con phố xâm phạm quyền riêng tư của họ.",
+      "synonyms": [
+        "monitoring",
+        "observation"
+      ]
+    },
+    {
+      "term": "privacy",
+      "phonetic": "/ˈprɪvəsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự riêng tư, quyền riêng tư",
+      "meaningEn": "the state of being free from public attention or having personal data protected",
+      "example": "Users should read the settings carefully to protect their privacy on social media.",
+      "exampleVi": "Người dùng nên đọc kỹ phần cài đặt để bảo vệ quyền riêng tư trên mạng xã hội.",
+      "synonyms": [
+        "confidentiality",
+        "secrecy"
+      ]
+    },
+    {
+      "term": "addictive",
+      "phonetic": "/əˈdɪktɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "gây nghiện",
+      "meaningEn": "making people unable to stop doing or using something",
+      "example": "Many mobile games are designed to be addictive so that players keep spending money.",
+      "exampleVi": "Nhiều trò chơi di động được thiết kế để gây nghiện nhằm khiến người chơi tiếp tục chi tiền.",
+      "synonyms": [
+        "habit-forming",
+        "compulsive"
+      ]
+    },
+    {
+      "term": "user-friendly",
+      "phonetic": "/ˌjuːzə ˈfrendli/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thân thiện với người dùng, dễ sử dụng",
+      "meaningEn": "easy for people to use or understand",
+      "example": "The banking app is so user-friendly that even my grandparents can use it.",
+      "exampleVi": "Ứng dụng ngân hàng dễ dùng đến mức ngay cả ông bà tôi cũng sử dụng được.",
+      "synonyms": [
+        "intuitive",
+        "easy to use"
+      ]
+    },
+    {
+      "term": "algorithm",
+      "phonetic": "/ˈælɡərɪðəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuật toán",
+      "meaningEn": "a set of rules a computer follows to solve a problem or make a decision",
+      "example": "Social media algorithms decide which posts appear at the top of your feed.",
+      "exampleVi": "Thuật toán của mạng xã hội quyết định bài đăng nào xuất hiện đầu bảng tin của bạn.",
+      "synonyms": [
+        "procedure",
+        "formula"
+      ]
+    },
+    {
+      "term": "cybercrime",
+      "phonetic": "/ˈsaɪbəkraɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tội phạm mạng",
+      "meaningEn": "criminal activity carried out using computers or the internet",
+      "example": "Governments are spending more money on fighting cybercrime such as online fraud.",
+      "exampleVi": "Các chính phủ đang chi nhiều tiền hơn để chống tội phạm mạng như lừa đảo trực tuyến.",
+      "synonyms": [
+        "hacking",
+        "online fraud"
+      ]
+    },
+    {
+      "term": "sophisticated",
+      "phonetic": "/səˈfɪstɪkeɪtɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tinh vi, phức tạp",
+      "meaningEn": "advanced and complex in design or function",
+      "example": "Modern smartphones contain sophisticated sensors that track our movement and sleep.",
+      "exampleVi": "Điện thoại thông minh hiện đại chứa những cảm biến tinh vi theo dõi chuyển động và giấc ngủ của chúng ta.",
+      "synonyms": [
+        "advanced",
+        "complex"
+      ]
+    },
+    {
+      "term": "rely on",
+      "phonetic": "/rɪˈlaɪ ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "dựa vào, phụ thuộc vào",
+      "meaningEn": "to depend on someone or something",
+      "example": "Young people rely on their phones for almost everything, from banking to navigation.",
+      "exampleVi": "Giới trẻ dựa vào điện thoại cho gần như mọi việc, từ giao dịch ngân hàng đến tìm đường.",
+      "synonyms": [
+        "depend on",
+        "count on"
+      ]
+    },
+    {
+      "term": "revolutionise",
+      "phonetic": "/ˌrevəˈluːʃənaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cách mạng hoá, thay đổi hoàn toàn",
+      "meaningEn": "to change something completely and fundamentally",
+      "example": "Online learning platforms could revolutionise the way students in rural areas study.",
+      "exampleVi": "Các nền tảng học trực tuyến có thể thay đổi hoàn toàn cách học sinh vùng nông thôn học tập.",
+      "synonyms": [
+        "transform",
+        "overhaul"
+      ]
+    },
+    {
+      "term": "remotely",
+      "phonetic": "/rɪˈməʊtli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "từ xa",
+      "meaningEn": "from a distance, without being physically present",
+      "example": "Since the pandemic, many employees have preferred to work remotely from home.",
+      "exampleVi": "Kể từ đại dịch, nhiều nhân viên thích làm việc từ xa tại nhà hơn.",
+      "synonyms": [
+        "from a distance"
+      ]
+    },
+    {
+      "term": "gadget",
+      "phonetic": "/ˈɡædʒɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thiết bị công nghệ nhỏ, đồ dùng tiện ích",
+      "meaningEn": "a small, clever device or tool",
+      "example": "Teenagers often ask for the latest gadgets as birthday presents.",
+      "exampleVi": "Thanh thiếu niên thường xin những món đồ công nghệ mới nhất làm quà sinh nhật.",
+      "synonyms": [
+        "device",
+        "appliance"
+      ]
+    },
+    {
+      "term": "malfunction",
+      "phonetic": "/mælˈfʌŋkʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự trục trặc, hỏng hóc",
+      "meaningEn": "a failure of a machine or system to work properly",
+      "example": "A software malfunction caused hundreds of flights to be delayed yesterday.",
+      "exampleVi": "Một sự cố phần mềm đã khiến hàng trăm chuyến bay bị hoãn hôm qua.",
+      "synonyms": [
+        "fault",
+        "breakdown",
+        "glitch"
+      ]
+    },
+    {
+      "term": "keep up with",
+      "phonetic": "/ˌkiːp ˈʌp wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "theo kịp, bắt kịp",
+      "meaningEn": "to stay informed or move at the same speed as something",
+      "example": "Older workers sometimes find it hard to keep up with new software.",
+      "exampleVi": "Người lao động lớn tuổi đôi khi thấy khó theo kịp các phần mềm mới.",
+      "synonyms": [
+        "stay abreast of",
+        "keep pace with"
+      ]
+    },
+    {
+      "term": "exponentially",
+      "phonetic": "/ˌekspəˈnenʃəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "theo cấp số nhân, cực kỳ nhanh",
+      "meaningEn": "at a rate that becomes faster and faster",
+      "example": "The amount of data stored online has grown exponentially over the last decade.",
+      "exampleVi": "Lượng dữ liệu lưu trữ trực tuyến đã tăng theo cấp số nhân trong thập kỷ qua.",
+      "synonyms": [
+        "rapidly",
+        "dramatically"
+      ]
+    }
+  ]
+}

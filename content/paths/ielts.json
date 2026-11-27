@@ -1,0 +1,16 @@
+{
+  "slug": "ielts",
+  "title": "Lộ trình IELTS",
+  "exam": "IELTS",
+  "description": "Từ vựng IELTS Academic theo các chủ đề hay gặp, từ band 5.0 đến 8.0+, kèm một chặng IELTS General.",
+  "levelFrom": "5.0",
+  "levelTo": "8.0+",
+  "emoji": "🎓",
+  "order": 2,
+  "stages": [
+    { "title": "Chủ đề quen thuộc", "targetLevel": "IELTS 5.0", "decks": ["ielts-education", "ielts-health"] },
+    { "title": "Chủ đề xã hội", "targetLevel": "IELTS 6.5", "decks": ["ielts-environment", "ielts-technology", "ielts-urban"] },
+    { "title": "Học thuật nâng cao", "targetLevel": "IELTS 8.0+", "decks": ["ielts-academic-advanced"] },
+    { "title": "IELTS General", "targetLevel": "IELTS General", "decks": ["ielts-general-everyday"] }
+  ]
+}

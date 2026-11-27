@@ -1,0 +1,211 @@
+{
+  "slug": "thpt-education-career",
+  "title": "THPT: Học tập & nghề nghiệp",
+  "description": "Từ vựng về đại học, chọn ngành, phỏng vấn xin việc và kỹ năng nghề nghiệp cho kỳ thi THPT Quốc gia.",
+  "category": "THPT",
+  "level": "Lớp 12",
+  "topic": "Nghề nghiệp",
+  "emoji": "🎯",
+  "words": [
+    {
+      "term": "university",
+      "phonetic": "/ˌjuːnɪˈvɜːsəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trường đại học",
+      "meaningEn": "a place where students study for a degree",
+      "example": "My brother is studying engineering at a university in Hanoi.",
+      "exampleVi": "Anh trai tôi đang học ngành kỹ thuật tại một trường đại học ở Hà Nội.",
+      "synonyms": ["college"]
+    },
+    {
+      "term": "degree",
+      "phonetic": "/dɪˈɡriː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bằng cấp (đại học)",
+      "meaningEn": "a qualification given by a university",
+      "example": "She has a degree in economics from a famous university.",
+      "exampleVi": "Cô ấy có bằng kinh tế của một trường đại học danh tiếng.",
+      "synonyms": ["qualification", "diploma"]
+    },
+    {
+      "term": "major",
+      "phonetic": "/ˈmeɪdʒə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyên ngành, ngành học chính",
+      "meaningEn": "the main subject a student studies at university",
+      "example": "Choosing a major is one of the hardest decisions for school leavers.",
+      "exampleVi": "Chọn chuyên ngành là một trong những quyết định khó khăn nhất với học sinh mới ra trường.",
+      "synonyms": ["field", "subject"]
+    },
+    {
+      "term": "entrance exam",
+      "phonetic": "/ˈentrəns ɪɡˌzæm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỳ thi tuyển sinh, kỳ thi đầu vào",
+      "meaningEn": "a test you must pass to join a school or university",
+      "example": "Thousands of students are preparing for the university entrance exam.",
+      "exampleVi": "Hàng nghìn học sinh đang ôn luyện cho kỳ thi tuyển sinh đại học.",
+      "synonyms": ["admission test"]
+    },
+    {
+      "term": "scholarship",
+      "phonetic": "/ˈskɒləʃɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "học bổng",
+      "meaningEn": "money given to a student to help pay for education",
+      "example": "He won a full scholarship to study abroad.",
+      "exampleVi": "Cậu ấy đã giành được học bổng toàn phần để đi du học.",
+      "synonyms": ["grant", "bursary"]
+    },
+    {
+      "term": "vocational",
+      "phonetic": "/vəʊˈkeɪʃənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) dạy nghề, hướng nghiệp",
+      "meaningEn": "teaching the skills needed for a particular job",
+      "example": "Vocational schools train students to become cooks, mechanics and electricians.",
+      "exampleVi": "Các trường dạy nghề đào tạo học sinh trở thành đầu bếp, thợ máy và thợ điện.",
+      "synonyms": ["occupational", "technical"]
+    },
+    {
+      "term": "career",
+      "phonetic": "/kəˈrɪə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nghiệp, nghề nghiệp",
+      "meaningEn": "the jobs a person does during their working life",
+      "example": "She wants to build a career in medicine.",
+      "exampleVi": "Cô ấy muốn xây dựng sự nghiệp trong ngành y.",
+      "synonyms": ["profession", "occupation"]
+    },
+    {
+      "term": "apply for",
+      "phonetic": "/əˈplaɪ fə(r)/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nộp đơn xin, ứng tuyển",
+      "meaningEn": "to make a formal request for a job, place or permission",
+      "example": "I am going to apply for a part-time job this summer.",
+      "exampleVi": "Mùa hè này tôi định nộp đơn xin một công việc bán thời gian.",
+      "synonyms": ["request", "seek"]
+    },
+    {
+      "term": "applicant",
+      "phonetic": "/ˈæplɪkənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người nộp đơn, ứng viên",
+      "meaningEn": "a person who formally asks for a job or a place",
+      "example": "Each applicant must send a CV and a cover letter.",
+      "exampleVi": "Mỗi ứng viên phải gửi một bản sơ yếu lý lịch và một thư xin việc.",
+      "synonyms": ["candidate"]
+    },
+    {
+      "term": "interview",
+      "phonetic": "/ˈɪntəvjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi phỏng vấn",
+      "meaningEn": "a formal meeting where someone is asked questions for a job",
+      "example": "Dress neatly and arrive early for your job interview.",
+      "exampleVi": "Hãy ăn mặc gọn gàng và đến sớm trong buổi phỏng vấn xin việc.",
+      "synonyms": ["meeting"]
+    },
+    {
+      "term": "qualification",
+      "phonetic": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trình độ chuyên môn, bằng cấp",
+      "meaningEn": "an exam result or skill that makes you suitable for a job",
+      "example": "You need a teaching qualification to work in a public school.",
+      "exampleVi": "Bạn cần có bằng sư phạm để làm việc ở trường công lập.",
+      "synonyms": ["certificate", "skill"]
+    },
+    {
+      "term": "experience",
+      "phonetic": "/ɪkˈspɪəriəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kinh nghiệm, trải nghiệm",
+      "meaningEn": "knowledge and skill gained by doing something",
+      "example": "Many companies prefer workers with at least two years of experience.",
+      "exampleVi": "Nhiều công ty ưu tiên người lao động có ít nhất hai năm kinh nghiệm.",
+      "synonyms": ["practice", "background"]
+    },
+    {
+      "term": "employer",
+      "phonetic": "/ɪmˈplɔɪə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người sử dụng lao động, chủ",
+      "meaningEn": "a person or company that pays people to work",
+      "example": "Employers value good communication skills in young workers.",
+      "exampleVi": "Nhà tuyển dụng đánh giá cao kỹ năng giao tiếp tốt ở người lao động trẻ.",
+      "synonyms": ["boss", "company"]
+    },
+    {
+      "term": "salary",
+      "phonetic": "/ˈsæləri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền lương",
+      "meaningEn": "the fixed amount of money paid for a job, usually monthly",
+      "example": "Doctors usually earn a high salary after many years of training.",
+      "exampleVi": "Bác sĩ thường có mức lương cao sau nhiều năm đào tạo.",
+      "synonyms": ["wage", "income", "pay"]
+    },
+    {
+      "term": "graduate",
+      "phonetic": "/ˈɡrædʒueɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tốt nghiệp",
+      "meaningEn": "to complete a course of study and get a degree",
+      "example": "She graduated from university with excellent results.",
+      "exampleVi": "Cô ấy đã tốt nghiệp đại học với kết quả xuất sắc.",
+      "synonyms": ["finish", "complete"]
+    },
+    {
+      "term": "passionate",
+      "phonetic": "/ˈpæʃənət/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đam mê, nhiệt huyết",
+      "meaningEn": "having very strong feelings about something you like",
+      "example": "He is passionate about designing websites and games.",
+      "exampleVi": "Cậu ấy rất đam mê thiết kế trang web và trò chơi.",
+      "synonyms": ["enthusiastic", "keen"]
+    },
+    {
+      "term": "responsible",
+      "phonetic": "/rɪˈspɒnsəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có trách nhiệm, chịu trách nhiệm",
+      "meaningEn": "having the duty to deal with something; reliable",
+      "example": "A manager is responsible for the work of the whole team.",
+      "exampleVi": "Người quản lý chịu trách nhiệm về công việc của cả nhóm.",
+      "synonyms": ["accountable", "reliable"]
+    },
+    {
+      "term": "soft skills",
+      "phonetic": "/ˈsɒft skɪlz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỹ năng mềm",
+      "meaningEn": "personal abilities such as teamwork and communication",
+      "example": "Soft skills like teamwork are as important as good grades.",
+      "exampleVi": "Những kỹ năng mềm như làm việc nhóm cũng quan trọng không kém điểm số cao.",
+      "synonyms": ["people skills"]
+    },
+    {
+      "term": "independently",
+      "phonetic": "/ˌɪndɪˈpendəntli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "một cách độc lập",
+      "meaningEn": "without help from other people",
+      "example": "University students must learn to study independently.",
+      "exampleVi": "Sinh viên đại học phải học cách tự học một cách độc lập.",
+      "synonyms": ["alone", "unaided"]
+    },
+    {
+      "term": "pursue",
+      "phonetic": "/pəˈsjuː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "theo đuổi",
+      "meaningEn": "to try to achieve something over a long time",
+      "example": "After school, I plan to pursue a career in tourism.",
+      "exampleVi": "Sau khi học xong, tôi dự định theo đuổi sự nghiệp trong ngành du lịch.",
+      "synonyms": ["follow", "chase"]
+    }
+  ]
+}

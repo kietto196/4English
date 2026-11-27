@@ -1,0 +1,255 @@
+{
+  "slug": "ielts-education",
+  "title": "IELTS: Giáo dục",
+  "description": "Từ vựng cơ bản về trường học, học tập và bằng cấp, giúp bạn nói và viết về chủ đề giáo dục trong IELTS.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 5.0",
+  "topic": "Giáo dục",
+  "emoji": "🏫",
+  "words": [
+    {
+      "term": "curriculum",
+      "phonetic": "/kəˈrɪkjələm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chương trình giảng dạy",
+      "meaningEn": "the subjects taught in a school or on a course",
+      "example": "Many people believe coding should be part of the school curriculum.",
+      "exampleVi": "Nhiều người cho rằng lập trình nên có trong chương trình học ở trường.",
+      "synonyms": [
+        "syllabus",
+        "programme"
+      ]
+    },
+    {
+      "term": "tuition fee",
+      "phonetic": "/tjuˈɪʃn fiː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "học phí",
+      "meaningEn": "money paid to a school or university for teaching",
+      "example": "A high tuition fee can stop talented students from going to university.",
+      "exampleVi": "Học phí cao có thể khiến những học sinh giỏi không thể vào đại học.",
+      "synonyms": []
+    },
+    {
+      "term": "plagiarism",
+      "phonetic": "/ˈpleɪdʒərɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đạo văn",
+      "meaningEn": "copying someone else's work and pretending it is your own",
+      "example": "Universities use special software to detect plagiarism in students' essays.",
+      "exampleVi": "Các trường đại học dùng phần mềm chuyên dụng để phát hiện đạo văn trong bài luận của sinh viên.",
+      "synonyms": [
+        "copying"
+      ]
+    },
+    {
+      "term": "undergraduate",
+      "phonetic": "/ˌʌndəˈɡrædʒuət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sinh viên đại học (chưa tốt nghiệp)",
+      "meaningEn": "a university student who is studying for a first degree",
+      "example": "Many undergraduates work part-time to pay for their living costs.",
+      "exampleVi": "Nhiều sinh viên đại học làm thêm bán thời gian để trang trải chi phí sinh hoạt.",
+      "synonyms": [
+        "student"
+      ]
+    },
+    {
+      "term": "compulsory",
+      "phonetic": "/kəmˈpʌlsəri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bắt buộc",
+      "meaningEn": "required by law or by a rule",
+      "example": "In many countries, education is compulsory until the age of sixteen.",
+      "exampleVi": "Ở nhiều nước, việc đi học là bắt buộc cho đến năm mười sáu tuổi.",
+      "synonyms": [
+        "mandatory",
+        "obligatory"
+      ]
+    },
+    {
+      "term": "literacy",
+      "phonetic": "/ˈlɪtərəsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khả năng đọc viết",
+      "meaningEn": "the ability to read and write",
+      "example": "The government launched a programme to improve adult literacy in rural areas.",
+      "exampleVi": "Chính phủ đã triển khai một chương trình nâng cao khả năng đọc viết cho người lớn ở nông thôn.",
+      "synonyms": []
+    },
+    {
+      "term": "assignment",
+      "phonetic": "/əˈsaɪnmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài tập (được giao), nhiệm vụ",
+      "meaningEn": "a piece of work given to a student",
+      "example": "Our teacher gives us a writing assignment every week.",
+      "exampleVi": "Giáo viên giao cho chúng tôi một bài tập viết mỗi tuần.",
+      "synonyms": [
+        "task",
+        "homework"
+      ]
+    },
+    {
+      "term": "enrol",
+      "phonetic": "/ɪnˈrəʊl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đăng ký học, ghi danh",
+      "meaningEn": "to officially join a school, course or university",
+      "example": "More adults now enrol in online courses to learn new skills.",
+      "exampleVi": "Ngày càng nhiều người lớn đăng ký các khoá học trực tuyến để học kỹ năng mới.",
+      "synonyms": [
+        "register",
+        "sign up"
+      ]
+    },
+    {
+      "term": "academic",
+      "phonetic": "/ˌækəˈdemɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) học thuật, học tập",
+      "meaningEn": "relating to education, schools and studying",
+      "example": "Parents often focus too much on their children's academic results.",
+      "exampleVi": "Cha mẹ thường quá chú trọng vào kết quả học tập của con cái.",
+      "synonyms": [
+        "scholarly",
+        "educational"
+      ]
+    },
+    {
+      "term": "tutor",
+      "phonetic": "/ˈtjuːtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gia sư, trợ giảng",
+      "meaningEn": "a teacher who works with one student or a small group",
+      "example": "Her parents hired a private tutor to help her with maths.",
+      "exampleVi": "Bố mẹ cô ấy đã thuê gia sư riêng để giúp cô học toán.",
+      "synonyms": [
+        "teacher",
+        "coach"
+      ]
+    },
+    {
+      "term": "extracurricular",
+      "phonetic": "/ˌekstrəkəˈrɪkjələ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngoại khoá",
+      "meaningEn": "done in addition to normal school lessons",
+      "example": "Extracurricular activities like sport and music help students build confidence.",
+      "exampleVi": "Các hoạt động ngoại khoá như thể thao và âm nhạc giúp học sinh tự tin hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "distance learning",
+      "phonetic": "/ˌdɪstəns ˈlɜːnɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "học từ xa",
+      "meaningEn": "a way of studying in which lessons are given online or by post",
+      "example": "Distance learning allows people in remote areas to study at top universities.",
+      "exampleVi": "Học từ xa cho phép người ở vùng sâu vùng xa theo học các trường đại học hàng đầu.",
+      "synonyms": [
+        "online learning",
+        "e-learning"
+      ]
+    },
+    {
+      "term": "discipline",
+      "phonetic": "/ˈdɪsəplɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỷ luật, tính kỷ luật",
+      "meaningEn": "the practice of making people follow rules or control their behaviour",
+      "example": "Some teachers find it difficult to maintain discipline in large classes.",
+      "exampleVi": "Một số giáo viên thấy khó giữ kỷ luật trong những lớp học đông.",
+      "synonyms": [
+        "order",
+        "self-control"
+      ]
+    },
+    {
+      "term": "memorise",
+      "phonetic": "/ˈmeməraɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ghi nhớ, học thuộc lòng",
+      "meaningEn": "to learn something so that you can remember it exactly",
+      "example": "Students should understand ideas rather than just memorise facts for exams.",
+      "exampleVi": "Học sinh nên hiểu ý tưởng thay vì chỉ học thuộc kiến thức để đi thi.",
+      "synonyms": [
+        "learn by heart"
+      ]
+    },
+    {
+      "term": "take notes",
+      "phonetic": "/ˌteɪk ˈnəʊts/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ghi chép",
+      "meaningEn": "to write down important information while listening or reading",
+      "example": "It is a good habit to take notes during every lecture.",
+      "exampleVi": "Ghi chép trong mỗi buổi giảng là một thói quen tốt.",
+      "synonyms": [
+        "jot down"
+      ]
+    },
+    {
+      "term": "drop out",
+      "phonetic": "/ˌdrɒp ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bỏ học giữa chừng",
+      "meaningEn": "to leave school or a course before finishing it",
+      "example": "Financial problems cause some students to drop out of college.",
+      "exampleVi": "Khó khăn tài chính khiến một số sinh viên phải bỏ học giữa chừng.",
+      "synonyms": [
+        "quit",
+        "leave"
+      ]
+    },
+    {
+      "term": "self-study",
+      "phonetic": "/ˌself ˈstʌdi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tự học",
+      "meaningEn": "learning on your own without a teacher",
+      "example": "With so many free resources online, self-study is easier than ever.",
+      "exampleVi": "Với rất nhiều tài liệu miễn phí trên mạng, việc tự học dễ dàng hơn bao giờ hết.",
+      "synonyms": []
+    },
+    {
+      "term": "motivated",
+      "phonetic": "/ˈməʊtɪveɪtɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có động lực, hăng hái",
+      "meaningEn": "wanting to do something and willing to work hard at it",
+      "example": "Students are more motivated when lessons are connected to real life.",
+      "exampleVi": "Học sinh có động lực hơn khi bài học gắn liền với cuộc sống thực tế.",
+      "synonyms": [
+        "keen",
+        "enthusiastic"
+      ]
+    },
+    {
+      "term": "effectively",
+      "phonetic": "/ɪˈfektɪvli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "một cách hiệu quả",
+      "meaningEn": "in a way that produces the result you want",
+      "example": "Good teachers know how to use technology effectively in the classroom.",
+      "exampleVi": "Giáo viên giỏi biết cách sử dụng công nghệ hiệu quả trong lớp học.",
+      "synonyms": [
+        "efficiently",
+        "successfully"
+      ]
+    },
+    {
+      "term": "lecturer",
+      "phonetic": "/ˈlektʃərə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giảng viên (đại học)",
+      "meaningEn": "a person who teaches at a university or college",
+      "example": "The lecturer explained the theory clearly and answered all our questions.",
+      "exampleVi": "Giảng viên giải thích lý thuyết rất rõ ràng và trả lời mọi câu hỏi của chúng tôi.",
+      "synonyms": [
+        "professor",
+        "tutor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "common-places-time",
+  "title": "Thông dụng: Nơi chốn & thời gian",
+  "description": "Từ vựng thông dụng về các địa điểm quen thuộc, chỉ đường và cách nói về thời gian.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Nơi chốn",
+  "emoji": "🗺️",
+  "words": [
+    {
+      "term": "market",
+      "phonetic": "/ˈmɑːkɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chợ, thị trường",
+      "meaningEn": "a place where people buy and sell food and goods",
+      "example": "My mother goes to the market early to buy fresh fish.",
+      "exampleVi": "Mẹ tôi đi chợ sớm để mua cá tươi.",
+      "synonyms": ["bazaar"]
+    },
+    {
+      "term": "hospital",
+      "phonetic": "/ˈhɒspɪtl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bệnh viện",
+      "meaningEn": "a place where sick or injured people are treated",
+      "example": "The nearest hospital is about two kilometres from my house.",
+      "exampleVi": "Bệnh viện gần nhất cách nhà tôi khoảng hai cây số.",
+      "synonyms": []
+    },
+    {
+      "term": "pharmacy",
+      "phonetic": "/ˈfɑːməsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hiệu thuốc, nhà thuốc",
+      "meaningEn": "a shop where medicines are sold",
+      "example": "There is a pharmacy at the end of this street.",
+      "exampleVi": "Có một hiệu thuốc ở cuối con phố này.",
+      "synonyms": ["chemist's", "drugstore"]
+    },
+    {
+      "term": "post office",
+      "phonetic": "/ˈpəʊst ɒfɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bưu điện",
+      "meaningEn": "a place where you can send letters and parcels",
+      "example": "I need to send this parcel at the post office today.",
+      "exampleVi": "Hôm nay tôi cần ra bưu điện gửi gói hàng này.",
+      "synonyms": []
+    },
+    {
+      "term": "bridge",
+      "phonetic": "/brɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cây cầu",
+      "meaningEn": "a structure built over a river or road so people can cross",
+      "example": "We ride across the bridge to get to the city.",
+      "exampleVi": "Chúng tôi chạy xe qua cầu để vào thành phố.",
+      "synonyms": []
+    },
+    {
+      "term": "crossroads",
+      "phonetic": "/ˈkrɒsrəʊdz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngã tư",
+      "meaningEn": "a place where two roads meet and cross",
+      "example": "Turn left at the next crossroads and you will see the school.",
+      "exampleVi": "Rẽ trái ở ngã tư tiếp theo là bạn sẽ thấy trường học.",
+      "synonyms": ["intersection", "junction"]
+    },
+    {
+      "term": "village",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "làng, ngôi làng",
+      "meaningEn": "a very small town in the countryside",
+      "example": "My grandparents still live in a quiet village near the river.",
+      "exampleVi": "Ông bà tôi vẫn sống ở một ngôi làng yên bình gần sông.",
+      "synonyms": ["hamlet"]
+    },
+    {
+      "term": "countryside",
+      "phonetic": "/ˈkʌntrisaɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nông thôn, vùng quê",
+      "meaningEn": "land outside towns and cities, with fields and farms",
+      "example": "Every summer, we visit the countryside to see the rice fields.",
+      "exampleVi": "Hè nào chúng tôi cũng về quê ngắm đồng lúa.",
+      "synonyms": ["the country"]
+    },
+    {
+      "term": "city centre",
+      "phonetic": "/ˌsɪti ˈsentə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trung tâm thành phố",
+      "meaningEn": "the main business and shopping area of a city",
+      "example": "Traffic in the city centre is terrible during rush hour.",
+      "exampleVi": "Giờ cao điểm, giao thông ở trung tâm thành phố rất tệ.",
+      "synonyms": ["downtown"]
+    },
+    {
+      "term": "near",
+      "phonetic": "/nɪə/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "gần",
+      "meaningEn": "a short distance from",
+      "example": "Is there a good coffee shop near your office?",
+      "exampleVi": "Gần văn phòng bạn có quán cà phê nào ngon không?",
+      "synonyms": ["close to"]
+    },
+    {
+      "term": "opposite",
+      "phonetic": "/ˈɒpəzɪt/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "đối diện",
+      "meaningEn": "on the other side of a place, facing it",
+      "example": "The bank is opposite the supermarket on Le Loi Street.",
+      "exampleVi": "Ngân hàng nằm đối diện siêu thị trên đường Lê Lợi.",
+      "synonyms": ["across from", "facing"]
+    },
+    {
+      "term": "weekend",
+      "phonetic": "/ˌwiːkˈend/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuối tuần",
+      "meaningEn": "Saturday and Sunday",
+      "example": "What are you going to do this weekend?",
+      "exampleVi": "Cuối tuần này bạn định làm gì?",
+      "synonyms": []
+    },
+    {
+      "term": "midnight",
+      "phonetic": "/ˈmɪdnaɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nửa đêm, 12 giờ đêm",
+      "meaningEn": "twelve o'clock at night",
+      "example": "People watch the fireworks at midnight on New Year's Eve.",
+      "exampleVi": "Mọi người xem pháo hoa vào lúc nửa đêm giao thừa.",
+      "synonyms": []
+    },
+    {
+      "term": "tonight",
+      "phonetic": "/təˈnaɪt/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "tối nay, đêm nay",
+      "meaningEn": "during the evening or night of today",
+      "example": "Let's eat hotpot with our friends tonight.",
+      "exampleVi": "Tối nay mình đi ăn lẩu với bạn bè nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "yesterday",
+      "phonetic": "/ˈjestədeɪ/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "hôm qua",
+      "meaningEn": "on the day before today",
+      "example": "It rained heavily in Hanoi yesterday afternoon.",
+      "exampleVi": "Chiều hôm qua Hà Nội mưa rất to.",
+      "synonyms": []
+    },
+    {
+      "term": "early",
+      "phonetic": "/ˈɜːli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "sớm",
+      "meaningEn": "before the usual or expected time",
+      "example": "Old people in my street get up very early to exercise in the park.",
+      "exampleVi": "Các cụ trong phố tôi dậy rất sớm để tập thể dục ở công viên.",
+      "synonyms": []
+    },
+    {
+      "term": "late",
+      "phonetic": "/leɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "muộn, trễ",
+      "meaningEn": "arriving or happening after the expected time",
+      "example": "Sorry I'm late, the traffic was really bad.",
+      "exampleVi": "Xin lỗi tôi đến muộn, đường tắc quá.",
+      "synonyms": ["delayed"]
+    },
+    {
+      "term": "already",
+      "phonetic": "/ɔːlˈredi/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "đã, rồi",
+      "meaningEn": "before now or before a particular time",
+      "example": "The bus has already left, so we must wait for the next one.",
+      "exampleVi": "Xe buýt đi mất rồi, nên mình phải chờ chuyến sau.",
+      "synonyms": []
+    },
+    {
+      "term": "soon",
+      "phonetic": "/suːn/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "sớm, chẳng bao lâu nữa",
+      "meaningEn": "in a short time from now",
+      "example": "Tet is coming soon, so the streets are full of flowers.",
+      "exampleVi": "Sắp đến Tết rồi nên phố phường ngập tràn hoa.",
+      "synonyms": ["shortly"]
+    },
+    {
+      "term": "century",
+      "phonetic": "/ˈsentʃəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thế kỷ",
+      "meaningEn": "a period of one hundred years",
+      "example": "This old pagoda was built in the eleventh century.",
+      "exampleVi": "Ngôi chùa cổ này được xây vào thế kỷ thứ mười một.",
+      "synonyms": []
+    }
+  ]
+}

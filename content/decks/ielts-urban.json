@@ -1,0 +1,268 @@
+{
+  "slug": "ielts-urban",
+  "title": "IELTS: Đô thị & giao thông",
+  "description": "Từ vựng về đô thị hoá, nhà ở, hạ tầng và giao thông thành phố cho IELTS Writing và Speaking band 6.5.",
+  "category": "IELTS_ACADEMIC",
+  "level": "IELTS 6.5",
+  "topic": "Đô thị",
+  "emoji": "🏙️",
+  "words": [
+    {
+      "term": "congestion",
+      "phonetic": "/kənˈdʒestʃən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tắc nghẽn",
+      "meaningEn": "the state of being overcrowded, especially with traffic",
+      "example": "Traffic congestion in the city centre gets worse every rush hour.",
+      "exampleVi": "Tình trạng tắc đường ở trung tâm thành phố trở nên tệ hơn vào mỗi giờ cao điểm.",
+      "synonyms": [
+        "traffic jam",
+        "overcrowding"
+      ]
+    },
+    {
+      "term": "urbanisation",
+      "phonetic": "/ˌɜːbənaɪˈzeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quá trình đô thị hoá",
+      "meaningEn": "the process by which more people move to and live in towns and cities",
+      "example": "Rapid urbanisation has put enormous pressure on housing in Asian cities.",
+      "exampleVi": "Đô thị hoá nhanh chóng đã gây áp lực rất lớn lên nhà ở tại các thành phố châu Á.",
+      "synonyms": [
+        "urban growth"
+      ]
+    },
+    {
+      "term": "infrastructure",
+      "phonetic": "/ˈɪnfrəstrʌktʃə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ sở hạ tầng",
+      "meaningEn": "the basic systems a city needs, such as roads, water and power supplies",
+      "example": "The government plans to upgrade the infrastructure before the population doubles.",
+      "exampleVi": "Chính phủ dự định nâng cấp cơ sở hạ tầng trước khi dân số tăng gấp đôi.",
+      "synonyms": [
+        "facilities",
+        "public works"
+      ]
+    },
+    {
+      "term": "commuter",
+      "phonetic": "/kəˈmjuːtə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người đi làm xa hằng ngày",
+      "meaningEn": "a person who travels regularly between home and work",
+      "example": "Thousands of commuters crowd onto the metro every morning.",
+      "exampleVi": "Hàng nghìn người đi làm chen chúc lên tàu điện ngầm mỗi sáng.",
+      "synonyms": [
+        "daily traveller"
+      ]
+    },
+    {
+      "term": "densely populated",
+      "phonetic": "/ˌdensli ˈpɒpjuleɪtɪd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đông dân cư",
+      "meaningEn": "having a large number of people living in a small area",
+      "example": "Ho Chi Minh City is one of the most densely populated areas in Vietnam.",
+      "exampleVi": "Thành phố Hồ Chí Minh là một trong những khu vực đông dân nhất Việt Nam.",
+      "synonyms": [
+        "crowded",
+        "overpopulated"
+      ]
+    },
+    {
+      "term": "pedestrian",
+      "phonetic": "/pəˈdestriən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người đi bộ",
+      "meaningEn": "a person walking rather than travelling in a vehicle",
+      "example": "The old market street is now closed to cars and open only to pedestrians.",
+      "exampleVi": "Con phố chợ cũ hiện cấm ô tô và chỉ dành cho người đi bộ.",
+      "synonyms": [
+        "walker"
+      ]
+    },
+    {
+      "term": "sprawl",
+      "phonetic": "/sprɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự mở rộng tràn lan (của đô thị)",
+      "meaningEn": "the uncontrolled spread of a city into the surrounding countryside",
+      "example": "Urban sprawl has swallowed up much of the farmland around the capital.",
+      "exampleVi": "Sự mở rộng đô thị tràn lan đã nuốt chửng phần lớn đất nông nghiệp quanh thủ đô.",
+      "synonyms": [
+        "urban spread",
+        "expansion"
+      ]
+    },
+    {
+      "term": "slum",
+      "phonetic": "/slʌm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khu ổ chuột",
+      "meaningEn": "a very poor and overcrowded area of a city",
+      "example": "Many migrants end up living in slums without clean water or electricity.",
+      "exampleVi": "Nhiều người di cư cuối cùng phải sống trong các khu ổ chuột không có nước sạch hay điện.",
+      "synonyms": [
+        "shanty town"
+      ]
+    },
+    {
+      "term": "high-rise",
+      "phonetic": "/ˈhaɪ raɪz/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cao tầng",
+      "meaningEn": "very tall, with many floors",
+      "example": "High-rise apartment blocks are replacing the old low houses along the river.",
+      "exampleVi": "Các khu chung cư cao tầng đang thay thế những ngôi nhà thấp cũ dọc bờ sông.",
+      "synonyms": [
+        "multi-storey",
+        "towering"
+      ]
+    },
+    {
+      "term": "gridlock",
+      "phonetic": "/ˈɡrɪdlɒk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình trạng kẹt xe hoàn toàn",
+      "meaningEn": "a situation in which traffic cannot move at all",
+      "example": "A broken traffic light caused complete gridlock at the main junction.",
+      "exampleVi": "Một chiếc đèn giao thông hỏng đã gây kẹt xe hoàn toàn tại ngã tư chính.",
+      "synonyms": [
+        "traffic jam",
+        "standstill"
+      ]
+    },
+    {
+      "term": "outskirts",
+      "phonetic": "/ˈaʊtskɜːts/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vùng ngoại ô, ngoại thành",
+      "meaningEn": "the outer parts of a town or city",
+      "example": "New factories are being built on the outskirts of the city to reduce pollution downtown.",
+      "exampleVi": "Các nhà máy mới đang được xây ở ngoại ô để giảm ô nhiễm trong nội thành.",
+      "synonyms": [
+        "suburbs",
+        "periphery"
+      ]
+    },
+    {
+      "term": "public transport",
+      "phonetic": "/ˌpʌblɪk ˈtrænspɔːt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "giao thông công cộng",
+      "meaningEn": "buses, trains and other vehicles available for everyone to use",
+      "example": "Investing in public transport is the most effective way to cut car use.",
+      "exampleVi": "Đầu tư vào giao thông công cộng là cách hiệu quả nhất để giảm việc sử dụng ô tô.",
+      "synonyms": [
+        "mass transit"
+      ]
+    },
+    {
+      "term": "alleviate",
+      "phonetic": "/əˈliːvieɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm giảm bớt, xoa dịu",
+      "meaningEn": "to make a problem less severe",
+      "example": "A new ring road was built to alleviate traffic in the old quarter.",
+      "exampleVi": "Một đường vành đai mới được xây để giảm bớt giao thông ở khu phố cổ.",
+      "synonyms": [
+        "ease",
+        "relieve",
+        "reduce"
+      ]
+    },
+    {
+      "term": "overcrowded",
+      "phonetic": "/ˌəʊvəˈkraʊdɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "quá đông đúc",
+      "meaningEn": "containing too many people",
+      "example": "Buses are so overcrowded at peak times that passengers can hardly breathe.",
+      "exampleVi": "Xe buýt quá đông vào giờ cao điểm đến mức hành khách gần như không thở nổi.",
+      "synonyms": [
+        "packed",
+        "congested"
+      ]
+    },
+    {
+      "term": "pollutant",
+      "phonetic": "/pəˈluːtənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chất gây ô nhiễm",
+      "meaningEn": "a substance that makes air, water or land dirty and harmful",
+      "example": "Exhaust fumes release dangerous pollutants into the air we breathe.",
+      "exampleVi": "Khí thải xe cộ thải ra những chất ô nhiễm nguy hiểm vào không khí chúng ta hít thở.",
+      "synonyms": [
+        "contaminant",
+        "toxin"
+      ]
+    },
+    {
+      "term": "relocate",
+      "phonetic": "/ˌriːləʊˈkeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "di dời, chuyển đến nơi khác",
+      "meaningEn": "to move to a new place to live or work",
+      "example": "Several universities have relocated to new campuses outside the city centre.",
+      "exampleVi": "Nhiều trường đại học đã chuyển đến các khuôn viên mới bên ngoài trung tâm thành phố.",
+      "synonyms": [
+        "move",
+        "resettle"
+      ]
+    },
+    {
+      "term": "amenity",
+      "phonetic": "/əˈmiːnəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiện ích, tiện nghi",
+      "meaningEn": "a useful facility such as a park, shop or hospital",
+      "example": "The new district has excellent amenities, including parks, schools and a hospital.",
+      "exampleVi": "Khu đô thị mới có tiện ích tuyệt vời, gồm công viên, trường học và bệnh viện.",
+      "synonyms": [
+        "facility",
+        "service"
+      ]
+    },
+    {
+      "term": "cosmopolitan",
+      "phonetic": "/ˌkɒzməˈpɒlɪtən/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mang tính quốc tế, đa văn hoá",
+      "meaningEn": "including people and influences from many different countries",
+      "example": "Singapore is a cosmopolitan city where you can hear dozens of languages.",
+      "exampleVi": "Singapore là một thành phố đa văn hoá, nơi bạn có thể nghe hàng chục thứ tiếng.",
+      "synonyms": [
+        "multicultural",
+        "international"
+      ]
+    },
+    {
+      "term": "residential",
+      "phonetic": "/ˌrezɪˈdenʃl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "(thuộc) khu dân cư",
+      "meaningEn": "used for people to live in rather than for offices or factories",
+      "example": "Heavy lorries are banned from residential streets after ten at night.",
+      "exampleVi": "Xe tải nặng bị cấm đi vào các con phố dân cư sau mười giờ tối.",
+      "synonyms": [
+        "housing",
+        "suburban"
+      ]
+    },
+    {
+      "term": "bustling",
+      "phonetic": "/ˈbʌslɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhộn nhịp, náo nhiệt",
+      "meaningEn": "full of busy activity and people",
+      "example": "Tourists love wandering through the bustling night markets of Hanoi.",
+      "exampleVi": "Du khách thích dạo quanh những khu chợ đêm nhộn nhịp ở Hà Nội.",
+      "synonyms": [
+        "lively",
+        "busy",
+        "vibrant"
+      ]
+    }
+  ]
+}

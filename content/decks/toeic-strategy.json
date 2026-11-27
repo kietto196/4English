@@ -1,0 +1,262 @@
+{
+  "slug": "toeic-strategy",
+  "title": "TOEIC: Chiến lược & đàm phán",
+  "description": "Từ vựng nâng cao về chiến lược kinh doanh, sáp nhập và kỹ năng đàm phán cho mục tiêu TOEIC 900+.",
+  "category": "TOEIC",
+  "level": "TOEIC 900+",
+  "topic": "Chiến lược",
+  "emoji": "♟️",
+  "words": [
+    {
+      "term": "leverage",
+      "phonetic": "/ˈliːvərɪdʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tận dụng, khai thác (lợi thế)",
+      "meaningEn": "to use something you have to gain an advantage",
+      "example": "We plan to leverage our local network to enter the Thai market.",
+      "exampleVi": "Chúng tôi dự định tận dụng mạng lưới địa phương để thâm nhập thị trường Thái Lan.",
+      "synonyms": [
+        "exploit",
+        "utilise"
+      ]
+    },
+    {
+      "term": "concession",
+      "phonetic": "/kənˈseʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nhượng bộ",
+      "meaningEn": "something you agree to give up in order to reach an agreement",
+      "example": "Both sides made concessions to keep the negotiations moving.",
+      "exampleVi": "Cả hai bên đều nhượng bộ để cuộc đàm phán tiếp tục tiến triển.",
+      "synonyms": [
+        "compromise",
+        "allowance"
+      ]
+    },
+    {
+      "term": "stakeholder",
+      "phonetic": "/ˈsteɪkhəʊldə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bên liên quan, người có quyền lợi",
+      "meaningEn": "a person or group affected by or interested in a business",
+      "example": "The CEO met with key stakeholders before announcing the new strategy.",
+      "exampleVi": "Giám đốc điều hành đã gặp các bên liên quan chủ chốt trước khi công bố chiến lược mới.",
+      "synonyms": []
+    },
+    {
+      "term": "consolidate",
+      "phonetic": "/kənˈsɒlɪdeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "củng cố, hợp nhất",
+      "meaningEn": "to make a position stronger, or to combine things into one",
+      "example": "The group aims to consolidate its position as the regional market leader.",
+      "exampleVi": "Tập đoàn đặt mục tiêu củng cố vị thế dẫn đầu thị trường trong khu vực.",
+      "synonyms": [
+        "strengthen",
+        "merge"
+      ]
+    },
+    {
+      "term": "merger",
+      "phonetic": "/ˈmɜːdʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự sáp nhập",
+      "meaningEn": "the joining of two companies into one",
+      "example": "The merger will create the largest logistics company in the country.",
+      "exampleVi": "Thương vụ sáp nhập sẽ tạo ra công ty hậu cần lớn nhất cả nước.",
+      "synonyms": [
+        "amalgamation",
+        "union"
+      ]
+    },
+    {
+      "term": "acquisition",
+      "phonetic": "/ˌækwɪˈzɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự mua lại, sự thâu tóm",
+      "meaningEn": "the act of one company buying another",
+      "example": "The acquisition of a smaller rival gave them access to new technology.",
+      "exampleVi": "Việc mua lại một đối thủ nhỏ hơn giúp họ tiếp cận công nghệ mới.",
+      "synonyms": [
+        "takeover",
+        "purchase"
+      ]
+    },
+    {
+      "term": "compromise",
+      "phonetic": "/ˈkɒmprəmaɪz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự thoả hiệp",
+      "meaningEn": "an agreement in which each side accepts less than it wanted",
+      "example": "After hours of discussion, the two parties finally reached a compromise.",
+      "exampleVi": "Sau nhiều giờ thảo luận, hai bên cuối cùng đã đi đến thoả hiệp.",
+      "synonyms": [
+        "middle ground",
+        "settlement"
+      ]
+    },
+    {
+      "term": "mutually",
+      "phonetic": "/ˈmjuːtʃuəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "lẫn nhau, đôi bên cùng",
+      "meaningEn": "in a way that affects or benefits both sides",
+      "example": "We are looking for a mutually beneficial partnership with local suppliers.",
+      "exampleVi": "Chúng tôi đang tìm kiếm mối quan hệ hợp tác đôi bên cùng có lợi với các nhà cung cấp địa phương.",
+      "synonyms": [
+        "jointly",
+        "reciprocally"
+      ]
+    },
+    {
+      "term": "contingency",
+      "phonetic": "/kənˈtɪndʒənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình huống bất ngờ, dự phòng",
+      "meaningEn": "a possible future event that you must prepare for",
+      "example": "Every project manager should have a contingency plan in case of delays.",
+      "exampleVi": "Mỗi quản lý dự án nên có kế hoạch dự phòng phòng khi bị chậm tiến độ.",
+      "synonyms": [
+        "eventuality",
+        "possibility"
+      ]
+    },
+    {
+      "term": "streamline",
+      "phonetic": "/ˈstriːmlaɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tinh gọn, hợp lý hoá",
+      "meaningEn": "to make a process simpler and more efficient",
+      "example": "The new software will streamline the approval process for contracts.",
+      "exampleVi": "Phần mềm mới sẽ giúp tinh gọn quy trình phê duyệt hợp đồng.",
+      "synonyms": [
+        "simplify",
+        "rationalise"
+      ]
+    },
+    {
+      "term": "viable",
+      "phonetic": "/ˈvaɪəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khả thi",
+      "meaningEn": "able to work successfully",
+      "example": "The consultants doubted that the expansion plan was financially viable.",
+      "exampleVi": "Các chuyên gia tư vấn nghi ngờ kế hoạch mở rộng có khả thi về mặt tài chính.",
+      "synonyms": [
+        "feasible",
+        "workable"
+      ]
+    },
+    {
+      "term": "counteroffer",
+      "phonetic": "/ˈkaʊntərˌɒfə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đề nghị ngược lại, lời đề nghị đáp trả",
+      "meaningEn": "an offer made in reply to an offer that was not accepted",
+      "example": "The supplier rejected our price and came back with a counteroffer.",
+      "exampleVi": "Nhà cung cấp từ chối mức giá của chúng tôi và đưa ra một đề nghị ngược lại.",
+      "synonyms": []
+    },
+    {
+      "term": "spearhead",
+      "phonetic": "/ˈspɪəhed/",
+      "partOfSpeech": "verb",
+      "meaningVi": "dẫn đầu, đi tiên phong (trong một chiến dịch, dự án)",
+      "meaningEn": "to lead an important activity or campaign",
+      "example": "Ms Lee will spearhead our expansion into Southeast Asian markets.",
+      "exampleVi": "Bà Lee sẽ dẫn dắt việc mở rộng của chúng ta sang các thị trường Đông Nam Á.",
+      "synonyms": [
+        "lead",
+        "head"
+      ]
+    },
+    {
+      "term": "diversify",
+      "phonetic": "/daɪˈvɜːsɪfaɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đa dạng hoá",
+      "meaningEn": "to increase the range of products, services or markets",
+      "example": "To reduce risk, the company decided to diversify into renewable energy.",
+      "exampleVi": "Để giảm rủi ro, công ty quyết định đa dạng hoá sang lĩnh vực năng lượng tái tạo.",
+      "synonyms": [
+        "broaden",
+        "expand"
+      ]
+    },
+    {
+      "term": "benchmark",
+      "phonetic": "/ˈbentʃmɑːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiêu chuẩn so sánh, mốc chuẩn",
+      "meaningEn": "a standard used to measure or compare performance",
+      "example": "Their customer service has become the benchmark for the whole industry.",
+      "exampleVi": "Dịch vụ khách hàng của họ đã trở thành chuẩn mực cho cả ngành.",
+      "synonyms": [
+        "standard",
+        "yardstick"
+      ]
+    },
+    {
+      "term": "deadlock",
+      "phonetic": "/ˈdedlɒk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bế tắc",
+      "meaningEn": "a situation in which neither side will change, so no progress is made",
+      "example": "A neutral mediator was brought in to break the deadlock.",
+      "exampleVi": "Một bên hoà giải trung lập đã được mời đến để phá vỡ thế bế tắc.",
+      "synonyms": [
+        "stalemate",
+        "impasse"
+      ]
+    },
+    {
+      "term": "reach a consensus",
+      "phonetic": "/ˌriːtʃ ə kənˈsensəs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đạt được sự đồng thuận",
+      "meaningEn": "to arrive at an agreement that everyone in a group accepts",
+      "example": "The directors failed to reach a consensus on the new pricing model.",
+      "exampleVi": "Các giám đốc đã không đạt được đồng thuận về mô hình định giá mới.",
+      "synonyms": [
+        "agree"
+      ]
+    },
+    {
+      "term": "strategically",
+      "phonetic": "/strəˈtiːdʒɪkli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "một cách chiến lược, có tính toán",
+      "meaningEn": "in a way that is planned to achieve a long-term goal",
+      "example": "The new warehouse is strategically located near the main port.",
+      "exampleVi": "Nhà kho mới được đặt ở vị trí chiến lược gần cảng chính.",
+      "synonyms": [
+        "tactically"
+      ]
+    },
+    {
+      "term": "bargaining power",
+      "phonetic": "/ˈbɑːɡənɪŋ ˌpaʊə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quyền thương lượng, sức mạnh mặc cả",
+      "meaningEn": "the ability to influence the terms of an agreement",
+      "example": "Large retailers have strong bargaining power when dealing with small suppliers.",
+      "exampleVi": "Các nhà bán lẻ lớn có sức mạnh mặc cả lớn khi làm việc với nhà cung cấp nhỏ.",
+      "synonyms": [
+        "leverage"
+      ]
+    },
+    {
+      "term": "implement",
+      "phonetic": "/ˈɪmplɪment/",
+      "partOfSpeech": "verb",
+      "meaningVi": "triển khai, thực hiện",
+      "meaningEn": "to put a plan or decision into action",
+      "example": "It will take two years to fully implement the restructuring plan.",
+      "exampleVi": "Sẽ mất hai năm để triển khai đầy đủ kế hoạch tái cấu trúc.",
+      "synonyms": [
+        "execute",
+        "carry out"
+      ]
+    }
+  ]
+}
