@@ -1,4 +1,4 @@
-# WordUp — Học từ vựng tiếng Anh cho người Việt
+# 4English — Học từ vựng tiếng Anh cho người Việt
 
 Web app học từ vựng bằng flashcard và lặp lại ngắt quãng (SRS), nhiều chế độ luyện tập, trò chơi, lộ trình theo kỳ thi và phần ngữ pháp.
 

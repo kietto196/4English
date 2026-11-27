@@ -20,7 +20,7 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
         : undefined;
 
   return (
-    <Card className="rounded-2xl shadow-sm">
+    <Card className="galaxy-glass rounded-2xl shadow-[0_0_40px_rgba(56,189,248,0.12)]">
       <CardHeader>
         <CardTitle className="text-2xl font-bold">{vi.auth.loginTitle}</CardTitle>
         <CardDescription>{vi.auth.loginSubtitle}</CardDescription>

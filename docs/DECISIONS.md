@@ -23,3 +23,10 @@ Ghi lại những chỗ AGENTS.md chưa nói rõ hoặc phải điều chỉnh t
 | 15 | Các trang chưa làm hiển thị trang "Sắp ra mắt ở giai đoạn N" để điều hướng không bị 404. | Sẽ thay dần ở từng giai đoạn. |
 | 16 | Script `vercel-build` chạy `prisma generate && prisma migrate deploy && next build`; `build` chỉ chạy `next build`. | Vercel tự dùng `vercel-build` nếu có; `npm run build` ở local không cần kết nối DB. |
 | 17 | Streak trên thanh trên tạm hiển thị 0. | Tính từ `DailyStat` ở giai đoạn 7. |
+
+## Điều chỉnh theo yêu cầu (27/11/2026)
+
+| # | Quyết định | Lý do |
+|---|---|---|
+| 18 | Đổi tên ứng dụng thành **4English** (logo "4E" nền gradient xanh lá → xanh dương). | Theo yêu cầu người dùng. Tên gói npm vẫn là `wordup` (không ảnh hưởng người dùng). |
+| 19 | Trang giới thiệu và trang đăng nhập/đăng ký dùng **theme thiên hà**: tinh vân, 3 lớp sao lấp lánh xoay chậm, sao băng, hệ mặt trời 3D (6 hành tinh quay quanh mặt trời, Trái Đất có mặt trăng, Sao Thổ có vành đai). Các trang này luôn ở chế độ tối. | Theo yêu cầu. Làm hoàn toàn bằng CSS (transform/opacity, không JS, không thư viện) để giữ Lighthouse cao; tắt chuyển động khi người dùng bật `prefers-reduced-motion`. Khu vực học sau đăng nhập giữ giao diện sạch, tập trung. |

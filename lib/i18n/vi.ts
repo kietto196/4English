@@ -2,7 +2,7 @@
 
 export const vi = {
   app: {
-    name: "WordUp",
+    name: "4English",
     tagline: "Học từ vựng tiếng Anh thông minh với lặp lại ngắt quãng",
     description:
       "Học từ vựng bằng flashcard và lặp lại ngắt quãng, luyện tập nhiều chế độ, ôn ngữ pháp và theo lộ trình TOEIC, IELTS, THPT.",
@@ -38,7 +38,9 @@ export const vi = {
   },
 
   landing: {
-    heroTitle: "Nhớ từ vựng lâu hơn, mỗi ngày chỉ vài phút",
+    heroTitleLead: "Nhớ từ vựng",
+    heroTitleAccent: "lâu hơn",
+    heroTitleTail: ", mỗi ngày chỉ vài phút",
     heroSubtitle:
       "Flashcard, lặp lại ngắt quãng và nhiều chế độ luyện tập giúp bạn học đúng từ cần ôn, đúng lúc sắp quên.",
     ctaStart: "Bắt đầu miễn phí",
@@ -60,7 +62,7 @@ export const vi = {
     registerTitle: "Tạo tài khoản",
     registerSubtitle: "Miễn phí. Tiến độ được lưu và đồng bộ trên mọi thiết bị.",
     name: "Tên hiển thị",
-    namePlaceholder: "Ví dụ: Minh Anh",
+    namePlaceholder: "Ví dụ: Hoàng Kiệt",
     email: "Email",
     emailPlaceholder: "ban@example.com",
     password: "Mật khẩu",

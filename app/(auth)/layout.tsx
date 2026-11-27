@@ -1,12 +1,14 @@
 import { Logo } from "@/components/logo";
+import { GalaxyBackground } from "@/components/galaxy/galaxy-background";
 
 export default function AuthLayout({ children }: LayoutProps<"/">) {
   return (
-    <div className="from-secondary/60 to-background flex min-h-dvh flex-col items-center justify-center bg-gradient-to-b px-4 py-10">
-      <div className="mb-6">
+    <div className="dark text-foreground relative flex min-h-dvh flex-col items-center justify-center overflow-hidden px-4 py-10">
+      <GalaxyBackground />
+      <div className="relative z-10 mb-6">
         <Logo />
       </div>
-      <main className="w-full max-w-sm">{children}</main>
+      <main className="relative z-10 w-full max-w-sm">{children}</main>
     </div>
   );
 }

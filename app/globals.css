@@ -130,7 +130,8 @@
   body {
     @apply bg-background text-foreground;
   }
-  button:not(:disabled), [role="button"]:not(:disabled) {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
     cursor: pointer;
   }
   html {
@@ -146,5 +147,333 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* ───────────────────────── Thiên hà (trang giới thiệu, đăng nhập) ───────────────────────── */
+
+.galaxy-bg {
+  background:
+    radial-gradient(120% 80% at 50% 120%, #0b1b2b 0%, transparent 60%),
+    linear-gradient(180deg, #03050c 0%, #060a18 55%, #050812 100%);
+}
+
+.galaxy-nebula {
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(40% 35% at 22% 28%, rgba(56, 189, 248, 0.22), transparent 70%),
+    radial-gradient(38% 32% at 78% 22%, rgba(139, 92, 246, 0.24), transparent 70%),
+    radial-gradient(45% 40% at 70% 78%, rgba(20, 184, 166, 0.18), transparent 70%),
+    radial-gradient(30% 25% at 30% 82%, rgba(236, 72, 153, 0.12), transparent 70%);
+  filter: blur(20px);
+  animation: nebula-drift 40s ease-in-out infinite alternate;
+}
+
+.galaxy-milkyway {
+  position: absolute;
+  left: -25%;
+  right: -25%;
+  top: 30%;
+  height: 34%;
+  transform: rotate(-16deg);
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(165, 216, 255, 0.16),
+    rgba(99, 102, 241, 0.06) 55%,
+    transparent 75%
+  );
+  filter: blur(28px);
+}
+
+.galaxy-rotor {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  animation: spin 480s linear infinite;
+  will-change: transform;
+}
+
+.star-layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 9999px;
+  background: transparent;
+}
+.star-sm {
+  width: 1px;
+  height: 1px;
+  animation: twinkle 5s ease-in-out infinite alternate;
+}
+.star-md {
+  width: 2px;
+  height: 2px;
+  animation: twinkle 7s ease-in-out 1.5s infinite alternate;
+}
+.star-lg {
+  width: 3px;
+  height: 3px;
+  filter: drop-shadow(0 0 4px rgba(199, 226, 255, 0.9));
+  animation: twinkle 3.5s ease-in-out 0.7s infinite alternate;
+}
+
+.shooting-star {
+  position: absolute;
+  width: 140px;
+  height: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.95), rgba(125, 211, 252, 0.4) 40%, transparent);
+  opacity: 0;
+  transform: rotate(-35deg) translateX(0);
+  transform-origin: left center;
+  animation: shooting 18s ease-in infinite;
+}
+
+/* Hệ mặt trời */
+.solar {
+  --size: min(92vw, 420px);
+  --tilt: 64deg;
+  position: relative;
+  width: var(--size);
+  height: calc(var(--size) * 0.62);
+  perspective: 1600px;
+}
+@media (min-width: 768px) {
+  .solar {
+    --size: clamp(380px, 44vw, 600px);
+    height: calc(var(--size) * 0.72);
+  }
+}
+.solar-plane {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--tilt));
+}
+.solar-sun {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(var(--size) * 0.14);
+  height: calc(var(--size) * 0.14);
+  margin: calc(var(--size) * -0.07) 0 0 calc(var(--size) * -0.07);
+  transform: rotateX(calc(var(--tilt) * -1));
+}
+.solar-sun-core,
+.solar-sun-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+.solar-sun-core {
+  background: radial-gradient(
+    circle at 40% 38%,
+    #fffbe6 0%,
+    #ffe08a 22%,
+    #ffb020 52%,
+    #f06a0c 82%,
+    #c2410c 100%
+  );
+  box-shadow:
+    0 0 calc(var(--size) * 0.05) rgba(255, 196, 77, 0.9),
+    0 0 calc(var(--size) * 0.12) rgba(255, 140, 40, 0.55);
+}
+.solar-sun-glow {
+  inset: -70%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 190, 80, 0.45) 0%,
+    rgba(255, 120, 40, 0.15) 40%,
+    transparent 70%
+  );
+  animation: sun-pulse 4s ease-in-out infinite alternate;
+}
+.solar-orbit {
+  --od: calc(var(--size) * var(--d));
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--od);
+  height: var(--od);
+  margin: calc(var(--od) / -2) 0 0 calc(var(--od) / -2);
+  border-radius: 50%;
+  border: 1px solid rgba(165, 216, 255, 0.16);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.05) inset;
+  transform-style: preserve-3d;
+  animation: spin var(--t) linear infinite;
+  animation-delay: calc(var(--t) * var(--p) * -1);
+}
+.solar-anchor {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 0;
+  height: 0;
+  transform-style: preserve-3d;
+}
+.solar-planet {
+  --pz: calc(var(--size) * var(--ps));
+  position: absolute;
+  left: calc(var(--pz) / -2);
+  top: calc(var(--pz) / -2);
+  width: var(--pz);
+  height: var(--pz);
+  /* xoay ngược quỹ đạo + bỏ nghiêng → luôn quay mặt về người xem */
+  animation: planet-face var(--t) linear infinite;
+  animation-delay: calc(var(--t) * var(--p) * -1);
+}
+.planet-sphere {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow:
+    inset calc(var(--pz) * -0.22) calc(var(--pz) * -0.12) calc(var(--pz) * 0.3) rgba(0, 0, 0, 0.65),
+    0 0 calc(var(--pz) * 0.45) var(--glow, rgba(165, 216, 255, 0.25));
+}
+.planet-mercury {
+  background: radial-gradient(circle at 35% 35%, #e7e5e4, #8a8380 60%, #44403c);
+}
+.planet-venus {
+  --glow: rgba(253, 230, 138, 0.35);
+  background: radial-gradient(circle at 35% 35%, #fff1c1, #e0a84a 55%, #8a4b12);
+}
+.planet-earth {
+  --glow: rgba(96, 165, 250, 0.5);
+  background:
+    radial-gradient(circle at 62% 58%, #22c55e 0 14%, transparent 15%),
+    radial-gradient(circle at 34% 66%, #16a34a 0 10%, transparent 11%),
+    radial-gradient(circle at 40% 30%, #4ade80 0 8%, transparent 9%),
+    radial-gradient(circle at 35% 35%, #bfe6ff, #2f7cf6 45%, #1e3a8a 85%);
+}
+.planet-mars {
+  --glow: rgba(248, 113, 113, 0.35);
+  background: radial-gradient(circle at 35% 35%, #fecaa0, #e0532c 55%, #7f1d1d);
+}
+.planet-jupiter {
+  --glow: rgba(251, 191, 136, 0.3);
+  background:
+    radial-gradient(circle at 66% 62%, #c2410c 0 7%, transparent 8%),
+    linear-gradient(
+      172deg,
+      #f6dcbc 0 12%,
+      #c8743a 12% 21%,
+      #fbe9d0 21% 36%,
+      #b9692c 36% 45%,
+      #f2dcc0 45% 60%,
+      #a85d24 60% 69%,
+      #f6dcbc 69% 100%
+    );
+}
+.planet-saturn {
+  --glow: rgba(253, 224, 140, 0.3);
+  background: linear-gradient(
+    170deg,
+    #fbe7b5 0 20%,
+    #d9b36a 20% 32%,
+    #f6dfa4 32% 55%,
+    #c79c55 55% 66%,
+    #f3d999 66% 100%
+  );
+}
+.planet-ring {
+  position: absolute;
+  left: -70%;
+  right: -70%;
+  top: 30%;
+  bottom: 30%;
+  border-radius: 50%;
+  border: calc(var(--pz) * 0.1) solid rgba(234, 212, 160, 0.75);
+  box-shadow: 0 0 0 calc(var(--pz) * 0.06) rgba(200, 170, 110, 0.35);
+  transform: rotate(-18deg);
+}
+.planet-ring-front {
+  clip-path: inset(50% 0 0 0);
+}
+.planet-moon-orbit {
+  position: absolute;
+  inset: -45%;
+  border-radius: 50%;
+  animation: spin 4s linear infinite;
+}
+.planet-moon {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 16%;
+  height: 16%;
+  margin-left: -8%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #f5f5f4, #a8a29e 70%);
+  box-shadow: inset -1px -1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.galaxy-glass {
+  background: rgba(15, 23, 42, 0.55);
+  border-color: rgba(148, 197, 255, 0.14);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.text-cosmic {
+  background: linear-gradient(90deg, #7dd3fc, #5eead4 45%, #fde68a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes planet-face {
+  from {
+    transform: rotateZ(0deg) rotateX(calc(var(--tilt) * -1));
+  }
+  to {
+    transform: rotateZ(-360deg) rotateX(calc(var(--tilt) * -1));
+  }
+}
+@keyframes twinkle {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.35;
+  }
+}
+@keyframes sun-pulse {
+  from {
+    transform: scale(0.92);
+    opacity: 0.8;
+  }
+  to {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+@keyframes nebula-drift {
+  from {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(2%, 1.5%, 0) scale(1.06);
+  }
+}
+@keyframes shooting {
+  0%,
+  88% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(0);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(-420px);
   }
 }

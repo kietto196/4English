@@ -7,11 +7,11 @@ export function LogoMark({ className }: { className?: string }) {
     <span
       aria-hidden
       className={cn(
-        "bg-primary text-primary-foreground grid size-9 shrink-0 place-items-center rounded-xl text-lg font-bold shadow-sm",
+        "grid size-9 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-emerald-400 via-teal-500 to-sky-600 text-sm font-extrabold tracking-tight text-white shadow-[0_0_16px_rgba(45,212,191,0.45)]",
         className,
       )}
     >
-      W
+      4E
     </span>
   );
 }
