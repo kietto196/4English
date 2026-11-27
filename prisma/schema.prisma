@@ -1,0 +1,348 @@
+// Schema dữ liệu của WordUp. Xem AGENTS.md mục 4.
+// Sau khi sửa file này: `npx prisma migrate dev --name <ten>` (tự chạy generate).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ───────────────────────── Tài khoản (Auth.js) ─────────────────────────
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  emailVerified DateTime?
+  name          String?
+  passwordHash  String?
+  image         String?
+
+  // Cài đặt học
+  dailyNewWords  Int     @default(10)
+  dailyReviewCap Int     @default(200)
+  accent         String  @default("en-US") // en-US | en-GB
+  speechRate     Float   @default(1.0)
+  autoPlayAudio  Boolean @default(true)
+  soundEffects   Boolean @default(true)
+  theme          String  @default("system") // light | dark | system
+  timezone       String  @default("Asia/Ho_Chi_Minh")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  accounts         Account[]
+  sessions         Session[]
+  ownedDecks       Deck[]
+  userDecks        UserDeck[]
+  userPaths        UserPath[]
+  cardProgress     CardProgress[]
+  reviewLogs       ReviewLog[]
+  dailyStats       DailyStat[]
+  grammarProgress  GrammarProgress[]
+  grammarAttempts  GrammarAttempt[]
+  gameScores       GameScore[]
+  aiUsage          AiUsage[]
+}
+
+model Account {
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([provider, providerAccountId])
+}
+
+model Session {
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model VerificationToken {
+  identifier String
+  token      String
+  expires    DateTime
+
+  @@id([identifier, token])
+}
+
+// ───────────────────────── Từ vựng ─────────────────────────
+
+model Deck {
+  id          String   @id @default(cuid())
+  ownerId     String? // null = bộ từ hệ thống
+  slug        String?  @unique
+  title       String
+  description String?
+  category    String // TOEIC | IELTS_ACADEMIC | IELTS_GENERAL | THPT | COMMON_3000 | TOPIC | CUSTOM
+  level       String?
+  topic       String?
+  emoji       String?
+  isPublic    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  owner      User?           @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  words      Word[]
+  userDecks  UserDeck[]
+  pathStages PathStageDeck[]
+  gameScores GameScore[]
+
+  @@index([ownerId])
+  @@index([category])
+}
+
+model Word {
+  id           String   @id @default(cuid())
+  deckId       String
+  term         String
+  phonetic     String?
+  partOfSpeech String?
+  meaningVi    String
+  meaningEn    String?
+  example      String?
+  exampleVi    String?
+  synonyms     String[] @default([])
+  imageUrl     String?
+  audioUrl     String?
+  order        Int      @default(0)
+
+  deck         Deck           @relation(fields: [deckId], references: [id], onDelete: Cascade)
+  cardProgress CardProgress[]
+  reviewLogs   ReviewLog[]
+
+  @@unique([deckId, term])
+  @@index([deckId])
+}
+
+model LearningPath {
+  id          String  @id @default(cuid())
+  slug        String  @unique
+  title       String
+  exam        String
+  description String?
+  levelFrom   String?
+  levelTo     String?
+  emoji       String?
+  order       Int     @default(0)
+
+  stages    PathStage[]
+  userPaths UserPath[]
+}
+
+model PathStage {
+  id          String  @id @default(cuid())
+  pathId      String
+  order       Int
+  title       String
+  targetLevel String?
+
+  path  LearningPath    @relation(fields: [pathId], references: [id], onDelete: Cascade)
+  decks PathStageDeck[]
+
+  @@unique([pathId, order])
+}
+
+model PathStageDeck {
+  stageId String
+  deckId  String
+  order   Int    @default(0)
+
+  stage PathStage @relation(fields: [stageId], references: [id], onDelete: Cascade)
+  deck  Deck      @relation(fields: [deckId], references: [id], onDelete: Cascade)
+
+  @@id([stageId, deckId])
+}
+
+model UserDeck {
+  userId  String
+  deckId  String
+  pinned  Boolean  @default(false)
+  addedAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  deck Deck @relation(fields: [deckId], references: [id], onDelete: Cascade)
+
+  @@id([userId, deckId])
+}
+
+model UserPath {
+  userId    String
+  pathId    String
+  pinned    Boolean  @default(false)
+  startedAt DateTime @default(now())
+
+  user User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  path LearningPath @relation(fields: [pathId], references: [id], onDelete: Cascade)
+
+  @@id([userId, pathId])
+}
+
+// ───────────────────────── SRS ─────────────────────────
+
+model CardProgress {
+  id             String    @id @default(cuid())
+  userId         String
+  wordId         String
+  state          String    @default("NEW") // NEW | LEARNING | REVIEW | RELEARNING
+  step           Int       @default(0)
+  ease           Float     @default(2.5)
+  intervalDays   Float     @default(0)
+  dueAt          DateTime  @default(now())
+  reps           Int       @default(0)
+  lapses         Int       @default(0)
+  lastReviewedAt DateTime?
+  starred        Boolean   @default(false)
+  suspended      Boolean   @default(false)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  word Word @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, wordId])
+  @@index([userId, dueAt])
+}
+
+model ReviewLog {
+  id         String   @id @default(cuid())
+  userId     String
+  wordId     String
+  mode       String // flashcard | quiz | match | typing | dictation | cloze | sentence | game:<name>
+  grade      Int // 1 Again, 2 Hard, 3 Good, 4 Easy
+  correct    Boolean
+  durationMs Int?
+  createdAt  DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  word Word @relation(fields: [wordId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model DailyStat {
+  userId         String
+  date           String // "YYYY-MM-DD" theo timezone của user
+  newLearned     Int    @default(0)
+  reviewed       Int    @default(0)
+  correct        Int    @default(0)
+  total          Int    @default(0)
+  grammarDone    Int    @default(0)
+  secondsStudied Int    @default(0)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, date])
+}
+
+// ───────────────────────── Ngữ pháp ─────────────────────────
+
+model GrammarTopic {
+  id        String  @id @default(cuid())
+  slug      String  @unique
+  title     String
+  titleEn   String?
+  level     String // A1 | A2 | B1 | B2 | C1
+  category  String
+  order     Int
+  summary   String
+  contentMd String
+
+  exercises GrammarExercise[]
+  progress  GrammarProgress[]
+}
+
+model GrammarExercise {
+  id          String @id @default(cuid())
+  topicId     String
+  key         String // khoá ổn định trong file nội dung, dùng cho upsert
+  type        String // MULTIPLE_CHOICE | FILL_BLANK | WORD_ORDER | ERROR_CORRECTION | TRANSFORM | MATCH
+  prompt      String
+  options     Json?
+  answer      Json
+  explanation String
+  difficulty  Int    @default(1)
+
+  topic    GrammarTopic     @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  attempts GrammarAttempt[]
+
+  @@unique([topicId, key])
+}
+
+model GrammarProgress {
+  userId        String
+  topicId       String
+  status        String    @default("NOT_STARTED") // NOT_STARTED | LEARNING | MASTERED
+  bestScore     Int       @default(0)
+  lastScore     Int       @default(0)
+  passStreak    Int       @default(0) // số lượt liên tiếp đạt ≥ 80%
+  reviewStage   Int       @default(0) // bậc ôn: 3 → 7 → 21 → 60 ngày
+  attempts      Int       @default(0)
+  dueAt         DateTime?
+  lastStudiedAt DateTime?
+
+  user  User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic GrammarTopic @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@id([userId, topicId])
+}
+
+model GrammarAttempt {
+  id         String   @id @default(cuid())
+  userId     String
+  exerciseId String
+  correct    Boolean
+  answer     Json
+  createdAt  DateTime @default(now())
+
+  user     User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exercise GrammarExercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+  @@index([userId, exerciseId])
+}
+
+// ───────────────────────── Trò chơi & AI ─────────────────────────
+
+model GameScore {
+  id         String   @id @default(cuid())
+  userId     String
+  game       String
+  deckId     String?
+  score      Int
+  durationMs Int
+  createdAt  DateTime @default(now())
+
+  user User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  deck Deck? @relation(fields: [deckId], references: [id], onDelete: SetNull)
+
+  @@index([userId, game])
+}
+
+model AiUsage {
+  id        String   @id @default(cuid())
+  userId    String
+  kind      String
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
