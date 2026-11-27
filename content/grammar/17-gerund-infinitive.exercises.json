@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "We look forward to ___ you at the event.", "options": ["see", "seeing", "to see", "saw"], "answer": "seeing", "explanation": "'to' trong 'look forward to' là giới từ → V-ing." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "The company decided ___ a new branch in Da Nang.", "options": ["opening", "to open", "open", "opened"], "answer": "to open", "explanation": "decide + to V." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "Would you mind ___ the window?", "options": ["to close", "closing", "close", "closed"], "answer": "closing", "explanation": "mind + V-ing." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "I remember ___ him at a party years ago.", "options": ["meeting", "to meet", "meet", "met"], "answer": "meeting", "explanation": "remember + V-ing = nhớ việc đã làm trong quá khứ." },
+  { "key": "mc-5", "type": "MULTIPLE_CHOICE", "prompt": "She is very good at ___ problems.", "options": ["solve", "to solve", "solving", "solved"], "answer": "solving", "explanation": "Sau giới từ 'at' → V-ing." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "My doctor advised me to stop ___ (eat) fast food.", "answer": ["eating"], "explanation": "stop + V-ing = ngừng hẳn một thói quen." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "Don't forget ___ (call) your mother tonight.", "answer": ["to call"], "explanation": "forget + to V = quên việc cần làm." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "They can't afford ___ (buy) a new car.", "answer": ["to buy"], "explanation": "afford + to V." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Anh ấy đề nghị đi ăn tối ở ngoài.", "options": ["He", "suggested", "having", "dinner", "out."], "answer": ["He suggested having dinner out."], "explanation": "suggest + V-ing." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[I'm interested] [in] [take] [the online course].", "answer": { "index": 2, "fix": ["taking"] }, "explanation": "Sau giới từ 'in' phải dùng V-ing: taking." },
+  { "key": "err-2", "type": "ERROR_CORRECTION", "prompt": "[She] [avoided] [to answer] [my question].", "answer": { "index": 2, "fix": ["answering"] }, "explanation": "avoid + V-ing: avoided answering." },
+  { "key": "match-1", "type": "MATCH", "prompt": "", "options": { "left": ["He stopped to", "He stopped", "I'll try to", "Try"], "right": ["check his phone (dừng lại để xem).", "smoking last year (bỏ hút thuốc).", "finish it by Friday (cố gắng).", "restarting your computer (thử xem)."] }, "explanation": "stop/try + to V và + V-ing mang nghĩa khác nhau." }
+]

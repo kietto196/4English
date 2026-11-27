@@ -1,0 +1,155 @@
+[
+  {
+    "key": "mc-1",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "You work in marketing, ___?",
+    "options": [
+      "isn't it",
+      "don't you",
+      "aren't you",
+      "do you"
+    ],
+    "answer": "don't you",
+    "explanation": "Câu khẳng định dùng động từ thường hiện tại → đuôi phủ định với do: don't you."
+  },
+  {
+    "key": "mc-2",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "She hasn't finished yet, ___?",
+    "options": [
+      "has she",
+      "hasn't she",
+      "did she",
+      "is she"
+    ],
+    "answer": "has she",
+    "explanation": "Câu phủ định với has → đuôi khẳng định: has she."
+  },
+  {
+    "key": "mc-3",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "___ told you about the party?",
+    "options": [
+      "Who did",
+      "Who",
+      "Whom did",
+      "Who does"
+    ],
+    "answer": "Who",
+    "explanation": "Hỏi chủ ngữ: Who + V (không dùng did)."
+  },
+  {
+    "key": "mc-4",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "I'm late again, ___?",
+    "options": [
+      "am not I",
+      "aren't I",
+      "isn't I",
+      "don't I"
+    ],
+    "answer": "aren't I",
+    "explanation": "Đặc biệt: I am → aren't I."
+  },
+  {
+    "key": "mc-5",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "Let's go to the beach, ___?",
+    "options": [
+      "will we",
+      "shall we",
+      "don't we",
+      "let we"
+    ],
+    "answer": "shall we",
+    "explanation": "Let's … → shall we?"
+  },
+  {
+    "key": "fill-1",
+    "type": "FILL_BLANK",
+    "prompt": "He never eats meat, ___ he?",
+    "answer": [
+      "does"
+    ],
+    "explanation": "'never' làm câu mang nghĩa phủ định → đuôi khẳng định: does he?"
+  },
+  {
+    "key": "fill-2",
+    "type": "FILL_BLANK",
+    "prompt": "___ long does it take to get to the airport?",
+    "answer": [
+      "How"
+    ],
+    "explanation": "Hỏi thời gian bao lâu: How long."
+  },
+  {
+    "key": "fill-3",
+    "type": "FILL_BLANK",
+    "prompt": "They will come back soon, ___ they?",
+    "answer": [
+      "won't"
+    ],
+    "explanation": "Câu khẳng định với will → won't they?"
+  },
+  {
+    "key": "wo-1",
+    "type": "WORD_ORDER",
+    "prompt": "Bạn đã mua cái áo này ở đâu?",
+    "options": [
+      "Where",
+      "did",
+      "you",
+      "buy",
+      "this shirt?"
+    ],
+    "answer": [
+      "Where did you buy this shirt?"
+    ],
+    "explanation": "Wh- + did + S + V nguyên mẫu."
+  },
+  {
+    "key": "err-1",
+    "type": "ERROR_CORRECTION",
+    "prompt": "[Where] [you] [usually] [have lunch] on weekdays?",
+    "answer": {
+      "index": 1,
+      "fix": [
+        "do you"
+      ]
+    },
+    "explanation": "Câu hỏi Wh- với động từ thường cần trợ động từ trước chủ ngữ: Where do you usually have lunch?"
+  },
+  {
+    "key": "tr-1",
+    "type": "TRANSFORM",
+    "prompt": "She lives in Hai Phong.",
+    "options": {
+      "instruction": "Đặt câu hỏi cho phần 'in Hai Phong'",
+      "start": "Where"
+    },
+    "answer": [
+      "Where does she live?"
+    ],
+    "explanation": "Hỏi nơi chốn: Where + does + she + live?"
+  },
+  {
+    "key": "match-1",
+    "type": "MATCH",
+    "prompt": "Nối câu với câu hỏi đuôi đúng.",
+    "options": {
+      "left": [
+        "It was a great film,",
+        "Close the door,",
+        "Nobody called,",
+        "You can swim,"
+      ],
+      "right": [
+        "wasn't it?",
+        "will you?",
+        "did they?",
+        "can't you?"
+      ]
+    },
+    "explanation": "Mệnh lệnh → will you; Nobody (phủ định) → did they; can → can't you."
+  }
+]

@@ -1,0 +1,161 @@
+[
+  {
+    "key": "mc-1",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "The engineer ___ designed this bridge won an award.",
+    "options": [
+      "which",
+      "who",
+      "whose",
+      "where"
+    ],
+    "answer": "who",
+    "explanation": "Thay cho người, làm chủ ngữ → who."
+  },
+  {
+    "key": "mc-2",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "Customers ___ orders are delayed will receive a discount.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "that"
+    ],
+    "answer": "whose",
+    "explanation": "Sở hữu (đơn hàng của khách) → whose + danh từ."
+  },
+  {
+    "key": "mc-3",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "This is the hotel ___ we stayed last summer.",
+    "options": [
+      "which",
+      "where",
+      "who",
+      "when"
+    ],
+    "answer": "where",
+    "explanation": "Nơi chốn, sau là mệnh đề đầy đủ (we stayed) → where."
+  },
+  {
+    "key": "mc-4",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "My laptop, ___ I bought two years ago, is still very fast.",
+    "options": [
+      "that",
+      "which",
+      "who",
+      "what"
+    ],
+    "answer": "which",
+    "explanation": "Mệnh đề không xác định (có dấu phẩy) không dùng that → which."
+  },
+  {
+    "key": "mc-5",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "I'll never forget the day ___ I graduated.",
+    "options": [
+      "where",
+      "which",
+      "when",
+      "who"
+    ],
+    "answer": "when",
+    "explanation": "Thời gian → when."
+  },
+  {
+    "key": "fill-1",
+    "type": "FILL_BLANK",
+    "prompt": "The phone ___ I lost was a gift from my parents.",
+    "answer": [
+      "which",
+      "that"
+    ],
+    "explanation": "Thay cho vật, mệnh đề xác định → which hoặc that (cũng có thể bỏ)."
+  },
+  {
+    "key": "fill-2",
+    "type": "FILL_BLANK",
+    "prompt": "Mr Tuan, ___ is our new director, started on Monday.",
+    "answer": [
+      "who"
+    ],
+    "explanation": "Người, mệnh đề không xác định → who."
+  },
+  {
+    "key": "wo-1",
+    "type": "WORD_ORDER",
+    "prompt": "Người phụ nữ mà bạn gặp hôm qua là dì tôi.",
+    "options": [
+      "The woman",
+      "who",
+      "you met",
+      "yesterday",
+      "is",
+      "my aunt."
+    ],
+    "answer": [
+      "The woman who you met yesterday is my aunt."
+    ],
+    "explanation": "Mệnh đề quan hệ đứng ngay sau danh từ nó bổ nghĩa."
+  },
+  {
+    "key": "err-1",
+    "type": "ERROR_CORRECTION",
+    "prompt": "The man [which] [lives] next door [is] [a doctor].",
+    "answer": {
+      "index": 0,
+      "fix": [
+        "who",
+        "that"
+      ]
+    },
+    "explanation": "Thay cho người dùng who (hoặc that), không dùng which."
+  },
+  {
+    "key": "err-2",
+    "type": "ERROR_CORRECTION",
+    "prompt": "[Nha Trang], [that] is famous [for its beaches], [attracts] many tourists.",
+    "answer": {
+      "index": 1,
+      "fix": [
+        "which"
+      ]
+    },
+    "explanation": "Sau dấu phẩy (không xác định) không dùng that → which."
+  },
+  {
+    "key": "tr-1",
+    "type": "TRANSFORM",
+    "prompt": "I have a friend. Her father is a pilot.",
+    "options": {
+      "instruction": "Nối hai câu bằng đại từ quan hệ",
+      "start": "I have a friend"
+    },
+    "answer": [
+      "I have a friend whose father is a pilot."
+    ],
+    "explanation": "Her father → whose father."
+  },
+  {
+    "key": "match-1",
+    "type": "MATCH",
+    "prompt": "",
+    "options": {
+      "left": [
+        "That's the man",
+        "This is the shop",
+        "Do you remember the year",
+        "She bought a dress"
+      ],
+      "right": [
+        "who helped me.",
+        "where I bought my bike.",
+        "when we first met?",
+        "which was too expensive."
+      ]
+    },
+    "explanation": "who: người; where: nơi; when: thời gian; which: vật."
+  }
+]

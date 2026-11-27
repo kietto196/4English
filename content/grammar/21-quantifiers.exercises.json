@@ -1,0 +1,154 @@
+[
+  {
+    "key": "mc-1",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "There aren't ___ chairs in the meeting room.",
+    "options": [
+      "much",
+      "many",
+      "little",
+      "a little"
+    ],
+    "answer": "many",
+    "explanation": "'chairs' đếm được số nhiều, câu phủ định → many."
+  },
+  {
+    "key": "mc-2",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "Hurry up! We have very ___ time.",
+    "options": [
+      "few",
+      "a few",
+      "little",
+      "many"
+    ],
+    "answer": "little",
+    "explanation": "'time' không đếm được; 'very little' = rất ít (tiêu cực)."
+  },
+  {
+    "key": "mc-3",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "___ participant will receive a certificate.",
+    "options": [
+      "All",
+      "Every",
+      "Most",
+      "Both"
+    ],
+    "answer": "Every",
+    "explanation": "Danh từ số ít 'participant' → Every."
+  },
+  {
+    "key": "mc-4",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "I can lend you some money. I have ___ dollars with me.",
+    "options": [
+      "a few",
+      "few",
+      "a little",
+      "little"
+    ],
+    "answer": "a few",
+    "explanation": "'dollars' đếm được, nghĩa tích cực (đủ để cho mượn) → a few."
+  },
+  {
+    "key": "mc-5",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "___ of the employees have finished the training.",
+    "options": [
+      "Most",
+      "Every",
+      "Each",
+      "Much"
+    ],
+    "answer": "Most",
+    "explanation": "Most of the + danh từ số nhiều + động từ số nhiều (have)."
+  },
+  {
+    "key": "fill-1",
+    "type": "FILL_BLANK",
+    "prompt": "How ___ sugar do you take in your coffee?",
+    "answer": [
+      "much"
+    ],
+    "explanation": "'sugar' không đếm được → How much."
+  },
+  {
+    "key": "fill-2",
+    "type": "FILL_BLANK",
+    "prompt": "Would you like ___ milk in your tea? Just a little.",
+    "answer": [
+      "some"
+    ],
+    "explanation": "Lời mời dùng 'some' dù là câu hỏi."
+  },
+  {
+    "key": "fill-3",
+    "type": "FILL_BLANK",
+    "prompt": "I tried two shirts, but ___ of them fitted me. Both were too small.",
+    "answer": [
+      "neither"
+    ],
+    "explanation": "Hai đối tượng, không cái nào → neither."
+  },
+  {
+    "key": "wo-1",
+    "type": "WORD_ORDER",
+    "prompt": "Mỗi phòng đều có một cửa sổ lớn.",
+    "options": [
+      "Each",
+      "room",
+      "has",
+      "a large",
+      "window."
+    ],
+    "answer": [
+      "Each room has a large window."
+    ],
+    "explanation": "Each + danh từ số ít + động từ số ít (has)."
+  },
+  {
+    "key": "err-1",
+    "type": "ERROR_CORRECTION",
+    "prompt": "[There are] [too much] [cars] [on the road] today.",
+    "answer": {
+      "index": 1,
+      "fix": [
+        "too many"
+      ]
+    },
+    "explanation": "'cars' đếm được số nhiều → too many."
+  },
+  {
+    "key": "err-2",
+    "type": "ERROR_CORRECTION",
+    "prompt": "[Every] [students] [has to] [wear a uniform].",
+    "answer": {
+      "index": 1,
+      "fix": [
+        "student"
+      ]
+    },
+    "explanation": "Every + danh từ số ít: every student."
+  },
+  {
+    "key": "match-1",
+    "type": "MATCH",
+    "prompt": "Nối lượng từ với danh từ phù hợp.",
+    "options": {
+      "left": [
+        "a great deal of",
+        "a number of",
+        "every",
+        "both"
+      ],
+      "right": [
+        "effort",
+        "problems",
+        "morning",
+        "my parents"
+      ]
+    },
+    "explanation": "a great deal of + không đếm được; a number of + số nhiều; every + số ít; both + hai đối tượng."
+  }
+]
