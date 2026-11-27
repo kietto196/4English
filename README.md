@@ -31,33 +31,33 @@ Chọn một trong các cách:
 
 ### Biến môi trường
 
-| Biến | Bắt buộc | Ghi chú |
-|---|---|---|
-| `DATABASE_URL` | ✅ | Chuỗi kết nối PostgreSQL |
-| `DATABASE_URL_UNPOOLED` | | Kết nối trực tiếp cho `prisma migrate` (Neon cung cấp) |
-| `AUTH_SECRET` | ✅ | Tạo bằng `npx auth secret` |
-| `AUTH_URL` | | Chỉ cần ở local, vd. `http://localhost:3000` |
-| `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET` | | Có cả hai thì hiện nút "Tiếp tục với Google" |
-| `AI_PROVIDER`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `AI_DAILY_LIMIT` | | Tính năng AI (giai đoạn 9). Không có key thì ẩn |
-| `TTS_MODEL`, `TTS_VOICE` | | Giọng đọc AI tự nhiên (cần `OPENAI_API_KEY`). Mặc định `gpt-4o-mini-tts` / `nova` |
+| Biến                                                                   | Bắt buộc | Ghi chú                                                                           |
+| ---------------------------------------------------------------------- | -------- | --------------------------------------------------------------------------------- |
+| `DATABASE_URL`                                                         | ✅       | Chuỗi kết nối PostgreSQL                                                          |
+| `DATABASE_URL_UNPOOLED`                                                |          | Kết nối trực tiếp cho `prisma migrate` (Neon cung cấp)                            |
+| `AUTH_SECRET`                                                          | ✅       | Tạo bằng `npx auth secret`                                                        |
+| `AUTH_URL`                                                             |          | Chỉ cần ở local, vd. `http://localhost:3000`                                      |
+| `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET`                                 |          | Có cả hai thì hiện nút "Tiếp tục với Google"                                      |
+| `AI_PROVIDER`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `AI_DAILY_LIMIT` |          | Tính năng AI (giai đoạn 9). Không có key thì ẩn                                   |
+| `TTS_MODEL`, `TTS_VOICE`                                               |          | Giọng đọc AI tự nhiên (cần `OPENAI_API_KEY`). Mặc định `gpt-4o-mini-tts` / `nova` |
 
 Thiếu biến bắt buộc thì server dừng ngay khi khởi động và in ra danh sách biến cần đặt.
 
 ## Các lệnh
 
-| Lệnh | Việc |
-|---|---|
-| `npm run dev` | Chạy dev server |
-| `npm run build` / `npm start` | Build và chạy bản production |
-| `npm run lint` | ESLint |
-| `npm run typecheck` | Kiểm tra kiểu TypeScript |
-| `npm test` | Unit test (Vitest) |
-| `npm run format` | Prettier |
-| `npm run db:migrate` | Tạo/áp migration khi sửa `prisma/schema.prisma` |
-| `npm run db:studio` | Mở Prisma Studio xem dữ liệu |
-| `npm run db:seed` | Nạp nội dung trong `content/` vào DB (chạy lại nhiều lần an toàn) |
-| `npm run content:check` | Kiểm tra chất lượng dữ liệu trong `content/` |
-| `npm run import:deck -- <file.csv>` | Nạp thêm một bộ từ hệ thống từ CSV |
+| Lệnh                                | Việc                                                              |
+| ----------------------------------- | ----------------------------------------------------------------- |
+| `npm run dev`                       | Chạy dev server                                                   |
+| `npm run build` / `npm start`       | Build và chạy bản production                                      |
+| `npm run lint`                      | ESLint                                                            |
+| `npm run typecheck`                 | Kiểm tra kiểu TypeScript                                          |
+| `npm test`                          | Unit test (Vitest)                                                |
+| `npm run format`                    | Prettier                                                          |
+| `npm run db:migrate`                | Tạo/áp migration khi sửa `prisma/schema.prisma`                   |
+| `npm run db:studio`                 | Mở Prisma Studio xem dữ liệu                                      |
+| `npm run db:seed`                   | Nạp nội dung trong `content/` vào DB (chạy lại nhiều lần an toàn) |
+| `npm run content:check`             | Kiểm tra chất lượng dữ liệu trong `content/`                      |
+| `npm run import:deck -- <file.csv>` | Nạp thêm một bộ từ hệ thống từ CSV                                |
 
 ## Deploy lên Vercel
 
@@ -77,13 +77,37 @@ Thiếu biến bắt buộc thì server dừng ngay khi khởi động và in ra
 content/
   decks/<slug>.json    bộ từ hệ thống (mỗi bộ 20 từ)
   paths/<slug>.json    lộ trình: các chặng, mỗi chặng liệt kê slug bộ từ
+  grammar/NN-<slug>.md              bài lý thuyết ngữ pháp (front-matter + Markdown)
+  grammar/NN-<slug>.exercises.json  bài tập của chủ đề đó (≥ 12 câu)
 ```
 
 Mỗi từ cần đủ: `term`, `phonetic` (IPA trong `/…/`), `partOfSpeech`, `meaningVi`, `example` (phải chứa đúng từ cần học hoặc dạng thêm s/es/ed/ing), `exampleVi`; tuỳ chọn `meaningEn`, `synonyms`. Chạy `npm run content:check` để kiểm tra trước khi commit — seed và test cũng chặn dữ liệu lỗi.
 
+### Thêm / sửa bài ngữ pháp
+
+Có 38 chủ đề chia 6 level (A1 → C1), gắn nhãn mục tiêu TOEIC / IELTS / Giao tiếp. Front-matter của file `.md`:
+
+```
+---
+slug: present-perfect
+title: Thì hiện tại hoàn thành
+titleEn: Present Perfect
+level: A2            # A1 | A2 | B1 | B2 | C1
+stage: 2             # level lộ trình 1–6
+category: Thì
+goals: [TOEIC, IELTS, SPEAKING]
+order: 10
+summary: Một câu tóm tắt.
+---
+```
+
+Nội dung bắt buộc có các mục `## Cách dùng`, `## Cấu trúc` (dạng bảng), `## Ví dụ`, `## Lỗi thường gặp…`, `## Tóm tắt…`. Câu ví dụ viết `>> English sentence. :: Bản dịch.` (hiện nút 🔊), ghi chú viết `> …`, lỗi sai viết `~~câu sai~~`.
+
+Bài tập (`type`): `MULTIPLE_CHOICE` (`options`, `answer`), `FILL_BLANK` (một chỗ `___`, `answer` là mảng các đáp án chấp nhận), `WORD_ORDER` (`options` là các mảnh theo đúng thứ tự), `ERROR_CORRECTION` (câu có đúng 4 phần `[...]`, `answer: {index, fix[]}`), `TRANSFORM` (`options: {instruction, start}`), `MATCH` (`options: {left[], right[]}` theo đúng cặp). Mỗi câu cần `key` cố định và `explanation` tiếng Việt. Chấm điểm bỏ qua hoa/thường, dấu câu cuối và tự hiểu dạng viết tắt (I've = I have).
+
 ### Người dùng tự tạo bộ từ
 
-Trong app: **Bộ từ của tôi → Tạo bộ từ**. Gõ từ tiếng Anh, app tự điền phiên âm và loại từ (từ dictionaryapi.dev); hoặc dán từ Excel/CSV ở tab *Nhập CSV / Excel*. Mỗi bộ có nút **Xuất CSV**.
+Trong app: **Bộ từ của tôi → Tạo bộ từ**. Gõ từ tiếng Anh, app tự điền phiên âm và loại từ (từ dictionaryapi.dev); hoặc dán từ Excel/CSV ở tab _Nhập CSV / Excel_. Mỗi bộ có nút **Xuất CSV**.
 
 ### Thêm bộ từ hệ thống bằng CSV (dành cho quản trị)
 
