@@ -3,6 +3,7 @@ import { z } from "zod";
 import { db } from "@/lib/db";
 import type { Prisma } from "@/generated/prisma/client";
 import { dayKey } from "@/lib/date";
+import { getHardWordIds } from "@/lib/data/notebook";
 import { MASTERED_INTERVAL_DAYS } from "@/lib/srs/level";
 import { shuffle } from "@/lib/practice/answer";
 import type { CardState } from "@/lib/srs";
@@ -43,7 +44,13 @@ const visibleDeck = (userId: string): Prisma.DeckWhereInput => ({
 });
 
 /** Điều kiện lọc từ theo bộ + trạng thái học của user. Luôn bỏ thẻ đang tạm ẩn. */
-export function wordWhere(userId: string, deck: string, filter: StudyParams["filter"], now = new Date()) {
+export function wordWhere(
+  userId: string,
+  deck: string,
+  filter: StudyParams["filter"],
+  now = new Date(),
+  hardIds: string[] = [],
+) {
   const deckWhere: Prisma.WordWhereInput =
     deck === "all" ? { deck: visibleDeck(userId) } : { deckId: deck, deck: visibleDeck(userId) };
   const notSuspended: Prisma.WordWhereInput = { cardProgress: { none: { userId, suspended: true } } };
@@ -66,7 +73,7 @@ export function wordWhere(userId: string, deck: string, filter: StudyParams["fil
       f = some({ state: { not: "NEW" }, dueAt: { lte: now } });
       break;
     case "hard":
-      f = some({ lapses: { gte: 3 } });
+      f = { id: { in: hardIds } };
       break;
     case "starred":
       f = some({ starred: true });
@@ -79,7 +86,8 @@ export function wordWhere(userId: string, deck: string, filter: StudyParams["fil
 }
 
 export async function countReady(userId: string, p: Pick<StudyParams, "deck" | "filter">) {
-  return db.word.count({ where: wordWhere(userId, p.deck, p.filter) });
+  const hardIds = p.filter === "hard" ? await getHardWordIds(userId) : [];
+  return db.word.count({ where: wordWhere(userId, p.deck, p.filter, new Date(), hardIds) });
 }
 
 const wordSelect = (userId: string) =>
@@ -138,7 +146,8 @@ function toSessionWord(w: WordRow): SessionWord {
 
 /** Từ cho một phiên luyện tập theo bộ lọc. */
 export async function getPracticeWords(userId: string, p: StudyParams): Promise<SessionWord[]> {
-  const where = wordWhere(userId, p.deck, p.filter);
+  const hardIds = p.filter === "hard" ? await getHardWordIds(userId) : [];
+  const where = wordWhere(userId, p.deck, p.filter, new Date(), hardIds);
   let rows: WordRow[];
   if (p.order === "random") {
     const ids = await db.word.findMany({ where, select: { id: true } });

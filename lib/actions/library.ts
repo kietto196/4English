@@ -135,6 +135,7 @@ export async function updateWordProgress(input: {
   }
 
   revalidatePath(`/decks/${word.deckId}`);
+  revalidatePath("/notebook");
   return { ok: true, message };
 }
 
