@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "The results of the survey ___ surprising.", "options": ["was", "were", "is", "has been"], "answer": "were", "explanation": "Chủ ngữ chính là 'The results' (số nhiều) → were." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "The number of applicants ___ increased this year.", "options": ["have", "has", "are", "were"], "answer": "has", "explanation": "The number of + N số nhiều → động từ số ít: has." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "A number of employees ___ working from home today.", "options": ["is", "are", "was", "has"], "answer": "are", "explanation": "A number of + N số nhiều → động từ số nhiều: are." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "Each of the rooms ___ a private bathroom.", "options": ["have", "has", "are having", "were"], "answer": "has", "explanation": "Each of + N số nhiều → động từ số ít: has." },
+  { "key": "mc-5", "type": "MULTIPLE_CHOICE", "prompt": "The CEO, together with his assistants, ___ visiting our branch.", "options": ["are", "is", "were", "have been"], "answer": "is", "explanation": "'together with…' không làm chủ ngữ thành số nhiều; chủ ngữ chính là The CEO → is." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "Swimming every morning ___ (keep) me healthy.", "answer": ["keeps"], "explanation": "V-ing làm chủ ngữ → động từ số ít: keeps." },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "Neither the teacher nor the students ___ (be) ready.", "answer": ["were", "are"], "explanation": "Neither … nor: động từ theo danh từ gần nhất (the students) → were/are." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "Economics ___ (be) my favourite subject.", "answer": ["is"], "explanation": "'Economics' là tên môn học, số ít dù có -s." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Mọi người trong văn phòng đều thích sếp mới.", "options": ["Everyone", "in the office", "likes", "the new boss."], "answer": ["Everyone in the office likes the new boss."], "explanation": "Everyone → động từ số ít: likes." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[The price] [of these shoes] [are] [too high].", "answer": { "index": 2, "fix": ["is"] }, "explanation": "Chủ ngữ chính là 'The price' (số ít) → is." },
+  { "key": "err-2", "type": "ERROR_CORRECTION", "prompt": "[The information] [you gave me] [were] [very useful].", "answer": { "index": 2, "fix": ["was"] }, "explanation": "'information' không đếm được → was." },
+  { "key": "match-1", "type": "MATCH", "prompt": "", "options": { "left": ["Two hours", "My sister and I", "Nobody", "The news"], "right": ["is not enough for this test.", "are going to Hue.", "knows the answer.", "was shocking."] }, "explanation": "Khoảng thời gian, Nobody, news → số ít; A and B → số nhiều." }
+]

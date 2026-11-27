@@ -1,0 +1,14 @@
+[
+  { "key": "mc-1", "type": "MULTIPLE_CHOICE", "prompt": "When I was a child, I ___ climb trees.", "options": ["used to", "am used to", "use to", "was used to"], "answer": "used to", "explanation": "Thói quen trong quá khứ, nay không còn → used to + V." },
+  { "key": "mc-2", "type": "MULTIPLE_CHOICE", "prompt": "Nurses are used to ___ night shifts.", "options": ["work", "working", "worked", "be working"], "answer": "working", "explanation": "be used to + V-ing (to là giới từ)." },
+  { "key": "mc-3", "type": "MULTIPLE_CHOICE", "prompt": "Did you ___ have long hair?", "options": ["used to", "use to", "using to", "be used to"], "answer": "use to", "explanation": "Sau 'Did' viết 'use to' (không có d)." },
+  { "key": "mc-4", "type": "MULTIPLE_CHOICE", "prompt": "Moving abroad was hard, but I soon ___ the food.", "options": ["used to", "got used to", "use to", "was use to"], "answer": "got used to", "explanation": "Quá trình dần quen → get used to." },
+  { "key": "fill-1", "type": "FILL_BLANK", "prompt": "There ___ (used to / be) a park here, but now it's a car park.", "answer": ["used to be"], "explanation": "Trạng thái quá khứ không còn: There used to be…" },
+  { "key": "fill-2", "type": "FILL_BLANK", "prompt": "I'm not used to ___ (drive) on the left.", "answer": ["driving"], "explanation": "be used to + V-ing." },
+  { "key": "fill-3", "type": "FILL_BLANK", "prompt": "She ___ (not / use to) like vegetables, but now she loves them.", "answer": ["didn't use to", "did not use to"], "explanation": "Phủ định: didn't use to + V." },
+  { "key": "wo-1", "type": "WORD_ORDER", "prompt": "Bạn sẽ dần quen với tiếng ồn.", "options": ["You'll", "get", "used", "to", "the noise."], "answer": ["You'll get used to the noise."], "explanation": "get used to + danh từ." },
+  { "key": "err-1", "type": "ERROR_CORRECTION", "prompt": "[After two years], [she] [is used to] [live] in a big city.", "answer": { "index": 3, "fix": ["living"] }, "explanation": "be used to + V-ing: is used to living." },
+  { "key": "err-2", "type": "ERROR_CORRECTION", "prompt": "[My grandfather] [didn't used to] [watch TV] [very much].", "answer": { "index": 1, "fix": ["didn't use to"] }, "explanation": "Sau didn't dùng 'use to'." },
+  { "key": "tr-1", "type": "TRANSFORM", "prompt": "I played the guitar when I was young, but I don't play now.", "options": { "instruction": "Viết lại dùng used to", "start": "I" }, "answer": ["I used to play the guitar.", "I used to play the guitar when I was young."], "explanation": "Thói quen quá khứ nay không còn → used to + V." },
+  { "key": "match-1", "type": "MATCH", "prompt": "", "options": { "left": ["I used to", "I'm used to", "I'm getting used to", "Did you use to"], "right": ["walk to school every day (giờ không nữa).", "spicy food — it doesn't bother me.", "my new boss slowly.", "live near the sea?"] }, "explanation": "used to: thói quen quá khứ; be used to: đã quen; get used to: đang dần quen." }
+]

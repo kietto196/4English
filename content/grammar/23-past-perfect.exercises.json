@@ -1,0 +1,156 @@
+[
+  {
+    "key": "mc-1",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "When I arrived at the party, most guests ___.",
+    "options": [
+      "left",
+      "had left",
+      "have left",
+      "were leaving"
+    ],
+    "answer": "had left",
+    "explanation": "Khách rời đi trước khi tôi đến → quá khứ hoàn thành."
+  },
+  {
+    "key": "mc-2",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "By the time the manager arrived, we ___ the problem.",
+    "options": [
+      "solved",
+      "have solved",
+      "had solved",
+      "solve"
+    ],
+    "answer": "had solved",
+    "explanation": "By the time + QKĐ, mệnh đề chính dùng QKHT."
+  },
+  {
+    "key": "mc-3",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "She ___ to London before she moved there.",
+    "options": [
+      "has never been",
+      "had never been",
+      "never goes",
+      "was never"
+    ],
+    "answer": "had never been",
+    "explanation": "Trải nghiệm trước một mốc quá khứ (trước khi chuyển đến) → had never been."
+  },
+  {
+    "key": "mc-4",
+    "type": "MULTIPLE_CHOICE",
+    "prompt": "After he ___ his homework, he went out with friends.",
+    "options": [
+      "had finished",
+      "has finished",
+      "finishes",
+      "was finishing"
+    ],
+    "answer": "had finished",
+    "explanation": "After + QKHT (việc xảy ra trước), QKĐ (việc sau)."
+  },
+  {
+    "key": "fill-1",
+    "type": "FILL_BLANK",
+    "prompt": "I couldn't get in because I ___ (lose) my key.",
+    "answer": [
+      "had lost"
+    ],
+    "explanation": "Mất chìa xảy ra trước việc không vào được → had lost."
+  },
+  {
+    "key": "fill-2",
+    "type": "FILL_BLANK",
+    "prompt": "The film ___ (already / start) when we got to the cinema.",
+    "answer": [
+      "had already started"
+    ],
+    "explanation": "had + already + V3."
+  },
+  {
+    "key": "fill-3",
+    "type": "FILL_BLANK",
+    "prompt": "She was exhausted because she ___ (run) for an hour.",
+    "answer": [
+      "had been running"
+    ],
+    "explanation": "Quá trình kéo dài trước một thời điểm quá khứ → had been running."
+  },
+  {
+    "key": "wo-1",
+    "type": "WORD_ORDER",
+    "prompt": "Trước khi tôi gọi, anh ấy đã đi ngủ rồi.",
+    "options": [
+      "Before",
+      "I called,",
+      "he",
+      "had gone",
+      "to bed."
+    ],
+    "answer": [
+      "Before I called, he had gone to bed."
+    ],
+    "explanation": "Before + QKĐ, QKHT."
+  },
+  {
+    "key": "err-1",
+    "type": "ERROR_CORRECTION",
+    "prompt": "When the police [arrived], the thief [has already escaped] [through] [the back door].",
+    "answer": {
+      "index": 1,
+      "fix": [
+        "had already escaped"
+      ]
+    },
+    "explanation": "Tên trộm trốn trước khi cảnh sát đến (mốc quá khứ) → quá khứ hoàn thành: had already escaped."
+  },
+  {
+    "key": "tr-1",
+    "type": "TRANSFORM",
+    "prompt": "First the guests left. Then we cleaned the house.",
+    "options": {
+      "instruction": "Nối lại bằng after, dùng quá khứ hoàn thành",
+      "start": "After the guests"
+    },
+    "answer": [
+      "After the guests had left, we cleaned the house."
+    ],
+    "explanation": "Việc xảy ra trước dùng had + V3."
+  },
+  {
+    "key": "tr-2",
+    "type": "TRANSFORM",
+    "prompt": "I hadn't eaten anything all day, so I was very hungry.",
+    "options": {
+      "instruction": "Viết lại bắt đầu bằng 'I was very hungry because'",
+      "start": "I was very hungry because"
+    },
+    "answer": [
+      "I was very hungry because I hadn't eaten anything all day.",
+      "I was very hungry because I had not eaten anything all day."
+    ],
+    "explanation": "Giữ quá khứ hoàn thành cho việc xảy ra trước."
+  },
+  {
+    "key": "match-1",
+    "type": "MATCH",
+    "prompt": "",
+    "options": {
+      "left": [
+        "By the time I woke up,",
+        "She didn't recognise me because",
+        "I had never flown",
+        "After they had eaten,"
+      ],
+      "right": [
+        "my parents had gone to work.",
+        "I had changed a lot.",
+        "until I was 25.",
+        "they watched a film."
+      ]
+    },
+    "explanation": "Việc xảy ra trước dùng QKHT, việc sau dùng QKĐ."
+  }
+]
