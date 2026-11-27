@@ -10,6 +10,9 @@ export type CurrentUser = {
   name: string | null;
   image: string | null;
   timezone: string;
+  accent: string;
+  speechRate: number;
+  autoPlayAudio: boolean;
 };
 
 /** Người dùng hiện tại (đọc từ phiên + DB), hoặc null. Gọi nhiều lần trong 1 request chỉ truy vấn 1 lần. */
@@ -19,7 +22,16 @@ export const getCurrentUser = cache(async (): Promise<CurrentUser | null> => {
   if (!id) return null;
   return db.user.findUnique({
     where: { id },
-    select: { id: true, email: true, name: true, image: true, timezone: true },
+    select: {
+      id: true,
+      email: true,
+      name: true,
+      image: true,
+      timezone: true,
+      accent: true,
+      speechRate: true,
+      autoPlayAudio: true,
+    },
   });
 });
 
