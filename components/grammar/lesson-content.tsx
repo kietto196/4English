@@ -21,7 +21,10 @@ function Rich({ text }: { text: string }) {
           );
         if (x.kind === "code")
           return (
-            <code key={i} className="bg-primary/10 text-primary rounded-md px-1.5 py-0.5 text-[0.92em] font-semibold">
+            <code
+              key={i}
+              className="bg-primary/10 text-primary rounded-md px-1.5 py-0.5 text-[0.92em] font-semibold"
+            >
               {x.text}
             </code>
           );
@@ -105,7 +108,10 @@ function BlockView({ b }: { b: Block }) {
               {b.rows.map((r, i) => (
                 <tr key={i} className="align-top">
                   {r.map((c, j) => (
-                    <td key={j} className={j === 0 ? "px-3 py-2.5 font-medium whitespace-nowrap" : "px-3 py-2.5"}>
+                    <td
+                      key={j}
+                      className={j === 0 ? "px-3 py-2.5 font-medium whitespace-nowrap" : "px-3 py-2.5"}
+                    >
                       <Rich text={c} />
                     </td>
                   ))}

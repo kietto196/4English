@@ -61,10 +61,15 @@ function TopicTile({ t }: { t: TopicCard }) {
       <p className="text-muted-foreground mt-2 line-clamp-2 text-sm">{t.summary}</p>
       <div className="mt-auto flex flex-wrap items-center gap-x-2 gap-y-1 pt-3">
         <StatusPill t={t} />
-        {t.bestScore > 0 && <span className="text-muted-foreground text-xs">{vi.grammar.best(t.bestScore)}</span>}
+        {t.bestScore > 0 && (
+          <span className="text-muted-foreground text-xs">{vi.grammar.best(t.bestScore)}</span>
+        )}
         <span className="ml-auto flex gap-1">
           {t.goals.map((g) => (
-            <span key={g} className="bg-muted text-muted-foreground rounded-md px-1.5 py-0.5 text-[10px] font-semibold">
+            <span
+              key={g}
+              className="bg-muted text-muted-foreground rounded-md px-1.5 py-0.5 text-[10px] font-semibold"
+            >
               {vi.grammar.goals[g]}
             </span>
           ))}
@@ -116,7 +121,12 @@ export function GrammarBrowser({ topics }: { topics: TopicCard[] }) {
             >
               {g === "ALL" ? vi.grammar.goalAll : vi.grammar.goals[g]}
               {g !== "ALL" && (
-                <span className={cn("ml-1.5 text-xs font-normal", goal === g ? "opacity-80" : "text-muted-foreground")}>
+                <span
+                  className={cn(
+                    "ml-1.5 text-xs font-normal",
+                    goal === g ? "opacity-80" : "text-muted-foreground",
+                  )}
+                >
                   {vi.grammar.goalHint[g]}
                 </span>
               )}
@@ -125,7 +135,9 @@ export function GrammarBrowser({ topics }: { topics: TopicCard[] }) {
         </div>
       </div>
 
-      {visible.length === 0 && <p className="text-muted-foreground py-10 text-center">{vi.grammar.noResults}</p>}
+      {visible.length === 0 && (
+        <p className="text-muted-foreground py-10 text-center">{vi.grammar.noResults}</p>
+      )}
 
       <div className="space-y-10">
         {stages.map((stage) => {
@@ -153,9 +165,14 @@ export function GrammarBrowser({ topics }: { topics: TopicCard[] }) {
                   <p className="text-muted-foreground truncate text-sm">{vi.grammar.stageDesc[stage]}</p>
                 </div>
                 <div className="hidden w-32 shrink-0 sm:block">
-                  <p className="text-muted-foreground mb-1 text-right text-xs">{vi.grammar.stageDone(done, all.length)}</p>
+                  <p className="text-muted-foreground mb-1 text-right text-xs">
+                    {vi.grammar.stageDone(done, all.length)}
+                  </p>
                   <div className="bg-muted h-1.5 overflow-hidden rounded-full">
-                    <div className={cn("h-full rounded-full", style.bar)} style={{ width: `${(done / all.length) * 100}%` }} />
+                    <div
+                      className={cn("h-full rounded-full", style.bar)}
+                      style={{ width: `${(done / all.length) * 100}%` }}
+                    />
                   </div>
                 </div>
               </div>

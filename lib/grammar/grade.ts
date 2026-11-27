@@ -72,9 +72,7 @@ export function gradeExercise(ex: Exercise, answer: ExerciseAnswer): boolean {
     case "MATCH":
       // answer[i] = chỉ số vế phải (theo thứ tự gốc) được nối với vế trái i
       return (
-        Array.isArray(answer) &&
-        answer.length === ex.options.left.length &&
-        answer.every((r, i) => r === i)
+        Array.isArray(answer) && answer.length === ex.options.left.length && answer.every((r, i) => r === i)
       );
   }
 }

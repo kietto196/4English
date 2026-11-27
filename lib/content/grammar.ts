@@ -11,7 +11,10 @@ export const MIN_EXERCISES = 12;
 const text = z.string().trim().min(1);
 
 export const topicMetaSchema = z.object({
-  slug: z.string().regex(/^[a-z0-9-]+$/, "slug chỉ gồm a-z, 0-9, dấu -").refine((s) => s !== "review"),
+  slug: z
+    .string()
+    .regex(/^[a-z0-9-]+$/, "slug chỉ gồm a-z, 0-9, dấu -")
+    .refine((s) => s !== "review"),
   title: text.max(80),
   titleEn: text.max(80),
   level: z.enum(GRAMMAR_LEVELS),
@@ -24,7 +27,11 @@ export const topicMetaSchema = z.object({
 
 export const exerciseFileSchema = z.array(
   z.intersection(
-    z.object({ key: z.string().regex(/^[a-z0-9-]+$/), explanation: text, difficulty: z.number().int().min(1).max(3).default(1) }),
+    z.object({
+      key: z.string().regex(/^[a-z0-9-]+$/),
+      explanation: text,
+      difficulty: z.number().int().min(1).max(3).default(1),
+    }),
     exerciseBodySchema,
   ),
 );
@@ -65,7 +72,8 @@ function qualityIssues(t: GrammarTopicFile): string[] {
     if (!h2.some((h) => h.toLowerCase().includes(s.toLowerCase()))) issues.push(`thiếu mục "## ${s}…"`);
   if (!blocks.some((b) => b.kind === "examples")) issues.push("chưa có dòng ví dụ >> English :: Tiếng Việt");
 
-  if (t.exercises.length < MIN_EXERCISES) issues.push(`chỉ có ${t.exercises.length} bài tập (tối thiểu ${MIN_EXERCISES})`);
+  if (t.exercises.length < MIN_EXERCISES)
+    issues.push(`chỉ có ${t.exercises.length} bài tập (tối thiểu ${MIN_EXERCISES})`);
   const types = new Set(t.exercises.map((e) => e.type));
   if (types.size < 3) issues.push("bài tập nên trộn ít nhất 3 dạng");
 
@@ -99,7 +107,9 @@ export function loadGrammar(dir: string): { topics: GrammarTopicFile[]; errors: 
   const errors: string[] = [];
   let files: string[] = [];
   try {
-    files = readdirSync(dir).filter((f) => f.endsWith(".md")).sort();
+    files = readdirSync(dir)
+      .filter((f) => f.endsWith(".md"))
+      .sort();
   } catch {
     return { topics, errors };
   }

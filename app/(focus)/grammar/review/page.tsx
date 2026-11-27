@@ -23,12 +23,5 @@ export default async function GrammarReviewPage() {
         </EmptyState>
       </main>
     );
-  return (
-    <GrammarSession
-      items={items}
-      mode="review"
-      title={vi.grammar.reviewTitle}
-      exitHref="/grammar"
-    />
-  );
+  return <GrammarSession items={items} mode="review" title={vi.grammar.reviewTitle} exitHref="/grammar" />;
 }

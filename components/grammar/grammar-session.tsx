@@ -42,7 +42,9 @@ function Feedback({ result, onContinue }: { result: Result; onContinue: () => vo
       role="status"
       className={cn(
         "animate-slide-up fixed inset-x-0 bottom-0 z-40 max-h-[60dvh] overflow-y-auto border-t pb-[env(safe-area-inset-bottom)]",
-        ok ? "border-emerald-500/30 bg-emerald-50 dark:bg-emerald-950/90" : "border-rose-500/30 bg-rose-50 dark:bg-rose-950/90",
+        ok
+          ? "border-emerald-500/30 bg-emerald-50 dark:bg-emerald-950/90"
+          : "border-rose-500/30 bg-rose-50 dark:bg-rose-950/90",
       )}
     >
       <div className="mx-auto flex max-w-3xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-end">
@@ -105,7 +107,11 @@ export function GrammarSession({
   const [results, setResults] = useState<Result[]>([]);
   const [current, setCurrent] = useState<Result | null>(null);
   const [startedAt, setStartedAt] = useState(() => Date.now());
-  const [summary, setSummary] = useState<{ correct: number; total: number; server: FinishResult | null } | null>(null);
+  const [summary, setSummary] = useState<{
+    correct: number;
+    total: number;
+    server: FinishResult | null;
+  } | null>(null);
   const [saving, setSaving] = useState(false);
 
   const item = items[index];
@@ -181,7 +187,9 @@ export function GrammarSession({
           <div
             className={cn(
               "grid size-28 place-items-center rounded-full text-white shadow-xl",
-              score >= PASS_SCORE ? "bg-gradient-to-br from-emerald-400 to-teal-600" : "bg-gradient-to-br from-amber-300 to-orange-500",
+              score >= PASS_SCORE
+                ? "bg-gradient-to-br from-emerald-400 to-teal-600"
+                : "bg-gradient-to-br from-amber-300 to-orange-500",
             )}
           >
             <div>
@@ -202,7 +210,11 @@ export function GrammarSession({
               <ul className="bg-card divide-y rounded-2xl border">
                 {wrong.map((r) => (
                   <li key={r.item.id} className="space-y-1 p-4 text-sm">
-                    {r.item.topicTitle && <p className="text-muted-foreground text-xs">{vi.grammar.fromTopic(r.item.topicTitle)}</p>}
+                    {r.item.topicTitle && (
+                      <p className="text-muted-foreground text-xs">
+                        {vi.grammar.fromTopic(r.item.topicTitle)}
+                      </p>
+                    )}
                     <p className="font-medium">{r.item.prompt.replace(/\[|\]/g, "")}</p>
                     <p className="text-rose-600 dark:text-rose-400">
                       ✗ {vi.grammar.yourAnswer}: {answerText(r.item, r.answer)}
@@ -222,7 +234,11 @@ export function GrammarSession({
               </Button>
             )}
             {lessonHref && (
-              <Button asChild variant={wrong.length ? "outline" : "default"} className="h-12 rounded-xl px-6 text-base">
+              <Button
+                asChild
+                variant={wrong.length ? "outline" : "default"}
+                className="h-12 rounded-xl px-6 text-base"
+              >
                 <Link href={lessonHref}>{vi.grammar.backToLesson}</Link>
               </Button>
             )}
@@ -252,7 +268,12 @@ export function GrammarSession({
             </span>
             {item.topicTitle && <span className="text-muted-foreground text-xs">{item.topicTitle}</span>}
           </div>
-          <ExerciseView ex={item} done={current !== null} correct={current?.correct ?? null} onSubmit={submit} />
+          <ExerciseView
+            ex={item}
+            done={current !== null}
+            correct={current?.correct ?? null}
+            onSubmit={submit}
+          />
         </div>
       </main>
       {current && <Feedback result={current} onContinue={() => void next()} />}

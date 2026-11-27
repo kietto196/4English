@@ -15,7 +15,8 @@ export const metadata: Metadata = { title: vi.grammar.title };
 export default async function GrammarPage() {
   const user = await requireUser();
   const topics = await getGrammarOverview(user.id);
-  if (!topics.length) return <EmptyState icon={BookOpenText} title={vi.grammar.title} body={vi.grammar.noResults} />;
+  if (!topics.length)
+    return <EmptyState icon={BookOpenText} title={vi.grammar.title} body={vi.grammar.noResults} />;
 
   const mastered = topics.filter((t) => t.status === "MASTERED").length;
   const due = topics.filter((t) => t.due).length;
@@ -49,7 +50,11 @@ export default async function GrammarPage() {
             </Link>
           )}
         </div>
-        <Button asChild variant={due ? "default" : "outline"} className="h-auto min-h-12 rounded-2xl px-6 text-base font-semibold">
+        <Button
+          asChild
+          variant={due ? "default" : "outline"}
+          className="h-auto min-h-12 rounded-2xl px-6 text-base font-semibold"
+        >
           <Link href="/grammar/review">
             <RotateCcw /> {vi.grammar.review}
             <span className="text-xs font-normal opacity-80">

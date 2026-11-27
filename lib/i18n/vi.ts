@@ -96,6 +96,8 @@ export const vi = {
   },
 
   dashboard: {
+    grammarTitle: "Ngữ pháp",
+    grammarDue: (n: number) => `${n} chủ đề đến hạn ôn — ôn ngay`,
     greeting: (name: string) => `Xin chào, ${name}! 👋`,
     greetingFallback: "Xin chào! 👋",
     subtitle: "Hôm nay mình học gì nhỉ?",
@@ -606,7 +608,8 @@ export const vi = {
     keepGoing: "Đọc lại phần lý thuyết rồi thử lại nhé.",
     reviewTitle: "Ôn ngữ pháp",
     reviewEmptyTitle: "Chưa có gì cần ôn",
-    reviewEmptyBody: "Chủ đề đã thuộc sẽ đến hạn ôn sau 3, 7, 21, 60 ngày. Câu bạn làm sai cũng sẽ xuất hiện ở đây.",
+    reviewEmptyBody:
+      "Chủ đề đã thuộc sẽ đến hạn ôn sau 3, 7, 21, 60 ngày. Câu bạn làm sai cũng sẽ xuất hiện ở đây.",
     saveError: "Không lưu được kết quả. Kiểm tra kết nối mạng.",
     fromTopic: (t: string) => `Chủ đề: ${t}`,
   },

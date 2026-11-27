@@ -28,7 +28,10 @@ export default async function TopicPage({ params }: PageProps<"/grammar/[slug]">
 
   return (
     <div className="mx-auto max-w-3xl">
-      <Link href="/grammar" className="text-muted-foreground hover:text-foreground mb-4 inline-flex items-center gap-1 text-sm">
+      <Link
+        href="/grammar"
+        className="text-muted-foreground hover:text-foreground mb-4 inline-flex items-center gap-1 text-sm"
+      >
         <ArrowLeft className="size-4" /> {vi.grammar.backToList}
       </Link>
 
@@ -65,7 +68,9 @@ export default async function TopicPage({ params }: PageProps<"/grammar/[slug]">
             {started
               ? [vi.grammar.best(progress.bestScore), vi.grammar.attempts(progress.attempts)].join(" · ")
               : vi.grammar.masteredRule}
-            {progress.dueAt && !due && ` · ${vi.grammar.dueOn(progress.dueAt.toLocaleDateString("vi-VN", { timeZone: user.timezone }))}`}
+            {progress.dueAt &&
+              !due &&
+              ` · ${vi.grammar.dueOn(progress.dueAt.toLocaleDateString("vi-VN", { timeZone: user.timezone }))}`}
           </p>
         </div>
         <Button asChild className="h-12 rounded-xl px-6 text-base font-semibold">
@@ -85,7 +90,10 @@ export default async function TopicPage({ params }: PageProps<"/grammar/[slug]">
         </Button>
         <nav className="grid grid-cols-2 gap-3">
           {prev ? (
-            <Link href={`/grammar/${prev.slug}`} className="bg-card hover:bg-muted rounded-2xl border p-3 text-sm">
+            <Link
+              href={`/grammar/${prev.slug}`}
+              className="bg-card hover:bg-muted rounded-2xl border p-3 text-sm"
+            >
               <span className="text-muted-foreground flex items-center gap-1">
                 <ArrowLeft className="size-3.5" /> {vi.grammar.prev}
               </span>
@@ -95,7 +103,10 @@ export default async function TopicPage({ params }: PageProps<"/grammar/[slug]">
             <span />
           )}
           {next && (
-            <Link href={`/grammar/${next.slug}`} className="bg-card hover:bg-muted rounded-2xl border p-3 text-right text-sm">
+            <Link
+              href={`/grammar/${next.slug}`}
+              className="bg-card hover:bg-muted rounded-2xl border p-3 text-right text-sm"
+            >
               <span className="text-muted-foreground flex items-center justify-end gap-1">
                 {vi.grammar.next} <ArrowRight className="size-3.5" />
               </span>

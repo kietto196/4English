@@ -1,6 +1,18 @@
 import { describe, expect, it } from "vitest";
-import { correctAnswerText, gradeExercise, matchesAny, normalizeAnswer, splitErrorSentence } from "@/lib/grammar/grade";
-import { applyTopicResult, emptyProgress, isDue, scorePercent, type TopicProgress } from "@/lib/grammar/progress";
+import {
+  correctAnswerText,
+  gradeExercise,
+  matchesAny,
+  normalizeAnswer,
+  splitErrorSentence,
+} from "@/lib/grammar/grade";
+import {
+  applyTopicResult,
+  emptyProgress,
+  isDue,
+  scorePercent,
+  type TopicProgress,
+} from "@/lib/grammar/progress";
 import { parseInline, parseLesson } from "@/lib/grammar/markdown";
 import { parseFrontMatter } from "@/lib/content/grammar";
 import { toDbColumns, toExercise, type Exercise, type ExerciseBody } from "@/lib/grammar/types";
@@ -33,7 +45,12 @@ describe("gradeExercise", () => {
   });
 
   it("sắp xếp câu, viết lại câu, nối vế", () => {
-    const wo = ex({ type: "WORD_ORDER", prompt: "", options: ["She", "is", "here."], answer: ["She is here."] });
+    const wo = ex({
+      type: "WORD_ORDER",
+      prompt: "",
+      options: ["She", "is", "here."],
+      answer: ["She is here."],
+    });
     expect(gradeExercise(wo, ["She", "is", "here."])).toBe(true);
     expect(gradeExercise(wo, ["is", "She", "here."])).toBe(false);
     const tr = ex({
@@ -62,11 +79,24 @@ describe("gradeExercise", () => {
   });
 
   it("chuyển đổi DB ↔ Exercise", () => {
-    const body = { type: "MATCH" as const, prompt: "", options: { left: ["a", "b", "c"], right: ["1", "2", "3"] } };
+    const body = {
+      type: "MATCH" as const,
+      prompt: "",
+      options: { left: ["a", "b", "c"], right: ["1", "2", "3"] },
+    };
     const cols = toDbColumns(body);
     const back = toExercise({ id: "1", type: "MATCH", prompt: "", explanation: "e", ...cols });
     expect(back?.type).toBe("MATCH");
-    expect(toExercise({ id: "1", type: "FILL_BLANK", prompt: "no blank", options: null, answer: ["a"], explanation: "" })).toBeNull();
+    expect(
+      toExercise({
+        id: "1",
+        type: "FILL_BLANK",
+        prompt: "no blank",
+        options: null,
+        answer: ["a"],
+        explanation: "",
+      }),
+    ).toBeNull();
   });
 });
 
@@ -132,14 +162,51 @@ describe("markdown + front-matter", () => {
     const b = parseLesson(md);
     expect(b.map((x) => x.kind)).toEqual(["h2", "p", "ul", "table", "examples", "note"]);
     expect(b[3]).toEqual({ kind: "table", head: ["Thể", "Cấu trúc"], rows: [["Khẳng định", "S + V"]] });
-    expect(b[4]).toMatchObject({ items: [{ en: "I work here.", vi: "Tôi làm ở đây." }, { en: "She works." }] });
+    expect(b[4]).toMatchObject({
+      items: [{ en: "I work here.", vi: "Tôi làm ở đây." }, { en: "She works." }],
+    });
     expect(parseInline("a **b** `c` *d* ~~e~~").map((x) => x.kind)).toEqual([
-      "text", "bold", "text", "code", "text", "italic", "text", "del",
+      "text",
+      "bold",
+      "text",
+      "code",
+      "text",
+      "italic",
+      "text",
+      "del",
     ]);
   });
   it("đọc front-matter", () => {
-    const { meta, body } = parseFrontMatter("---\nslug: x\ngoals: [TOEIC, IELTS]\ntitle: \"A: B\"\n---\n# Hi");
+    const { meta, body } = parseFrontMatter('---\nslug: x\ngoals: [TOEIC, IELTS]\ntitle: "A: B"\n---\n# Hi');
     expect(meta).toEqual({ slug: "x", goals: ["TOEIC", "IELTS"], title: "A: B" });
     expect(body).toBe("# Hi");
+  });
+});
+
+describe("nội dung ngữ pháp", () => {
+  it("mọi đáp án chuẩn đều được chấm đúng, mọi chủ đề đủ bài tập", async () => {
+    const { loadGrammar } = await import("@/lib/content/grammar");
+    const { join } = await import("node:path");
+    const { topics, errors } = loadGrammar(join(process.cwd(), "content/grammar"));
+    expect(errors).toEqual([]);
+    expect(topics.length).toBeGreaterThanOrEqual(30);
+    const failures: string[] = [];
+    for (const t of topics) {
+      for (const e of t.exercises) {
+        const ex = { ...e, id: e.key } as Exercise;
+        const answers: Parameters<typeof gradeExercise>[1][] =
+          e.type === "MULTIPLE_CHOICE"
+            ? [e.answer]
+            : e.type === "WORD_ORDER"
+              ? [e.options]
+              : e.type === "ERROR_CORRECTION"
+                ? e.answer.fix.map((fix) => ({ index: e.answer.index, fix }))
+                : e.type === "MATCH"
+                  ? [e.options.left.map((_, i) => i)]
+                  : e.answer;
+        for (const a of answers) if (!gradeExercise(ex, a)) failures.push(`${t.slug}/${e.key}`);
+      }
+    }
+    expect(failures).toEqual([]);
   });
 });

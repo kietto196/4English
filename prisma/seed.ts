@@ -37,7 +37,9 @@ async function main() {
       );
     }
     const words = report.decks.reduce((n, d) => n + d.words.length, 0);
-    console.log(`\n✅ Đã nạp ${report.decks.length} bộ từ, ${words} từ, ${report.paths.length} lộ trình, ${report.grammar.length} chủ đề ngữ pháp.`);
+    console.log(
+      `\n✅ Đã nạp ${report.decks.length} bộ từ, ${words} từ, ${report.paths.length} lộ trình, ${report.grammar.length} chủ đề ngữ pháp.`,
+    );
   } finally {
     await db.$disconnect();
   }

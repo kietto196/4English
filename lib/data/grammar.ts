@@ -1,7 +1,13 @@
 import "server-only";
 import { db } from "@/lib/db";
 import { toExercise, type Exercise, type GrammarGoal } from "@/lib/grammar/types";
-import { emptyProgress, isDue, SESSION_SIZE, type GrammarStatus, type TopicProgress } from "@/lib/grammar/progress";
+import {
+  emptyProgress,
+  isDue,
+  SESSION_SIZE,
+  type GrammarStatus,
+  type TopicProgress,
+} from "@/lib/grammar/progress";
 
 export type TopicCard = {
   id: string;
@@ -111,7 +117,11 @@ async function lastResults(userId: string, exerciseIds: string[]): Promise<Map<s
 }
 
 /** 10 câu ngẫu nhiên của chủ đề, ưu tiên câu chưa làm hoặc lần trước làm sai. */
-export async function getTopicPractice(topicId: string, userId: string, size = SESSION_SIZE): Promise<Exercise[]> {
+export async function getTopicPractice(
+  topicId: string,
+  userId: string,
+  size = SESSION_SIZE,
+): Promise<Exercise[]> {
   const rows = await db.grammarExercise.findMany({ where: { topicId } });
   const last = await lastResults(
     userId,
@@ -175,7 +185,12 @@ export async function getGrammarSuggestion(userId: string, now = new Date()) {
     db.grammarTopic.findFirst({
       where: { progress: { none: { userId, status: "MASTERED" } } },
       orderBy: [{ stage: "asc" }, { order: "asc" }],
-      select: { slug: true, title: true, level: true, progress: { where: { userId }, select: { status: true } } },
+      select: {
+        slug: true,
+        title: true,
+        level: true,
+        progress: { where: { userId }, select: { status: true } },
+      },
     }),
   ]);
   return {

@@ -31,7 +31,11 @@ function seededOrder(n: number, seed: string): number[] {
 
 function CheckButton({ disabled }: { disabled: boolean }) {
   return (
-    <Button type="submit" disabled={disabled} className="h-12 w-full rounded-xl text-base font-semibold sm:w-auto sm:px-10">
+    <Button
+      type="submit"
+      disabled={disabled}
+      className="h-12 w-full rounded-xl text-base font-semibold sm:w-auto sm:px-10"
+    >
       {vi.grammar.check} <kbd className="ml-1 hidden text-xs opacity-70 sm:inline">↵</kbd>
     </Button>
   );
@@ -139,7 +143,9 @@ export function TransformView({ ex, done, correct, onSubmit }: ViewProps<"TRANSF
       }}
     >
       <p className="text-xl leading-relaxed font-medium sm:text-2xl">{ex.prompt}</p>
-      <p className="bg-muted inline-block rounded-xl px-3 py-1.5 text-sm font-medium">→ {ex.options.instruction}</p>
+      <p className="bg-muted inline-block rounded-xl px-3 py-1.5 text-sm font-medium">
+        → {ex.options.instruction}
+      </p>
       <textarea
         autoFocus
         value={value}
@@ -156,7 +162,11 @@ export function TransformView({ ex, done, correct, onSubmit }: ViewProps<"TRANSF
         autoComplete="off"
         autoCapitalize="sentences"
         spellCheck={false}
-        className={cn(inputCls, "h-auto min-h-20 py-3", done && (correct ? "border-emerald-500" : "border-rose-500"))}
+        className={cn(
+          inputCls,
+          "h-auto min-h-20 py-3",
+          done && (correct ? "border-emerald-500" : "border-rose-500"),
+        )}
       />
       {!done && <CheckButton disabled={!value.trim() || value.trim() === ex.options.start?.trim()} />}
     </form>
@@ -185,7 +195,9 @@ export function WordOrderView({ ex, done, correct, onSubmit }: ViewProps<"WORD_O
         )}
         aria-live="polite"
       >
-        {chosen.length === 0 && <span className="text-muted-foreground self-center px-1 text-sm">{vi.grammar.tapPieces}</span>}
+        {chosen.length === 0 && (
+          <span className="text-muted-foreground self-center px-1 text-sm">{vi.grammar.tapPieces}</span>
+        )}
         {chosen.map((i) => (
           <button
             key={i}
@@ -218,8 +230,14 @@ export function WordOrderView({ ex, done, correct, onSubmit }: ViewProps<"WORD_O
         })}
       </div>
       {!done && (
-        <div className="flex gap-2">
-          <Button type="button" variant="ghost" className="h-12 rounded-xl" onClick={() => setChosen([])} disabled={!chosen.length}>
+        <div className="grid grid-cols-[auto_1fr] gap-2 sm:flex">
+          <Button
+            type="button"
+            variant="ghost"
+            className="h-12 rounded-xl"
+            onClick={() => setChosen([])}
+            disabled={!chosen.length}
+          >
             <RotateCcw /> {vi.grammar.reset}
           </Button>
           <CheckButton disabled={!complete} />
@@ -340,8 +358,13 @@ export function MatchView({ ex, done, onSubmit }: ViewProps<"MATCH">) {
                 onClick={() => setActiveLeft(activeLeft === i ? null : i)}
                 className={cn(
                   "flex min-h-14 w-full items-center rounded-2xl border-2 px-3 py-2 text-left text-sm font-medium transition-all sm:text-base",
-                  activeLeft === i ? "border-primary bg-primary/10 ring-primary/30 ring-3" : paired ? PAIR_COLORS[i % 6] : "bg-card",
-                  done && (right === i ? "border-emerald-500 bg-emerald-500/10" : "border-rose-500 bg-rose-500/10"),
+                  activeLeft === i
+                    ? "border-primary bg-primary/10 ring-primary/30 ring-3"
+                    : paired
+                      ? PAIR_COLORS[i % 6]
+                      : "bg-card",
+                  done &&
+                    (right === i ? "border-emerald-500 bg-emerald-500/10" : "border-rose-500 bg-rose-500/10"),
                 )}
               >
                 {l}
@@ -361,7 +384,9 @@ export function MatchView({ ex, done, onSubmit }: ViewProps<"MATCH">) {
                 className={cn(
                   "flex min-h-14 w-full items-center rounded-2xl border-2 px-3 py-2 text-left text-sm font-medium transition-all sm:text-base",
                   owner >= 0 ? PAIR_COLORS[owner % 6] : "bg-card hover:border-primary/50",
-                  done && owner >= 0 && (owner === r ? "border-emerald-500 bg-emerald-500/10" : "border-rose-500 bg-rose-500/10"),
+                  done &&
+                    owner >= 0 &&
+                    (owner === r ? "border-emerald-500 bg-emerald-500/10" : "border-rose-500 bg-rose-500/10"),
                 )}
               >
                 {ex.options.right[r]}

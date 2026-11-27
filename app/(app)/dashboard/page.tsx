@@ -1,9 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookCheck, CalendarClock, Dumbbell, GraduationCap, RotateCcw, Sparkles, Target } from "lucide-react";
+import {
+  ArrowRight,
+  BookCheck,
+  BookOpenText,
+  CalendarClock,
+  Dumbbell,
+  GraduationCap,
+  RotateCcw,
+  Sparkles,
+  Target,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { requireUser } from "@/lib/auth/session";
 import { getContinueDeck, getDashboard } from "@/lib/data/dashboard";
+import { getGrammarSuggestion } from "@/lib/data/grammar";
 import { vi } from "@/lib/i18n/vi";
 
 export const metadata: Metadata = { title: vi.nav.dashboard };
@@ -32,7 +43,11 @@ function GoalRing({ value, max }: { value: number; max: number }) {
 
 export default async function DashboardPage() {
   const user = await requireUser();
-  const [d, next] = await Promise.all([getDashboard(user.id, user.timezone), getContinueDeck(user.id)]);
+  const [d, next, grammar] = await Promise.all([
+    getDashboard(user.id, user.timezone),
+    getContinueDeck(user.id),
+    getGrammarSuggestion(user.id),
+  ]);
   const firstName = user.name?.trim().split(/\s+/).pop();
   const goal = user.dailyNewWords;
 
@@ -125,6 +140,28 @@ export default async function DashboardPage() {
           <span className="text-sm text-white/85">{vi.dashboard.practiceBody}</span>
         </span>
       </Link>
+
+      {(grammar.due > 0 || grammar.next) && (
+        <Link
+          href={grammar.due > 0 ? "/grammar/review" : `/grammar/${grammar.next!.slug}`}
+          className="bg-card hover:border-primary/50 group flex items-center gap-4 rounded-2xl border p-4 shadow-sm transition-colors"
+        >
+          <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-500 text-white">
+            <BookOpenText className="size-6" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="text-muted-foreground block text-xs font-semibold tracking-wide uppercase">
+              {vi.dashboard.grammarTitle}
+            </span>
+            <span className="block truncate font-semibold">
+              {grammar.due > 0
+                ? vi.dashboard.grammarDue(grammar.due)
+                : `${grammar.next!.started ? vi.grammar.continue : vi.grammar.nextUp}: ${grammar.next!.title}`}
+            </span>
+          </span>
+          <ArrowRight className="text-primary size-5 shrink-0 transition-transform group-hover:translate-x-0.5" />
+        </Link>
+      )}
     </div>
   );
 }
