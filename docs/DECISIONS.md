@@ -60,3 +60,14 @@ Ghi lại những chỗ AGENTS.md chưa nói rõ hoặc phải điều chỉnh t
 | 37 | Thêm 40 bộ "Thông dụng" × 25 từ (~1000 từ) → tổng **65 bộ, 1500 từ**. Lộ trình "Từ vựng thông dụng hằng ngày" xếp đầu, 5 chặng A1 → B1. | Người dùng muốn nhiều từ hằng ngày. |
 | 38 | Bộ máy phiên học là class thuần `StudyEngine` (lib/practice/session.ts, có test) giữ trong `useState`; không dùng Zustand. | Đơn giản, test được, tuân thủ luật React Compiler. |
 | 39 | `npm audit` báo 3 lỗ hổng ở gói `effect` do **Prisma CLI** dùng (chỉ chạy lúc build/migrate, không có trong mã chạy trên web). Bản sửa duy nhất là hạ xuống Prisma 6 → giữ nguyên, theo dõi bản cập nhật Prisma 7. | Đánh giá rủi ro thấp. |
+
+## Điều chỉnh theo yêu cầu (27/11/2026, lần 3) — lộ trình theo nhóm, thêm nội dung, nền tối đen
+
+| # | Quyết định | Lý do |
+|---|---|---|
+| 40 | **Không lấy API/dữ liệu từ luyentu.com** dù người dùng gợi ý; chỉ làm theo bố cục/ý tưởng trong ảnh chụp, toàn bộ nội dung tự soạn. | Mục "Lưu ý bản quyền" của AGENTS.md cấm sao chép dữ liệu từ vựng/văn bản của luyentu.com. |
+| 41 | `LearningPath` thêm `group` (LEVEL / THPT / IELTS / TOEIC / WORK / SCHOOL) và `difficulty` (1–5). Trang /paths: tab theo nhóm, mỗi nhóm một hàng thẻ cuộn ngang có thanh độ khó đổi màu và thanh cuộn. | Theo ảnh tham khảo. |
+| 42 | Trang chi tiết lộ trình: thẻ đầu trang (số bộ, số từ, % hoàn thành, độ khó, Ghim, "Học ngắt quãng" → học bộ đầu tiên còn từ mới) + lưới bộ từ đánh số liên tục qua các chặng, nút ▶ học ngay. **Không khoá PRO**. | Mục 6.2 ("Tất cả mở sẵn, không khoá"); không có thanh toán (mục 1). |
+| 43 | Thêm 3 loại bộ từ: GENERAL (theo trình độ B2/C1), PROFESSIONAL (chuyên ngành), SCHOOL (THCS & Tiểu học). Thêm 72 bộ × 20 từ, 19 lộ trình. Một bộ có thể nằm trong nhiều lộ trình (vd. bộ thông dụng A1 vừa ở "A1" vừa ở "Từ vựng thông dụng hằng ngày"). | Người dùng muốn nhiều chủ đề, nhiều bộ từ. |
+| 44 | Cho phép một số từ trùng giữa các bộ khác loại (vd. bộ Tiểu học trùng từ cơ bản với bộ Thông dụng); không trùng trong cùng một bộ/cùng loại. Tiến độ tính theo từng bộ. | Mỗi lộ trình độc lập, người học trẻ em cần từ cơ bản. |
+| 45 | Chế độ tối dùng nền **đen trung tính** (oklch 0.145, không ánh xanh), thẻ xám đậm, màu chủ đạo xanh lá sáng. | Người dùng thấy nền xanh khó chịu. |

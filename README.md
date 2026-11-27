@@ -2,7 +2,7 @@
 
 Web app học từ vựng bằng flashcard và lặp lại ngắt quãng (SRS), nhiều chế độ luyện tập, trò chơi, lộ trình theo kỳ thi và phần ngữ pháp.
 
-> Trạng thái: giai đoạn 1–4 — 65 bộ từ (1500 từ), 4 lộ trình, thư viện, tìm kiếm, phát âm, **SRS**, phiên **Học từ mới**, **Ôn tập**, trang **Luyện tập** với 7 dạng bài. Xem kế hoạch đầy đủ trong [AGENTS.md](AGENTS.md) và các quyết định kỹ thuật trong [docs/DECISIONS.md](docs/DECISIONS.md).
+> Trạng thái: giai đoạn 1–4 — 137 bộ từ (~2940 từ), 19 lộ trình chia 6 nhóm (Theo trình độ, THPT, IELTS, TOEIC, Người đi làm & Chuyên ngành, THCS & Tiểu học), thư viện, tìm kiếm, phát âm, **SRS**, phiên **Học từ mới**, **Ôn tập**, trang **Luyện tập** với 7 dạng bài. Xem kế hoạch đầy đủ trong [AGENTS.md](AGENTS.md) và các quyết định kỹ thuật trong [docs/DECISIONS.md](docs/DECISIONS.md).
 
 ## Công nghệ
 
