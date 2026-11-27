@@ -1,0 +1,272 @@
+{
+  "slug": "common-nature-plants",
+  "title": "Thông dụng: Cây cối & thiên nhiên",
+  "description": "Từ vựng cơ bản về cây cối, sông núi, biển và cảnh vật thiên nhiên quanh ta.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Thiên nhiên",
+  "emoji": "🌳",
+  "words": [
+    {
+      "term": "tree",
+      "phonetic": "/triː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cây (thân gỗ)",
+      "meaningEn": "a tall plant with a wooden trunk and branches",
+      "example": "Children like playing under the big tree in the village.",
+      "exampleVi": "Trẻ con thích chơi dưới gốc cây to trong làng.",
+      "synonyms": []
+    },
+    {
+      "term": "flower",
+      "phonetic": "/ˈflaʊə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoa, bông hoa",
+      "meaningEn": "the coloured part of a plant",
+      "example": "My mum buys peach flowers for Tet every year.",
+      "exampleVi": "Năm nào mẹ tôi cũng mua hoa đào chơi Tết.",
+      "synonyms": []
+    },
+    {
+      "term": "grass",
+      "phonetic": "/ɡrɑːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cỏ",
+      "meaningEn": "a common green plant with thin leaves that covers the ground",
+      "example": "Please don't walk on the grass in the park.",
+      "exampleVi": "Vui lòng không giẫm lên cỏ trong công viên.",
+      "synonyms": []
+    },
+    {
+      "term": "leaf",
+      "phonetic": "/liːf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lá, lá cây",
+      "meaningEn": "a flat green part of a plant that grows from a stem",
+      "example": "Bánh chưng is wrapped in a green leaf.",
+      "exampleVi": "Bánh chưng được gói bằng lá xanh.",
+      "synonyms": []
+    },
+    {
+      "term": "plant",
+      "phonetic": "/plɑːnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cây (nói chung), thực vật",
+      "meaningEn": "a living thing that grows in soil and has leaves",
+      "example": "Water the plant on your desk once a week.",
+      "exampleVi": "Tưới cây trên bàn của bạn mỗi tuần một lần.",
+      "synonyms": []
+    },
+    {
+      "term": "seed",
+      "phonetic": "/siːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hạt giống, hạt",
+      "meaningEn": "a small hard part from which a new plant grows",
+      "example": "We planted some pumpkin seeds in the garden.",
+      "exampleVi": "Chúng tôi gieo mấy hạt bí ngô trong vườn.",
+      "synonyms": []
+    },
+    {
+      "term": "root",
+      "phonetic": "/ruːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "rễ (cây)",
+      "meaningEn": "the part of a plant that grows under the ground",
+      "example": "The roots of this old tree are breaking the pavement.",
+      "exampleVi": "Rễ của cây cổ thụ này đang làm nứt vỉa hè.",
+      "synonyms": []
+    },
+    {
+      "term": "branch",
+      "phonetic": "/brɑːntʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cành cây",
+      "meaningEn": "a part of a tree that grows out from the trunk",
+      "example": "A bird is singing on the branch outside my window.",
+      "exampleVi": "Một con chim đang hót trên cành cây ngoài cửa sổ.",
+      "synonyms": []
+    },
+    {
+      "term": "bush",
+      "phonetic": "/bʊʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bụi cây",
+      "meaningEn": "a small plant with many branches, lower than a tree",
+      "example": "The cat is hiding behind the bush.",
+      "exampleVi": "Con mèo đang trốn sau bụi cây.",
+      "synonyms": [
+        "shrub"
+      ]
+    },
+    {
+      "term": "river",
+      "phonetic": "/ˈrɪvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sông, dòng sông",
+      "meaningEn": "a long natural flow of water to the sea or a lake",
+      "example": "The Red River flows through Hanoi.",
+      "exampleVi": "Sông Hồng chảy qua Hà Nội.",
+      "synonyms": []
+    },
+    {
+      "term": "pond",
+      "phonetic": "/pɒnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ao",
+      "meaningEn": "a small area of still water",
+      "example": "My grandpa raises fish in the pond behind his house.",
+      "exampleVi": "Ông tôi nuôi cá trong cái ao sau nhà.",
+      "synonyms": []
+    },
+    {
+      "term": "lake",
+      "phonetic": "/leɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hồ",
+      "meaningEn": "a large area of water with land all around it",
+      "example": "Many people jog around the lake early in the morning.",
+      "exampleVi": "Nhiều người chạy bộ quanh hồ vào sáng sớm.",
+      "synonyms": []
+    },
+    {
+      "term": "sea",
+      "phonetic": "/siː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biển",
+      "meaningEn": "the large area of salty water that covers much of the earth",
+      "example": "We swim in the sea every summer in Nha Trang.",
+      "exampleVi": "Mùa hè nào chúng tôi cũng tắm biển ở Nha Trang.",
+      "synonyms": [
+        "ocean"
+      ]
+    },
+    {
+      "term": "soil",
+      "phonetic": "/sɔɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đất (trồng trọt)",
+      "meaningEn": "the top layer of the ground in which plants grow",
+      "example": "This soil is good for growing vegetables.",
+      "exampleVi": "Đất này trồng rau rất tốt.",
+      "synonyms": [
+        "earth"
+      ]
+    },
+    {
+      "term": "wave",
+      "phonetic": "/weɪv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sóng (biển)",
+      "meaningEn": "a raised line of water moving across the sea",
+      "example": "The waves are too big for swimming today.",
+      "exampleVi": "Hôm nay sóng to quá, không bơi được.",
+      "synonyms": []
+    },
+    {
+      "term": "sand",
+      "phonetic": "/sænd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cát",
+      "meaningEn": "very small pieces of rock found on beaches and in deserts",
+      "example": "The kids are building a castle out of sand.",
+      "exampleVi": "Bọn trẻ đang xây lâu đài bằng cát.",
+      "synonyms": []
+    },
+    {
+      "term": "bamboo",
+      "phonetic": "/ˌbæmˈbuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cây tre",
+      "meaningEn": "a tall plant with hard hollow stems",
+      "example": "Many Vietnamese villages are surrounded by bamboo.",
+      "exampleVi": "Nhiều làng quê Việt Nam được bao quanh bởi luỹ tre.",
+      "synonyms": []
+    },
+    {
+      "term": "lotus",
+      "phonetic": "/ˈləʊtəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoa sen, cây sen",
+      "meaningEn": "a water plant with large leaves and pink or white flowers",
+      "example": "The lotus is the national flower of Vietnam.",
+      "exampleVi": "Hoa sen là quốc hoa của Việt Nam.",
+      "synonyms": []
+    },
+    {
+      "term": "hill",
+      "phonetic": "/hɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồi, ngọn đồi",
+      "meaningEn": "an area of land that is higher than the land around it",
+      "example": "There are tea fields on the hills in Moc Chau.",
+      "exampleVi": "Ở Mộc Châu, chè được trồng khắp các ngọn đồi.",
+      "synonyms": []
+    },
+    {
+      "term": "valley",
+      "phonetic": "/ˈvæli/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thung lũng",
+      "meaningEn": "low land between hills or mountains",
+      "example": "A small village sits in the valley between two mountains.",
+      "exampleVi": "Một ngôi làng nhỏ nằm trong thung lũng giữa hai ngọn núi.",
+      "synonyms": []
+    },
+    {
+      "term": "forest",
+      "phonetic": "/ˈfɒrɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "rừng",
+      "meaningEn": "a large area of land covered with trees",
+      "example": "We went camping in Cuc Phuong forest last weekend.",
+      "exampleVi": "Cuối tuần trước chúng tôi đi cắm trại ở rừng Cúc Phương.",
+      "synonyms": [
+        "woods",
+        "jungle"
+      ]
+    },
+    {
+      "term": "field",
+      "phonetic": "/fiːld/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cánh đồng, ruộng",
+      "meaningEn": "an area of open land for growing crops or keeping animals",
+      "example": "The rice fields turn golden before the harvest.",
+      "exampleVi": "Những cánh đồng lúa chuyển vàng trước mùa gặt.",
+      "synonyms": []
+    },
+    {
+      "term": "rock",
+      "phonetic": "/rɒk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đá, tảng đá",
+      "meaningEn": "the hard natural material of the earth; a large stone",
+      "example": "We sat on a big rock and watched the sea.",
+      "exampleVi": "Chúng tôi ngồi trên một tảng đá lớn ngắm biển.",
+      "synonyms": [
+        "stone"
+      ]
+    },
+    {
+      "term": "waterfall",
+      "phonetic": "/ˈwɔːtəfɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thác nước",
+      "meaningEn": "a place where a river falls from a high place",
+      "example": "Ban Gioc is a famous waterfall in Cao Bang.",
+      "exampleVi": "Bản Giốc là thác nước nổi tiếng ở Cao Bằng.",
+      "synonyms": []
+    },
+    {
+      "term": "cave",
+      "phonetic": "/keɪv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hang, động",
+      "meaningEn": "a large natural hole in a hill, cliff or under the ground",
+      "example": "Tourists come from all over the world to visit Son Doong cave.",
+      "exampleVi": "Du khách khắp thế giới đến thăm hang Sơn Đoòng.",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "slug": "common-celebrations",
+  "title": "Thông dụng: Lễ hội & sự kiện",
+  "description": "Từ vựng thông dụng về sinh nhật, đám cưới, Tết, quà tặng và các buổi tiệc, sự kiện trong cuộc sống.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Lễ hội",
+  "emoji": "🎉",
+  "words": [
+    {
+      "term": "celebrate",
+      "phonetic": "/ˈselɪbreɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ăn mừng, kỷ niệm",
+      "meaningEn": "to do something enjoyable for a special day or event",
+      "example": "We celebrated my grandmother's 80th birthday at a restaurant.",
+      "exampleVi": "Chúng tôi đã mừng thọ 80 tuổi của bà tại một nhà hàng.",
+      "synonyms": [
+        "mark",
+        "commemorate"
+      ]
+    },
+    {
+      "term": "party",
+      "phonetic": "/ˈpɑːti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bữa tiệc",
+      "meaningEn": "a social event where people eat, drink and have fun",
+      "example": "Are you coming to the end-of-year party on Friday?",
+      "exampleVi": "Bạn có đến bữa tiệc cuối năm vào thứ Sáu không?",
+      "synonyms": [
+        "gathering"
+      ]
+    },
+    {
+      "term": "Christmas",
+      "phonetic": "/ˈkrɪsməs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lễ Giáng sinh, Nô-en",
+      "meaningEn": "the holiday on 25 December",
+      "example": "The streets in Saigon are full of lights at Christmas.",
+      "exampleVi": "Dịp Giáng sinh, đường phố Sài Gòn rực rỡ ánh đèn.",
+      "synonyms": [
+        "Xmas"
+      ]
+    },
+    {
+      "term": "anniversary",
+      "phonetic": "/ˌænɪˈvɜːsəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngày kỷ niệm",
+      "meaningEn": "the same date each year as an important past event",
+      "example": "My parents are having dinner out for their wedding anniversary.",
+      "exampleVi": "Bố mẹ tôi đi ăn tối bên ngoài nhân kỷ niệm ngày cưới.",
+      "synonyms": []
+    },
+    {
+      "term": "wedding",
+      "phonetic": "/ˈwedɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đám cưới, lễ cưới",
+      "meaningEn": "a ceremony where two people get married",
+      "example": "I have three weddings to go to this December.",
+      "exampleVi": "Tháng Mười Hai này tôi phải đi ba đám cưới.",
+      "synonyms": [
+        "marriage"
+      ]
+    },
+    {
+      "term": "bride",
+      "phonetic": "/braɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cô dâu",
+      "meaningEn": "a woman on her wedding day",
+      "example": "The bride looked beautiful in her red áo dài.",
+      "exampleVi": "Cô dâu trông thật xinh đẹp trong tà áo dài đỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "groom",
+      "phonetic": "/ɡruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chú rể",
+      "meaningEn": "a man on his wedding day",
+      "example": "The groom was so nervous that he forgot his speech.",
+      "exampleVi": "Chú rể run đến mức quên cả bài phát biểu.",
+      "synonyms": [
+        "bridegroom"
+      ]
+    },
+    {
+      "term": "guest",
+      "phonetic": "/ɡest/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khách, khách mời",
+      "meaningEn": "a person who is invited to an event or a home",
+      "example": "More than three hundred guests came to the wedding.",
+      "exampleVi": "Hơn ba trăm khách đã đến dự đám cưới.",
+      "synonyms": [
+        "visitor"
+      ]
+    },
+    {
+      "term": "dress up",
+      "phonetic": "/ˌdres ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "ăn mặc đẹp, hoá trang",
+      "meaningEn": "to put on special clothes for an event",
+      "example": "Everyone dresses up for the company's year-end party.",
+      "exampleVi": "Mọi người đều diện đồ thật đẹp cho tiệc tất niên của công ty.",
+      "synonyms": []
+    },
+    {
+      "term": "host",
+      "phonetic": "/həʊst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tổ chức, đứng ra đãi tiệc",
+      "meaningEn": "to organise a party or event and welcome the guests",
+      "example": "My aunt usually hosts the family dinner on New Year's Eve.",
+      "exampleVi": "Cô tôi thường đứng ra tổ chức bữa cơm gia đình đêm giao thừa.",
+      "synonyms": [
+        "organise",
+        "throw"
+      ]
+    },
+    {
+      "term": "get-together",
+      "phonetic": "/ˈɡet təˌɡeðə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi họp mặt, buổi gặp gỡ thân mật",
+      "meaningEn": "an informal meeting or party for friends or family",
+      "example": "We have a small get-together with old classmates every Tết.",
+      "exampleVi": "Tết nào chúng tôi cũng có một buổi họp mặt nhỏ với bạn học cũ.",
+      "synonyms": [
+        "gathering",
+        "reunion"
+      ]
+    },
+    {
+      "term": "gift",
+      "phonetic": "/ɡɪft/",
+      "partOfSpeech": "noun",
+      "meaningVi": "món quà",
+      "meaningEn": "something you give to someone, especially on a special day",
+      "example": "I'm looking for a gift for my mum's birthday.",
+      "exampleVi": "Tôi đang tìm một món quà cho sinh nhật mẹ.",
+      "synonyms": [
+        "present"
+      ]
+    },
+    {
+      "term": "wrap",
+      "phonetic": "/ræp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gói (quà)",
+      "meaningEn": "to cover something in paper to give as a present",
+      "example": "Can you help me wrap these presents before the party?",
+      "exampleVi": "Bạn giúp tôi gói mấy món quà này trước bữa tiệc được không?",
+      "synonyms": []
+    },
+    {
+      "term": "surprise",
+      "phonetic": "/səˈpraɪz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điều bất ngờ",
+      "meaningEn": "an event or gift that someone does not expect",
+      "example": "We are planning a surprise party for our teacher.",
+      "exampleVi": "Chúng tôi đang lên kế hoạch tổ chức tiệc bất ngờ cho cô giáo.",
+      "synonyms": []
+    },
+    {
+      "term": "cake",
+      "phonetic": "/keɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bánh ngọt, bánh kem",
+      "meaningEn": "a sweet baked food, often eaten at celebrations",
+      "example": "Everyone sang while my dad cut the birthday cake.",
+      "exampleVi": "Mọi người cùng hát khi bố tôi cắt bánh sinh nhật.",
+      "synonyms": []
+    },
+    {
+      "term": "candle",
+      "phonetic": "/ˈkændl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cây nến",
+      "meaningEn": "a stick of wax that you burn to give light",
+      "example": "Make a wish and blow out the candles!",
+      "exampleVi": "Ước một điều rồi thổi nến đi nào!",
+      "synonyms": []
+    },
+    {
+      "term": "wish",
+      "phonetic": "/wɪʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chúc, mong ước",
+      "meaningEn": "to hope that someone will have something good",
+      "example": "We wish you good health and happiness in the new year.",
+      "exampleVi": "Chúc bạn năm mới mạnh khoẻ và hạnh phúc.",
+      "synonyms": []
+    },
+    {
+      "term": "housewarming",
+      "phonetic": "/ˈhaʊswɔːmɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiệc tân gia",
+      "meaningEn": "a party to celebrate moving into a new home",
+      "example": "They are having a housewarming party next Sunday.",
+      "exampleVi": "Chủ nhật tới họ tổ chức tiệc tân gia.",
+      "synonyms": []
+    },
+    {
+      "term": "decorate",
+      "phonetic": "/ˈdekəreɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trang trí",
+      "meaningEn": "to make a place look nice for a special occasion",
+      "example": "We decorate the house with peach blossoms before Tết.",
+      "exampleVi": "Trước Tết, chúng tôi trang trí nhà bằng hoa đào.",
+      "synonyms": [
+        "adorn"
+      ]
+    },
+    {
+      "term": "balloon",
+      "phonetic": "/bəˈluːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bóng bay",
+      "meaningEn": "a small rubber bag filled with air, used to decorate",
+      "example": "The children helped us blow up the balloons.",
+      "exampleVi": "Bọn trẻ giúp chúng tôi thổi bóng bay.",
+      "synonyms": []
+    },
+    {
+      "term": "fireworks",
+      "phonetic": "/ˈfaɪəwɜːks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "pháo hoa",
+      "meaningEn": "small explosives that make bright colours in the night sky",
+      "example": "Thousands of people watch the fireworks by the river at midnight.",
+      "exampleVi": "Hàng nghìn người xem pháo hoa bên sông lúc nửa đêm.",
+      "synonyms": []
+    },
+    {
+      "term": "parade",
+      "phonetic": "/pəˈreɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc diễu hành",
+      "meaningEn": "a line of people or vehicles moving through the streets to celebrate",
+      "example": "There will be a big parade in the city centre on National Day.",
+      "exampleVi": "Sẽ có một cuộc diễu hành lớn ở trung tâm thành phố vào ngày Quốc khánh.",
+      "synonyms": [
+        "procession"
+      ]
+    },
+    {
+      "term": "occasion",
+      "phonetic": "/əˈkeɪʒn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dịp, sự kiện đặc biệt",
+      "meaningEn": "a special event or time",
+      "example": "We only wear our best clothes for special occasions.",
+      "exampleVi": "Chúng tôi chỉ mặc đồ đẹp nhất vào những dịp đặc biệt.",
+      "synonyms": [
+        "event"
+      ]
+    },
+    {
+      "term": "lantern",
+      "phonetic": "/ˈlæntən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đèn lồng",
+      "meaningEn": "a light in a paper or glass case, often hung for decoration",
+      "example": "Children carry colourful lanterns during the Mid-Autumn Festival.",
+      "exampleVi": "Trẻ em rước những chiếc đèn lồng nhiều màu vào dịp Tết Trung thu.",
+      "synonyms": []
+    },
+    {
+      "term": "lucky money",
+      "phonetic": "/ˌlʌki ˈmʌni/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền lì xì, tiền mừng tuổi",
+      "meaningEn": "money in red envelopes given to children at New Year",
+      "example": "Children are always excited to receive lucky money from their grandparents.",
+      "exampleVi": "Trẻ con lúc nào cũng háo hức được ông bà lì xì.",
+      "synonyms": []
+    }
+  ]
+}

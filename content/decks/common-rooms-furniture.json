@@ -1,0 +1,277 @@
+{
+  "slug": "common-rooms-furniture",
+  "title": "Thông dụng: Phòng & đồ nội thất",
+  "description": "Từ vựng cơ bản về các phòng, các bộ phận trong nhà và đồ nội thất quen thuộc hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Nội thất",
+  "emoji": "🛋️",
+  "words": [
+    {
+      "term": "room",
+      "phonetic": "/ruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng, căn phòng",
+      "meaningEn": "a separate area inside a building with walls and a door",
+      "example": "My room is small but it gets a lot of sunlight.",
+      "exampleVi": "Phòng của tôi nhỏ nhưng rất nhiều nắng.",
+      "synonyms": []
+    },
+    {
+      "term": "door",
+      "phonetic": "/dɔː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa, cửa ra vào",
+      "meaningEn": "a flat panel you open and close to enter a room or building",
+      "example": "Please close the door when you turn on the air conditioner.",
+      "exampleVi": "Bật điều hoà thì nhớ đóng cửa lại nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "window",
+      "phonetic": "/ˈwɪndəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa sổ",
+      "meaningEn": "an opening in a wall with glass that lets in light and air",
+      "example": "I open the window every morning to get some fresh air.",
+      "exampleVi": "Sáng nào tôi cũng mở cửa sổ cho thoáng khí.",
+      "synonyms": []
+    },
+    {
+      "term": "wall",
+      "phonetic": "/wɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tường, bức tường",
+      "meaningEn": "a side of a room or building",
+      "example": "There is a big family photo on the wall.",
+      "exampleVi": "Trên tường có một tấm ảnh gia đình lớn.",
+      "synonyms": []
+    },
+    {
+      "term": "ceiling",
+      "phonetic": "/ˈsiːlɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trần nhà",
+      "meaningEn": "the top inside surface of a room",
+      "example": "The ceiling fan in our classroom is very noisy.",
+      "exampleVi": "Cái quạt trần trong lớp chúng tôi kêu rất to.",
+      "synonyms": []
+    },
+    {
+      "term": "stairs",
+      "phonetic": "/steəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cầu thang",
+      "meaningEn": "a set of steps that go from one floor to another",
+      "example": "Be careful, the stairs are wet after I mopped them.",
+      "exampleVi": "Cẩn thận nhé, cầu thang còn ướt vì mình vừa lau.",
+      "synonyms": [
+        "staircase"
+      ]
+    },
+    {
+      "term": "table",
+      "phonetic": "/ˈteɪbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái bàn",
+      "meaningEn": "a piece of furniture with a flat top and legs",
+      "example": "Our family sits around the table for dinner every evening.",
+      "exampleVi": "Tối nào cả nhà cũng quây quần bên bàn ăn tối.",
+      "synonyms": []
+    },
+    {
+      "term": "chair",
+      "phonetic": "/tʃeə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái ghế",
+      "meaningEn": "a seat for one person, with a back and usually four legs",
+      "example": "Can you bring another chair for your uncle?",
+      "exampleVi": "Con mang thêm một cái ghế cho chú được không?",
+      "synonyms": []
+    },
+    {
+      "term": "bed",
+      "phonetic": "/bed/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái giường",
+      "meaningEn": "a piece of furniture for sleeping on",
+      "example": "My little brother always jumps on the bed before sleeping.",
+      "exampleVi": "Em trai tôi lúc nào cũng nhảy trên giường trước khi ngủ.",
+      "synonyms": []
+    },
+    {
+      "term": "gate",
+      "phonetic": "/ɡeɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cổng",
+      "meaningEn": "a door in a fence or wall around a house or garden",
+      "example": "Please lock the gate when you leave the house.",
+      "exampleVi": "Ra khỏi nhà nhớ khoá cổng nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "shelf",
+      "phonetic": "/ʃelf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái giá, kệ",
+      "meaningEn": "a flat board on a wall or in a cupboard for putting things on",
+      "example": "Put the dictionary back on the top shelf, please.",
+      "exampleVi": "Con cất cuốn từ điển lên ngăn kệ trên cùng nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "stool",
+      "phonetic": "/stuːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ghế đẩu",
+      "meaningEn": "a seat with legs but no back or arms",
+      "example": "Grandma sits on a low plastic stool to cook.",
+      "exampleVi": "Bà ngồi trên chiếc ghế nhựa thấp để nấu ăn.",
+      "synonyms": []
+    },
+    {
+      "term": "cupboard",
+      "phonetic": "/ˈkʌbəd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tủ (có cánh), chạn",
+      "meaningEn": "a piece of furniture with doors and shelves for storing things",
+      "example": "The rice and fish sauce are in the cupboard under the sink.",
+      "exampleVi": "Gạo và nước mắm ở trong tủ dưới bồn rửa.",
+      "synonyms": [
+        "cabinet"
+      ]
+    },
+    {
+      "term": "wardrobe",
+      "phonetic": "/ˈwɔːdrəʊb/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tủ quần áo",
+      "meaningEn": "a tall cupboard for hanging clothes",
+      "example": "My wardrobe is full, so I need to give away some clothes.",
+      "exampleVi": "Tủ quần áo của tôi đầy rồi nên tôi cần cho bớt quần áo.",
+      "synonyms": [
+        "closet"
+      ]
+    },
+    {
+      "term": "drawer",
+      "phonetic": "/drɔː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngăn kéo",
+      "meaningEn": "a box that slides in and out of a piece of furniture",
+      "example": "The spare keys are in the top drawer of my desk.",
+      "exampleVi": "Chìa khoá dự phòng ở ngăn kéo trên cùng của bàn tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "lamp",
+      "phonetic": "/læmp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đèn (bàn, ngủ)",
+      "meaningEn": "a small light that you can move, often on a table",
+      "example": "I read with a small lamp so I don't wake my sister.",
+      "exampleVi": "Tôi đọc sách bằng đèn bàn nhỏ để không đánh thức em gái.",
+      "synonyms": []
+    },
+    {
+      "term": "carpet",
+      "phonetic": "/ˈkɑːpɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thảm (trải sàn)",
+      "meaningEn": "a thick floor covering made of soft material",
+      "example": "The cat likes sleeping on the carpet in the sun.",
+      "exampleVi": "Con mèo thích nằm ngủ trên tấm thảm chỗ có nắng.",
+      "synonyms": [
+        "rug"
+      ]
+    },
+    {
+      "term": "curtain",
+      "phonetic": "/ˈkɜːtn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "rèm cửa",
+      "meaningEn": "a piece of cloth that hangs over a window",
+      "example": "Close the curtain, the afternoon sun is too hot.",
+      "exampleVi": "Kéo rèm lại đi, nắng chiều nóng quá.",
+      "synonyms": []
+    },
+    {
+      "term": "armchair",
+      "phonetic": "/ˈɑːmtʃeə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ghế bành",
+      "meaningEn": "a comfortable chair with parts on each side to rest your arms",
+      "example": "Grandpa reads the newspaper in his armchair every morning.",
+      "exampleVi": "Sáng nào ông cũng đọc báo trên chiếc ghế bành của mình.",
+      "synonyms": []
+    },
+    {
+      "term": "balcony",
+      "phonetic": "/ˈbælkəni/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ban công",
+      "meaningEn": "a small area outside an upper window, with a wall or rail",
+      "example": "My mum grows herbs and chillies on the balcony.",
+      "exampleVi": "Mẹ tôi trồng rau thơm và ớt ngoài ban công.",
+      "synonyms": []
+    },
+    {
+      "term": "garden",
+      "phonetic": "/ˈɡɑːdn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vườn",
+      "meaningEn": "an area of land next to a house where plants are grown",
+      "example": "We have a mango tree in our garden.",
+      "exampleVi": "Nhà tôi có một cây xoài trong vườn.",
+      "synonyms": [
+        "yard"
+      ]
+    },
+    {
+      "term": "dining room",
+      "phonetic": "/ˈdaɪnɪŋ ruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng ăn",
+      "meaningEn": "a room where people eat meals",
+      "example": "Our dining room is next to the kitchen.",
+      "exampleVi": "Phòng ăn nhà tôi ở cạnh bếp.",
+      "synonyms": []
+    },
+    {
+      "term": "toilet",
+      "phonetic": "/ˈtɔɪlət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà vệ sinh, bồn cầu",
+      "meaningEn": "a room or a seat-like bowl used for getting rid of body waste",
+      "example": "Excuse me, where is the toilet?",
+      "exampleVi": "Xin lỗi, nhà vệ sinh ở đâu ạ?",
+      "synonyms": [
+        "restroom",
+        "loo"
+      ]
+    },
+    {
+      "term": "hallway",
+      "phonetic": "/ˈhɔːlweɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lang, lối đi trong nhà",
+      "meaningEn": "a narrow space inside a building with rooms on each side",
+      "example": "Leave your shoes in the hallway before you come in.",
+      "exampleVi": "Để giày ở hành lang trước khi vào nhà nhé.",
+      "synonyms": [
+        "corridor",
+        "hall"
+      ]
+    },
+    {
+      "term": "garage",
+      "phonetic": "/ˈɡærɑːʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà để xe, ga-ra",
+      "meaningEn": "a building or room where a car or motorbike is kept",
+      "example": "Dad parks his motorbike in the garage at night.",
+      "exampleVi": "Buổi tối bố dắt xe máy vào nhà để xe.",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "slug": "common-internet",
+  "title": "Thông dụng: Internet & mạng xã hội",
+  "description": "Từ vựng hằng ngày khi lướt web, dùng ứng dụng và mạng xã hội: đăng nhập, tải về, đăng bài, theo dõi…",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Internet",
+  "emoji": "🌐",
+  "words": [
+    {
+      "term": "website",
+      "phonetic": "/ˈwebsaɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trang web",
+      "meaningEn": "a place on the internet with pages of information",
+      "example": "You can book tickets on the website.",
+      "exampleVi": "Bạn có thể đặt vé trên trang web.",
+      "synonyms": [
+        "site"
+      ]
+    },
+    {
+      "term": "password",
+      "phonetic": "/ˈpɑːswɜːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mật khẩu",
+      "meaningEn": "a secret word you use to open an account",
+      "example": "Don't share your password with anyone.",
+      "exampleVi": "Đừng cho ai biết mật khẩu của bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "download",
+      "phonetic": "/ˌdaʊnˈləʊd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tải xuống, tải về",
+      "meaningEn": "to copy files from the internet to your device",
+      "example": "I'm downloading a movie for the long trip.",
+      "exampleVi": "Mình đang tải một bộ phim để xem trên chuyến đi dài.",
+      "synonyms": []
+    },
+    {
+      "term": "upload",
+      "phonetic": "/ˌʌpˈləʊd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tải lên",
+      "meaningEn": "to send files from your device to the internet",
+      "example": "She uploads a new cooking video every week.",
+      "exampleVi": "Tuần nào cô ấy cũng đăng tải một video nấu ăn mới.",
+      "synonyms": []
+    },
+    {
+      "term": "post",
+      "phonetic": "/pəʊst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đăng (bài, ảnh)",
+      "meaningEn": "to put a message or picture online",
+      "example": "He posted photos of his trip to Sa Pa.",
+      "exampleVi": "Anh ấy đăng ảnh chuyến đi Sa Pa.",
+      "synonyms": []
+    },
+    {
+      "term": "like",
+      "phonetic": "/laɪk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thích, bấm thích (trên mạng)",
+      "meaningEn": "to click a button to show you enjoy a post",
+      "example": "Over a hundred people liked my photo.",
+      "exampleVi": "Hơn một trăm người đã thích ảnh của mình.",
+      "synonyms": []
+    },
+    {
+      "term": "online",
+      "phonetic": "/ˌɒnˈlaɪn/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "trực tuyến, trên mạng",
+      "meaningEn": "connected to or using the internet",
+      "example": "My mother buys most of her clothes online.",
+      "exampleVi": "Mẹ tôi mua hầu hết quần áo trên mạng.",
+      "synonyms": []
+    },
+    {
+      "term": "offline",
+      "phonetic": "/ˌɒfˈlaɪn/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ngoại tuyến, không kết nối mạng",
+      "meaningEn": "not connected to the internet",
+      "example": "You can listen to these songs offline.",
+      "exampleVi": "Bạn có thể nghe những bài hát này khi không có mạng.",
+      "synonyms": []
+    },
+    {
+      "term": "comment",
+      "phonetic": "/ˈkɒment/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bình luận",
+      "meaningEn": "something you write about a post or video",
+      "example": "I read all the comments under her video.",
+      "exampleVi": "Tôi đã đọc hết các bình luận dưới video của cô ấy.",
+      "synonyms": []
+    },
+    {
+      "term": "screenshot",
+      "phonetic": "/ˈskriːnʃɒt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ảnh chụp màn hình",
+      "meaningEn": "a picture of what is on a screen",
+      "example": "Send me a screenshot of the error message.",
+      "exampleVi": "Gửi mình ảnh chụp màn hình thông báo lỗi nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "account",
+      "phonetic": "/əˈkaʊnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tài khoản",
+      "meaningEn": "your personal space on a website or app",
+      "example": "You need an account to use this app.",
+      "exampleVi": "Bạn cần có tài khoản để dùng ứng dụng này.",
+      "synonyms": []
+    },
+    {
+      "term": "log in",
+      "phonetic": "/ˌlɒɡ ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đăng nhập",
+      "meaningEn": "to enter your name and password to use a site",
+      "example": "I can't log in because I forgot my password.",
+      "exampleVi": "Mình không đăng nhập được vì quên mật khẩu.",
+      "synonyms": [
+        "sign in"
+      ]
+    },
+    {
+      "term": "log out",
+      "phonetic": "/ˌlɒɡ ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đăng xuất",
+      "meaningEn": "to stop using your account on a site",
+      "example": "Remember to log out on a shared computer.",
+      "exampleVi": "Nhớ đăng xuất khi dùng máy tính chung nhé.",
+      "synonyms": [
+        "sign out"
+      ]
+    },
+    {
+      "term": "search",
+      "phonetic": "/sɜːtʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tìm kiếm",
+      "meaningEn": "to look for information on the internet",
+      "example": "I searched for a good pho restaurant nearby.",
+      "exampleVi": "Tôi đã tìm một quán phở ngon gần đây.",
+      "synonyms": []
+    },
+    {
+      "term": "click",
+      "phonetic": "/klɪk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhấp, bấm (chuột)",
+      "meaningEn": "to press a button on a mouse or screen",
+      "example": "Click the blue button to continue.",
+      "exampleVi": "Nhấp vào nút màu xanh để tiếp tục.",
+      "synonyms": []
+    },
+    {
+      "term": "Wi-Fi",
+      "phonetic": "/ˈwaɪ faɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mạng Wi-Fi, mạng không dây",
+      "meaningEn": "a way to connect to the internet without wires",
+      "example": "Excuse me, what is the Wi-Fi password here?",
+      "exampleVi": "Cho hỏi mật khẩu Wi-Fi ở đây là gì ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "link",
+      "phonetic": "/lɪŋk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đường dẫn, liên kết",
+      "meaningEn": "words or a button that take you to another page",
+      "example": "I'll send you the link to the video.",
+      "exampleVi": "Mình sẽ gửi bạn đường dẫn đến video.",
+      "synonyms": []
+    },
+    {
+      "term": "video",
+      "phonetic": "/ˈvɪdiəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "video",
+      "meaningEn": "a recording of moving pictures",
+      "example": "This funny video has a million views.",
+      "exampleVi": "Video hài này có một triệu lượt xem.",
+      "synonyms": []
+    },
+    {
+      "term": "profile",
+      "phonetic": "/ˈprəʊfaɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trang cá nhân, hồ sơ",
+      "meaningEn": "the page showing information about a user",
+      "example": "She changed her profile picture yesterday.",
+      "exampleVi": "Hôm qua cô ấy đã đổi ảnh đại diện trên trang cá nhân.",
+      "synonyms": []
+    },
+    {
+      "term": "app",
+      "phonetic": "/æp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ứng dụng (trên điện thoại)",
+      "meaningEn": "a program you use on a phone or tablet",
+      "example": "I order food with an app on my phone.",
+      "exampleVi": "Tôi đặt đồ ăn bằng một ứng dụng trên điện thoại.",
+      "synonyms": [
+        "application"
+      ]
+    },
+    {
+      "term": "social media",
+      "phonetic": "/ˌsəʊʃl ˈmiːdiə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mạng xã hội",
+      "meaningEn": "websites and apps where people share things",
+      "example": "Teenagers spend hours on social media every day.",
+      "exampleVi": "Thanh thiếu niên dành hàng giờ trên mạng xã hội mỗi ngày.",
+      "synonyms": []
+    },
+    {
+      "term": "delete",
+      "phonetic": "/dɪˈliːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xoá",
+      "meaningEn": "to remove something from a computer or phone",
+      "example": "I deleted some old photos to free up space.",
+      "exampleVi": "Tôi đã xoá vài ảnh cũ để giải phóng bộ nhớ.",
+      "synonyms": [
+        "remove"
+      ]
+    },
+    {
+      "term": "update",
+      "phonetic": "/ˌʌpˈdeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cập nhật",
+      "meaningEn": "to add the newest information or version",
+      "example": "You should update the app to fix the problem.",
+      "exampleVi": "Bạn nên cập nhật ứng dụng để sửa lỗi.",
+      "synonyms": []
+    },
+    {
+      "term": "username",
+      "phonetic": "/ˈjuːzəneɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tên người dùng, tên đăng nhập",
+      "meaningEn": "the name you use for an account",
+      "example": "Enter your username and password below.",
+      "exampleVi": "Nhập tên đăng nhập và mật khẩu bên dưới.",
+      "synonyms": []
+    },
+    {
+      "term": "subscribe",
+      "phonetic": "/səbˈskraɪb/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đăng ký theo dõi",
+      "meaningEn": "to sign up to get new videos or updates",
+      "example": "Please subscribe to my channel for more videos.",
+      "exampleVi": "Hãy đăng ký kênh của mình để xem thêm video nhé.",
+      "synonyms": []
+    }
+  ]
+}

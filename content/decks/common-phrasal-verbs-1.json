@@ -1,0 +1,303 @@
+{
+  "slug": "common-phrasal-verbs-1",
+  "title": "Thông dụng: Cụm động từ thông dụng 1",
+  "description": "Những cụm động từ xuất hiện thường xuyên nhất trong các hoạt động và cuộc trò chuyện hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Cụm động từ",
+  "emoji": "🔗",
+  "words": [
+    {
+      "term": "get up",
+      "phonetic": "/ɡet ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "thức dậy, đứng dậy",
+      "meaningEn": "to get out of bed after sleeping",
+      "example": "I get up at six to have breakfast before school.",
+      "exampleVi": "Tôi dậy lúc sáu giờ để ăn sáng trước khi đi học.",
+      "synonyms": [
+        "rise"
+      ]
+    },
+    {
+      "term": "sit down",
+      "phonetic": "/sɪt ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "ngồi xuống",
+      "meaningEn": "to move into a sitting position",
+      "example": "Please sit down and have a cup of tea.",
+      "exampleVi": "Mời bạn ngồi xuống uống chén trà.",
+      "synonyms": [
+        "take a seat"
+      ]
+    },
+    {
+      "term": "stand up",
+      "phonetic": "/stænd ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đứng dậy",
+      "meaningEn": "to rise to your feet",
+      "example": "All the students stand up when the teacher comes in.",
+      "exampleVi": "Cả lớp đứng dậy khi thầy giáo bước vào.",
+      "synonyms": [
+        "get up"
+      ]
+    },
+    {
+      "term": "come on",
+      "phonetic": "/kʌm ˈɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nhanh lên, cố lên, thôi nào",
+      "meaningEn": "used to encourage someone or tell them to hurry",
+      "example": "Come on, you can do it!",
+      "exampleVi": "Cố lên, bạn làm được mà!",
+      "synonyms": [
+        "hurry up"
+      ]
+    },
+    {
+      "term": "write down",
+      "phonetic": "/raɪt ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "ghi lại, viết ra",
+      "meaningEn": "to write something on paper so you remember it",
+      "example": "Write down my phone number before you forget it.",
+      "exampleVi": "Ghi lại số điện thoại của mình trước khi bạn quên nhé.",
+      "synonyms": [
+        "note down"
+      ]
+    },
+    {
+      "term": "turn up",
+      "phonetic": "/tɜːn ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "vặn to lên, xuất hiện",
+      "meaningEn": "to increase the volume or heat; to arrive",
+      "example": "Turn up the music, I love this song!",
+      "exampleVi": "Vặn nhạc to lên, mình thích bài này lắm!",
+      "synonyms": [
+        "increase"
+      ]
+    },
+    {
+      "term": "get back",
+      "phonetic": "/ɡet ˈbæk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "trở về, lấy lại",
+      "meaningEn": "to return to a place; to receive something again",
+      "example": "What time will you get back from work tonight?",
+      "exampleVi": "Tối nay mấy giờ anh đi làm về?",
+      "synonyms": [
+        "return"
+      ]
+    },
+    {
+      "term": "come back",
+      "phonetic": "/kʌm ˈbæk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "quay lại, trở về",
+      "meaningEn": "to return to a place",
+      "example": "When will you come back from Hue?",
+      "exampleVi": "Khi nào bạn từ Huế về?",
+      "synonyms": [
+        "return"
+      ]
+    },
+    {
+      "term": "go back",
+      "phonetic": "/ɡəʊ ˈbæk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "quay về, trở lại (nơi cũ)",
+      "meaningEn": "to return to a place where you were before",
+      "example": "I want to go back to my hometown for Tet.",
+      "exampleVi": "Tôi muốn về quê ăn Tết.",
+      "synonyms": [
+        "return"
+      ]
+    },
+    {
+      "term": "come in",
+      "phonetic": "/kʌm ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "vào, đi vào",
+      "meaningEn": "to enter a room or building",
+      "example": "Come in, the door is open!",
+      "exampleVi": "Vào đi, cửa mở mà!",
+      "synonyms": [
+        "enter"
+      ]
+    },
+    {
+      "term": "look for",
+      "phonetic": "/ˈlʊk fə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tìm kiếm",
+      "meaningEn": "to try to find someone or something",
+      "example": "I'm looking for my glasses. Have you seen them?",
+      "exampleVi": "Mình đang tìm kính. Bạn có thấy không?",
+      "synonyms": [
+        "search for"
+      ]
+    },
+    {
+      "term": "look up",
+      "phonetic": "/lʊk ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tra cứu (từ điển, mạng)",
+      "meaningEn": "to find information in a book or online",
+      "example": "Look up new words in your dictionary app.",
+      "exampleVi": "Hãy tra từ mới trong ứng dụng từ điển.",
+      "synonyms": [
+        "check"
+      ]
+    },
+    {
+      "term": "wait for",
+      "phonetic": "/ˈweɪt fə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chờ, đợi",
+      "meaningEn": "to stay somewhere until someone comes or something happens",
+      "example": "We are waiting for the bus in front of the school.",
+      "exampleVi": "Chúng tôi đang đợi xe buýt trước cổng trường.",
+      "synonyms": []
+    },
+    {
+      "term": "look around",
+      "phonetic": "/lʊk əˈraʊnd/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nhìn quanh, đi xem quanh",
+      "meaningEn": "to look at the things in a place",
+      "example": "We are just looking around the shop, thank you.",
+      "exampleVi": "Chúng tôi chỉ xem quanh cửa hàng thôi, cảm ơn nhé.",
+      "synonyms": [
+        "browse"
+      ]
+    },
+    {
+      "term": "lie down",
+      "phonetic": "/laɪ ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nằm xuống",
+      "meaningEn": "to put your body flat on a bed or the floor",
+      "example": "I feel dizzy. I need to lie down for a while.",
+      "exampleVi": "Mình thấy chóng mặt. Mình cần nằm nghỉ một lúc.",
+      "synonyms": [
+        "rest"
+      ]
+    },
+    {
+      "term": "put away",
+      "phonetic": "/pʊt əˈweɪ/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cất đi, dọn vào chỗ",
+      "meaningEn": "to put something back in its usual place",
+      "example": "Put away your toys before dinner, please.",
+      "exampleVi": "Con cất đồ chơi đi trước bữa tối nhé.",
+      "synonyms": [
+        "tidy away"
+      ]
+    },
+    {
+      "term": "throw away",
+      "phonetic": "/θrəʊ əˈweɪ/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "vứt đi, bỏ đi",
+      "meaningEn": "to get rid of something you do not want",
+      "example": "Don't throw away plastic bottles, we can recycle them.",
+      "exampleVi": "Đừng vứt chai nhựa, mình có thể tái chế mà.",
+      "synonyms": [
+        "get rid of"
+      ]
+    },
+    {
+      "term": "give back",
+      "phonetic": "/ɡɪv ˈbæk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "trả lại",
+      "meaningEn": "to return something to its owner",
+      "example": "I will give back your book tomorrow.",
+      "exampleVi": "Mai mình sẽ trả lại sách cho bạn.",
+      "synonyms": [
+        "return"
+      ]
+    },
+    {
+      "term": "go on",
+      "phonetic": "/ɡəʊ ˈɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tiếp tục, diễn ra",
+      "meaningEn": "to continue; to happen",
+      "example": "Please go on, I'm listening to your story.",
+      "exampleVi": "Bạn kể tiếp đi, mình đang nghe đây.",
+      "synonyms": [
+        "continue"
+      ]
+    },
+    {
+      "term": "slow down",
+      "phonetic": "/sləʊ ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chậm lại, đi chậm lại",
+      "meaningEn": "to become slower or make something slower",
+      "example": "Slow down! There are children near the school.",
+      "exampleVi": "Đi chậm lại! Có trẻ con gần trường đấy.",
+      "synonyms": []
+    },
+    {
+      "term": "hurry up",
+      "phonetic": "/hʌri ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nhanh lên",
+      "meaningEn": "to do something more quickly",
+      "example": "Hurry up, or we'll miss the film!",
+      "exampleVi": "Nhanh lên, không là lỡ phim mất!",
+      "synonyms": [
+        "be quick"
+      ]
+    },
+    {
+      "term": "calm down",
+      "phonetic": "/kɑːm ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bình tĩnh lại",
+      "meaningEn": "to become less angry, upset or excited",
+      "example": "Calm down and tell me what happened.",
+      "exampleVi": "Bình tĩnh lại rồi kể mình nghe chuyện gì đã xảy ra.",
+      "synonyms": [
+        "relax"
+      ]
+    },
+    {
+      "term": "grow up",
+      "phonetic": "/ɡrəʊ ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "lớn lên, trưởng thành",
+      "meaningEn": "to change from a child into an adult",
+      "example": "I want to be a doctor when I grow up.",
+      "exampleVi": "Khi lớn lên em muốn làm bác sĩ.",
+      "synonyms": []
+    },
+    {
+      "term": "clean up",
+      "phonetic": "/kliːn ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "dọn dẹp sạch sẽ",
+      "meaningEn": "to make a place clean and tidy",
+      "example": "Let's clean up the kitchen after the party.",
+      "exampleVi": "Mình dọn bếp sau bữa tiệc nhé.",
+      "synonyms": [
+        "tidy up"
+      ]
+    },
+    {
+      "term": "come from",
+      "phonetic": "/ˈkʌm frəm/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đến từ, quê ở",
+      "meaningEn": "to be born in or live in a particular place",
+      "example": "My roommate comes from a small village in Nghe An.",
+      "exampleVi": "Bạn cùng phòng của tôi đến từ một làng nhỏ ở Nghệ An.",
+      "synonyms": []
+    }
+  ]
+}

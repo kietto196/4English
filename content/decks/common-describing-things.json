@@ -1,0 +1,267 @@
+{
+  "slug": "common-describing-things",
+  "title": "Thông dụng: Tính từ miêu tả đồ vật",
+  "description": "Tính từ hay dùng để tả hình dáng, chất liệu và tình trạng của đồ vật quanh ta như mềm, sắc, bằng gỗ, bị hỏng.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Miêu tả",
+  "emoji": "🔍",
+  "words": [
+    {
+      "term": "soft",
+      "phonetic": "/sɒft/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mềm",
+      "meaningEn": "not hard or firm to touch",
+      "example": "The new sofa is very soft and comfortable.",
+      "exampleVi": "Bộ sofa mới rất mềm và êm.",
+      "synonyms": []
+    },
+    {
+      "term": "hard",
+      "phonetic": "/hɑːd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cứng",
+      "meaningEn": "firm and not easy to bend or press",
+      "example": "This bed is too hard, so I can't sleep well.",
+      "exampleVi": "Giường này cứng quá nên tôi ngủ không ngon.",
+      "synonyms": [
+        "firm"
+      ]
+    },
+    {
+      "term": "sharp",
+      "phonetic": "/ʃɑːp/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sắc, nhọn",
+      "meaningEn": "having a thin edge or point that cuts easily",
+      "example": "Be careful, this knife is very sharp.",
+      "exampleVi": "Cẩn thận nhé, con dao này sắc lắm.",
+      "synonyms": []
+    },
+    {
+      "term": "smooth",
+      "phonetic": "/smuːð/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mịn, nhẵn, êm",
+      "meaningEn": "having an even surface with no rough parts",
+      "example": "The new road is smooth, so the ride is very pleasant.",
+      "exampleVi": "Con đường mới rất phẳng nên đi xe rất êm.",
+      "synonyms": []
+    },
+    {
+      "term": "rough",
+      "phonetic": "/rʌf/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thô ráp, gồ ghề",
+      "meaningEn": "not smooth to touch",
+      "example": "This old towel feels rough after many washes.",
+      "exampleVi": "Chiếc khăn cũ này sờ thấy ráp sau nhiều lần giặt.",
+      "synonyms": []
+    },
+    {
+      "term": "broken",
+      "phonetic": "/ˈbrəʊkən/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hỏng, vỡ",
+      "meaningEn": "damaged and not working",
+      "example": "My phone screen is broken, so I need to fix it.",
+      "exampleVi": "Màn hình điện thoại của tôi bị vỡ nên phải đi sửa.",
+      "synonyms": []
+    },
+    {
+      "term": "modern",
+      "phonetic": "/ˈmɒdn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hiện đại",
+      "meaningEn": "new and using the latest ideas or style",
+      "example": "The new shopping mall has a very modern design.",
+      "exampleVi": "Trung tâm thương mại mới có thiết kế rất hiện đại.",
+      "synonyms": []
+    },
+    {
+      "term": "plastic",
+      "phonetic": "/ˈplæstɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bằng nhựa",
+      "meaningEn": "made of plastic",
+      "example": "Please bring your own bag instead of using a plastic bag.",
+      "exampleVi": "Hãy mang túi riêng thay vì dùng túi ni-lông nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "wooden",
+      "phonetic": "/ˈwʊdn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bằng gỗ",
+      "meaningEn": "made of wood",
+      "example": "My grandmother still uses a wooden table from forty years ago.",
+      "exampleVi": "Bà tôi vẫn dùng chiếc bàn gỗ từ bốn mươi năm trước.",
+      "synonyms": []
+    },
+    {
+      "term": "metal",
+      "phonetic": "/ˈmetl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kim loại",
+      "meaningEn": "a hard material such as iron, steel or gold",
+      "example": "The metal gate gets very hot in the afternoon sun.",
+      "exampleVi": "Cánh cổng sắt nóng bỏng dưới nắng chiều.",
+      "synonyms": []
+    },
+    {
+      "term": "round",
+      "phonetic": "/raʊnd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tròn",
+      "meaningEn": "shaped like a circle or ball",
+      "example": "We usually eat dinner at a round table with the whole family.",
+      "exampleVi": "Cả nhà tôi thường ăn tối quanh một chiếc bàn tròn.",
+      "synonyms": []
+    },
+    {
+      "term": "square",
+      "phonetic": "/skweə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vuông",
+      "meaningEn": "having four equal sides",
+      "example": "Write your answer in the small square box.",
+      "exampleVi": "Hãy viết câu trả lời vào ô vuông nhỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "flat",
+      "phonetic": "/flæt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "phẳng, xẹp",
+      "meaningEn": "level and smooth; with no air inside",
+      "example": "My bike has a flat tyre, so I'm walking to school.",
+      "exampleVi": "Xe đạp của tôi bị xẹp lốp nên tôi đi bộ đến trường.",
+      "synonyms": []
+    },
+    {
+      "term": "bright",
+      "phonetic": "/braɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sáng, tươi (màu)",
+      "meaningEn": "full of light; strong in colour",
+      "example": "Her bright yellow dress looks lovely in photos.",
+      "exampleVi": "Chiếc váy vàng tươi của cô ấy lên ảnh rất đẹp.",
+      "synonyms": []
+    },
+    {
+      "term": "shiny",
+      "phonetic": "/ˈʃaɪni/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bóng loáng",
+      "meaningEn": "reflecting light; bright and smooth",
+      "example": "He always keeps his motorbike clean and shiny.",
+      "exampleVi": "Anh ấy lúc nào cũng giữ xe máy sạch bóng.",
+      "synonyms": []
+    },
+    {
+      "term": "sticky",
+      "phonetic": "/ˈstɪki/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dính",
+      "meaningEn": "covered with something that sticks to things",
+      "example": "My hands are sticky after eating mango.",
+      "exampleVi": "Ăn xoài xong tay tôi dính nhớp nháp.",
+      "synonyms": []
+    },
+    {
+      "term": "fragile",
+      "phonetic": "/ˈfrædʒaɪl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dễ vỡ",
+      "meaningEn": "easily broken or damaged",
+      "example": "Please be careful with this box because the glasses are fragile.",
+      "exampleVi": "Cẩn thận với cái hộp này vì cốc bên trong dễ vỡ.",
+      "synonyms": []
+    },
+    {
+      "term": "waterproof",
+      "phonetic": "/ˈwɔːtəpruːf/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chống nước",
+      "meaningEn": "not letting water go through",
+      "example": "I need a waterproof bag for the rainy season.",
+      "exampleVi": "Tôi cần một chiếc túi chống nước cho mùa mưa.",
+      "synonyms": []
+    },
+    {
+      "term": "portable",
+      "phonetic": "/ˈpɔːtəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "di động, xách tay",
+      "meaningEn": "light and easy to carry",
+      "example": "A portable fan is very handy in summer.",
+      "exampleVi": "Quạt cầm tay rất tiện vào mùa hè.",
+      "synonyms": []
+    },
+    {
+      "term": "solid",
+      "phonetic": "/ˈsɒlɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chắc chắn, đặc, rắn",
+      "meaningEn": "hard and strong, not hollow or liquid",
+      "example": "This old table is made of solid wood.",
+      "exampleVi": "Chiếc bàn cũ này làm bằng gỗ nguyên khối.",
+      "synonyms": []
+    },
+    {
+      "term": "tight",
+      "phonetic": "/taɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chật, chặt",
+      "meaningEn": "fitting the body very closely",
+      "example": "These jeans are too tight after the Tet holiday.",
+      "exampleVi": "Sau Tết chiếc quần jean này chật quá.",
+      "synonyms": []
+    },
+    {
+      "term": "loose",
+      "phonetic": "/luːs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "rộng, lỏng",
+      "meaningEn": "not tight or firmly fixed",
+      "example": "One screw on my chair is loose, so it moves a lot.",
+      "exampleVi": "Một con ốc trên ghế tôi bị lỏng nên ghế cứ lung lay.",
+      "synonyms": []
+    },
+    {
+      "term": "useful",
+      "phonetic": "/ˈjuːsfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hữu ích",
+      "meaningEn": "helping you do something",
+      "example": "This app is useful for learning new English words.",
+      "exampleVi": "Ứng dụng này rất hữu ích để học từ tiếng Anh mới.",
+      "synonyms": [
+        "helpful"
+      ]
+    },
+    {
+      "term": "second-hand",
+      "phonetic": "/ˌsekənd ˈhænd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đã qua sử dụng, cũ",
+      "meaningEn": "owned by someone else before",
+      "example": "Many students buy second-hand books to spend less.",
+      "exampleVi": "Nhiều sinh viên mua sách cũ để tiết kiệm.",
+      "synonyms": [
+        "used"
+      ]
+    },
+    {
+      "term": "colourful",
+      "phonetic": "/ˈkʌləfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhiều màu sắc, sặc sỡ",
+      "meaningEn": "having many bright colours",
+      "example": "The flower market is very colourful before Tet.",
+      "exampleVi": "Chợ hoa trước Tết rực rỡ sắc màu.",
+      "synonyms": []
+    }
+  ]
+}

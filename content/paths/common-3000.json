@@ -1,15 +1,37 @@
 {
   "slug": "common-3000",
-  "title": "3000 từ thông dụng",
+  "title": "Từ vựng thông dụng hằng ngày",
   "exam": "Thông dụng",
-  "description": "Những từ tiếng Anh dùng nhiều nhất trong đời sống hằng ngày, chia theo tần suất và chủ đề.",
+  "description": "Hơn 1000 từ tiếng Anh dùng nhiều nhất trong đời sống hằng ngày, chia theo tần suất và chủ đề — nền tảng cho mọi kỳ thi.",
   "levelFrom": "A1",
   "levelTo": "B1",
   "emoji": "🌱",
-  "order": 4,
+  "order": 1,
   "stages": [
-    { "title": "1 – 1000: Cơ bản nhất", "targetLevel": "A1", "decks": ["common-people-family", "common-home-routine"] },
-    { "title": "1001 – 2000: Đời sống", "targetLevel": "A2", "decks": ["common-food-drink", "common-places-time"] },
-    { "title": "2001 – 3000: Diễn đạt", "targetLevel": "B1", "decks": ["common-feelings-adjectives", "common-essential-verbs"] }
+    {
+      "title": "Khởi động: những từ đầu tiên",
+      "targetLevel": "A1",
+      "decks": ["common-greetings", "common-people-family", "common-numbers-quantity", "common-colors-shapes", "common-calendar", "common-function-words"]
+    },
+    {
+      "title": "Bản thân & ngôi nhà",
+      "targetLevel": "A1",
+      "decks": ["common-home-routine", "common-body", "common-clothes", "common-rooms-furniture", "common-weather", "common-animals"]
+    },
+    {
+      "title": "Sinh hoạt hằng ngày",
+      "targetLevel": "A2",
+      "decks": ["common-food-drink", "common-kitchen-cooking", "common-household-items", "common-personal-care", "common-health", "common-sports", "common-devices", "common-nature-plants"]
+    },
+    {
+      "title": "Ra ngoài & giao lưu",
+      "targetLevel": "A2",
+      "decks": ["common-places-time", "common-transport", "common-shopping-money", "common-town-directions", "common-travel-holiday", "common-school", "common-jobs", "common-hobbies", "common-entertainment", "common-movement-verbs", "common-opposites", "common-frequency-time"]
+    },
+    {
+      "title": "Diễn đạt tự nhiên",
+      "targetLevel": "B1",
+      "decks": ["common-feelings-adjectives", "common-essential-verbs", "common-work-office", "common-communication", "common-internet", "common-celebrations", "common-social-life", "common-thinking-verbs", "common-phrasal-verbs-1", "common-phrasal-verbs-2", "common-adverbs-connectors", "common-describing-things", "common-abstract-nouns", "common-collocations"]
+    }
   ]
 }

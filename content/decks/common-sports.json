@@ -1,0 +1,280 @@
+{
+  "slug": "common-sports",
+  "title": "Thông dụng: Thể thao & vận động",
+  "description": "Các môn thể thao phổ biến và từ hay dùng khi tập luyện, xem trận đấu: trận đấu, ghi bàn, thắng, thua, huy chương…",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Thể thao",
+  "emoji": "⚽",
+  "words": [
+    {
+      "term": "sport",
+      "phonetic": "/spɔːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thể thao, môn thể thao",
+      "meaningEn": "a game or activity in which you use your body and follow rules",
+      "example": "Football is the most popular sport in Vietnam.",
+      "exampleVi": "Bóng đá là môn thể thao phổ biến nhất ở Việt Nam.",
+      "synonyms": []
+    },
+    {
+      "term": "football",
+      "phonetic": "/ˈfʊtbɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bóng đá",
+      "meaningEn": "a game where two teams kick a ball to score goals",
+      "example": "The boys play football in the park after school.",
+      "exampleVi": "Bọn con trai đá bóng ở công viên sau giờ học.",
+      "synonyms": [
+        "soccer"
+      ]
+    },
+    {
+      "term": "basketball",
+      "phonetic": "/ˈbɑːskɪtbɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bóng rổ",
+      "meaningEn": "a game where players throw a ball through a high net",
+      "example": "Tall students often join the basketball team.",
+      "exampleVi": "Học sinh cao thường tham gia đội bóng rổ.",
+      "synonyms": []
+    },
+    {
+      "term": "badminton",
+      "phonetic": "/ˈbædmɪntən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cầu lông",
+      "meaningEn": "a game where players hit a shuttlecock over a high net",
+      "example": "My parents play badminton every morning.",
+      "exampleVi": "Bố mẹ tôi chơi cầu lông mỗi sáng.",
+      "synonyms": []
+    },
+    {
+      "term": "volleyball",
+      "phonetic": "/ˈvɒlibɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bóng chuyền",
+      "meaningEn": "a game where two teams hit a ball over a high net with their hands",
+      "example": "We played volleyball on the beach in Nha Trang.",
+      "exampleVi": "Chúng tôi chơi bóng chuyền trên bãi biển ở Nha Trang.",
+      "synonyms": []
+    },
+    {
+      "term": "tennis",
+      "phonetic": "/ˈtenɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quần vợt, tennis",
+      "meaningEn": "a game where players hit a ball over a net with rackets",
+      "example": "He takes tennis lessons twice a week.",
+      "exampleVi": "Anh ấy học quần vợt hai buổi một tuần.",
+      "synonyms": []
+    },
+    {
+      "term": "swimming",
+      "phonetic": "/ˈswɪmɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bơi lội, môn bơi",
+      "meaningEn": "the sport of moving through water using your arms and legs",
+      "example": "Swimming is a great way to stay fit in summer.",
+      "exampleVi": "Bơi lội là cách tuyệt vời để giữ dáng vào mùa hè.",
+      "synonyms": []
+    },
+    {
+      "term": "tournament",
+      "phonetic": "/ˈtʊənəmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giải đấu",
+      "meaningEn": "a competition with many matches between players or teams",
+      "example": "Our school holds a badminton tournament every spring.",
+      "exampleVi": "Trường tôi tổ chức giải cầu lông vào mỗi mùa xuân.",
+      "synonyms": [
+        "championship"
+      ]
+    },
+    {
+      "term": "exercise",
+      "phonetic": "/ˈeksəsaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tập thể dục, rèn luyện",
+      "meaningEn": "to move your body to stay healthy and strong",
+      "example": "I try to exercise for thirty minutes every day.",
+      "exampleVi": "Tôi cố gắng tập thể dục ba mươi phút mỗi ngày.",
+      "synonyms": [
+        "train"
+      ]
+    },
+    {
+      "term": "goalkeeper",
+      "phonetic": "/ˈɡəʊlkiːpə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thủ môn",
+      "meaningEn": "the player who tries to stop the ball going into the goal",
+      "example": "The goalkeeper saved a penalty in the last minute.",
+      "exampleVi": "Thủ môn cản phá một quả phạt đền ở phút cuối.",
+      "synonyms": [
+        "keeper",
+        "goalie"
+      ]
+    },
+    {
+      "term": "match",
+      "phonetic": "/mætʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trận đấu",
+      "meaningEn": "a sports event where two people or teams play against each other",
+      "example": "Are you watching the match on TV tonight?",
+      "exampleVi": "Tối nay bạn có xem trận đấu trên TV không?",
+      "synonyms": [
+        "game"
+      ]
+    },
+    {
+      "term": "win",
+      "phonetic": "/wɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thắng, chiến thắng",
+      "meaningEn": "to be the best or score more in a game",
+      "example": "I hope Vietnam will win the final.",
+      "exampleVi": "Tôi hy vọng Việt Nam sẽ thắng trận chung kết.",
+      "synonyms": [
+        "beat"
+      ]
+    },
+    {
+      "term": "lose",
+      "phonetic": "/luːz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thua",
+      "meaningEn": "to not win a game",
+      "example": "Don't be sad if you lose the game.",
+      "exampleVi": "Đừng buồn nếu bạn thua trận.",
+      "synonyms": []
+    },
+    {
+      "term": "score",
+      "phonetic": "/skɔː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ghi (bàn, điểm)",
+      "meaningEn": "to get a goal or point in a game",
+      "example": "He scored two goals in the second half.",
+      "exampleVi": "Anh ấy ghi hai bàn trong hiệp hai.",
+      "synonyms": []
+    },
+    {
+      "term": "player",
+      "phonetic": "/ˈpleɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cầu thủ, người chơi",
+      "meaningEn": "a person who takes part in a sport or game",
+      "example": "Every player on the team must practise hard.",
+      "exampleVi": "Mọi cầu thủ trong đội đều phải tập luyện chăm chỉ.",
+      "synonyms": []
+    },
+    {
+      "term": "coach",
+      "phonetic": "/kəʊtʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "huấn luyện viên",
+      "meaningEn": "a person who trains a sports player or team",
+      "example": "The coach shouted instructions from the side of the pitch.",
+      "exampleVi": "Huấn luyện viên hét chỉ đạo từ đường biên.",
+      "synonyms": [
+        "trainer"
+      ]
+    },
+    {
+      "term": "goal",
+      "phonetic": "/ɡəʊl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bàn thắng, khung thành",
+      "meaningEn": "a point scored by sending the ball into the net",
+      "example": "The crowd cheered loudly after the first goal.",
+      "exampleVi": "Khán giả reo hò ầm ĩ sau bàn thắng đầu tiên.",
+      "synonyms": []
+    },
+    {
+      "term": "ball",
+      "phonetic": "/bɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quả bóng",
+      "meaningEn": "a round object used in games",
+      "example": "Kick the ball to me!",
+      "exampleVi": "Đá bóng sang cho tớ!",
+      "synonyms": []
+    },
+    {
+      "term": "gym",
+      "phonetic": "/dʒɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng tập thể hình, phòng gym",
+      "meaningEn": "a room or building with equipment for exercise",
+      "example": "She goes to the gym after work three times a week.",
+      "exampleVi": "Cô ấy đi tập gym sau giờ làm ba buổi một tuần.",
+      "synonyms": []
+    },
+    {
+      "term": "stadium",
+      "phonetic": "/ˈsteɪdiəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sân vận động",
+      "meaningEn": "a large place where people watch sports",
+      "example": "The stadium was full of fans in red shirts.",
+      "exampleVi": "Sân vận động chật kín người hâm mộ mặc áo đỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "race",
+      "phonetic": "/reɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc đua, cuộc chạy đua",
+      "meaningEn": "a competition to see who is the fastest",
+      "example": "She finished the five-kilometre race in second place.",
+      "exampleVi": "Cô ấy về nhì trong cuộc chạy đua năm cây số.",
+      "synonyms": []
+    },
+    {
+      "term": "champion",
+      "phonetic": "/ˈtʃæmpiən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà vô địch",
+      "meaningEn": "a person or team that wins a competition",
+      "example": "Thailand were the champions last year.",
+      "exampleVi": "Thái Lan là nhà vô địch năm ngoái.",
+      "synonyms": [
+        "winner"
+      ]
+    },
+    {
+      "term": "medal",
+      "phonetic": "/ˈmedl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "huy chương",
+      "meaningEn": "a flat piece of metal given as a prize",
+      "example": "She proudly showed us her gold medal.",
+      "exampleVi": "Cô ấy tự hào khoe với chúng tôi tấm huy chương vàng.",
+      "synonyms": []
+    },
+    {
+      "term": "athlete",
+      "phonetic": "/ˈæθliːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vận động viên",
+      "meaningEn": "a person who is good at sports and takes part in competitions",
+      "example": "Vietnamese athletes won many medals at the SEA Games.",
+      "exampleVi": "Các vận động viên Việt Nam giành nhiều huy chương tại SEA Games.",
+      "synonyms": []
+    },
+    {
+      "term": "referee",
+      "phonetic": "/ˌrefəˈriː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trọng tài",
+      "meaningEn": "a person who makes sure players follow the rules in a game",
+      "example": "The referee gave the player a yellow card.",
+      "exampleVi": "Trọng tài rút thẻ vàng cho cầu thủ đó.",
+      "synonyms": [
+        "umpire"
+      ]
+    }
+  ]
+}

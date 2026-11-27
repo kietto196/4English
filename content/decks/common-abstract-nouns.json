@@ -1,0 +1,279 @@
+{
+  "slug": "common-abstract-nouns",
+  "title": "Thông dụng: Danh từ trừu tượng thông dụng",
+  "description": "Những danh từ trừu tượng xuất hiện liên tục trong giao tiếp như ý tưởng, vấn đề, lý do, cơ hội, quyết định.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Danh từ",
+  "emoji": "💡",
+  "words": [
+    {
+      "term": "idea",
+      "phonetic": "/aɪˈdɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ý tưởng, ý kiến",
+      "meaningEn": "a thought or plan",
+      "example": "Going to Da Lat this weekend is a great idea.",
+      "exampleVi": "Đi Đà Lạt cuối tuần này là một ý hay đấy.",
+      "synonyms": []
+    },
+    {
+      "term": "problem",
+      "phonetic": "/ˈprɒbləm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vấn đề",
+      "meaningEn": "something that causes trouble",
+      "example": "Traffic jams are a big problem in Ho Chi Minh City.",
+      "exampleVi": "Kẹt xe là một vấn đề lớn ở TP. Hồ Chí Minh.",
+      "synonyms": [
+        "issue"
+      ]
+    },
+    {
+      "term": "reason",
+      "phonetic": "/ˈriːzn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lý do",
+      "meaningEn": "why something happens or is done",
+      "example": "What is the reason you want to learn English?",
+      "exampleVi": "Lý do bạn muốn học tiếng Anh là gì?",
+      "synonyms": []
+    },
+    {
+      "term": "chance",
+      "phonetic": "/tʃɑːns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ hội, khả năng",
+      "meaningEn": "an opportunity; a possibility",
+      "example": "This job is a good chance to improve my English.",
+      "exampleVi": "Công việc này là cơ hội tốt để tôi nâng cao tiếng Anh.",
+      "synonyms": [
+        "opportunity"
+      ]
+    },
+    {
+      "term": "choice",
+      "phonetic": "/tʃɔɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự lựa chọn",
+      "meaningEn": "the act of choosing; an option",
+      "example": "You have a choice between rice and noodles for lunch.",
+      "exampleVi": "Bữa trưa bạn có thể chọn cơm hoặc mì.",
+      "synonyms": [
+        "option"
+      ]
+    },
+    {
+      "term": "mistake",
+      "phonetic": "/mɪˈsteɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lỗi, sai lầm",
+      "meaningEn": "something that is wrong",
+      "example": "I found a small mistake in my homework.",
+      "exampleVi": "Tôi phát hiện một lỗi nhỏ trong bài tập về nhà.",
+      "synonyms": [
+        "error"
+      ]
+    },
+    {
+      "term": "opinion",
+      "phonetic": "/əˈpɪnjən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ý kiến, quan điểm",
+      "meaningEn": "what you think about something",
+      "example": "In my opinion, street food is the best part of Vietnam.",
+      "exampleVi": "Theo tôi, đồ ăn đường phố là điều tuyệt nhất ở Việt Nam.",
+      "synonyms": [
+        "view"
+      ]
+    },
+    {
+      "term": "advice",
+      "phonetic": "/ədˈvaɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời khuyên",
+      "meaningEn": "an idea about what someone should do",
+      "example": "My mother always gives me good advice about money.",
+      "exampleVi": "Mẹ tôi luôn cho tôi những lời khuyên hay về tiền bạc.",
+      "synonyms": []
+    },
+    {
+      "term": "decision",
+      "phonetic": "/dɪˈsɪʒn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quyết định",
+      "meaningEn": "a choice you make after thinking",
+      "example": "Moving to a new city was a difficult decision for me.",
+      "exampleVi": "Chuyển đến thành phố mới là một quyết định khó khăn với tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "result",
+      "phonetic": "/rɪˈzʌlt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kết quả",
+      "meaningEn": "what happens because of something",
+      "example": "I will get my exam result next Friday.",
+      "exampleVi": "Thứ Sáu tới tôi sẽ có kết quả thi.",
+      "synonyms": [
+        "outcome"
+      ]
+    },
+    {
+      "term": "purpose",
+      "phonetic": "/ˈpɜːpəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mục đích",
+      "meaningEn": "the reason for doing something",
+      "example": "What is the purpose of your trip to Japan?",
+      "exampleVi": "Mục đích chuyến đi Nhật của bạn là gì?",
+      "synonyms": [
+        "aim"
+      ]
+    },
+    {
+      "term": "situation",
+      "phonetic": "/ˌsɪtʃuˈeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình huống, hoàn cảnh",
+      "meaningEn": "what is happening at a particular time",
+      "example": "Stay calm and explain the situation to the police.",
+      "exampleVi": "Hãy bình tĩnh và trình bày tình huống với cảnh sát.",
+      "synonyms": []
+    },
+    {
+      "term": "memory",
+      "phonetic": "/ˈmeməri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ký ức, trí nhớ",
+      "meaningEn": "something you remember; the ability to remember",
+      "example": "My best childhood memory is Tet at my grandparents' house.",
+      "exampleVi": "Kỷ niệm tuổi thơ đẹp nhất của tôi là Tết ở nhà ông bà.",
+      "synonyms": []
+    },
+    {
+      "term": "knowledge",
+      "phonetic": "/ˈnɒlɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kiến thức, sự hiểu biết",
+      "meaningEn": "information and understanding you have",
+      "example": "Reading every evening helps you build your knowledge.",
+      "exampleVi": "Đọc sách mỗi tối giúp bạn tích luỹ kiến thức.",
+      "synonyms": []
+    },
+    {
+      "term": "skill",
+      "phonetic": "/skɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỹ năng",
+      "meaningEn": "the ability to do something well",
+      "example": "Cooking is a useful skill for students living alone.",
+      "exampleVi": "Nấu ăn là kỹ năng hữu ích cho sinh viên sống một mình.",
+      "synonyms": [
+        "ability"
+      ]
+    },
+    {
+      "term": "success",
+      "phonetic": "/səkˈses/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự thành công",
+      "meaningEn": "achieving what you wanted",
+      "example": "Hard work is the key to success.",
+      "exampleVi": "Chăm chỉ là chìa khoá dẫn đến thành công.",
+      "synonyms": []
+    },
+    {
+      "term": "failure",
+      "phonetic": "/ˈfeɪljə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự thất bại",
+      "meaningEn": "a lack of success",
+      "example": "One failure does not mean you should stop trying.",
+      "exampleVi": "Một lần thất bại không có nghĩa là bạn nên bỏ cuộc.",
+      "synonyms": []
+    },
+    {
+      "term": "fear",
+      "phonetic": "/fɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nỗi sợ",
+      "meaningEn": "the feeling of being afraid",
+      "example": "My little brother has a fear of dark rooms.",
+      "exampleVi": "Em trai tôi sợ phòng tối.",
+      "synonyms": []
+    },
+    {
+      "term": "luck",
+      "phonetic": "/lʌk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vận may, may mắn",
+      "meaningEn": "good things that happen by chance",
+      "example": "Good luck with your driving test tomorrow!",
+      "exampleVi": "Chúc bạn thi bằng lái ngày mai may mắn nhé!",
+      "synonyms": []
+    },
+    {
+      "term": "attitude",
+      "phonetic": "/ˈætɪtjuːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thái độ",
+      "meaningEn": "the way you think and feel about something",
+      "example": "A positive attitude makes difficult days easier.",
+      "exampleVi": "Thái độ tích cực giúp những ngày khó khăn trở nên dễ chịu hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "freedom",
+      "phonetic": "/ˈfriːdəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tự do",
+      "meaningEn": "the right to do what you want",
+      "example": "Living alone gives me more freedom.",
+      "exampleVi": "Sống một mình cho tôi nhiều tự do hơn.",
+      "synonyms": []
+    },
+    {
+      "term": "plan",
+      "phonetic": "/plæn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kế hoạch",
+      "meaningEn": "something you have decided to do",
+      "example": "What is your plan for the summer holiday?",
+      "exampleVi": "Kế hoạch nghỉ hè của bạn là gì?",
+      "synonyms": []
+    },
+    {
+      "term": "solution",
+      "phonetic": "/səˈluːʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giải pháp",
+      "meaningEn": "a way to solve a problem",
+      "example": "We need a quick solution to the noise from next door.",
+      "exampleVi": "Chúng tôi cần một giải pháp nhanh cho tiếng ồn từ nhà bên.",
+      "synonyms": [
+        "answer"
+      ]
+    },
+    {
+      "term": "difference",
+      "phonetic": "/ˈdɪfrəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự khác biệt",
+      "meaningEn": "the way two things are not the same",
+      "example": "Can you see the difference between these two photos?",
+      "exampleVi": "Bạn có thấy điểm khác nhau giữa hai bức ảnh này không?",
+      "synonyms": []
+    },
+    {
+      "term": "trust",
+      "phonetic": "/trʌst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "niềm tin, sự tin tưởng",
+      "meaningEn": "the belief that someone is honest and good",
+      "example": "Trust is very important in a friendship.",
+      "exampleVi": "Sự tin tưởng rất quan trọng trong tình bạn.",
+      "synonyms": []
+    }
+  ]
+}

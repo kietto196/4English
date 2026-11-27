@@ -1,0 +1,264 @@
+{
+  "slug": "common-body",
+  "title": "Thông dụng: Cơ thể người",
+  "description": "Tên gọi các bộ phận cơ thể quen thuộc nhất, từ đầu đến chân, dùng hằng ngày khi nói chuyện hay đi khám bệnh.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Cơ thể",
+  "emoji": "🖐️",
+  "words": [
+    {
+      "term": "head",
+      "phonetic": "/hed/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đầu",
+      "meaningEn": "the top part of the body with the eyes, nose and mouth",
+      "example": "Wear a helmet to protect your head on the motorbike.",
+      "exampleVi": "Đội mũ bảo hiểm để bảo vệ đầu khi đi xe máy.",
+      "synonyms": []
+    },
+    {
+      "term": "face",
+      "phonetic": "/feɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mặt, khuôn mặt",
+      "meaningEn": "the front part of the head",
+      "example": "She washes her face with cold water every morning.",
+      "exampleVi": "Sáng nào cô ấy cũng rửa mặt bằng nước lạnh.",
+      "synonyms": []
+    },
+    {
+      "term": "eye",
+      "phonetic": "/aɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mắt",
+      "meaningEn": "the part of the body you see with",
+      "example": "My little sister has big brown eyes.",
+      "exampleVi": "Em gái tôi có đôi mắt to màu nâu.",
+      "synonyms": []
+    },
+    {
+      "term": "ear",
+      "phonetic": "/ɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tai",
+      "meaningEn": "the part of the body you hear with",
+      "example": "The music is so loud that my ears hurt.",
+      "exampleVi": "Nhạc to quá làm tôi đau cả tai.",
+      "synonyms": []
+    },
+    {
+      "term": "nose",
+      "phonetic": "/nəʊz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mũi",
+      "meaningEn": "the part of the face you breathe and smell with",
+      "example": "Cover your nose and mouth when you sneeze.",
+      "exampleVi": "Hãy che mũi và miệng khi hắt hơi.",
+      "synonyms": []
+    },
+    {
+      "term": "mouth",
+      "phonetic": "/maʊθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "miệng",
+      "meaningEn": "the part of the face you eat and speak with",
+      "example": "Don't talk with your mouth full of rice.",
+      "exampleVi": "Đừng nói chuyện khi miệng đang đầy cơm.",
+      "synonyms": []
+    },
+    {
+      "term": "tooth",
+      "phonetic": "/tuːθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "răng",
+      "meaningEn": "one of the hard white things in your mouth",
+      "example": "My son has a loose tooth at the front.",
+      "exampleVi": "Con trai tôi có một cái răng cửa bị lung lay.",
+      "synonyms": []
+    },
+    {
+      "term": "tongue",
+      "phonetic": "/tʌŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lưỡi",
+      "meaningEn": "the soft part inside the mouth that moves and tastes",
+      "example": "I burned my tongue on the hot pho.",
+      "exampleVi": "Tôi bị bỏng lưỡi vì bát phở nóng.",
+      "synonyms": []
+    },
+    {
+      "term": "neck",
+      "phonetic": "/nek/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cổ",
+      "meaningEn": "the part between the head and the shoulders",
+      "example": "Sitting at the computer all day gives me neck pain.",
+      "exampleVi": "Ngồi máy tính cả ngày khiến tôi bị đau cổ.",
+      "synonyms": []
+    },
+    {
+      "term": "shoulder",
+      "phonetic": "/ˈʃəʊldə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vai",
+      "meaningEn": "the part where the arm joins the body",
+      "example": "He carries his little daughter on his shoulders.",
+      "exampleVi": "Anh ấy cõng con gái nhỏ trên vai.",
+      "synonyms": []
+    },
+    {
+      "term": "arm",
+      "phonetic": "/ɑːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cánh tay",
+      "meaningEn": "the long part of the body between the shoulder and the hand",
+      "example": "She fell off her bike and hurt her arm.",
+      "exampleVi": "Cô ấy ngã xe đạp và bị đau tay.",
+      "synonyms": []
+    },
+    {
+      "term": "elbow",
+      "phonetic": "/ˈelbəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khuỷu tay",
+      "meaningEn": "the joint in the middle of the arm",
+      "example": "Please don't put your elbows on the dinner table.",
+      "exampleVi": "Đừng chống khuỷu tay lên bàn ăn nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "hand",
+      "phonetic": "/hænd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bàn tay, tay",
+      "meaningEn": "the part at the end of the arm with fingers",
+      "example": "Wash your hands before you eat.",
+      "exampleVi": "Rửa tay trước khi ăn.",
+      "synonyms": []
+    },
+    {
+      "term": "finger",
+      "phonetic": "/ˈfɪŋɡə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngón tay",
+      "meaningEn": "one of the five long parts at the end of the hand",
+      "example": "I cut my finger while I was cooking.",
+      "exampleVi": "Tôi bị đứt tay khi đang nấu ăn.",
+      "synonyms": []
+    },
+    {
+      "term": "back",
+      "phonetic": "/bæk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lưng",
+      "meaningEn": "the part of the body from the neck to the bottom, behind you",
+      "example": "Carrying heavy bags is bad for your back.",
+      "exampleVi": "Mang túi nặng không tốt cho lưng.",
+      "synonyms": []
+    },
+    {
+      "term": "chest",
+      "phonetic": "/tʃest/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngực",
+      "meaningEn": "the front part of the body between the neck and the stomach",
+      "example": "He feels a pain in his chest after running.",
+      "exampleVi": "Anh ấy thấy đau ngực sau khi chạy.",
+      "synonyms": []
+    },
+    {
+      "term": "stomach",
+      "phonetic": "/ˈstʌmək/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bụng, dạ dày",
+      "meaningEn": "the part of the body where food goes after you eat",
+      "example": "Spicy food sometimes upsets my stomach.",
+      "exampleVi": "Đồ cay đôi khi làm tôi đau bụng.",
+      "synonyms": [
+        "belly",
+        "tummy"
+      ]
+    },
+    {
+      "term": "leg",
+      "phonetic": "/leɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chân (cả cẳng chân)",
+      "meaningEn": "one of the two long parts of the body you walk with",
+      "example": "My legs are tired after climbing the stairs.",
+      "exampleVi": "Chân tôi mỏi nhừ sau khi leo cầu thang.",
+      "synonyms": []
+    },
+    {
+      "term": "knee",
+      "phonetic": "/niː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đầu gối",
+      "meaningEn": "the joint in the middle of the leg",
+      "example": "Grandma's knees hurt when the weather is cold.",
+      "exampleVi": "Bà bị đau đầu gối khi trời lạnh.",
+      "synonyms": []
+    },
+    {
+      "term": "foot",
+      "phonetic": "/fʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bàn chân",
+      "meaningEn": "the part at the end of the leg that you stand on",
+      "example": "Take off your shoes and rest your foot here.",
+      "exampleVi": "Cởi giày ra và để chân nghỉ ở đây.",
+      "synonyms": []
+    },
+    {
+      "term": "toe",
+      "phonetic": "/təʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngón chân",
+      "meaningEn": "one of the five small parts at the end of the foot",
+      "example": "Ouch! Someone stepped on my toes on the bus.",
+      "exampleVi": "Ối! Có người giẫm vào ngón chân tôi trên xe buýt.",
+      "synonyms": []
+    },
+    {
+      "term": "skin",
+      "phonetic": "/skɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "da",
+      "meaningEn": "the outer layer that covers the body",
+      "example": "Use sunscreen to protect your skin from the sun.",
+      "exampleVi": "Dùng kem chống nắng để bảo vệ da khỏi ánh nắng.",
+      "synonyms": []
+    },
+    {
+      "term": "heart",
+      "phonetic": "/hɑːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tim, trái tim",
+      "meaningEn": "the organ in the chest that pumps blood",
+      "example": "Exercise keeps your heart strong and healthy.",
+      "exampleVi": "Tập thể dục giúp tim khoẻ mạnh.",
+      "synonyms": []
+    },
+    {
+      "term": "blood",
+      "phonetic": "/blʌd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máu",
+      "meaningEn": "the red liquid that moves around the body",
+      "example": "There was blood on his knee after the fall.",
+      "exampleVi": "Đầu gối anh ấy chảy máu sau cú ngã.",
+      "synonyms": []
+    },
+    {
+      "term": "bone",
+      "phonetic": "/bəʊn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xương",
+      "meaningEn": "one of the hard parts inside the body",
+      "example": "Milk is good for your bones and teeth.",
+      "exampleVi": "Sữa tốt cho xương và răng.",
+      "synonyms": []
+    }
+  ]
+}

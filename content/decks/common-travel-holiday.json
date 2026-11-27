@@ -1,0 +1,277 @@
+{
+  "slug": "common-travel-holiday",
+  "title": "Thông dụng: Du lịch & kỳ nghỉ",
+  "description": "Từ vựng cho những chuyến đi chơi và kỳ nghỉ: hành lý, hộ chiếu, khách sạn, ngắm cảnh, biển, quà lưu niệm.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Du lịch",
+  "emoji": "🏖️",
+  "words": [
+    {
+      "term": "vacation",
+      "phonetic": "/vəˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỳ nghỉ",
+      "meaningEn": "a period of time when you go away to relax or travel",
+      "example": "My family is planning a beach vacation in July.",
+      "exampleVi": "Gia đình tôi đang lên kế hoạch đi nghỉ ở biển vào tháng Bảy.",
+      "synonyms": [
+        "holiday"
+      ]
+    },
+    {
+      "term": "suitcase",
+      "phonetic": "/ˈsuːtkeɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vali",
+      "meaningEn": "a large case for carrying clothes when you travel",
+      "example": "My suitcase is too heavy to carry upstairs.",
+      "exampleVi": "Vali của tôi nặng quá, không xách lên tầng được.",
+      "synonyms": []
+    },
+    {
+      "term": "passport",
+      "phonetic": "/ˈpɑːspɔːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hộ chiếu",
+      "meaningEn": "an official document you need to travel to other countries",
+      "example": "Don't forget your passport at the airport!",
+      "exampleVi": "Đừng quên hộ chiếu ở sân bay nhé!",
+      "synonyms": []
+    },
+    {
+      "term": "hotel",
+      "phonetic": "/həʊˈtel/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khách sạn",
+      "meaningEn": "a building where you pay to sleep and eat when travelling",
+      "example": "Our hotel is only five minutes from the beach.",
+      "exampleVi": "Khách sạn của chúng tôi cách biển chỉ năm phút.",
+      "synonyms": []
+    },
+    {
+      "term": "sightseeing",
+      "phonetic": "/ˈsaɪtsiːɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc tham quan, ngắm cảnh",
+      "meaningEn": "visiting famous or interesting places as a tourist",
+      "example": "We spent the morning sightseeing in Hoi An.",
+      "exampleVi": "Chúng tôi dành cả buổi sáng đi tham quan Hội An.",
+      "synonyms": []
+    },
+    {
+      "term": "seaside",
+      "phonetic": "/ˈsiːsaɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vùng biển, bờ biển",
+      "meaningEn": "an area by the sea where people go on holiday",
+      "example": "We spend every summer at the seaside in Sam Son.",
+      "exampleVi": "Mùa hè nào chúng tôi cũng nghỉ ở biển Sầm Sơn.",
+      "synonyms": [
+        "coast"
+      ]
+    },
+    {
+      "term": "tourist",
+      "phonetic": "/ˈtʊərɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khách du lịch",
+      "meaningEn": "a person who visits a place for pleasure",
+      "example": "Ha Long Bay is full of tourists in summer.",
+      "exampleVi": "Vịnh Hạ Long đông nghịt khách du lịch vào mùa hè.",
+      "synonyms": [
+        "visitor"
+      ]
+    },
+    {
+      "term": "trip",
+      "phonetic": "/trɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến đi",
+      "meaningEn": "a short journey to a place and back",
+      "example": "Our class is planning a trip to Da Lat.",
+      "exampleVi": "Lớp tôi đang lên kế hoạch cho một chuyến đi Đà Lạt.",
+      "synonyms": []
+    },
+    {
+      "term": "travel",
+      "phonetic": "/ˈtrævl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đi du lịch, đi lại",
+      "meaningEn": "to go from one place to another, often far away",
+      "example": "I want to travel around Vietnam after graduation.",
+      "exampleVi": "Tôi muốn đi du lịch khắp Việt Nam sau khi tốt nghiệp.",
+      "synonyms": []
+    },
+    {
+      "term": "visa",
+      "phonetic": "/ˈviːzə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thị thực, visa",
+      "meaningEn": "an official mark in your passport that lets you enter a country",
+      "example": "You need a visa to visit Australia.",
+      "exampleVi": "Bạn cần visa để đến Úc.",
+      "synonyms": []
+    },
+    {
+      "term": "souvenir",
+      "phonetic": "/ˌsuːvəˈnɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quà lưu niệm",
+      "meaningEn": "something you buy to remember a place you visited",
+      "example": "I want to buy a souvenir for my best friend.",
+      "exampleVi": "Tôi muốn mua một món quà lưu niệm cho bạn thân.",
+      "synonyms": []
+    },
+    {
+      "term": "tour guide",
+      "phonetic": "/ˈtʊə ɡaɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hướng dẫn viên du lịch",
+      "meaningEn": "a person who shows tourists around a place",
+      "example": "Our tour guide told us many stories about Hue.",
+      "exampleVi": "Hướng dẫn viên kể cho chúng tôi nhiều câu chuyện về Huế.",
+      "synonyms": [
+        "guide"
+      ]
+    },
+    {
+      "term": "postcard",
+      "phonetic": "/ˈpəʊstkɑːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bưu thiếp",
+      "meaningEn": "a card with a picture on one side that you send without an envelope",
+      "example": "I sent my teacher a postcard from Sapa.",
+      "exampleVi": "Tôi đã gửi cô giáo một tấm bưu thiếp từ Sa Pa.",
+      "synonyms": []
+    },
+    {
+      "term": "take a photo",
+      "phonetic": "/teɪk ə ˈfəʊtəʊ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chụp ảnh",
+      "meaningEn": "to use a camera or phone to make a picture",
+      "example": "Could you take a photo of us, please?",
+      "exampleVi": "Bạn chụp giúp chúng tôi một tấm ảnh được không?",
+      "synonyms": [
+        "take a picture"
+      ]
+    },
+    {
+      "term": "pack",
+      "phonetic": "/pæk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xếp đồ (vào vali, ba lô)",
+      "meaningEn": "to put things into a bag or case for a trip",
+      "example": "I'm packing my clothes for tomorrow's trip.",
+      "exampleVi": "Tôi đang xếp quần áo cho chuyến đi ngày mai.",
+      "synonyms": []
+    },
+    {
+      "term": "abroad",
+      "phonetic": "/əˈbrɔːd/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ở nước ngoài, ra nước ngoài",
+      "meaningEn": "in or to a foreign country",
+      "example": "My cousin is studying abroad in Japan.",
+      "exampleVi": "Em họ tôi đang du học ở Nhật Bản.",
+      "synonyms": []
+    },
+    {
+      "term": "flight",
+      "phonetic": "/flaɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến bay",
+      "meaningEn": "a journey in a plane",
+      "example": "Our flight to Phu Quoc takes about two hours.",
+      "exampleVi": "Chuyến bay đến Phú Quốc của chúng tôi mất khoảng hai tiếng.",
+      "synonyms": []
+    },
+    {
+      "term": "explore",
+      "phonetic": "/ɪkˈsplɔː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khám phá",
+      "meaningEn": "to travel around a new place to learn about it",
+      "example": "We rented bikes to explore the old town.",
+      "exampleVi": "Chúng tôi thuê xe đạp để khám phá phố cổ.",
+      "synonyms": []
+    },
+    {
+      "term": "backpack",
+      "phonetic": "/ˈbækpæk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ba lô",
+      "meaningEn": "a bag you carry on your back",
+      "example": "Put some water and snacks in your backpack.",
+      "exampleVi": "Bỏ ít nước và đồ ăn vặt vào ba lô nhé.",
+      "synonyms": [
+        "rucksack"
+      ]
+    },
+    {
+      "term": "journey",
+      "phonetic": "/ˈdʒɜːni/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành trình, chuyến đi (dài)",
+      "meaningEn": "travelling from one place to another, especially a long way",
+      "example": "The journey from Hanoi to Sapa takes about six hours.",
+      "exampleVi": "Hành trình từ Hà Nội lên Sa Pa mất khoảng sáu tiếng.",
+      "synonyms": []
+    },
+    {
+      "term": "view",
+      "phonetic": "/vjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quang cảnh, tầm nhìn",
+      "meaningEn": "what you can see from a place",
+      "example": "Our room has a lovely view of the sea.",
+      "exampleVi": "Phòng của chúng tôi nhìn ra biển rất đẹp.",
+      "synonyms": [
+        "scenery"
+      ]
+    },
+    {
+      "term": "visit",
+      "phonetic": "/ˈvɪzɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thăm, tham quan",
+      "meaningEn": "to go to see a place or a person",
+      "example": "Next month we will visit my grandparents in Hue.",
+      "exampleVi": "Tháng sau chúng tôi sẽ về Huế thăm ông bà.",
+      "synonyms": []
+    },
+    {
+      "term": "sunglasses",
+      "phonetic": "/ˈsʌnɡlɑːsɪz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kính râm, kính mát",
+      "meaningEn": "dark glasses that protect your eyes from the sun",
+      "example": "Don't forget your sunglasses and hat for the beach.",
+      "exampleVi": "Đừng quên kính râm và mũ khi ra biển nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "tent",
+      "phonetic": "/tent/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lều",
+      "meaningEn": "a shelter made of cloth that you sleep in when camping",
+      "example": "We put up our tent near the lake.",
+      "exampleVi": "Chúng tôi dựng lều gần hồ.",
+      "synonyms": []
+    },
+    {
+      "term": "guesthouse",
+      "phonetic": "/ˈɡesthaʊs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà nghỉ, nhà khách",
+      "meaningEn": "a small, cheap hotel, often run by a family",
+      "example": "We stayed in a small guesthouse near the old town.",
+      "exampleVi": "Chúng tôi ở một nhà nghỉ nhỏ gần phố cổ.",
+      "synonyms": [
+        "homestay"
+      ]
+    }
+  ]
+}

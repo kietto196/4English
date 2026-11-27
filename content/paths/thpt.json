@@ -6,7 +6,7 @@
   "levelFrom": "Lớp 10",
   "levelTo": "Lớp 12",
   "emoji": "📚",
-  "order": 3,
+  "order": 4,
   "stages": [
     { "title": "Đời sống & gia đình", "targetLevel": "Lớp 10", "decks": ["thpt-family-life", "thpt-culture-society"] },
     { "title": "Thiên nhiên & khoa học", "targetLevel": "Lớp 11", "decks": ["thpt-environment-nature", "thpt-science-technology"] },

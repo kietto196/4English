@@ -1,0 +1,279 @@
+{
+  "slug": "common-transport",
+  "title": "Thông dụng: Giao thông & phương tiện",
+  "description": "Các phương tiện, đường sá và hoạt động đi lại quen thuộc hằng ngày như lái xe, đỗ xe, mua vé, kẹt xe.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Giao thông",
+  "emoji": "🚌",
+  "words": [
+    {
+      "term": "car",
+      "phonetic": "/kɑː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe hơi, ô tô",
+      "meaningEn": "a road vehicle with four wheels and an engine",
+      "example": "My uncle washes his car every Sunday morning.",
+      "exampleVi": "Chú tôi rửa xe ô tô vào mỗi sáng Chủ nhật.",
+      "synonyms": []
+    },
+    {
+      "term": "bus",
+      "phonetic": "/bʌs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe buýt",
+      "meaningEn": "a large road vehicle that carries many passengers",
+      "example": "I usually take the bus to school.",
+      "exampleVi": "Tôi thường đi học bằng xe buýt.",
+      "synonyms": []
+    },
+    {
+      "term": "train",
+      "phonetic": "/treɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tàu hoả, đoàn tàu",
+      "meaningEn": "a line of connected carriages that runs on a railway",
+      "example": "The night train to Da Nang leaves at nine.",
+      "exampleVi": "Chuyến tàu đêm đi Đà Nẵng khởi hành lúc chín giờ.",
+      "synonyms": []
+    },
+    {
+      "term": "taxi",
+      "phonetic": "/ˈtæksi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe taxi",
+      "meaningEn": "a car with a driver that you pay to take you somewhere",
+      "example": "It was raining, so we called a taxi.",
+      "exampleVi": "Trời mưa nên chúng tôi gọi taxi.",
+      "synonyms": [
+        "cab"
+      ]
+    },
+    {
+      "term": "motorbike",
+      "phonetic": "/ˈməʊtəbaɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe máy",
+      "meaningEn": "a two-wheeled vehicle with an engine",
+      "example": "Most people in Hanoi go to work by motorbike.",
+      "exampleVi": "Phần lớn người dân Hà Nội đi làm bằng xe máy.",
+      "synonyms": [
+        "motorcycle",
+        "scooter"
+      ]
+    },
+    {
+      "term": "bicycle",
+      "phonetic": "/ˈbaɪsɪkl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe đạp",
+      "meaningEn": "a two-wheeled vehicle that you ride by pushing pedals",
+      "example": "My sister rides her bicycle around the lake.",
+      "exampleVi": "Em gái tôi đạp xe quanh hồ.",
+      "synonyms": [
+        "bike"
+      ]
+    },
+    {
+      "term": "plane",
+      "phonetic": "/pleɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy bay",
+      "meaningEn": "a flying vehicle with wings and engines",
+      "example": "The plane to Ho Chi Minh City is full.",
+      "exampleVi": "Chuyến bay vào Thành phố Hồ Chí Minh đã kín chỗ.",
+      "synonyms": [
+        "aeroplane"
+      ]
+    },
+    {
+      "term": "boat",
+      "phonetic": "/bəʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuyền, tàu nhỏ",
+      "meaningEn": "a small vehicle for travelling on water",
+      "example": "We took a boat trip on the Mekong River.",
+      "exampleVi": "Chúng tôi đi thuyền trên sông Mê Kông.",
+      "synonyms": []
+    },
+    {
+      "term": "traffic jam",
+      "phonetic": "/ˈtræfɪk dʒæm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tắc đường, kẹt xe",
+      "meaningEn": "a long line of vehicles that cannot move or move very slowly",
+      "example": "I was late because of a traffic jam.",
+      "exampleVi": "Tôi đến muộn vì bị tắc đường.",
+      "synonyms": []
+    },
+    {
+      "term": "traffic light",
+      "phonetic": "/ˈtræfɪk laɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đèn giao thông",
+      "meaningEn": "a set of coloured lights that controls traffic",
+      "example": "Stop when the traffic light is red.",
+      "exampleVi": "Hãy dừng lại khi đèn giao thông chuyển đỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "platform",
+      "phonetic": "/ˈplætfɔːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sân ga, đường ray (số …)",
+      "meaningEn": "the place in a station where you get on and off trains",
+      "example": "The train to Hai Phong leaves from platform two.",
+      "exampleVi": "Tàu đi Hải Phòng khởi hành ở sân ga số hai.",
+      "synonyms": []
+    },
+    {
+      "term": "seat belt",
+      "phonetic": "/ˈsiːt belt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dây an toàn",
+      "meaningEn": "a belt in a car or plane that keeps you in your seat",
+      "example": "Please put on your seat belt before we start.",
+      "exampleVi": "Vui lòng thắt dây an toàn trước khi xe chạy.",
+      "synonyms": []
+    },
+    {
+      "term": "lorry",
+      "phonetic": "/ˈlɒri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xe tải",
+      "meaningEn": "a large vehicle for carrying goods by road",
+      "example": "A big lorry is blocking the narrow street.",
+      "exampleVi": "Một chiếc xe tải lớn đang chắn ngang con phố hẹp.",
+      "synonyms": [
+        "truck"
+      ]
+    },
+    {
+      "term": "park",
+      "phonetic": "/pɑːk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đỗ xe, đậu xe",
+      "meaningEn": "to leave a vehicle in a place for a time",
+      "example": "You can't park your motorbike on the pavement here.",
+      "exampleVi": "Bạn không được đỗ xe máy trên vỉa hè ở đây.",
+      "synonyms": []
+    },
+    {
+      "term": "road",
+      "phonetic": "/rəʊd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đường, con đường",
+      "meaningEn": "a hard surface for cars and other vehicles to travel on",
+      "example": "Be careful when you cross the road.",
+      "exampleVi": "Cẩn thận khi bạn sang đường nhé.",
+      "synonyms": [
+        "street"
+      ]
+    },
+    {
+      "term": "station",
+      "phonetic": "/ˈsteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà ga, bến xe",
+      "meaningEn": "a place where trains or buses stop for passengers",
+      "example": "Let's meet in front of the train station.",
+      "exampleVi": "Mình gặp nhau trước cửa ga tàu nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "airport",
+      "phonetic": "/ˈeəpɔːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sân bay",
+      "meaningEn": "a place where planes take off and land",
+      "example": "It takes forty minutes to get to the airport.",
+      "exampleVi": "Mất bốn mươi phút để ra sân bay.",
+      "synonyms": []
+    },
+    {
+      "term": "helmet",
+      "phonetic": "/ˈhelmɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mũ bảo hiểm",
+      "meaningEn": "a hard hat that protects your head",
+      "example": "Always wear a helmet when you ride a motorbike.",
+      "exampleVi": "Luôn đội mũ bảo hiểm khi đi xe máy.",
+      "synonyms": []
+    },
+    {
+      "term": "rush hour",
+      "phonetic": "/ˈrʌʃ aʊə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giờ cao điểm",
+      "meaningEn": "the busy time when many people travel to or from work",
+      "example": "Avoid the main roads during rush hour.",
+      "exampleVi": "Tránh các đường lớn vào giờ cao điểm.",
+      "synonyms": []
+    },
+    {
+      "term": "passenger",
+      "phonetic": "/ˈpæsɪndʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành khách",
+      "meaningEn": "a person travelling in a vehicle who is not driving it",
+      "example": "The taxi can carry four passengers.",
+      "exampleVi": "Chiếc taxi chở được bốn hành khách.",
+      "synonyms": []
+    },
+    {
+      "term": "petrol",
+      "phonetic": "/ˈpetrəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "xăng",
+      "meaningEn": "liquid fuel used in cars and motorbikes",
+      "example": "I need to buy some petrol before we leave.",
+      "exampleVi": "Tôi cần đổ xăng trước khi chúng ta đi.",
+      "synonyms": [
+        "gas",
+        "fuel"
+      ]
+    },
+    {
+      "term": "speed",
+      "phonetic": "/spiːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tốc độ",
+      "meaningEn": "how fast something moves",
+      "example": "Please slow down, the speed limit here is forty.",
+      "exampleVi": "Làm ơn đi chậm lại, tốc độ tối đa ở đây là bốn mươi.",
+      "synonyms": []
+    },
+    {
+      "term": "accident",
+      "phonetic": "/ˈæksɪdənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tai nạn",
+      "meaningEn": "something bad that happens by chance and hurts people or damages things",
+      "example": "There was a small accident at the crossroads this morning.",
+      "exampleVi": "Sáng nay có một vụ tai nạn nhỏ ở ngã tư.",
+      "synonyms": [
+        "crash"
+      ]
+    },
+    {
+      "term": "ferry",
+      "phonetic": "/ˈferi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phà",
+      "meaningEn": "a boat that carries people and vehicles across water",
+      "example": "We took the ferry to Cat Ba Island.",
+      "exampleVi": "Chúng tôi đi phà ra đảo Cát Bà.",
+      "synonyms": []
+    },
+    {
+      "term": "lane",
+      "phonetic": "/leɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "làn đường",
+      "meaningEn": "a part of a road marked for one line of traffic",
+      "example": "Motorbikes must use the right lane.",
+      "exampleVi": "Xe máy phải đi ở làn bên phải.",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "slug": "common-health",
+  "title": "Thông dụng: Sức khoẻ & bệnh tật",
+  "description": "Từ vựng hay dùng khi bị ốm, đi khám bác sĩ hoặc mua thuốc: sốt, ho, đau đầu, thuốc, lịch hẹn khám…",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Sức khoẻ",
+  "emoji": "💊",
+  "words": [
+    {
+      "term": "fever",
+      "phonetic": "/ˈfiːvə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sốt, cơn sốt",
+      "meaningEn": "a body temperature that is higher than normal",
+      "example": "My son has a fever, so he is staying home today.",
+      "exampleVi": "Con trai tôi bị sốt nên hôm nay ở nhà.",
+      "synonyms": []
+    },
+    {
+      "term": "cough",
+      "phonetic": "/kɒf/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ho",
+      "meaningEn": "to push air out of your throat with a loud sound",
+      "example": "He has been coughing all night because of the cold.",
+      "exampleVi": "Anh ấy ho suốt đêm vì bị cảm.",
+      "synonyms": []
+    },
+    {
+      "term": "headache",
+      "phonetic": "/ˈhedeɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đau đầu, nhức đầu",
+      "meaningEn": "a pain in your head",
+      "example": "Too much screen time gives me a headache.",
+      "exampleVi": "Nhìn màn hình quá nhiều làm tôi đau đầu.",
+      "synonyms": []
+    },
+    {
+      "term": "patient",
+      "phonetic": "/ˈpeɪʃnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bệnh nhân",
+      "meaningEn": "a person who is getting medical treatment",
+      "example": "The waiting room is full of patients this morning.",
+      "exampleVi": "Sáng nay phòng chờ đông kín bệnh nhân.",
+      "synonyms": []
+    },
+    {
+      "term": "sore throat",
+      "phonetic": "/ˌsɔː ˈθrəʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đau họng",
+      "meaningEn": "a pain in your throat, often when you are ill",
+      "example": "Drink warm water with honey for a sore throat.",
+      "exampleVi": "Uống nước ấm pha mật ong khi bị đau họng.",
+      "synonyms": []
+    },
+    {
+      "term": "medicine",
+      "phonetic": "/ˈmedsn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuốc",
+      "meaningEn": "something you take to get better when you are ill",
+      "example": "Take this medicine three times a day after meals.",
+      "exampleVi": "Uống thuốc này ba lần một ngày sau bữa ăn.",
+      "synonyms": [
+        "drug",
+        "medication"
+      ]
+    },
+    {
+      "term": "illness",
+      "phonetic": "/ˈɪlnəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bệnh, sự ốm đau",
+      "meaningEn": "the state of being ill, or a particular disease",
+      "example": "He missed a week of school because of illness.",
+      "exampleVi": "Cậu ấy nghỉ học một tuần vì bị ốm.",
+      "synonyms": [
+        "sickness",
+        "disease"
+      ]
+    },
+    {
+      "term": "injection",
+      "phonetic": "/ɪnˈdʒekʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mũi tiêm, sự tiêm",
+      "meaningEn": "putting medicine into the body with a needle",
+      "example": "The child cried when the nurse gave him an injection.",
+      "exampleVi": "Đứa trẻ khóc khi y tá tiêm cho nó.",
+      "synonyms": [
+        "shot",
+        "jab"
+      ]
+    },
+    {
+      "term": "pain",
+      "phonetic": "/peɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơn đau, sự đau đớn",
+      "meaningEn": "the feeling you have when part of your body hurts",
+      "example": "I have a sharp pain in my lower back.",
+      "exampleVi": "Tôi bị đau nhói ở vùng thắt lưng.",
+      "synonyms": [
+        "ache"
+      ]
+    },
+    {
+      "term": "sick",
+      "phonetic": "/sɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ốm, bệnh, buồn nôn",
+      "meaningEn": "not well; ill",
+      "example": "She is sick today, so she can't come to work.",
+      "exampleVi": "Hôm nay cô ấy bị ốm nên không đi làm được.",
+      "synonyms": [
+        "ill",
+        "unwell"
+      ]
+    },
+    {
+      "term": "flu",
+      "phonetic": "/fluː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cúm",
+      "meaningEn": "an illness like a bad cold, with fever and body pain",
+      "example": "Many students are absent because of the flu.",
+      "exampleVi": "Nhiều học sinh nghỉ học vì bị cúm.",
+      "synonyms": []
+    },
+    {
+      "term": "toothache",
+      "phonetic": "/ˈtuːθeɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đau răng",
+      "meaningEn": "a pain in a tooth",
+      "example": "I have a toothache, so I'm going to the dentist.",
+      "exampleVi": "Tôi bị đau răng nên sẽ đi nha sĩ.",
+      "synonyms": []
+    },
+    {
+      "term": "stomachache",
+      "phonetic": "/ˈstʌməkeɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đau bụng",
+      "meaningEn": "a pain in your stomach",
+      "example": "Eating street food too fast gave him a stomachache.",
+      "exampleVi": "Ăn đồ vỉa hè quá nhanh làm anh ấy bị đau bụng.",
+      "synonyms": []
+    },
+    {
+      "term": "hurt",
+      "phonetic": "/hɜːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đau, làm đau",
+      "meaningEn": "to feel pain or to cause pain",
+      "example": "My eyes hurt when I read on my phone at night.",
+      "exampleVi": "Mắt tôi bị đau khi đọc điện thoại vào ban đêm.",
+      "synonyms": [
+        "ache"
+      ]
+    },
+    {
+      "term": "pill",
+      "phonetic": "/pɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "viên thuốc",
+      "meaningEn": "a small round piece of medicine that you swallow",
+      "example": "Take one pill with a glass of water.",
+      "exampleVi": "Uống một viên thuốc với một cốc nước.",
+      "synonyms": [
+        "tablet"
+      ]
+    },
+    {
+      "term": "clinic",
+      "phonetic": "/ˈklɪnɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng khám",
+      "meaningEn": "a place where people go to see a doctor",
+      "example": "There is a small clinic near my house.",
+      "exampleVi": "Gần nhà tôi có một phòng khám nhỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "healthy",
+      "phonetic": "/ˈhelθi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khoẻ mạnh, tốt cho sức khoẻ",
+      "meaningEn": "physically strong and not ill; good for your body",
+      "example": "My grandfather is still healthy at eighty years old.",
+      "exampleVi": "Ông tôi tám mươi tuổi mà vẫn khoẻ mạnh.",
+      "synonyms": [
+        "fit",
+        "well"
+      ]
+    },
+    {
+      "term": "allergy",
+      "phonetic": "/ˈælədʒi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dị ứng",
+      "meaningEn": "a bad reaction of the body to some food, plants, etc.",
+      "example": "I have an allergy to seafood, especially shrimp.",
+      "exampleVi": "Tôi bị dị ứng hải sản, nhất là tôm.",
+      "synonyms": []
+    },
+    {
+      "term": "get better",
+      "phonetic": "/ˌɡet ˈbetə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "khỏi bệnh, đỡ hơn",
+      "meaningEn": "to become healthy again after an illness",
+      "example": "Get some rest and you will get better soon.",
+      "exampleVi": "Nghỉ ngơi đi rồi bạn sẽ sớm khỏi thôi.",
+      "synonyms": [
+        "recover"
+      ]
+    },
+    {
+      "term": "bandage",
+      "phonetic": "/ˈbændɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "băng gạc, băng cá nhân",
+      "meaningEn": "a piece of cloth used to cover a wound",
+      "example": "The nurse put a bandage on my cut finger.",
+      "exampleVi": "Y tá băng ngón tay bị đứt của tôi lại.",
+      "synonyms": []
+    },
+    {
+      "term": "sneeze",
+      "phonetic": "/sniːz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hắt hơi",
+      "meaningEn": "to push air out of your nose suddenly and loudly",
+      "example": "Dust always makes me sneeze.",
+      "exampleVi": "Bụi luôn làm tôi hắt hơi.",
+      "synonyms": []
+    },
+    {
+      "term": "appointment",
+      "phonetic": "/əˈpɔɪntmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc hẹn, lịch hẹn",
+      "meaningEn": "an arranged time to meet someone, such as a doctor",
+      "example": "I have a doctor's appointment at nine tomorrow.",
+      "exampleVi": "Tôi có lịch hẹn khám bác sĩ lúc chín giờ sáng mai.",
+      "synonyms": []
+    },
+    {
+      "term": "runny nose",
+      "phonetic": "/ˌrʌni ˈnəʊz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sổ mũi, chảy nước mũi",
+      "meaningEn": "a nose that has liquid coming out, often when you have a cold",
+      "example": "The baby has a runny nose and a slight fever.",
+      "exampleVi": "Em bé bị sổ mũi và hơi sốt.",
+      "synonyms": []
+    },
+    {
+      "term": "dizzy",
+      "phonetic": "/ˈdɪzi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chóng mặt",
+      "meaningEn": "feeling that everything is spinning and you might fall",
+      "example": "I feel dizzy when I stand up too quickly.",
+      "exampleVi": "Tôi thấy chóng mặt khi đứng dậy quá nhanh.",
+      "synonyms": []
+    },
+    {
+      "term": "check-up",
+      "phonetic": "/ˈtʃek ʌp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi khám sức khoẻ tổng quát",
+      "meaningEn": "a general medical examination to see if you are healthy",
+      "example": "Our company pays for a check-up every year.",
+      "exampleVi": "Công ty chúng tôi chi trả khám sức khoẻ hằng năm.",
+      "synonyms": []
+    }
+  ]
+}

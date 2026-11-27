@@ -1,0 +1,275 @@
+{
+  "slug": "common-function-words",
+  "title": "Thông dụng: Từ chức năng thiết yếu",
+  "description": "Từ để hỏi, hạn định từ, giới từ, liên từ và đại từ xuất hiện nhiều nhất trong câu tiếng Anh hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Từ chức năng",
+  "emoji": "🧩",
+  "words": [
+    {
+      "term": "what",
+      "phonetic": "/wɒt/",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "cái gì, gì",
+      "meaningEn": "used to ask about a thing or information",
+      "example": "What do you usually eat for lunch?",
+      "exampleVi": "Bạn thường ăn gì vào bữa trưa?",
+      "synonyms": []
+    },
+    {
+      "term": "which",
+      "phonetic": "/wɪtʃ/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "nào, cái nào",
+      "meaningEn": "used to ask someone to choose from a small group",
+      "example": "Which bus goes to Ben Thanh Market?",
+      "exampleVi": "Xe buýt nào đi đến chợ Bến Thành?",
+      "synonyms": []
+    },
+    {
+      "term": "who",
+      "phonetic": "/huː/",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "ai",
+      "meaningEn": "used to ask about a person",
+      "example": "Who is the man standing next to your father?",
+      "exampleVi": "Người đàn ông đứng cạnh bố bạn là ai vậy?",
+      "synonyms": []
+    },
+    {
+      "term": "where",
+      "phonetic": "/weə/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ở đâu",
+      "meaningEn": "used to ask about a place",
+      "example": "Where do you want to go this weekend?",
+      "exampleVi": "Cuối tuần này bạn muốn đi đâu?",
+      "synonyms": []
+    },
+    {
+      "term": "when",
+      "phonetic": "/wen/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "khi nào, lúc nào",
+      "meaningEn": "used to ask about a time",
+      "example": "When does the train to Hue leave?",
+      "exampleVi": "Khi nào tàu đi Huế khởi hành?",
+      "synonyms": []
+    },
+    {
+      "term": "why",
+      "phonetic": "/waɪ/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "tại sao, vì sao",
+      "meaningEn": "used to ask for a reason",
+      "example": "Why are you so tired this morning?",
+      "exampleVi": "Sao sáng nay trông bạn mệt thế?",
+      "synonyms": []
+    },
+    {
+      "term": "how",
+      "phonetic": "/haʊ/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "như thế nào, bằng cách nào",
+      "meaningEn": "used to ask about the way something happens or is done",
+      "example": "How do you get to work every day?",
+      "exampleVi": "Hằng ngày bạn đi làm bằng gì?",
+      "synonyms": []
+    },
+    {
+      "term": "whose",
+      "phonetic": "/huːz/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "của ai",
+      "meaningEn": "used to ask who something belongs to",
+      "example": "Whose motorbike is parked in front of the gate?",
+      "exampleVi": "Xe máy của ai đang đỗ trước cổng vậy?",
+      "synonyms": []
+    },
+    {
+      "term": "every",
+      "phonetic": "/ˈevri/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "mỗi, mọi",
+      "meaningEn": "all the people or things in a group, one by one",
+      "example": "My grandfather drinks green tea every morning.",
+      "exampleVi": "Sáng nào ông tôi cũng uống trà xanh.",
+      "synonyms": [
+        "each"
+      ]
+    },
+    {
+      "term": "some",
+      "phonetic": "/sʌm/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "một vài, một ít",
+      "meaningEn": "an amount or number that is not exact",
+      "example": "I need to buy some fruit for the altar.",
+      "exampleVi": "Tôi cần mua ít hoa quả để thắp hương.",
+      "synonyms": []
+    },
+    {
+      "term": "any",
+      "phonetic": "/ˈeni/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "nào, chút nào (trong câu hỏi, phủ định)",
+      "meaningEn": "used in questions and negatives to mean some or even a small amount",
+      "example": "Do you have any questions for me?",
+      "exampleVi": "Bạn có câu hỏi nào cho tôi không?",
+      "synonyms": []
+    },
+    {
+      "term": "than",
+      "phonetic": "/ðæn/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "hơn (dùng khi so sánh)",
+      "meaningEn": "used to compare two people or things",
+      "example": "My younger brother is taller than me now.",
+      "exampleVi": "Giờ em trai tôi đã cao hơn tôi rồi.",
+      "synonyms": []
+    },
+    {
+      "term": "without",
+      "phonetic": "/wɪˈðaʊt/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "không có, mà không",
+      "meaningEn": "not having or not using something",
+      "example": "Never ride a motorbike without a helmet.",
+      "exampleVi": "Đừng bao giờ đi xe máy mà không đội mũ bảo hiểm.",
+      "synonyms": []
+    },
+    {
+      "term": "during",
+      "phonetic": "/ˈdjʊərɪŋ/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "trong suốt, trong khi",
+      "meaningEn": "from the start to the end of a period of time",
+      "example": "Please turn off your phone during the lesson.",
+      "exampleVi": "Vui lòng tắt điện thoại trong giờ học.",
+      "synonyms": [
+        "throughout"
+      ]
+    },
+    {
+      "term": "until",
+      "phonetic": "/ənˈtɪl/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "cho đến khi",
+      "meaningEn": "up to a certain time",
+      "example": "The night market is open until eleven o'clock.",
+      "exampleVi": "Chợ đêm mở cửa đến mười một giờ.",
+      "synonyms": [
+        "till"
+      ]
+    },
+    {
+      "term": "with",
+      "phonetic": "/wɪð/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "với, cùng với, có",
+      "meaningEn": "together with someone or something; having something",
+      "example": "I usually go to the market with my mother.",
+      "exampleVi": "Tôi thường đi chợ cùng mẹ.",
+      "synonyms": []
+    },
+    {
+      "term": "because",
+      "phonetic": "/bɪˈkɒz/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "bởi vì",
+      "meaningEn": "used to give the reason for something",
+      "example": "I stayed at home because it was raining heavily.",
+      "exampleVi": "Tôi ở nhà vì trời mưa to.",
+      "synonyms": [
+        "since"
+      ]
+    },
+    {
+      "term": "about",
+      "phonetic": "/əˈbaʊt/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "về, khoảng",
+      "meaningEn": "on the subject of; a little more or less than",
+      "example": "We talked about our plans for the summer.",
+      "exampleVi": "Chúng tôi nói chuyện về kế hoạch cho mùa hè.",
+      "synonyms": []
+    },
+    {
+      "term": "if",
+      "phonetic": "/ɪf/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "nếu",
+      "meaningEn": "used to say that one thing depends on another",
+      "example": "If it rains tomorrow, we will stay at home.",
+      "exampleVi": "Nếu mai trời mưa, chúng ta sẽ ở nhà.",
+      "synonyms": []
+    },
+    {
+      "term": "but",
+      "phonetic": "/bʌt/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "nhưng",
+      "meaningEn": "used to add something different or opposite",
+      "example": "I like coffee, but my wife prefers tea.",
+      "exampleVi": "Tôi thích cà phê, nhưng vợ tôi lại thích trà hơn.",
+      "synonyms": [
+        "however"
+      ]
+    },
+    {
+      "term": "or",
+      "phonetic": "/ɔː/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "hoặc, hay",
+      "meaningEn": "used to show a choice between things",
+      "example": "Would you like rice or noodles for dinner?",
+      "exampleVi": "Tối nay bạn muốn ăn cơm hay ăn bún?",
+      "synonyms": []
+    },
+    {
+      "term": "someone",
+      "phonetic": "/ˈsʌmwʌn/",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "ai đó, người nào đó",
+      "meaningEn": "a person who is not named or known",
+      "example": "Someone is knocking at the door, can you check?",
+      "exampleVi": "Có ai đang gõ cửa, bạn ra xem được không?",
+      "synonyms": [
+        "somebody"
+      ]
+    },
+    {
+      "term": "something",
+      "phonetic": "/ˈsʌmθɪŋ/",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "cái gì đó, điều gì đó",
+      "meaningEn": "a thing that is not named or known",
+      "example": "I want to drink something cold right now.",
+      "exampleVi": "Bây giờ tôi muốn uống gì đó lạnh lạnh.",
+      "synonyms": []
+    },
+    {
+      "term": "everyone",
+      "phonetic": "/ˈevriwʌn/",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "mọi người",
+      "meaningEn": "every person",
+      "example": "Everyone in my class passed the English test.",
+      "exampleVi": "Mọi người trong lớp tôi đều qua bài kiểm tra tiếng Anh.",
+      "synonyms": [
+        "everybody"
+      ]
+    },
+    {
+      "term": "nothing",
+      "phonetic": "/ˈnʌθɪŋ/",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "không có gì",
+      "meaningEn": "not anything",
+      "example": "There is nothing in the fridge, let's go out to eat.",
+      "exampleVi": "Tủ lạnh chẳng còn gì, mình ra ngoài ăn đi.",
+      "synonyms": []
+    }
+  ]
+}

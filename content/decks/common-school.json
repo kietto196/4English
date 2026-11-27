@@ -1,0 +1,281 @@
+{
+  "slug": "common-school",
+  "title": "Thông dụng: Trường học & học tập",
+  "description": "Những từ quen thuộc nhất về lớp học, môn học, đồ dùng học tập và việc học hằng ngày ở trường.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Trường học",
+  "emoji": "🎒",
+  "words": [
+    {
+      "term": "classroom",
+      "phonetic": "/ˈklɑːsruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lớp học, phòng học",
+      "meaningEn": "a room where students have lessons",
+      "example": "Our classroom is on the second floor.",
+      "exampleVi": "Lớp học của chúng tôi ở tầng hai.",
+      "synonyms": []
+    },
+    {
+      "term": "homework",
+      "phonetic": "/ˈhəʊmwɜːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài tập về nhà",
+      "meaningEn": "school work that students do at home",
+      "example": "I always do my homework after dinner.",
+      "exampleVi": "Tôi luôn làm bài tập về nhà sau bữa tối.",
+      "synonyms": []
+    },
+    {
+      "term": "lesson",
+      "phonetic": "/ˈlesn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài học, tiết học",
+      "meaningEn": "a period of time when you are taught something",
+      "example": "Our English lesson starts at eight o'clock.",
+      "exampleVi": "Tiết tiếng Anh của chúng tôi bắt đầu lúc tám giờ.",
+      "synonyms": [
+        "class"
+      ]
+    },
+    {
+      "term": "exam",
+      "phonetic": "/ɪɡˈzæm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỳ thi, bài thi",
+      "meaningEn": "an important test of what you know",
+      "example": "She is studying hard for her maths exam.",
+      "exampleVi": "Cô ấy đang học chăm chỉ cho kỳ thi toán.",
+      "synonyms": [
+        "examination"
+      ]
+    },
+    {
+      "term": "pencil",
+      "phonetic": "/ˈpensl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bút chì",
+      "meaningEn": "a thin wooden tool for writing or drawing",
+      "example": "Can I borrow your pencil for a minute?",
+      "exampleVi": "Cho mình mượn bút chì một chút được không?",
+      "synonyms": []
+    },
+    {
+      "term": "subject",
+      "phonetic": "/ˈsʌbdʒɪkt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "môn học",
+      "meaningEn": "an area of knowledge studied at school",
+      "example": "My favourite subject at school is music.",
+      "exampleVi": "Môn học yêu thích của tôi ở trường là âm nhạc.",
+      "synonyms": []
+    },
+    {
+      "term": "pupil",
+      "phonetic": "/ˈpjuːpl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "học sinh (tiểu học, trung học)",
+      "meaningEn": "a child who goes to school",
+      "example": "There are forty pupils in my son's class.",
+      "exampleVi": "Lớp của con trai tôi có bốn mươi học sinh.",
+      "synonyms": []
+    },
+    {
+      "term": "student",
+      "phonetic": "/ˈstjuːdnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "học sinh, sinh viên",
+      "meaningEn": "a person who is studying at a school or college",
+      "example": "Many students ride bikes to school here.",
+      "exampleVi": "Ở đây nhiều học sinh đạp xe đến trường.",
+      "synonyms": []
+    },
+    {
+      "term": "notebook",
+      "phonetic": "/ˈnəʊtbʊk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vở, sổ ghi chép",
+      "meaningEn": "a book of plain pages for writing notes",
+      "example": "Write the new words in your notebook.",
+      "exampleVi": "Hãy viết các từ mới vào vở của em.",
+      "synonyms": []
+    },
+    {
+      "term": "ruler",
+      "phonetic": "/ˈruːlə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thước kẻ",
+      "meaningEn": "a flat stick used to measure or draw straight lines",
+      "example": "Use a ruler to draw a straight line.",
+      "exampleVi": "Dùng thước kẻ để vẽ một đường thẳng.",
+      "synonyms": []
+    },
+    {
+      "term": "eraser",
+      "phonetic": "/ɪˈreɪzə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cục tẩy, gôm",
+      "meaningEn": "a small object used to remove pencil marks",
+      "example": "I made a mistake, so I need an eraser.",
+      "exampleVi": "Mình viết sai rồi nên cần một cục tẩy.",
+      "synonyms": [
+        "rubber"
+      ]
+    },
+    {
+      "term": "board",
+      "phonetic": "/bɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bảng (đen, trắng)",
+      "meaningEn": "a flat surface on the wall that a teacher writes on",
+      "example": "The teacher wrote the answer on the board.",
+      "exampleVi": "Cô giáo viết đáp án lên bảng.",
+      "synonyms": [
+        "blackboard",
+        "whiteboard"
+      ]
+    },
+    {
+      "term": "schoolbag",
+      "phonetic": "/ˈskuːlbæɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cặp sách",
+      "meaningEn": "a bag for carrying books to school",
+      "example": "His schoolbag is full of heavy books.",
+      "exampleVi": "Cặp sách của cậu bé đầy sách nặng.",
+      "synonyms": []
+    },
+    {
+      "term": "timetable",
+      "phonetic": "/ˈtaɪmteɪbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời khoá biểu",
+      "meaningEn": "a list showing the times of lessons",
+      "example": "Check the timetable to see tomorrow's lessons.",
+      "exampleVi": "Xem thời khoá biểu để biết các tiết học ngày mai.",
+      "synonyms": [
+        "schedule"
+      ]
+    },
+    {
+      "term": "maths",
+      "phonetic": "/mæθs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "môn toán",
+      "meaningEn": "the study of numbers and shapes",
+      "example": "My brother is very good at maths.",
+      "exampleVi": "Anh trai tôi học toán rất giỏi.",
+      "synonyms": [
+        "mathematics"
+      ]
+    },
+    {
+      "term": "history",
+      "phonetic": "/ˈhɪstri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lịch sử, môn sử",
+      "meaningEn": "the study of things that happened in the past",
+      "example": "We learn about Vietnamese history in this class.",
+      "exampleVi": "Trong lớp này chúng tôi học về lịch sử Việt Nam.",
+      "synonyms": []
+    },
+    {
+      "term": "geography",
+      "phonetic": "/dʒiˈɒɡrəfi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "địa lý, môn địa",
+      "meaningEn": "the study of countries, rivers and mountains",
+      "example": "In geography, we are studying the Mekong River.",
+      "exampleVi": "Trong môn địa, chúng tôi đang học về sông Mê Kông.",
+      "synonyms": []
+    },
+    {
+      "term": "test",
+      "phonetic": "/test/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài kiểm tra",
+      "meaningEn": "a short exam to check what you know",
+      "example": "We have a fifteen-minute test every Friday.",
+      "exampleVi": "Thứ Sáu nào chúng tôi cũng có bài kiểm tra mười lăm phút.",
+      "synonyms": [
+        "quiz"
+      ]
+    },
+    {
+      "term": "mark",
+      "phonetic": "/mɑːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm số",
+      "meaningEn": "a number or letter given for a piece of school work",
+      "example": "He got a high mark in his English test.",
+      "exampleVi": "Cậu ấy được điểm cao trong bài kiểm tra tiếng Anh.",
+      "synonyms": [
+        "grade",
+        "score"
+      ]
+    },
+    {
+      "term": "pass",
+      "phonetic": "/pɑːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thi đỗ, vượt qua (kỳ thi)",
+      "meaningEn": "to succeed in an exam or test",
+      "example": "I hope I will pass the exam this time.",
+      "exampleVi": "Mong là lần này tôi sẽ thi đỗ.",
+      "synonyms": []
+    },
+    {
+      "term": "fail",
+      "phonetic": "/feɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thi trượt, không đạt",
+      "meaningEn": "to not succeed in an exam or test",
+      "example": "If you don't study, you might fail the test.",
+      "exampleVi": "Nếu không học thì bạn có thể trượt bài kiểm tra đấy.",
+      "synonyms": []
+    },
+    {
+      "term": "study",
+      "phonetic": "/ˈstʌdi/",
+      "partOfSpeech": "verb",
+      "meaningVi": "học, nghiên cứu",
+      "meaningEn": "to spend time learning about something",
+      "example": "My sister studies in the library every evening.",
+      "exampleVi": "Chị tôi học ở thư viện mỗi tối.",
+      "synonyms": []
+    },
+    {
+      "term": "learn",
+      "phonetic": "/lɜːn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "học, học hỏi",
+      "meaningEn": "to get new knowledge or a new skill",
+      "example": "Children are learning to swim this summer.",
+      "exampleVi": "Mùa hè này bọn trẻ đang học bơi.",
+      "synonyms": []
+    },
+    {
+      "term": "break time",
+      "phonetic": "/ˈbreɪk taɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giờ ra chơi",
+      "meaningEn": "a short rest between lessons at school",
+      "example": "The children play football at break time.",
+      "exampleVi": "Bọn trẻ đá bóng vào giờ ra chơi.",
+      "synonyms": [
+        "recess"
+      ]
+    },
+    {
+      "term": "textbook",
+      "phonetic": "/ˈtekstbʊk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sách giáo khoa",
+      "meaningEn": "a book used for studying a subject",
+      "example": "Open your textbook to page twenty.",
+      "exampleVi": "Các em mở sách giáo khoa trang hai mươi.",
+      "synonyms": []
+    }
+  ]
+}

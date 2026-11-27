@@ -1,0 +1,273 @@
+{
+  "slug": "common-colors-shapes",
+  "title": "Thông dụng: Màu sắc & hình dạng",
+  "description": "Từ vựng thông dụng về màu sắc, sắc độ sáng tối và các hình dạng cơ bản để miêu tả đồ vật xung quanh.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Màu sắc",
+  "emoji": "🎨",
+  "words": [
+    {
+      "term": "colour",
+      "phonetic": "/ˈkʌlə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "màu, màu sắc",
+      "meaningEn": "red, blue, green and so on",
+      "example": "What colour is your new motorbike?",
+      "exampleVi": "Xe máy mới của bạn màu gì?",
+      "synonyms": []
+    },
+    {
+      "term": "shape",
+      "phonetic": "/ʃeɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hình dạng, hình",
+      "meaningEn": "the outside form of something",
+      "example": "The cake was in the shape of a heart.",
+      "exampleVi": "Chiếc bánh có hình trái tim.",
+      "synonyms": [
+        "form"
+      ]
+    },
+    {
+      "term": "red",
+      "phonetic": "/red/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đỏ",
+      "meaningEn": "having the colour of blood",
+      "example": "Children receive lucky money in red envelopes at Tet.",
+      "exampleVi": "Trẻ em nhận tiền lì xì trong phong bao đỏ dịp Tết.",
+      "synonyms": []
+    },
+    {
+      "term": "blue",
+      "phonetic": "/bluː/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "xanh dương, xanh da trời",
+      "meaningEn": "having the colour of a clear sky",
+      "example": "The sea in Nha Trang is very blue and clear.",
+      "exampleVi": "Biển Nha Trang rất xanh và trong.",
+      "synonyms": []
+    },
+    {
+      "term": "green",
+      "phonetic": "/ɡriːn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "xanh lá cây",
+      "meaningEn": "having the colour of grass and leaves",
+      "example": "The rice fields turn green in the rainy season.",
+      "exampleVi": "Những cánh đồng lúa chuyển sang màu xanh vào mùa mưa.",
+      "synonyms": []
+    },
+    {
+      "term": "yellow",
+      "phonetic": "/ˈjeləʊ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vàng",
+      "meaningEn": "having the colour of lemons or the sun",
+      "example": "Many families buy yellow apricot flowers for Tet.",
+      "exampleVi": "Nhiều gia đình mua hoa mai vàng để chơi Tết.",
+      "synonyms": []
+    },
+    {
+      "term": "black",
+      "phonetic": "/blæk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đen",
+      "meaningEn": "having the darkest colour, like the night sky",
+      "example": "I usually drink black coffee without sugar.",
+      "exampleVi": "Tôi thường uống cà phê đen không đường.",
+      "synonyms": []
+    },
+    {
+      "term": "white",
+      "phonetic": "/waɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "trắng",
+      "meaningEn": "having the colour of snow or milk",
+      "example": "Female students often wear a white ao dai on Mondays.",
+      "exampleVi": "Nữ sinh thường mặc áo dài trắng vào thứ Hai.",
+      "synonyms": []
+    },
+    {
+      "term": "brown",
+      "phonetic": "/braʊn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nâu",
+      "meaningEn": "having the colour of wood or soil",
+      "example": "My sister has long brown hair now.",
+      "exampleVi": "Bây giờ chị tôi có mái tóc dài màu nâu.",
+      "synonyms": []
+    },
+    {
+      "term": "pink",
+      "phonetic": "/pɪŋk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hồng",
+      "meaningEn": "having a pale red colour",
+      "example": "Peach trees with pink flowers are popular in Hanoi at Tet.",
+      "exampleVi": "Cây đào hoa hồng rất được ưa chuộng ở Hà Nội dịp Tết.",
+      "synonyms": []
+    },
+    {
+      "term": "purple",
+      "phonetic": "/ˈpɜːpl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tím",
+      "meaningEn": "having a colour between red and blue",
+      "example": "She is wearing a purple dress to the party.",
+      "exampleVi": "Cô ấy mặc một chiếc váy tím đi dự tiệc.",
+      "synonyms": [
+        "violet"
+      ]
+    },
+    {
+      "term": "orange",
+      "phonetic": "/ˈɒrɪndʒ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "màu cam",
+      "meaningEn": "having a colour between red and yellow",
+      "example": "The delivery driver wears a bright orange jacket.",
+      "exampleVi": "Anh shipper mặc chiếc áo khoác màu cam sáng.",
+      "synonyms": []
+    },
+    {
+      "term": "grey",
+      "phonetic": "/ɡreɪ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "xám",
+      "meaningEn": "having a colour between black and white",
+      "example": "The sky is grey, so it might rain soon.",
+      "exampleVi": "Trời xám xịt, có lẽ sắp mưa.",
+      "synonyms": []
+    },
+    {
+      "term": "dark",
+      "phonetic": "/dɑːk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tối, sẫm (màu)",
+      "meaningEn": "having little light, or close to black in colour",
+      "example": "He bought a dark blue shirt for the interview.",
+      "exampleVi": "Anh ấy mua một chiếc áo sơ mi xanh đậm để đi phỏng vấn.",
+      "synonyms": [
+        "deep"
+      ]
+    },
+    {
+      "term": "gold",
+      "phonetic": "/ɡəʊld/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "màu vàng kim, bằng vàng",
+      "meaningEn": "having the shiny yellow colour of the metal gold",
+      "example": "The bride wore gold earrings at her wedding.",
+      "exampleVi": "Cô dâu đeo đôi bông tai vàng trong ngày cưới.",
+      "synonyms": []
+    },
+    {
+      "term": "silver",
+      "phonetic": "/ˈsɪlvə/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "màu bạc, bằng bạc",
+      "meaningEn": "having the shiny grey colour of the metal silver",
+      "example": "My father has just bought a silver car.",
+      "exampleVi": "Bố tôi vừa mua một chiếc ô tô màu bạc.",
+      "synonyms": []
+    },
+    {
+      "term": "pale",
+      "phonetic": "/peɪl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhợt nhạt, nhạt màu",
+      "meaningEn": "having very little colour",
+      "example": "You look pale today, are you feeling ill?",
+      "exampleVi": "Hôm nay trông bạn xanh xao quá, bạn bị ốm à?",
+      "synonyms": [
+        "light"
+      ]
+    },
+    {
+      "term": "circle",
+      "phonetic": "/ˈsɜːkl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hình tròn, vòng tròn",
+      "meaningEn": "a completely round flat shape",
+      "example": "The teacher asked us to sit in a circle.",
+      "exampleVi": "Cô giáo bảo chúng tôi ngồi thành vòng tròn.",
+      "synonyms": [
+        "ring"
+      ]
+    },
+    {
+      "term": "star",
+      "phonetic": "/stɑː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngôi sao, hình ngôi sao",
+      "meaningEn": "a shape with five or more points",
+      "example": "The Vietnamese flag has a yellow star in the middle.",
+      "exampleVi": "Quốc kỳ Việt Nam có ngôi sao vàng ở giữa.",
+      "synonyms": []
+    },
+    {
+      "term": "triangle",
+      "phonetic": "/ˈtraɪæŋɡl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hình tam giác",
+      "meaningEn": "a shape with three straight sides",
+      "example": "A conical hat looks like a triangle from the side.",
+      "exampleVi": "Nhìn từ bên cạnh, chiếc nón lá trông giống hình tam giác.",
+      "synonyms": []
+    },
+    {
+      "term": "rectangle",
+      "phonetic": "/ˈrektæŋɡl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hình chữ nhật",
+      "meaningEn": "a shape with four straight sides and four right angles",
+      "example": "Most phone screens are the shape of a rectangle.",
+      "exampleVi": "Hầu hết màn hình điện thoại có hình chữ nhật.",
+      "synonyms": []
+    },
+    {
+      "term": "stripe",
+      "phonetic": "/straɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sọc, vằn",
+      "meaningEn": "a long narrow line of colour",
+      "example": "He likes shirts with blue and white stripes.",
+      "exampleVi": "Anh ấy thích áo sơ mi kẻ sọc xanh trắng.",
+      "synonyms": []
+    },
+    {
+      "term": "straight",
+      "phonetic": "/streɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thẳng",
+      "meaningEn": "not bent or curved",
+      "example": "Use a ruler to draw a straight line.",
+      "exampleVi": "Dùng thước kẻ để vẽ một đường thẳng.",
+      "synonyms": []
+    },
+    {
+      "term": "line",
+      "phonetic": "/laɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đường kẻ, đường thẳng, hàng",
+      "meaningEn": "a long thin mark, or a row of people or things",
+      "example": "Please write your name on the line at the top.",
+      "exampleVi": "Vui lòng viết tên của bạn lên dòng kẻ ở trên cùng.",
+      "synonyms": []
+    },
+    {
+      "term": "dot",
+      "phonetic": "/dɒt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chấm, chấm tròn nhỏ",
+      "meaningEn": "a small round mark",
+      "example": "Her new skirt is white with small black dots.",
+      "exampleVi": "Chiếc chân váy mới của cô ấy màu trắng có chấm bi đen nhỏ.",
+      "synonyms": [
+        "spot"
+      ]
+    }
+  ]
+}

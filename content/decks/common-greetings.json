@@ -1,0 +1,295 @@
+{
+  "slug": "common-greetings",
+  "title": "Thông dụng: Chào hỏi & phép lịch sự",
+  "description": "Những câu chào hỏi, cảm ơn, xin lỗi và lời đề nghị lịch sự dùng hằng ngày khi giao tiếp bằng tiếng Anh.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Chào hỏi",
+  "emoji": "👋",
+  "words": [
+    {
+      "term": "hello",
+      "phonetic": "/həˈləʊ/",
+      "partOfSpeech": "interjection",
+      "meaningVi": "xin chào, a lô",
+      "meaningEn": "a word you say when you meet someone or answer the phone",
+      "example": "Hello, my name is Lan and I am a nurse.",
+      "exampleVi": "Xin chào, tôi tên là Lan và tôi là y tá.",
+      "synonyms": [
+        "hi"
+      ]
+    },
+    {
+      "term": "hi",
+      "phonetic": "/haɪ/",
+      "partOfSpeech": "interjection",
+      "meaningVi": "chào (thân mật)",
+      "meaningEn": "an informal way to say hello",
+      "example": "Hi Minh, are you coming to the coffee shop later?",
+      "exampleVi": "Chào Minh, lát nữa cậu có ra quán cà phê không?",
+      "synonyms": [
+        "hello",
+        "hey"
+      ]
+    },
+    {
+      "term": "goodbye",
+      "phonetic": "/ˌɡʊdˈbaɪ/",
+      "partOfSpeech": "interjection",
+      "meaningVi": "tạm biệt",
+      "meaningEn": "a word you say when you leave someone",
+      "example": "The children say goodbye to their teacher after class.",
+      "exampleVi": "Bọn trẻ chào tạm biệt cô giáo sau giờ học.",
+      "synonyms": [
+        "bye"
+      ]
+    },
+    {
+      "term": "please",
+      "phonetic": "/pliːz/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "làm ơn, vui lòng",
+      "meaningEn": "a polite word used when asking for something",
+      "example": "Can I have a glass of iced tea, please?",
+      "exampleVi": "Cho tôi một cốc trà đá nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "thank you",
+      "phonetic": "/ˈθæŋk juː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "cảm ơn bạn",
+      "meaningEn": "words used to show you are grateful",
+      "example": "Thank you for helping me carry these bags.",
+      "exampleVi": "Cảm ơn bạn đã giúp tôi xách mấy cái túi này.",
+      "synonyms": [
+        "thanks"
+      ]
+    },
+    {
+      "term": "sorry",
+      "phonetic": "/ˈsɒri/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "xin lỗi, lấy làm tiếc",
+      "meaningEn": "feeling bad about something you did, or used to apologise",
+      "example": "Sorry, I am late because of the traffic jam.",
+      "exampleVi": "Xin lỗi, tôi đến muộn vì tắc đường.",
+      "synonyms": []
+    },
+    {
+      "term": "excuse me",
+      "phonetic": "/ɪkˈskjuːz miː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "xin lỗi (khi làm phiền, hỏi đường, xin đi qua)",
+      "meaningEn": "polite words used to get attention or to pass someone",
+      "example": "Excuse me, where is the nearest bus stop?",
+      "exampleVi": "Xin lỗi, trạm xe buýt gần nhất ở đâu ạ?",
+      "synonyms": [
+        "pardon me"
+      ]
+    },
+    {
+      "term": "welcome",
+      "phonetic": "/ˈwelkəm/",
+      "partOfSpeech": "interjection",
+      "meaningVi": "chào mừng, hoan nghênh",
+      "meaningEn": "a word used to greet a guest who has just arrived",
+      "example": "Welcome to our home, please come in and sit down.",
+      "exampleVi": "Chào mừng đến nhà chúng tôi, mời vào ngồi.",
+      "synonyms": []
+    },
+    {
+      "term": "good morning",
+      "phonetic": "/ɡʊd ˈmɔːnɪŋ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chào buổi sáng",
+      "meaningEn": "a greeting used in the morning",
+      "example": "Good morning, did you sleep well last night?",
+      "exampleVi": "Chào buổi sáng, tối qua bạn ngủ ngon không?",
+      "synonyms": []
+    },
+    {
+      "term": "good night",
+      "phonetic": "/ɡʊd ˈnaɪt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chúc ngủ ngon",
+      "meaningEn": "words said before going to bed or leaving at night",
+      "example": "Good night, Mum, see you in the morning.",
+      "exampleVi": "Chúc mẹ ngủ ngon, sáng mai gặp lại mẹ nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "nice to meet you",
+      "phonetic": "/ˌnaɪs tə ˈmiːt juː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "rất vui được gặp bạn",
+      "meaningEn": "a polite thing to say when you meet someone for the first time",
+      "example": "Hi, I'm Tuan, nice to meet you.",
+      "exampleVi": "Chào bạn, mình là Tuấn, rất vui được gặp bạn.",
+      "synonyms": [
+        "pleased to meet you"
+      ]
+    },
+    {
+      "term": "how are you",
+      "phonetic": "/ˌhaʊ ɑː ˈjuː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "bạn có khỏe không",
+      "meaningEn": "a question used to ask about someone's health or mood",
+      "example": "Hello, Mrs Hoa, how are you today?",
+      "exampleVi": "Chào cô Hoa, hôm nay cô có khỏe không ạ?",
+      "synonyms": []
+    },
+    {
+      "term": "see you later",
+      "phonetic": "/ˈsiː juː ˈleɪtə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "hẹn gặp lại sau",
+      "meaningEn": "an informal way to say goodbye",
+      "example": "I have to go to work now, see you later!",
+      "exampleVi": "Mình phải đi làm đây, gặp lại sau nhé!",
+      "synonyms": [
+        "see you soon"
+      ]
+    },
+    {
+      "term": "you're welcome",
+      "phonetic": "/jɔː ˈwelkəm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "không có gì (đáp lại lời cảm ơn)",
+      "meaningEn": "a polite reply when someone thanks you",
+      "example": "\"Thanks for the ride.\" \"You're welcome, see you tomorrow.\"",
+      "exampleVi": "\"Cảm ơn đã cho mình đi nhờ.\" \"Không có gì, mai gặp nhé.\"",
+      "synonyms": [
+        "no problem"
+      ]
+    },
+    {
+      "term": "pardon",
+      "phonetic": "/ˈpɑːdn/",
+      "partOfSpeech": "interjection",
+      "meaningVi": "xin lỗi, bạn nói gì cơ (xin nhắc lại)",
+      "meaningEn": "used to ask someone to repeat what they said",
+      "example": "Pardon? Could you say that again more slowly?",
+      "exampleVi": "Xin lỗi, bạn nói lại chậm hơn được không?",
+      "synonyms": [
+        "sorry"
+      ]
+    },
+    {
+      "term": "bye",
+      "phonetic": "/baɪ/",
+      "partOfSpeech": "interjection",
+      "meaningVi": "tạm biệt (thân mật)",
+      "meaningEn": "an informal way to say goodbye",
+      "example": "Bye, Grandma, I will visit you again next week.",
+      "exampleVi": "Cháu chào bà, tuần sau cháu lại sang thăm bà nhé.",
+      "synonyms": [
+        "goodbye"
+      ]
+    },
+    {
+      "term": "take care",
+      "phonetic": "/ˌteɪk ˈkeə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "bảo trọng, giữ gìn sức khỏe",
+      "meaningEn": "a friendly way to say goodbye and wish someone well",
+      "example": "Take care on the road, it is raining heavily.",
+      "exampleVi": "Đi đường cẩn thận nhé, trời đang mưa to đấy.",
+      "synonyms": []
+    },
+    {
+      "term": "no problem",
+      "phonetic": "/ˌnəʊ ˈprɒbləm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "không sao, không vấn đề gì",
+      "meaningEn": "used to say that something is easy or that you are happy to help",
+      "example": "\"Can you lend me your pen?\" \"No problem, here you are.\"",
+      "exampleVi": "\"Cho mình mượn bút được không?\" \"Được chứ, đây này.\"",
+      "synonyms": [
+        "sure"
+      ]
+    },
+    {
+      "term": "polite",
+      "phonetic": "/pəˈlaɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lịch sự, lễ phép",
+      "meaningEn": "behaving in a way that shows respect for other people",
+      "example": "Vietnamese children learn to be polite to older people.",
+      "exampleVi": "Trẻ em Việt Nam được dạy lễ phép với người lớn tuổi.",
+      "synonyms": [
+        "courteous"
+      ]
+    },
+    {
+      "term": "thanks",
+      "phonetic": "/θæŋks/",
+      "partOfSpeech": "interjection",
+      "meaningVi": "cảm ơn (thân mật)",
+      "meaningEn": "an informal way to say thank you",
+      "example": "Thanks for the coffee, it tastes great!",
+      "exampleVi": "Cảm ơn vì ly cà phê nhé, ngon lắm!",
+      "synonyms": [
+        "thank you",
+        "cheers"
+      ]
+    },
+    {
+      "term": "good afternoon",
+      "phonetic": "/ɡʊd ˌɑːftəˈnuːn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chào buổi chiều",
+      "meaningEn": "a polite greeting used in the afternoon",
+      "example": "Good afternoon, how can I help you today?",
+      "exampleVi": "Chào buổi chiều, hôm nay tôi có thể giúp gì cho anh chị?",
+      "synonyms": []
+    },
+    {
+      "term": "have a nice day",
+      "phonetic": "/ˌhæv ə ˌnaɪs ˈdeɪ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chúc một ngày tốt lành",
+      "meaningEn": "a friendly thing to say when someone leaves",
+      "example": "Here is your change, have a nice day!",
+      "exampleVi": "Tiền thừa của anh đây, chúc anh một ngày tốt lành!",
+      "synonyms": [
+        "have a good day"
+      ]
+    },
+    {
+      "term": "shake hands",
+      "phonetic": "/ˌʃeɪk ˈhændz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "bắt tay",
+      "meaningEn": "to hold someone's hand and move it up and down as a greeting",
+      "example": "In business meetings, people usually shake hands first.",
+      "exampleVi": "Trong các cuộc họp công việc, mọi người thường bắt tay trước.",
+      "synonyms": []
+    },
+    {
+      "term": "appreciate",
+      "phonetic": "/əˈpriːʃieɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cảm kích, trân trọng",
+      "meaningEn": "to feel thankful for something someone did",
+      "example": "I really appreciate your help with my homework.",
+      "exampleVi": "Mình thật sự cảm kích vì bạn đã giúp mình làm bài tập.",
+      "synonyms": [
+        "value"
+      ]
+    },
+    {
+      "term": "cheers",
+      "phonetic": "/tʃɪəz/",
+      "partOfSpeech": "interjection",
+      "meaningVi": "cảm ơn (thân mật), dô (khi nâng ly)",
+      "meaningEn": "an informal word for thank you, or said when people drink together",
+      "example": "Everyone raised their glasses and shouted cheers at the party.",
+      "exampleVi": "Mọi người nâng ly và hô \"dô\" trong bữa tiệc.",
+      "synonyms": [
+        "thanks"
+      ]
+    }
+  ]
+}

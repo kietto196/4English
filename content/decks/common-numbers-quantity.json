@@ -1,0 +1,261 @@
+{
+  "slug": "common-numbers-quantity",
+  "title": "Thông dụng: Số đếm & số lượng",
+  "description": "Từ vựng thông dụng về số đếm lớn, phân số và các từ chỉ số lượng dùng khi mua bán, đếm và so sánh.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Số lượng",
+  "emoji": "🔢",
+  "words": [
+    {
+      "term": "hundred",
+      "phonetic": "/ˈhʌndrəd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "một trăm",
+      "meaningEn": "the number 100",
+      "example": "About a hundred students study at this small school.",
+      "exampleVi": "Khoảng một trăm học sinh học ở ngôi trường nhỏ này.",
+      "synonyms": []
+    },
+    {
+      "term": "thousand",
+      "phonetic": "/ˈθaʊznd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "một nghìn",
+      "meaningEn": "the number 1,000",
+      "example": "A bowl of pho costs about fifty thousand dong.",
+      "exampleVi": "Một bát phở giá khoảng năm mươi nghìn đồng.",
+      "synonyms": []
+    },
+    {
+      "term": "million",
+      "phonetic": "/ˈmɪljən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "một triệu",
+      "meaningEn": "the number 1,000,000",
+      "example": "Ho Chi Minh City has more than nine million people.",
+      "exampleVi": "Thành phố Hồ Chí Minh có hơn chín triệu dân.",
+      "synonyms": []
+    },
+    {
+      "term": "half",
+      "phonetic": "/hɑːf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "một nửa",
+      "meaningEn": "one of two equal parts of something",
+      "example": "I only ate half of the sandwich this morning.",
+      "exampleVi": "Sáng nay tôi chỉ ăn nửa cái bánh mì.",
+      "synonyms": []
+    },
+    {
+      "term": "quarter",
+      "phonetic": "/ˈkwɔːtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "một phần tư, mười lăm phút",
+      "meaningEn": "one of four equal parts; fifteen minutes",
+      "example": "The bus leaves at a quarter past seven.",
+      "exampleVi": "Xe buýt chạy lúc bảy giờ mười lăm.",
+      "synonyms": []
+    },
+    {
+      "term": "pair",
+      "phonetic": "/peə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đôi, cặp",
+      "meaningEn": "two things of the same kind used together",
+      "example": "I need a new pair of shoes for school.",
+      "exampleVi": "Tôi cần một đôi giày mới để đi học.",
+      "synonyms": ["couple"]
+    },
+    {
+      "term": "dozen",
+      "phonetic": "/ˈdʌzn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "một tá (mười hai)",
+      "meaningEn": "a group of twelve",
+      "example": "My mother bought a dozen eggs at the market.",
+      "exampleVi": "Mẹ tôi mua một tá trứng ở chợ.",
+      "synonyms": []
+    },
+    {
+      "term": "a lot of",
+      "phonetic": "/ə ˈlɒt əv/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "nhiều, rất nhiều",
+      "meaningEn": "a large number or amount of",
+      "example": "There are a lot of motorbikes on the street at rush hour.",
+      "exampleVi": "Giờ cao điểm có rất nhiều xe máy trên đường.",
+      "synonyms": ["lots of"]
+    },
+    {
+      "term": "plenty of",
+      "phonetic": "/ˈplenti əv/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "nhiều, dư dả",
+      "meaningEn": "more than enough of something",
+      "example": "Don't hurry, we still have plenty of time.",
+      "exampleVi": "Đừng vội, chúng ta vẫn còn nhiều thời gian.",
+      "synonyms": ["a lot of"]
+    },
+    {
+      "term": "a little",
+      "phonetic": "/ə ˈlɪtl/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "một chút, một ít",
+      "meaningEn": "a small amount of",
+      "example": "Can you put a little sugar in my coffee?",
+      "exampleVi": "Bạn cho mình một chút đường vào cà phê được không?",
+      "synonyms": ["a bit of"]
+    },
+    {
+      "term": "few",
+      "phonetic": "/fjuː/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "ít, vài",
+      "meaningEn": "a small number of",
+      "example": "Few people go swimming at the beach in winter.",
+      "exampleVi": "Mùa đông ít người đi tắm biển.",
+      "synonyms": []
+    },
+    {
+      "term": "many",
+      "phonetic": "/ˈmeni/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "nhiều (dùng với danh từ đếm được)",
+      "meaningEn": "a large number of",
+      "example": "How many people are there in your family?",
+      "exampleVi": "Nhà bạn có bao nhiêu người?",
+      "synonyms": []
+    },
+    {
+      "term": "much",
+      "phonetic": "/mʌtʃ/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "nhiều (dùng với danh từ không đếm được)",
+      "meaningEn": "a large amount of",
+      "example": "How much is this bunch of bananas?",
+      "exampleVi": "Nải chuối này bao nhiêu tiền?",
+      "synonyms": []
+    },
+    {
+      "term": "several",
+      "phonetic": "/ˈsevrəl/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "vài, một số",
+      "meaningEn": "more than two but not very many",
+      "example": "I called you several times but you didn't answer.",
+      "exampleVi": "Tôi đã gọi cho bạn mấy lần nhưng bạn không nghe máy.",
+      "synonyms": ["some"]
+    },
+    {
+      "term": "enough",
+      "phonetic": "/ɪˈnʌf/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "đủ",
+      "meaningEn": "as much or as many as you need",
+      "example": "Do we have enough chairs for all the guests?",
+      "exampleVi": "Chúng ta có đủ ghế cho tất cả khách không?",
+      "synonyms": ["sufficient"]
+    },
+    {
+      "term": "number",
+      "phonetic": "/ˈnʌmbə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "số, con số",
+      "meaningEn": "a word or symbol that shows an amount, or a phone number",
+      "example": "Can you give me your phone number?",
+      "exampleVi": "Bạn cho mình số điện thoại được không?",
+      "synonyms": []
+    },
+    {
+      "term": "count",
+      "phonetic": "/kaʊnt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đếm",
+      "meaningEn": "to say numbers in order or find the total of something",
+      "example": "My little son can count from one to twenty.",
+      "exampleVi": "Con trai nhỏ của tôi có thể đếm từ một đến hai mươi.",
+      "synonyms": []
+    },
+    {
+      "term": "double",
+      "phonetic": "/ˈdʌbl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tăng gấp đôi",
+      "meaningEn": "to become twice as big or as many",
+      "example": "Taxi prices often double during the Tet holiday.",
+      "exampleVi": "Giá taxi thường tăng gấp đôi vào dịp Tết.",
+      "synonyms": []
+    },
+    {
+      "term": "both",
+      "phonetic": "/bəʊθ/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "cả hai",
+      "meaningEn": "the two people or things together",
+      "example": "Both of my parents work at the same hospital.",
+      "exampleVi": "Cả bố và mẹ tôi đều làm ở cùng một bệnh viện.",
+      "synonyms": []
+    },
+    {
+      "term": "each",
+      "phonetic": "/iːtʃ/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "mỗi",
+      "meaningEn": "every one of two or more things, considered separately",
+      "example": "Each ticket to the water park costs eighty thousand dong.",
+      "exampleVi": "Mỗi vé vào công viên nước giá tám mươi nghìn đồng.",
+      "synonyms": []
+    },
+    {
+      "term": "total",
+      "phonetic": "/ˈtəʊtl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tổng, tổng cộng",
+      "meaningEn": "the amount you get when you add everything together",
+      "example": "The total for our dinner is three hundred thousand dong.",
+      "exampleVi": "Tổng tiền bữa tối của chúng ta là ba trăm nghìn đồng.",
+      "synonyms": ["sum"]
+    },
+    {
+      "term": "amount",
+      "phonetic": "/əˈmaʊnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lượng, số lượng",
+      "meaningEn": "how much there is of something",
+      "example": "You should drink a large amount of water on hot days.",
+      "exampleVi": "Bạn nên uống nhiều nước vào những ngày nóng.",
+      "synonyms": ["quantity"]
+    },
+    {
+      "term": "piece",
+      "phonetic": "/piːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "miếng, mảnh, chiếc",
+      "meaningEn": "a part of something, or a single item",
+      "example": "Would you like a piece of birthday cake?",
+      "exampleVi": "Bạn có muốn ăn một miếng bánh sinh nhật không?",
+      "synonyms": ["bit"]
+    },
+    {
+      "term": "zero",
+      "phonetic": "/ˈzɪərəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "số không",
+      "meaningEn": "the number 0",
+      "example": "My phone number starts with zero nine.",
+      "exampleVi": "Số điện thoại của tôi bắt đầu bằng không chín.",
+      "synonyms": []
+    },
+    {
+      "term": "more",
+      "phonetic": "/mɔː/",
+      "partOfSpeech": "determiner",
+      "meaningVi": "thêm, nhiều hơn",
+      "meaningEn": "a larger number or amount, or an extra amount",
+      "example": "Can I have some more rice, please?",
+      "exampleVi": "Cho tôi thêm ít cơm được không?",
+      "synonyms": ["extra"]
+    }
+  ]
+}

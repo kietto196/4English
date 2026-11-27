@@ -1,0 +1,275 @@
+{
+  "slug": "common-town-directions",
+  "title": "Thông dụng: Thành phố & chỉ đường",
+  "description": "Hỏi và chỉ đường trong thành phố: rẽ trái, đi thẳng, góc phố, vòng xuyến cùng các địa điểm quen thuộc.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Chỉ đường",
+  "emoji": "🧭",
+  "words": [
+    {
+      "term": "street",
+      "phonetic": "/striːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phố, đường phố",
+      "meaningEn": "a road in a town with buildings along it",
+      "example": "My school is on Tran Hung Dao Street.",
+      "exampleVi": "Trường tôi ở trên phố Trần Hưng Đạo.",
+      "synonyms": []
+    },
+    {
+      "term": "corner",
+      "phonetic": "/ˈkɔːnə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "góc (phố, đường)",
+      "meaningEn": "the place where two streets meet",
+      "example": "There is a coffee shop on the corner.",
+      "exampleVi": "Có một quán cà phê ở góc phố.",
+      "synonyms": []
+    },
+    {
+      "term": "turn left",
+      "phonetic": "/tɜːn ˈleft/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "rẽ trái",
+      "meaningEn": "to change direction to the left",
+      "example": "Turn left at the next traffic lights.",
+      "exampleVi": "Rẽ trái ở cột đèn giao thông tiếp theo.",
+      "synonyms": []
+    },
+    {
+      "term": "turn right",
+      "phonetic": "/tɜːn ˈraɪt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "rẽ phải",
+      "meaningEn": "to change direction to the right",
+      "example": "Turn right after the school and walk for two minutes.",
+      "exampleVi": "Rẽ phải sau trường học rồi đi bộ thêm hai phút.",
+      "synonyms": []
+    },
+    {
+      "term": "straight on",
+      "phonetic": "/streɪt ˈɒn/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "đi thẳng",
+      "meaningEn": "forward without turning",
+      "example": "Go straight on until you see a big hotel.",
+      "exampleVi": "Đi thẳng cho đến khi bạn thấy một khách sạn lớn.",
+      "synonyms": [
+        "straight ahead"
+      ]
+    },
+    {
+      "term": "roundabout",
+      "phonetic": "/ˈraʊndəbaʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vòng xuyến, bùng binh",
+      "meaningEn": "a round place where several roads meet and traffic goes around",
+      "example": "Take the second exit at the roundabout.",
+      "exampleVi": "Đến vòng xuyến thì đi theo lối ra thứ hai.",
+      "synonyms": []
+    },
+    {
+      "term": "pavement",
+      "phonetic": "/ˈpeɪvmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vỉa hè",
+      "meaningEn": "the path at the side of a road for people to walk on",
+      "example": "Street vendors sell fruit on the pavement.",
+      "exampleVi": "Những người bán hàng rong bán hoa quả trên vỉa hè.",
+      "synonyms": [
+        "sidewalk"
+      ]
+    },
+    {
+      "term": "zebra crossing",
+      "phonetic": "/ˌzebrə ˈkrɒsɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vạch kẻ đường cho người đi bộ",
+      "meaningEn": "a place on a road marked with black and white stripes where people can cross",
+      "example": "Always cross the road at the zebra crossing.",
+      "exampleVi": "Hãy luôn sang đường ở vạch kẻ dành cho người đi bộ.",
+      "synonyms": [
+        "crosswalk"
+      ]
+    },
+    {
+      "term": "sign",
+      "phonetic": "/saɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biển báo, biển hiệu",
+      "meaningEn": "a board with words or pictures that gives information",
+      "example": "Follow the signs to the city museum.",
+      "exampleVi": "Đi theo biển chỉ dẫn đến bảo tàng thành phố.",
+      "synonyms": []
+    },
+    {
+      "term": "map",
+      "phonetic": "/mæp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bản đồ",
+      "meaningEn": "a drawing of an area showing roads, towns and places",
+      "example": "I checked the map on my phone.",
+      "exampleVi": "Tôi đã xem bản đồ trên điện thoại.",
+      "synonyms": []
+    },
+    {
+      "term": "way",
+      "phonetic": "/weɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đường đi, lối đi",
+      "meaningEn": "the route you take to get to a place",
+      "example": "Excuse me, can you tell me the way to the station?",
+      "exampleVi": "Xin lỗi, bạn chỉ giúp tôi đường đến nhà ga được không?",
+      "synonyms": [
+        "route"
+      ]
+    },
+    {
+      "term": "get lost",
+      "phonetic": "/ɡet ˈlɒst/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "bị lạc (đường)",
+      "meaningEn": "to not know where you are or how to get somewhere",
+      "example": "Take this map so you don't get lost.",
+      "exampleVi": "Cầm bản đồ này để khỏi bị lạc nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "far",
+      "phonetic": "/fɑː/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "xa",
+      "meaningEn": "a long distance away",
+      "example": "Is the hospital far from here?",
+      "exampleVi": "Bệnh viện có xa đây không?",
+      "synonyms": [
+        "distant"
+      ]
+    },
+    {
+      "term": "next to",
+      "phonetic": "/ˈnekst tə/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "bên cạnh, sát cạnh",
+      "meaningEn": "very close to and at the side of",
+      "example": "The bakery is next to the bank.",
+      "exampleVi": "Tiệm bánh ở ngay cạnh ngân hàng.",
+      "synonyms": [
+        "beside"
+      ]
+    },
+    {
+      "term": "on the left",
+      "phonetic": "/ɒn ðə ˈleft/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ở bên trái",
+      "meaningEn": "on the left side",
+      "example": "The pharmacy is on the left, next to the bank.",
+      "exampleVi": "Hiệu thuốc ở bên trái, cạnh ngân hàng.",
+      "synonyms": []
+    },
+    {
+      "term": "in front of",
+      "phonetic": "/ɪn ˈfrʌnt əv/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "phía trước, đằng trước",
+      "meaningEn": "facing the front part of something",
+      "example": "I'm waiting for you in front of the cinema.",
+      "exampleVi": "Mình đang đợi bạn ở trước rạp chiếu phim.",
+      "synonyms": []
+    },
+    {
+      "term": "alley",
+      "phonetic": "/ˈæli/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngõ, hẻm",
+      "meaningEn": "a narrow street between buildings",
+      "example": "My house is at the end of a small alley.",
+      "exampleVi": "Nhà tôi ở cuối một con ngõ nhỏ.",
+      "synonyms": [
+        "lane"
+      ]
+    },
+    {
+      "term": "along",
+      "phonetic": "/əˈlɒŋ/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "dọc theo",
+      "meaningEn": "from one part of a road or river towards the other end",
+      "example": "Walk along this street for about five minutes.",
+      "exampleVi": "Đi dọc con phố này khoảng năm phút.",
+      "synonyms": []
+    },
+    {
+      "term": "past",
+      "phonetic": "/pɑːst/",
+      "partOfSpeech": "preposition",
+      "meaningVi": "đi qua, vượt qua",
+      "meaningEn": "going by and beyond a place",
+      "example": "Go past the market and you will see my house.",
+      "exampleVi": "Đi qua khu chợ là bạn sẽ thấy nhà tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "bank",
+      "phonetic": "/bæŋk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngân hàng",
+      "meaningEn": "a place where people keep and take out money",
+      "example": "I need to go to the bank before lunch.",
+      "exampleVi": "Tôi cần ra ngân hàng trước bữa trưa.",
+      "synonyms": []
+    },
+    {
+      "term": "library",
+      "phonetic": "/ˈlaɪbrəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thư viện",
+      "meaningEn": "a building where you can read or borrow books",
+      "example": "The library is opposite the park.",
+      "exampleVi": "Thư viện nằm đối diện công viên.",
+      "synonyms": []
+    },
+    {
+      "term": "museum",
+      "phonetic": "/mjuˈziːəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bảo tàng",
+      "meaningEn": "a building where old or interesting objects are shown",
+      "example": "Our class visited the history museum last Friday.",
+      "exampleVi": "Lớp chúng tôi đã tham quan bảo tàng lịch sử vào thứ Sáu tuần trước.",
+      "synonyms": []
+    },
+    {
+      "term": "police station",
+      "phonetic": "/pəˈliːs steɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồn công an, đồn cảnh sát",
+      "meaningEn": "the building where police officers work",
+      "example": "If you lose your passport, go to the police station.",
+      "exampleVi": "Nếu mất hộ chiếu, hãy đến đồn công an.",
+      "synonyms": []
+    },
+    {
+      "term": "supermarket",
+      "phonetic": "/ˈsuːpəmɑːkɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "siêu thị",
+      "meaningEn": "a large shop that sells food and things for the home",
+      "example": "There is a supermarket at the end of the road.",
+      "exampleVi": "Có một siêu thị ở cuối con đường.",
+      "synonyms": []
+    },
+    {
+      "term": "bus stop",
+      "phonetic": "/ˈbʌs stɒp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm dừng xe buýt",
+      "meaningEn": "a place where buses stop for passengers",
+      "example": "The bus stop is just around the corner.",
+      "exampleVi": "Điểm dừng xe buýt ở ngay chỗ rẽ góc phố.",
+      "synonyms": []
+    }
+  ]
+}

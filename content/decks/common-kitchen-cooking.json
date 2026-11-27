@@ -1,0 +1,278 @@
+{
+  "slug": "common-kitchen-cooking",
+  "title": "Thông dụng: Bếp & nấu ăn",
+  "description": "Từ vựng về dụng cụ nhà bếp và các động từ nấu nướng dùng hằng ngày khi vào bếp.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Nấu ăn",
+  "emoji": "🍳",
+  "words": [
+    {
+      "term": "pan",
+      "phonetic": "/pæn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chảo",
+      "meaningEn": "a flat metal pot with a long handle, used for frying",
+      "example": "Heat some oil in the pan before adding the eggs.",
+      "exampleVi": "Đun nóng chút dầu trong chảo rồi mới cho trứng vào.",
+      "synonyms": [
+        "frying pan"
+      ]
+    },
+    {
+      "term": "pot",
+      "phonetic": "/pɒt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nồi",
+      "meaningEn": "a deep round container used for cooking",
+      "example": "Mum is making pho in a big pot.",
+      "exampleVi": "Mẹ đang nấu phở trong một cái nồi to.",
+      "synonyms": []
+    },
+    {
+      "term": "knife",
+      "phonetic": "/naɪf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dao",
+      "meaningEn": "a tool with a sharp blade for cutting",
+      "example": "Be careful, this knife is very sharp.",
+      "exampleVi": "Cẩn thận nhé, con dao này rất sắc.",
+      "synonyms": []
+    },
+    {
+      "term": "fork",
+      "phonetic": "/fɔːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái nĩa, dĩa",
+      "meaningEn": "a tool with points used for picking up food",
+      "example": "Children often eat noodles with a fork instead of chopsticks.",
+      "exampleVi": "Trẻ con hay ăn mì bằng nĩa thay vì đũa.",
+      "synonyms": []
+    },
+    {
+      "term": "spoon",
+      "phonetic": "/spuːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái thìa, muỗng",
+      "meaningEn": "a tool with a small bowl and a handle, used for eating or stirring",
+      "example": "Can I have a spoon for my soup, please?",
+      "exampleVi": "Cho tôi xin cái thìa để ăn canh nhé?",
+      "synonyms": []
+    },
+    {
+      "term": "plate",
+      "phonetic": "/pleɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái đĩa",
+      "meaningEn": "a flat dish that you put food on",
+      "example": "Put the spring rolls on a big plate.",
+      "exampleVi": "Bày nem rán ra một cái đĩa to nhé.",
+      "synonyms": [
+        "dish"
+      ]
+    },
+    {
+      "term": "bowl",
+      "phonetic": "/bəʊl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái bát, tô",
+      "meaningEn": "a round deep dish for rice, soup or noodles",
+      "example": "He usually eats two bowls of rice at dinner.",
+      "exampleVi": "Bữa tối anh ấy thường ăn hai bát cơm.",
+      "synonyms": []
+    },
+    {
+      "term": "chopsticks",
+      "phonetic": "/ˈtʃɒpstɪks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đũa",
+      "meaningEn": "a pair of thin sticks used for eating food",
+      "example": "Can your foreign friend use chopsticks?",
+      "exampleVi": "Bạn nước ngoài của cậu có biết dùng đũa không?",
+      "synonyms": []
+    },
+    {
+      "term": "kettle",
+      "phonetic": "/ˈketl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ấm đun nước",
+      "meaningEn": "a container with a lid and handle for boiling water",
+      "example": "Turn on the kettle and I will make some tea.",
+      "exampleVi": "Bật ấm đun nước đi, mình sẽ pha trà.",
+      "synonyms": []
+    },
+    {
+      "term": "stove",
+      "phonetic": "/stəʊv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bếp (nấu)",
+      "meaningEn": "a piece of equipment with burners for cooking food",
+      "example": "Don't forget to turn off the gas stove after cooking.",
+      "exampleVi": "Nấu xong đừng quên tắt bếp ga nhé.",
+      "synonyms": [
+        "cooker"
+      ]
+    },
+    {
+      "term": "oven",
+      "phonetic": "/ˈʌvn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lò nướng",
+      "meaningEn": "a box-shaped machine that is heated to bake or roast food",
+      "example": "The cake needs thirty minutes in the oven.",
+      "exampleVi": "Cái bánh cần nướng ba mươi phút trong lò.",
+      "synonyms": []
+    },
+    {
+      "term": "microwave",
+      "phonetic": "/ˈmaɪkrəweɪv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lò vi sóng",
+      "meaningEn": "a small oven that heats food very quickly",
+      "example": "I heat up my lunch in the microwave at work.",
+      "exampleVi": "Tôi hâm nóng cơm trưa bằng lò vi sóng ở công ty.",
+      "synonyms": []
+    },
+    {
+      "term": "lid",
+      "phonetic": "/lɪd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nắp, vung",
+      "meaningEn": "a cover on the top of a pot or box",
+      "example": "Put the lid on the pot so the soup cooks faster.",
+      "exampleVi": "Đậy vung nồi lại để canh nhanh chín.",
+      "synonyms": [
+        "cover"
+      ]
+    },
+    {
+      "term": "cutting board",
+      "phonetic": "/ˈkʌtɪŋ bɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái thớt",
+      "meaningEn": "a board you cut food on",
+      "example": "Use a different cutting board for raw meat.",
+      "exampleVi": "Hãy dùng một cái thớt khác cho thịt sống.",
+      "synonyms": [
+        "chopping board"
+      ]
+    },
+    {
+      "term": "steam",
+      "phonetic": "/stiːm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hấp",
+      "meaningEn": "to cook food using the hot vapour from boiling water",
+      "example": "My mum steams fish with ginger and spring onions.",
+      "exampleVi": "Mẹ tôi hấp cá với gừng và hành lá.",
+      "synonyms": []
+    },
+    {
+      "term": "chop",
+      "phonetic": "/tʃɒp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "băm, thái nhỏ",
+      "meaningEn": "to cut something into small pieces with a knife",
+      "example": "Can you help me chop the onions and garlic?",
+      "exampleVi": "Con giúp mẹ băm hành tỏi được không?",
+      "synonyms": []
+    },
+    {
+      "term": "stir",
+      "phonetic": "/stɜː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khuấy, đảo",
+      "meaningEn": "to move a spoon around in food or a drink to mix it",
+      "example": "Keep stirring the porridge so it doesn't stick to the pot.",
+      "exampleVi": "Cứ khuấy cháo liên tục để không bị dính nồi.",
+      "synonyms": []
+    },
+    {
+      "term": "bake",
+      "phonetic": "/beɪk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nướng (bánh bằng lò)",
+      "meaningEn": "to cook food such as bread or cake in an oven",
+      "example": "We are baking a cake for Mum's birthday.",
+      "exampleVi": "Chúng tôi đang nướng bánh cho sinh nhật mẹ.",
+      "synonyms": []
+    },
+    {
+      "term": "grill",
+      "phonetic": "/ɡrɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nướng (trên vỉ, than)",
+      "meaningEn": "to cook food over or under strong direct heat",
+      "example": "Let's grill some pork for bun cha tonight.",
+      "exampleVi": "Tối nay mình nướng ít thịt lợn làm bún chả nhé.",
+      "synonyms": [
+        "barbecue"
+      ]
+    },
+    {
+      "term": "peel",
+      "phonetic": "/piːl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gọt, bóc vỏ",
+      "meaningEn": "to take the skin off fruit or vegetables",
+      "example": "Please peel the potatoes before you cut them.",
+      "exampleVi": "Gọt vỏ khoai tây trước khi cắt nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "slice",
+      "phonetic": "/slaɪs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cắt lát, thái lát",
+      "meaningEn": "to cut something into thin flat pieces",
+      "example": "She is slicing a cucumber for the salad.",
+      "exampleVi": "Cô ấy đang thái lát dưa chuột làm món salad.",
+      "synonyms": []
+    },
+    {
+      "term": "pour",
+      "phonetic": "/pɔː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "rót, đổ",
+      "meaningEn": "to make a liquid flow out of a container",
+      "example": "Pour the hot water slowly into the teapot.",
+      "exampleVi": "Rót nước nóng từ từ vào ấm trà.",
+      "synonyms": []
+    },
+    {
+      "term": "mix",
+      "phonetic": "/mɪks/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trộn, pha",
+      "meaningEn": "to put different things together and stir them",
+      "example": "Mix the fish sauce, sugar and lime juice in a small bowl.",
+      "exampleVi": "Pha nước mắm, đường và nước cốt chanh trong một cái bát nhỏ.",
+      "synonyms": [
+        "combine",
+        "blend"
+      ]
+    },
+    {
+      "term": "taste",
+      "phonetic": "/teɪst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nếm",
+      "meaningEn": "to try a small amount of food to see what it is like",
+      "example": "Taste the soup and tell me if it needs more salt.",
+      "exampleVi": "Nếm thử canh xem có cần thêm muối không.",
+      "synonyms": []
+    },
+    {
+      "term": "wash up",
+      "phonetic": "/wɒʃ ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "rửa bát đĩa",
+      "meaningEn": "to wash the plates, bowls and pans after a meal",
+      "example": "I cook and my brother washes up after dinner.",
+      "exampleVi": "Tôi nấu ăn còn em trai rửa bát sau bữa tối.",
+      "synonyms": [
+        "do the dishes"
+      ]
+    }
+  ]
+}

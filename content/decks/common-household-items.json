@@ -1,0 +1,274 @@
+{
+  "slug": "common-household-items",
+  "title": "Thông dụng: Đồ dùng gia đình",
+  "description": "Từ vựng về những đồ vật quen thuộc trong nhà và mang theo người mỗi ngày.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Đồ dùng",
+  "emoji": "🧺",
+  "words": [
+    {
+      "term": "key",
+      "phonetic": "/kiː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chìa khoá",
+      "meaningEn": "a small piece of metal used to open a lock",
+      "example": "I can't find my key, so I can't open the door.",
+      "exampleVi": "Tôi không tìm thấy chìa khoá nên không mở được cửa.",
+      "synonyms": []
+    },
+    {
+      "term": "bag",
+      "phonetic": "/bæɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "túi, cặp",
+      "meaningEn": "a container made of cloth, leather or plastic for carrying things",
+      "example": "She always carries a big bag to work.",
+      "exampleVi": "Cô ấy lúc nào cũng mang một cái túi to đi làm.",
+      "synonyms": []
+    },
+    {
+      "term": "ladder",
+      "phonetic": "/ˈlædə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái thang",
+      "meaningEn": "a set of steps you can carry and use to reach high places",
+      "example": "Hold the ladder while I change the light bulb.",
+      "exampleVi": "Giữ cái thang giúp mình để mình thay bóng đèn.",
+      "synonyms": []
+    },
+    {
+      "term": "scissors",
+      "phonetic": "/ˈsɪzəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái kéo",
+      "meaningEn": "a tool with two blades for cutting paper or cloth",
+      "example": "Can I borrow your scissors to open this box?",
+      "exampleVi": "Cho mình mượn cái kéo để mở hộp này được không?",
+      "synonyms": []
+    },
+    {
+      "term": "battery",
+      "phonetic": "/ˈbætəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "pin",
+      "meaningEn": "a small object that gives electricity to things like clocks or toys",
+      "example": "The clock stopped because the battery is dead.",
+      "exampleVi": "Đồng hồ ngừng chạy vì hết pin rồi.",
+      "synonyms": []
+    },
+    {
+      "term": "hammer",
+      "phonetic": "/ˈhæmə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái búa",
+      "meaningEn": "a tool with a heavy metal head for hitting nails",
+      "example": "Dad needs a hammer to hang the picture.",
+      "exampleVi": "Bố cần cái búa để treo bức tranh.",
+      "synonyms": []
+    },
+    {
+      "term": "tape",
+      "phonetic": "/teɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "băng dính",
+      "meaningEn": "a long thin strip of sticky material",
+      "example": "Use some tape to close the box.",
+      "exampleVi": "Dùng ít băng dính để dán hộp lại.",
+      "synonyms": [
+        "sticky tape"
+      ]
+    },
+    {
+      "term": "glue",
+      "phonetic": "/ɡluː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "keo dán, hồ dán",
+      "meaningEn": "a sticky substance used for joining things together",
+      "example": "I used glue to fix my broken sandal.",
+      "exampleVi": "Tôi dùng keo để dán lại chiếc dép bị hỏng.",
+      "synonyms": []
+    },
+    {
+      "term": "sponge",
+      "phonetic": "/spʌndʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "miếng bọt biển, miếng rửa bát",
+      "meaningEn": "a soft object full of holes, used for washing",
+      "example": "This sponge is too old to wash the dishes.",
+      "exampleVi": "Miếng rửa bát này cũ quá, không rửa được nữa.",
+      "synonyms": []
+    },
+    {
+      "term": "needle",
+      "phonetic": "/ˈniːdl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái kim (khâu)",
+      "meaningEn": "a thin pointed piece of metal used for sewing",
+      "example": "Grandma uses a needle and thread to fix my shirt.",
+      "exampleVi": "Bà dùng kim chỉ khâu lại áo cho tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "tray",
+      "phonetic": "/treɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái khay",
+      "meaningEn": "a flat object with raised edges for carrying food or drinks",
+      "example": "She brought the tea cups in on a tray.",
+      "exampleVi": "Cô ấy bưng mấy tách trà ra trên một cái khay.",
+      "synonyms": []
+    },
+    {
+      "term": "jar",
+      "phonetic": "/dʒɑː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái lọ, hũ",
+      "meaningEn": "a glass or plastic container with a wide top and a lid",
+      "example": "Mum keeps the sugar in a glass jar.",
+      "exampleVi": "Mẹ đựng đường trong một cái lọ thuỷ tinh.",
+      "synonyms": []
+    },
+    {
+      "term": "blanket",
+      "phonetic": "/ˈblæŋkɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chăn, mền",
+      "meaningEn": "a large warm cover for a bed",
+      "example": "It's cold tonight, so take a thick blanket.",
+      "exampleVi": "Tối nay lạnh, lấy cái chăn dày mà đắp nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "mosquito net",
+      "phonetic": "/məˈskiːtəʊ net/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái màn, mùng",
+      "meaningEn": "a net hung over a bed to keep mosquitoes away",
+      "example": "In the countryside, we still sleep under a mosquito net.",
+      "exampleVi": "Ở quê, chúng tôi vẫn ngủ trong màn.",
+      "synonyms": []
+    },
+    {
+      "term": "clock",
+      "phonetic": "/klɒk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồng hồ (treo tường, để bàn)",
+      "meaningEn": "a machine on a wall or table that shows the time",
+      "example": "The clock in the kitchen is ten minutes fast.",
+      "exampleVi": "Đồng hồ trong bếp chạy nhanh mười phút.",
+      "synonyms": []
+    },
+    {
+      "term": "torch",
+      "phonetic": "/tɔːtʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đèn pin",
+      "meaningEn": "a small light that you hold in your hand, powered by batteries",
+      "example": "Keep a torch at home in case the power goes out.",
+      "exampleVi": "Để sẵn một cái đèn pin ở nhà phòng khi mất điện.",
+      "synonyms": [
+        "flashlight"
+      ]
+    },
+    {
+      "term": "bucket",
+      "phonetic": "/ˈbʌkɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái xô",
+      "meaningEn": "an open round container with a handle for carrying water",
+      "example": "Fill the bucket with water to wash the motorbike.",
+      "exampleVi": "Đổ đầy nước vào xô để rửa xe máy.",
+      "synonyms": []
+    },
+    {
+      "term": "broom",
+      "phonetic": "/bruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái chổi",
+      "meaningEn": "a brush with a long handle for cleaning floors",
+      "example": "The broom is behind the kitchen door.",
+      "exampleVi": "Cái chổi ở sau cửa bếp.",
+      "synonyms": []
+    },
+    {
+      "term": "mop",
+      "phonetic": "/mɒp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cây lau nhà",
+      "meaningEn": "a stick with soft material at the end for washing floors",
+      "example": "Use the mop to clean the water on the floor.",
+      "exampleVi": "Dùng cây lau nhà lau chỗ nước trên sàn đi.",
+      "synonyms": []
+    },
+    {
+      "term": "hanger",
+      "phonetic": "/ˈhæŋə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái móc treo quần áo",
+      "meaningEn": "a shaped piece of plastic or metal for hanging clothes",
+      "example": "Put your shirt on a hanger so it doesn't get creased.",
+      "exampleVi": "Treo áo sơ mi lên móc để khỏi bị nhăn.",
+      "synonyms": [
+        "coat hanger"
+      ]
+    },
+    {
+      "term": "iron",
+      "phonetic": "/ˈaɪən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bàn là, bàn ủi",
+      "meaningEn": "an electric tool that you heat to make clothes smooth",
+      "example": "Be careful, the iron is still hot.",
+      "exampleVi": "Cẩn thận nhé, bàn là vẫn còn nóng.",
+      "synonyms": []
+    },
+    {
+      "term": "light bulb",
+      "phonetic": "/ˈlaɪt bʌlb/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bóng đèn",
+      "meaningEn": "the glass part of an electric light that gives light",
+      "example": "The light bulb in the bathroom needs changing.",
+      "exampleVi": "Bóng đèn trong nhà tắm cần thay rồi.",
+      "synonyms": [
+        "bulb"
+      ]
+    },
+    {
+      "term": "lock",
+      "phonetic": "/lɒk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ổ khoá",
+      "meaningEn": "a device that keeps a door or box closed, opened with a key",
+      "example": "We put a new lock on the front gate.",
+      "exampleVi": "Nhà tôi vừa lắp ổ khoá mới cho cổng trước.",
+      "synonyms": [
+        "padlock"
+      ]
+    },
+    {
+      "term": "basket",
+      "phonetic": "/ˈbɑːskɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái giỏ, rổ",
+      "meaningEn": "a container made of thin strips of wood or plastic",
+      "example": "Mum takes a basket when she goes to the market.",
+      "exampleVi": "Mẹ mang theo một cái giỏ khi đi chợ.",
+      "synonyms": []
+    },
+    {
+      "term": "bin",
+      "phonetic": "/bɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thùng rác",
+      "meaningEn": "a container for rubbish",
+      "example": "Please throw your plastic bottle in the bin.",
+      "exampleVi": "Hãy vứt chai nhựa vào thùng rác nhé.",
+      "synonyms": [
+        "dustbin",
+        "trash can"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "slug": "common-adverbs-connectors",
+  "title": "Thông dụng: Trạng từ & từ nối",
+  "description": "Các trạng từ và từ nối phổ biến giúp câu nói, đoạn viết mạch lạc và tự nhiên hơn.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Từ nối",
+  "emoji": "🔀",
+  "words": [
+    {
+      "term": "however",
+      "phonetic": "/haʊˈevə/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "tuy nhiên",
+      "meaningEn": "used to add something that is different from what was just said",
+      "example": "The hotel was small. However, the staff were very friendly.",
+      "exampleVi": "Khách sạn khá nhỏ. Tuy nhiên, nhân viên rất thân thiện.",
+      "synonyms": [
+        "but",
+        "nevertheless"
+      ]
+    },
+    {
+      "term": "actually",
+      "phonetic": "/ˈæktʃuəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thật ra, thực sự",
+      "meaningEn": "used to say what is really true, often surprising",
+      "example": "Actually, I'm from Hai Phong, not Hanoi.",
+      "exampleVi": "Thật ra mình là người Hải Phòng, không phải Hà Nội.",
+      "synonyms": [
+        "in fact",
+        "really"
+      ]
+    },
+    {
+      "term": "of course",
+      "phonetic": "/əv ˈkɔːs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tất nhiên, dĩ nhiên",
+      "meaningEn": "used to say yes or that something is obvious",
+      "example": "Of course you can borrow my bike this afternoon.",
+      "exampleVi": "Tất nhiên chiều nay bạn có thể mượn xe đạp của mình.",
+      "synonyms": [
+        "sure",
+        "certainly"
+      ]
+    },
+    {
+      "term": "instead",
+      "phonetic": "/ɪnˈsted/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thay vào đó",
+      "meaningEn": "in place of something else",
+      "example": "There was no rice, so we had noodles instead.",
+      "exampleVi": "Hết cơm rồi nên chúng tôi ăn mì thay thế.",
+      "synonyms": [
+        "rather"
+      ]
+    },
+    {
+      "term": "maybe",
+      "phonetic": "/ˈmeɪbi/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "có lẽ, có thể",
+      "meaningEn": "possibly; used when you are not sure",
+      "example": "Maybe we can go to the beach next weekend.",
+      "exampleVi": "Có lẽ cuối tuần sau mình đi biển được đấy.",
+      "synonyms": [
+        "perhaps",
+        "possibly"
+      ]
+    },
+    {
+      "term": "almost",
+      "phonetic": "/ˈɔːlməʊst/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "gần như, suýt",
+      "meaningEn": "nearly but not completely",
+      "example": "I almost missed the bus this morning.",
+      "exampleVi": "Sáng nay tôi suýt lỡ chuyến xe buýt.",
+      "synonyms": [
+        "nearly"
+      ]
+    },
+    {
+      "term": "therefore",
+      "phonetic": "/ˈðeəfɔː/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "vì vậy, do đó",
+      "meaningEn": "for that reason; as a result",
+      "example": "It rained heavily; therefore, the match was cancelled.",
+      "exampleVi": "Trời mưa rất to, vì vậy trận đấu bị huỷ.",
+      "synonyms": [
+        "so",
+        "as a result"
+      ]
+    },
+    {
+      "term": "on the other hand",
+      "phonetic": "/ɒn ði ˈʌðə hænd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "mặt khác",
+      "meaningEn": "used to give an opposite point",
+      "example": "City life is exciting. On the other hand, it is very noisy.",
+      "exampleVi": "Sống ở thành phố thì sôi động. Mặt khác, lại rất ồn ào.",
+      "synonyms": [
+        "however"
+      ]
+    },
+    {
+      "term": "besides",
+      "phonetic": "/bɪˈsaɪdz/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ngoài ra, hơn nữa",
+      "meaningEn": "used to add another reason or point",
+      "example": "I don't want to go out. Besides, it's raining.",
+      "exampleVi": "Mình không muốn ra ngoài. Hơn nữa trời đang mưa.",
+      "synonyms": [
+        "moreover",
+        "also"
+      ]
+    },
+    {
+      "term": "anyway",
+      "phonetic": "/ˈeniweɪ/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "dù sao thì, dù sao đi nữa",
+      "meaningEn": "used to change the subject or say something is not important",
+      "example": "It's expensive, but I'll buy it anyway.",
+      "exampleVi": "Nó đắt thật, nhưng dù sao mình vẫn sẽ mua.",
+      "synonyms": [
+        "anyhow"
+      ]
+    },
+    {
+      "term": "especially",
+      "phonetic": "/ɪˈspeʃəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "đặc biệt là",
+      "meaningEn": "more than usual or more than others",
+      "example": "I love Vietnamese food, especially bun cha.",
+      "exampleVi": "Tôi mê đồ ăn Việt, đặc biệt là bún chả.",
+      "synonyms": [
+        "particularly"
+      ]
+    },
+    {
+      "term": "probably",
+      "phonetic": "/ˈprɒbəbli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "có lẽ, chắc là",
+      "meaningEn": "almost certainly",
+      "example": "It will probably be very hot tomorrow.",
+      "exampleVi": "Ngày mai chắc là trời sẽ rất nóng.",
+      "synonyms": [
+        "likely"
+      ]
+    },
+    {
+      "term": "suddenly",
+      "phonetic": "/ˈsʌdənli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "đột nhiên, bỗng nhiên",
+      "meaningEn": "quickly and when you do not expect it",
+      "example": "Suddenly, the lights went out during the storm.",
+      "exampleVi": "Đột nhiên đèn tắt phụt giữa cơn bão.",
+      "synonyms": [
+        "all of a sudden"
+      ]
+    },
+    {
+      "term": "for example",
+      "phonetic": "/fər ɪɡˈzɑːmpl/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ví dụ, chẳng hạn",
+      "meaningEn": "used to give an example",
+      "example": "I love tropical fruit, for example mango and durian.",
+      "exampleVi": "Tôi rất thích trái cây nhiệt đới, chẳng hạn xoài và sầu riêng.",
+      "synonyms": [
+        "for instance"
+      ]
+    },
+    {
+      "term": "also",
+      "phonetic": "/ˈɔːlsəʊ/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "cũng, cũng còn",
+      "meaningEn": "in addition; too",
+      "example": "She speaks English and also a little Korean.",
+      "exampleVi": "Cô ấy nói tiếng Anh và cũng biết chút tiếng Hàn.",
+      "synonyms": [
+        "too",
+        "as well"
+      ]
+    },
+    {
+      "term": "though",
+      "phonetic": "/ðəʊ/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "tuy vậy, dù sao",
+      "meaningEn": "however (often at the end of a sentence)",
+      "example": "The food was cheap. It was very tasty, though.",
+      "exampleVi": "Đồ ăn rẻ. Tuy vậy lại rất ngon.",
+      "synonyms": [
+        "however"
+      ]
+    },
+    {
+      "term": "even",
+      "phonetic": "/ˈiːvn/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thậm chí, ngay cả",
+      "meaningEn": "used to show that something is surprising",
+      "example": "My grandmother even uses TikTok now!",
+      "exampleVi": "Bà tôi giờ còn dùng cả TikTok nữa!",
+      "synonyms": []
+    },
+    {
+      "term": "quite",
+      "phonetic": "/kwaɪt/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "khá, tương đối",
+      "meaningEn": "fairly but not very",
+      "example": "The test was quite easy, I think.",
+      "exampleVi": "Mình thấy bài kiểm tra khá dễ.",
+      "synonyms": [
+        "fairly",
+        "rather"
+      ]
+    },
+    {
+      "term": "really",
+      "phonetic": "/ˈrɪəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thật sự, rất",
+      "meaningEn": "very; in fact",
+      "example": "This mango smoothie is really delicious.",
+      "exampleVi": "Sinh tố xoài này ngon thật sự.",
+      "synonyms": [
+        "truly",
+        "very"
+      ]
+    },
+    {
+      "term": "unless",
+      "phonetic": "/ənˈles/",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "trừ khi, nếu không",
+      "meaningEn": "except if",
+      "example": "You can't enter the club unless you are over eighteen.",
+      "exampleVi": "Bạn không được vào câu lạc bộ trừ khi trên mười tám tuổi.",
+      "synonyms": [
+        "if not"
+      ]
+    },
+    {
+      "term": "otherwise",
+      "phonetic": "/ˈʌðəwaɪz/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "nếu không thì",
+      "meaningEn": "if not; or else",
+      "example": "Wear a jacket, otherwise you'll catch a cold.",
+      "exampleVi": "Mặc áo khoác vào, không thì bị cảm đấy.",
+      "synonyms": [
+        "or else"
+      ]
+    },
+    {
+      "term": "unfortunately",
+      "phonetic": "/ʌnˈfɔːtʃənətli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thật không may, tiếc là",
+      "meaningEn": "used to say that something is sad or disappointing",
+      "example": "Unfortunately, the last train to Hai Phong has left.",
+      "exampleVi": "Tiếc là chuyến tàu cuối đi Hải Phòng đã chạy mất rồi.",
+      "synonyms": [
+        "sadly"
+      ]
+    },
+    {
+      "term": "luckily",
+      "phonetic": "/ˈlʌkɪli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "may mắn là, may thay",
+      "meaningEn": "used to say that something good happened by chance",
+      "example": "Luckily, I found my wallet in the taxi.",
+      "exampleVi": "May mà tôi tìm thấy ví ở trong taxi.",
+      "synonyms": [
+        "fortunately"
+      ]
+    },
+    {
+      "term": "in fact",
+      "phonetic": "/ɪn ˈfækt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "thực ra, trên thực tế",
+      "meaningEn": "used to add true or more detailed information",
+      "example": "The flat isn't small. In fact, it has three bedrooms.",
+      "exampleVi": "Căn hộ không nhỏ đâu. Thực ra nó có ba phòng ngủ.",
+      "synonyms": [
+        "actually"
+      ]
+    },
+    {
+      "term": "at least",
+      "phonetic": "/ət ˈliːst/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ít nhất, ít ra",
+      "meaningEn": "not less than; used to mention something good in a bad situation",
+      "example": "You should sleep at least seven hours a night.",
+      "exampleVi": "Bạn nên ngủ ít nhất bảy tiếng mỗi đêm.",
+      "synonyms": []
+    }
+  ]
+}

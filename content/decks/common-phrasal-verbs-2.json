@@ -1,0 +1,309 @@
+{
+  "slug": "common-phrasal-verbs-2",
+  "title": "Thông dụng: Cụm động từ thông dụng 2",
+  "description": "Thêm nhiều cụm động từ phổ biến giúp bạn nói chuyện tự nhiên hơn trong đời sống hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Cụm động từ",
+  "emoji": "⛓️",
+  "words": [
+    {
+      "term": "go out",
+      "phonetic": "/ɡəʊ ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "ra ngoài, đi chơi",
+      "meaningEn": "to leave your home to do something for fun",
+      "example": "Do you want to go out for bubble tea tonight?",
+      "exampleVi": "Tối nay đi uống trà sữa không?",
+      "synonyms": []
+    },
+    {
+      "term": "put up with",
+      "phonetic": "/pʊt ˈʌp wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chịu đựng, cam chịu",
+      "meaningEn": "to accept something unpleasant without complaining",
+      "example": "I can't put up with the noise from the construction site.",
+      "exampleVi": "Tôi không chịu nổi tiếng ồn từ công trường.",
+      "synonyms": [
+        "tolerate",
+        "stand"
+      ]
+    },
+    {
+      "term": "take back",
+      "phonetic": "/teɪk ˈbæk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "trả lại (hàng), rút lại (lời nói)",
+      "meaningEn": "to return something to a shop; to say you did not mean something",
+      "example": "I want to take back these shoes because they are too small.",
+      "exampleVi": "Tôi muốn trả lại đôi giày này vì nó chật quá.",
+      "synonyms": [
+        "return"
+      ]
+    },
+    {
+      "term": "carry on",
+      "phonetic": "/kæri ˈɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tiếp tục",
+      "meaningEn": "to continue doing something",
+      "example": "Carry on with your homework, I'll make dinner.",
+      "exampleVi": "Con cứ làm bài tập tiếp đi, mẹ nấu cơm.",
+      "synonyms": [
+        "continue",
+        "keep going"
+      ]
+    },
+    {
+      "term": "figure out",
+      "phonetic": "/fɪɡər ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "hiểu ra, tìm ra cách",
+      "meaningEn": "to understand or solve something after thinking",
+      "example": "I can't figure out how to use this new app.",
+      "exampleVi": "Mình không biết cách dùng ứng dụng mới này.",
+      "synonyms": [
+        "work out",
+        "solve"
+      ]
+    },
+    {
+      "term": "break down",
+      "phonetic": "/breɪk ˈdaʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "hỏng (máy, xe), suy sụp",
+      "meaningEn": "to stop working, especially a machine or vehicle",
+      "example": "My old motorbike often breaks down in the rainy season.",
+      "exampleVi": "Chiếc xe máy cũ của tôi hay bị hỏng vào mùa mưa.",
+      "synonyms": []
+    },
+    {
+      "term": "drop off",
+      "phonetic": "/drɒp ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cho xuống xe, gửi, đưa đến",
+      "meaningEn": "to take someone or something to a place and leave them there",
+      "example": "Can you drop off this parcel at the post office?",
+      "exampleVi": "Bạn gửi giúp mình gói hàng này ở bưu điện được không?",
+      "synonyms": []
+    },
+    {
+      "term": "get in",
+      "phonetic": "/ɡet ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "lên (xe ô tô, taxi), vào",
+      "meaningEn": "to enter a car or taxi",
+      "example": "Get in the car, we're late!",
+      "exampleVi": "Lên xe đi, mình trễ rồi!",
+      "synonyms": []
+    },
+    {
+      "term": "go away",
+      "phonetic": "/ɡəʊ əˈweɪ/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đi khỏi, đi xa, biến mất",
+      "meaningEn": "to leave a place or person; to disappear",
+      "example": "Go away, I need some time to finish my work.",
+      "exampleVi": "Đi chỗ khác đi, mình cần thời gian làm cho xong việc.",
+      "synonyms": [
+        "leave",
+        "disappear"
+      ]
+    },
+    {
+      "term": "go ahead",
+      "phonetic": "/ɡəʊ əˈhed/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cứ làm đi, tiến hành",
+      "meaningEn": "to start or continue doing something; used to give permission",
+      "example": "Go ahead and eat, don't wait for me.",
+      "exampleVi": "Cứ ăn trước đi, đừng đợi mình.",
+      "synonyms": [
+        "proceed"
+      ]
+    },
+    {
+      "term": "hold on",
+      "phonetic": "/həʊld ˈɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chờ một chút, giữ chặt",
+      "meaningEn": "to wait for a short time; to hold something firmly",
+      "example": "Hold on a minute, I'll get my wallet.",
+      "exampleVi": "Chờ mình chút, mình lấy ví đã.",
+      "synonyms": [
+        "wait",
+        "hang on"
+      ]
+    },
+    {
+      "term": "look out",
+      "phonetic": "/lʊk ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "coi chừng, cẩn thận",
+      "meaningEn": "to be careful because of danger",
+      "example": "Look out! A motorbike is coming.",
+      "exampleVi": "Coi chừng! Có xe máy đang tới.",
+      "synonyms": [
+        "watch out"
+      ]
+    },
+    {
+      "term": "get over",
+      "phonetic": "/ɡet ˈəʊvə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "vượt qua, khỏi (bệnh, nỗi buồn)",
+      "meaningEn": "to recover from an illness or a sad experience",
+      "example": "It took me a week to get over the flu.",
+      "exampleVi": "Tôi mất một tuần mới khỏi cúm.",
+      "synonyms": [
+        "recover from"
+      ]
+    },
+    {
+      "term": "put off",
+      "phonetic": "/pʊt ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "hoãn lại",
+      "meaningEn": "to delay doing something until later",
+      "example": "Don't put off your homework until Sunday night.",
+      "exampleVi": "Đừng để bài tập đến tối chủ nhật mới làm.",
+      "synonyms": [
+        "postpone",
+        "delay"
+      ]
+    },
+    {
+      "term": "show up",
+      "phonetic": "/ʃəʊ ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "xuất hiện, có mặt",
+      "meaningEn": "to arrive somewhere, often late or unexpectedly",
+      "example": "Only five people showed up for the meeting.",
+      "exampleVi": "Chỉ có năm người có mặt ở buổi họp.",
+      "synonyms": [
+        "turn up",
+        "arrive"
+      ]
+    },
+    {
+      "term": "turn around",
+      "phonetic": "/tɜːn əˈraʊnd/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "quay lại, xoay người lại",
+      "meaningEn": "to move so that you face the opposite direction",
+      "example": "Turn around and look at the camera, please.",
+      "exampleVi": "Quay lại nhìn vào máy ảnh nhé.",
+      "synonyms": [
+        "turn back"
+      ]
+    },
+    {
+      "term": "check out",
+      "phonetic": "/tʃek ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "trả phòng, xem thử",
+      "meaningEn": "to leave a hotel and pay; to look at something interesting",
+      "example": "We need to check out of the hotel before noon.",
+      "exampleVi": "Chúng ta phải trả phòng khách sạn trước trưa.",
+      "synonyms": [
+        "look at"
+      ]
+    },
+    {
+      "term": "end up",
+      "phonetic": "/end ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "rốt cuộc, cuối cùng lại",
+      "meaningEn": "to finally be in a place or situation you did not plan",
+      "example": "We wanted pizza but ended up eating pho.",
+      "exampleVi": "Định ăn pizza mà cuối cùng lại đi ăn phở.",
+      "synonyms": [
+        "finish up"
+      ]
+    },
+    {
+      "term": "run away",
+      "phonetic": "/rʌn əˈweɪ/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bỏ chạy, chạy trốn",
+      "meaningEn": "to leave a place quickly to escape",
+      "example": "The cat is running away from the neighbour's dog.",
+      "exampleVi": "Con mèo đang chạy trốn con chó nhà hàng xóm.",
+      "synonyms": [
+        "escape",
+        "flee"
+      ]
+    },
+    {
+      "term": "come over",
+      "phonetic": "/kʌm ˈəʊvə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "ghé chơi, sang nhà",
+      "meaningEn": "to visit someone at their home",
+      "example": "Come over to my house for dinner on Saturday.",
+      "exampleVi": "Thứ bảy sang nhà mình ăn tối nhé.",
+      "synonyms": [
+        "drop by",
+        "visit"
+      ]
+    },
+    {
+      "term": "fill up",
+      "phonetic": "/fɪl ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đổ đầy, làm đầy",
+      "meaningEn": "to make something completely full",
+      "example": "I need to fill up my motorbike at the petrol station.",
+      "exampleVi": "Tôi cần đổ đầy xăng cho xe máy ở cây xăng.",
+      "synonyms": []
+    },
+    {
+      "term": "set off",
+      "phonetic": "/set ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "khởi hành, lên đường",
+      "meaningEn": "to start a journey",
+      "example": "We will set off for Sa Pa at five in the morning.",
+      "exampleVi": "Chúng tôi sẽ lên đường đi Sa Pa lúc năm giờ sáng.",
+      "synonyms": [
+        "leave",
+        "depart"
+      ]
+    },
+    {
+      "term": "eat out",
+      "phonetic": "/iːt ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đi ăn ngoài",
+      "meaningEn": "to eat at a restaurant instead of at home",
+      "example": "We usually eat out on Sunday evenings.",
+      "exampleVi": "Tối chủ nhật nhà tôi thường đi ăn ngoài.",
+      "synonyms": [
+        "dine out"
+      ]
+    },
+    {
+      "term": "pay back",
+      "phonetic": "/peɪ ˈbæk/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "trả lại (tiền), trả nợ",
+      "meaningEn": "to return money that you borrowed",
+      "example": "I'll pay back the money next week, I promise.",
+      "exampleVi": "Tuần sau mình trả lại tiền, hứa đấy.",
+      "synonyms": [
+        "repay"
+      ]
+    },
+    {
+      "term": "cheer up",
+      "phonetic": "/tʃɪər ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "vui lên, làm ai vui lên",
+      "meaningEn": "to become happier or make someone happier",
+      "example": "Cheer up! You'll do better next time.",
+      "exampleVi": "Vui lên nào! Lần sau bạn sẽ làm tốt hơn.",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "slug": "common-social-life",
+  "title": "Thông dụng: Bạn bè & các mối quan hệ",
+  "description": "Từ vựng thông dụng để nói về tình bạn, hẹn hò, làm quen và giữ gìn các mối quan hệ hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Quan hệ",
+  "emoji": "🤝",
+  "words": [
+    {
+      "term": "friendship",
+      "phonetic": "/ˈfrendʃɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình bạn",
+      "meaningEn": "the relationship between friends",
+      "example": "Our friendship started on the first day of high school.",
+      "exampleVi": "Tình bạn của chúng tôi bắt đầu từ ngày đầu tiên vào cấp ba.",
+      "synonyms": [
+        "companionship"
+      ]
+    },
+    {
+      "term": "relationship",
+      "phonetic": "/rɪˈleɪʃnʃɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mối quan hệ",
+      "meaningEn": "the way two or more people feel and behave towards each other",
+      "example": "She has a good relationship with her coworkers.",
+      "exampleVi": "Cô ấy có mối quan hệ tốt với đồng nghiệp.",
+      "synonyms": [
+        "connection",
+        "bond"
+      ]
+    },
+    {
+      "term": "close",
+      "phonetic": "/kləʊs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thân, thân thiết",
+      "meaningEn": "knowing someone very well and liking them a lot",
+      "example": "Linh and I have been close since primary school.",
+      "exampleVi": "Linh và tôi thân nhau từ hồi tiểu học.",
+      "synonyms": [
+        "intimate",
+        "dear"
+      ]
+    },
+    {
+      "term": "roommate",
+      "phonetic": "/ˈruːmmeɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn cùng phòng",
+      "meaningEn": "a person who shares a room or flat with you",
+      "example": "My roommate always cooks dinner for both of us.",
+      "exampleVi": "Bạn cùng phòng của tôi luôn nấu bữa tối cho cả hai đứa.",
+      "synonyms": [
+        "flatmate"
+      ]
+    },
+    {
+      "term": "acquaintance",
+      "phonetic": "/əˈkweɪntəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người quen",
+      "meaningEn": "a person you know a little but who is not a close friend",
+      "example": "He isn't really a friend, just an acquaintance from work.",
+      "exampleVi": "Anh ấy không hẳn là bạn, chỉ là người quen ở chỗ làm.",
+      "synonyms": []
+    },
+    {
+      "term": "stranger",
+      "phonetic": "/ˈstreɪndʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người lạ",
+      "meaningEn": "a person you do not know",
+      "example": "Parents tell children not to talk to strangers.",
+      "exampleVi": "Bố mẹ dặn trẻ con không được nói chuyện với người lạ.",
+      "synonyms": []
+    },
+    {
+      "term": "socialise",
+      "phonetic": "/ˈsəʊʃəlaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giao lưu, giao du",
+      "meaningEn": "to spend time with other people in a friendly way",
+      "example": "She doesn't socialise much because she works late.",
+      "exampleVi": "Cô ấy ít giao lưu vì phải làm việc muộn.",
+      "synonyms": [
+        "mix",
+        "mingle"
+      ]
+    },
+    {
+      "term": "get to know",
+      "phonetic": "/ˌɡet tə ˈnəʊ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "làm quen, dần hiểu (ai đó)",
+      "meaningEn": "to learn more about someone as you spend time with them",
+      "example": "It takes time to get to know new people in a big city.",
+      "exampleVi": "Ở thành phố lớn, cần thời gian mới quen thân được người mới.",
+      "synonyms": []
+    },
+    {
+      "term": "hang out",
+      "phonetic": "/ˌhæŋ ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "đi chơi, tụ tập",
+      "meaningEn": "to spend time relaxing with friends",
+      "example": "We often hang out at a milk tea shop after class.",
+      "exampleVi": "Sau giờ học chúng tôi hay tụ tập ở quán trà sữa.",
+      "synonyms": [
+        "spend time"
+      ]
+    },
+    {
+      "term": "meet up",
+      "phonetic": "/ˌmiːt ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "gặp gỡ, gặp mặt",
+      "meaningEn": "to meet someone, usually by arrangement, to spend time together",
+      "example": "Let's meet up for coffee this weekend.",
+      "exampleVi": "Cuối tuần này mình gặp nhau uống cà phê nhé.",
+      "synonyms": [
+        "get together"
+      ]
+    },
+    {
+      "term": "miss",
+      "phonetic": "/mɪs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhớ (ai đó)",
+      "meaningEn": "to feel sad because someone is not with you",
+      "example": "I really miss my friends from my hometown.",
+      "exampleVi": "Tôi rất nhớ những người bạn ở quê.",
+      "synonyms": []
+    },
+    {
+      "term": "best friend",
+      "phonetic": "/ˌbest ˈfrend/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn thân",
+      "meaningEn": "your closest friend",
+      "example": "My best friend and I tell each other everything.",
+      "exampleVi": "Tôi và bạn thân kể cho nhau nghe mọi chuyện.",
+      "synonyms": [
+        "close friend"
+      ]
+    },
+    {
+      "term": "honest",
+      "phonetic": "/ˈɒnɪst/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thật thà, trung thực",
+      "meaningEn": "telling the truth and not cheating",
+      "example": "A good friend is honest with you, even when it hurts.",
+      "exampleVi": "Một người bạn tốt sẽ thẳng thắn với bạn, kể cả khi điều đó khiến bạn buồn.",
+      "synonyms": [
+        "truthful",
+        "sincere"
+      ]
+    },
+    {
+      "term": "loyal",
+      "phonetic": "/ˈlɔɪəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "trung thành, chung thuỷ",
+      "meaningEn": "always supporting your friends or partner",
+      "example": "He has stayed loyal to his friends for many years.",
+      "exampleVi": "Anh ấy luôn một lòng với bạn bè suốt nhiều năm.",
+      "synonyms": [
+        "faithful"
+      ]
+    },
+    {
+      "term": "reliable",
+      "phonetic": "/rɪˈlaɪəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đáng tin cậy",
+      "meaningEn": "able to be trusted to do what you say",
+      "example": "Minh is reliable, so I asked him to look after my cat.",
+      "exampleVi": "Minh rất đáng tin nên tôi nhờ cậu ấy trông mèo giúp.",
+      "synonyms": [
+        "dependable",
+        "trustworthy"
+      ]
+    },
+    {
+      "term": "gossip",
+      "phonetic": "/ˈɡɒsɪp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "buôn chuyện, nói xấu sau lưng",
+      "meaningEn": "to talk about other people's private lives",
+      "example": "They gossip about their neighbours all the time.",
+      "exampleVi": "Họ suốt ngày buôn chuyện về hàng xóm.",
+      "synonyms": []
+    },
+    {
+      "term": "single",
+      "phonetic": "/ˈsɪŋɡl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "độc thân",
+      "meaningEn": "not married or not in a romantic relationship",
+      "example": "My aunt keeps asking why I am still single.",
+      "exampleVi": "Cô tôi cứ hỏi sao tôi vẫn còn độc thân.",
+      "synonyms": [
+        "unmarried"
+      ]
+    },
+    {
+      "term": "fall out",
+      "phonetic": "/ˌfɔːl ˈaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bất hoà, giận nhau",
+      "meaningEn": "to stop being friendly with someone after an argument",
+      "example": "I don't want to fall out with my best friend over money.",
+      "exampleVi": "Tôi không muốn giận nhau với bạn thân chỉ vì chuyện tiền bạc.",
+      "synonyms": [
+        "quarrel"
+      ]
+    },
+    {
+      "term": "make up",
+      "phonetic": "/ˌmeɪk ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "làm lành, làm hoà",
+      "meaningEn": "to become friends again after an argument",
+      "example": "They had a fight yesterday, but they will make up soon.",
+      "exampleVi": "Hôm qua họ cãi nhau nhưng chắc chẳng bao lâu sẽ làm lành thôi.",
+      "synonyms": [
+        "reconcile"
+      ]
+    },
+    {
+      "term": "forgive",
+      "phonetic": "/fəˈɡɪv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tha thứ",
+      "meaningEn": "to stop being angry with someone for something they did",
+      "example": "Please forgive me for forgetting your birthday.",
+      "exampleVi": "Tha lỗi cho mình vì đã quên sinh nhật bạn nhé.",
+      "synonyms": [
+        "excuse",
+        "pardon"
+      ]
+    },
+    {
+      "term": "couple",
+      "phonetic": "/ˈkʌpl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cặp đôi, đôi vợ chồng",
+      "meaningEn": "two people who are in a romantic relationship or married",
+      "example": "A young couple sat holding hands by Hoan Kiem Lake.",
+      "exampleVi": "Một cặp đôi trẻ ngồi nắm tay nhau bên hồ Hoàn Kiếm.",
+      "synonyms": [
+        "pair"
+      ]
+    },
+    {
+      "term": "boyfriend",
+      "phonetic": "/ˈbɔɪfrend/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn trai, người yêu (nam)",
+      "meaningEn": "a man or boy that someone is in a romantic relationship with",
+      "example": "Her boyfriend picks her up from work every day.",
+      "exampleVi": "Ngày nào bạn trai cô ấy cũng đón cô ấy tan làm.",
+      "synonyms": []
+    },
+    {
+      "term": "girlfriend",
+      "phonetic": "/ˈɡɜːlfrend/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn gái, người yêu (nữ)",
+      "meaningEn": "a woman or girl that someone is in a romantic relationship with",
+      "example": "He is saving money to buy his girlfriend a present.",
+      "exampleVi": "Anh ấy đang để dành tiền mua quà cho bạn gái.",
+      "synonyms": []
+    },
+    {
+      "term": "partner",
+      "phonetic": "/ˈpɑːtnə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn đời, người yêu, cộng sự",
+      "meaningEn": "the person you live with or are in a relationship with",
+      "example": "You can bring your partner to the office party.",
+      "exampleVi": "Bạn có thể dẫn người yêu đến bữa tiệc công ty.",
+      "synonyms": [
+        "spouse"
+      ]
+    },
+    {
+      "term": "break up",
+      "phonetic": "/ˌbreɪk ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "chia tay",
+      "meaningEn": "to end a romantic relationship",
+      "example": "They decided to break up after three years together.",
+      "exampleVi": "Họ quyết định chia tay sau ba năm bên nhau.",
+      "synonyms": [
+        "split up"
+      ]
+    }
+  ]
+}

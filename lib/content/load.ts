@@ -39,8 +39,9 @@ export function loadContent(root = join(process.cwd(), "content")): ContentRepor
       for (const i of r.error.issues) report.errors.push(`decks/${file} › ${i.path.join(".")}: ${i.message}`);
       continue;
     }
-    if (r.data.words.length !== 20 && r.data.category !== "CUSTOM") {
-      report.warnings.push(`decks/${file}: có ${r.data.words.length} từ (khuyến nghị 20)`);
+    const n = r.data.words.length;
+    if ((n < 20 || n > 30) && r.data.category !== "CUSTOM") {
+      report.warnings.push(`decks/${file}: có ${n} từ (khuyến nghị 20–30)`);
     }
     report.decks.push(r.data);
   }

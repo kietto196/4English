@@ -1,0 +1,285 @@
+{
+  "slug": "common-collocations",
+  "title": "Thông dụng: Cụm từ cố định hằng ngày",
+  "description": "Những cụm từ cố định người bản xứ dùng mỗi ngày như make a decision, take a photo, have fun, pay attention.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Cụm từ",
+  "emoji": "🗣️",
+  "words": [
+    {
+      "term": "make a decision",
+      "phonetic": "/meɪk ə dɪˈsɪʒn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đưa ra quyết định",
+      "meaningEn": "to decide something",
+      "example": "You need to make a decision before Friday.",
+      "exampleVi": "Bạn cần đưa ra quyết định trước thứ Sáu.",
+      "synonyms": [
+        "decide"
+      ]
+    },
+    {
+      "term": "take a nap",
+      "phonetic": "/teɪk ə ˈnæp/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chợp mắt, ngủ trưa",
+      "meaningEn": "to sleep for a short time during the day",
+      "example": "Many office workers take a nap after lunch.",
+      "exampleVi": "Nhiều nhân viên văn phòng chợp mắt một lát sau bữa trưa.",
+      "synonyms": []
+    },
+    {
+      "term": "have fun",
+      "phonetic": "/hæv ˈfʌn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "vui vẻ, chơi vui",
+      "meaningEn": "to enjoy yourself",
+      "example": "We always have fun at my cousin's birthday party.",
+      "exampleVi": "Chúng tôi luôn chơi rất vui ở tiệc sinh nhật của em họ tôi.",
+      "synonyms": [
+        "enjoy yourself"
+      ]
+    },
+    {
+      "term": "pay attention",
+      "phonetic": "/peɪ əˈtenʃn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chú ý, tập trung",
+      "meaningEn": "to watch, listen or think carefully",
+      "example": "Please pay attention to the teacher.",
+      "exampleVi": "Hãy chú ý nghe cô giáo giảng.",
+      "synonyms": [
+        "concentrate"
+      ]
+    },
+    {
+      "term": "on time",
+      "phonetic": "/ɒn ˈtaɪm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đúng giờ",
+      "meaningEn": "at the planned time",
+      "example": "The buses are rarely on time in the rainy season.",
+      "exampleVi": "Mùa mưa xe buýt hiếm khi chạy đúng giờ.",
+      "synonyms": [
+        "punctual"
+      ]
+    },
+    {
+      "term": "make a mistake",
+      "phonetic": "/meɪk ə mɪˈsteɪk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "mắc lỗi",
+      "meaningEn": "to do something wrong",
+      "example": "It's OK to make a mistake when you speak English.",
+      "exampleVi": "Mắc lỗi khi nói tiếng Anh cũng không sao cả.",
+      "synonyms": []
+    },
+    {
+      "term": "take a break",
+      "phonetic": "/teɪk ə ˈbreɪk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nghỉ giải lao",
+      "meaningEn": "to stop working for a short time",
+      "example": "Let's take a break and have some tea.",
+      "exampleVi": "Mình nghỉ một lát uống chút trà nhé.",
+      "synonyms": [
+        "rest"
+      ]
+    },
+    {
+      "term": "make friends",
+      "phonetic": "/meɪk ˈfrendz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "kết bạn",
+      "meaningEn": "to start a friendship with someone",
+      "example": "It's easy to make friends at university.",
+      "exampleVi": "Ở đại học rất dễ kết bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "do homework",
+      "phonetic": "/duː ˈhəʊmwɜːk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "làm bài tập về nhà",
+      "meaningEn": "to do the school work given by a teacher",
+      "example": "My son does homework right after dinner.",
+      "exampleVi": "Con trai tôi làm bài tập ngay sau bữa tối.",
+      "synonyms": []
+    },
+    {
+      "term": "do exercise",
+      "phonetic": "/duː ˈeksəsaɪz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tập thể dục",
+      "meaningEn": "to move your body to stay healthy",
+      "example": "I do exercise in the park every morning.",
+      "exampleVi": "Sáng nào tôi cũng tập thể dục ở công viên.",
+      "synonyms": [
+        "work out"
+      ]
+    },
+    {
+      "term": "keep in touch",
+      "phonetic": "/kiːp ɪn ˈtʌtʃ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "giữ liên lạc",
+      "meaningEn": "to continue to contact someone",
+      "example": "Let's keep in touch after graduation.",
+      "exampleVi": "Ra trường rồi mình vẫn giữ liên lạc nhé.",
+      "synonyms": [
+        "stay in touch"
+      ]
+    },
+    {
+      "term": "save money",
+      "phonetic": "/seɪv ˈmʌni/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tiết kiệm tiền",
+      "meaningEn": "to keep money instead of spending it",
+      "example": "I cook at home to save money.",
+      "exampleVi": "Tôi nấu ăn ở nhà để tiết kiệm tiền.",
+      "synonyms": []
+    },
+    {
+      "term": "waste time",
+      "phonetic": "/weɪst ˈtaɪm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "lãng phí thời gian",
+      "meaningEn": "to use time badly",
+      "example": "Don't waste time on your phone before exams.",
+      "exampleVi": "Đừng phí thời gian lướt điện thoại trước kỳ thi.",
+      "synonyms": []
+    },
+    {
+      "term": "tell the truth",
+      "phonetic": "/tel ðə ˈtruːθ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "nói thật",
+      "meaningEn": "to say what really happened",
+      "example": "Children should always tell the truth to their parents.",
+      "exampleVi": "Trẻ con nên luôn nói thật với bố mẹ.",
+      "synonyms": [
+        "be honest"
+      ]
+    },
+    {
+      "term": "make noise",
+      "phonetic": "/meɪk ˈnɔɪz/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "làm ồn",
+      "meaningEn": "to make loud sounds",
+      "example": "Please don't make noise after ten at night.",
+      "exampleVi": "Vui lòng không làm ồn sau mười giờ tối.",
+      "synonyms": []
+    },
+    {
+      "term": "take a seat",
+      "phonetic": "/teɪk ə ˈsiːt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ngồi xuống, mời ngồi",
+      "meaningEn": "to sit down",
+      "example": "Please take a seat while you wait for the doctor.",
+      "exampleVi": "Mời anh ngồi trong lúc chờ bác sĩ.",
+      "synonyms": [
+        "sit down"
+      ]
+    },
+    {
+      "term": "go shopping",
+      "phonetic": "/ɡəʊ ˈʃɒpɪŋ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đi mua sắm",
+      "meaningEn": "to go to shops to buy things",
+      "example": "We often go shopping at the night market.",
+      "exampleVi": "Chúng tôi hay đi mua sắm ở chợ đêm.",
+      "synonyms": []
+    },
+    {
+      "term": "have a look",
+      "phonetic": "/hæv ə ˈlʊk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "xem qua, nhìn thử",
+      "meaningEn": "to look at something quickly",
+      "example": "Can I have a look at your new phone?",
+      "exampleVi": "Cho mình xem qua điện thoại mới của bạn được không?",
+      "synonyms": []
+    },
+    {
+      "term": "in time",
+      "phonetic": "/ɪn ˈtaɪm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "kịp lúc",
+      "meaningEn": "early enough",
+      "example": "We arrived in time to catch the last bus.",
+      "exampleVi": "Chúng tôi đến kịp để bắt chuyến xe buýt cuối.",
+      "synonyms": []
+    },
+    {
+      "term": "make money",
+      "phonetic": "/meɪk ˈmʌni/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "kiếm tiền",
+      "meaningEn": "to earn money",
+      "example": "He sells coffee online to make money.",
+      "exampleVi": "Anh ấy bán cà phê online để kiếm tiền.",
+      "synonyms": [
+        "earn money"
+      ]
+    },
+    {
+      "term": "make sure",
+      "phonetic": "/meɪk ˈʃɔː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đảm bảo, chắc chắn",
+      "meaningEn": "to check that something is true or done",
+      "example": "Please make sure you lock the door before you leave.",
+      "exampleVi": "Nhớ kiểm tra khoá cửa trước khi ra ngoài nhé.",
+      "synonyms": [
+        "ensure"
+      ]
+    },
+    {
+      "term": "take care of",
+      "phonetic": "/teɪk ˈkeər əv/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "chăm sóc, lo liệu",
+      "meaningEn": "to look after someone or something",
+      "example": "My sister takes care of our dog when I travel.",
+      "exampleVi": "Chị tôi chăm con chó khi tôi đi xa.",
+      "synonyms": [
+        "look after"
+      ]
+    },
+    {
+      "term": "take a risk",
+      "phonetic": "/teɪk ə ˈrɪsk/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "liều, chấp nhận rủi ro",
+      "meaningEn": "to do something that might fail or be dangerous",
+      "example": "Sometimes you have to take a risk to succeed.",
+      "exampleVi": "Đôi khi bạn phải chấp nhận rủi ro để thành công.",
+      "synonyms": []
+    },
+    {
+      "term": "catch a cold",
+      "phonetic": "/kætʃ ə ˈkəʊld/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "bị cảm lạnh",
+      "meaningEn": "to become ill with a cold",
+      "example": "Wear a jacket or you will catch a cold.",
+      "exampleVi": "Mặc áo khoác vào kẻo bị cảm lạnh đấy.",
+      "synonyms": []
+    },
+    {
+      "term": "keep a promise",
+      "phonetic": "/kiːp ə ˈprɒmɪs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "giữ lời hứa",
+      "meaningEn": "to do what you said you would do",
+      "example": "A good friend always tries to keep a promise.",
+      "exampleVi": "Một người bạn tốt luôn cố gắng giữ lời hứa.",
+      "synonyms": []
+    }
+  ]
+}

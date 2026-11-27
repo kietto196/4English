@@ -1,0 +1,308 @@
+{
+  "slug": "common-thinking-verbs",
+  "title": "Thông dụng: Động từ suy nghĩ & lời nói",
+  "description": "Các động từ diễn tả suy nghĩ, cảm nhận và lời nói thường dùng nhất khi trò chuyện hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Động từ",
+  "emoji": "🤔",
+  "words": [
+    {
+      "term": "think",
+      "phonetic": "/θɪŋk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nghĩ, cho rằng",
+      "meaningEn": "to have an opinion or to use your mind",
+      "example": "I think this café makes the best coffee in town.",
+      "exampleVi": "Mình nghĩ quán này pha cà phê ngon nhất phố.",
+      "synonyms": [
+        "believe",
+        "consider"
+      ]
+    },
+    {
+      "term": "believe",
+      "phonetic": "/bɪˈliːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tin, tin rằng",
+      "meaningEn": "to feel sure that something is true",
+      "example": "I believe you can pass the exam if you study hard.",
+      "exampleVi": "Mình tin bạn sẽ đỗ nếu chăm chỉ ôn tập.",
+      "synonyms": [
+        "trust"
+      ]
+    },
+    {
+      "term": "prefer",
+      "phonetic": "/prɪˈfɜː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thích hơn",
+      "meaningEn": "to like one thing more than another",
+      "example": "I prefer iced tea to hot coffee in summer.",
+      "exampleVi": "Mùa hè mình thích trà đá hơn cà phê nóng.",
+      "synonyms": [
+        "favour"
+      ]
+    },
+    {
+      "term": "deny",
+      "phonetic": "/dɪˈnaɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phủ nhận, chối",
+      "meaningEn": "to say that something is not true",
+      "example": "He denied eating the last piece of cake.",
+      "exampleVi": "Cậu ấy chối là không ăn miếng bánh cuối cùng.",
+      "synonyms": [
+        "refuse"
+      ]
+    },
+    {
+      "term": "promise",
+      "phonetic": "/ˈprɒmɪs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hứa",
+      "meaningEn": "to say that you will certainly do something",
+      "example": "I promise to call you as soon as I get home.",
+      "exampleVi": "Mình hứa sẽ gọi cho bạn ngay khi về đến nhà.",
+      "synonyms": [
+        "swear"
+      ]
+    },
+    {
+      "term": "imagine",
+      "phonetic": "/ɪˈmædʒɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tưởng tượng, hình dung",
+      "meaningEn": "to form a picture of something in your mind",
+      "example": "Imagine living in a small house by the beach.",
+      "exampleVi": "Hãy tưởng tượng được sống trong một căn nhà nhỏ bên biển.",
+      "synonyms": [
+        "picture"
+      ]
+    },
+    {
+      "term": "guess",
+      "phonetic": "/ɡes/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đoán",
+      "meaningEn": "to give an answer without being sure",
+      "example": "Can you guess how old my grandfather is?",
+      "exampleVi": "Bạn đoán được ông mình bao nhiêu tuổi không?",
+      "synonyms": [
+        "suppose"
+      ]
+    },
+    {
+      "term": "wonder",
+      "phonetic": "/ˈwʌndə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tự hỏi, thắc mắc",
+      "meaningEn": "to want to know something and think about it",
+      "example": "I wonder why the shop is closed today.",
+      "exampleVi": "Mình thắc mắc sao hôm nay cửa hàng đóng cửa.",
+      "synonyms": []
+    },
+    {
+      "term": "suppose",
+      "phonetic": "/səˈpəʊz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cho là, nghĩ rằng",
+      "meaningEn": "to think that something is probably true",
+      "example": "I suppose the shops are closed on the first day of Tet.",
+      "exampleVi": "Mình đoán là mùng một Tết các cửa hàng đều đóng cửa.",
+      "synonyms": [
+        "guess",
+        "assume"
+      ]
+    },
+    {
+      "term": "realise",
+      "phonetic": "/ˈrɪəlaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhận ra",
+      "meaningEn": "to suddenly know or notice something",
+      "example": "I realised I left my keys at the office.",
+      "exampleVi": "Tôi chợt nhận ra mình để quên chìa khoá ở văn phòng.",
+      "synonyms": [
+        "notice"
+      ]
+    },
+    {
+      "term": "recognise",
+      "phonetic": "/ˈrekəɡnaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhận ra (người, vật quen)",
+      "meaningEn": "to know someone or something because you have seen it before",
+      "example": "I didn't recognise you with your new haircut!",
+      "exampleVi": "Mình không nhận ra bạn với kiểu tóc mới đấy!",
+      "synonyms": [
+        "identify"
+      ]
+    },
+    {
+      "term": "expect",
+      "phonetic": "/ɪkˈspekt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mong đợi, dự đoán",
+      "meaningEn": "to think something will probably happen",
+      "example": "We expect a lot of traffic during the Tet holiday.",
+      "exampleVi": "Chúng tôi dự đoán sẽ rất đông xe dịp nghỉ Tết.",
+      "synonyms": [
+        "anticipate"
+      ]
+    },
+    {
+      "term": "remind",
+      "phonetic": "/rɪˈmaɪnd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhắc, nhắc nhở",
+      "meaningEn": "to help someone remember something",
+      "example": "Please remind me to buy milk on the way home.",
+      "exampleVi": "Nhắc mình mua sữa trên đường về nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "doubt",
+      "phonetic": "/daʊt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nghi ngờ, không tin chắc",
+      "meaningEn": "to feel unsure that something is true",
+      "example": "I doubt he will arrive on time in this traffic.",
+      "exampleVi": "Mình không chắc anh ấy đến kịp giờ khi kẹt xe thế này.",
+      "synonyms": [
+        "question"
+      ]
+    },
+    {
+      "term": "consider",
+      "phonetic": "/kənˈsɪdə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cân nhắc, xem xét",
+      "meaningEn": "to think carefully about something before deciding",
+      "example": "She is considering a new job in Ho Chi Minh City.",
+      "exampleVi": "Cô ấy đang cân nhắc một công việc mới ở TP. Hồ Chí Minh.",
+      "synonyms": [
+        "think about"
+      ]
+    },
+    {
+      "term": "recommend",
+      "phonetic": "/ˌrekəˈmend/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giới thiệu, gợi ý, khuyên dùng",
+      "meaningEn": "to say that something is good and worth trying",
+      "example": "Can you recommend a good place to eat seafood?",
+      "exampleVi": "Bạn giới thiệu giúp mình chỗ ăn hải sản ngon được không?",
+      "synonyms": [
+        "suggest",
+        "advise"
+      ]
+    },
+    {
+      "term": "mention",
+      "phonetic": "/ˈmenʃn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhắc đến, đề cập",
+      "meaningEn": "to speak or write about something briefly",
+      "example": "She mentioned a good noodle shop near the station.",
+      "exampleVi": "Cô ấy có nhắc đến một quán phở ngon gần ga.",
+      "synonyms": [
+        "refer to"
+      ]
+    },
+    {
+      "term": "pretend",
+      "phonetic": "/prɪˈtend/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giả vờ",
+      "meaningEn": "to act as if something is true when it is not",
+      "example": "My son pretended to be asleep when I came in.",
+      "exampleVi": "Con trai tôi giả vờ ngủ khi tôi bước vào.",
+      "synonyms": [
+        "fake"
+      ]
+    },
+    {
+      "term": "complain",
+      "phonetic": "/kəmˈpleɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phàn nàn, than phiền",
+      "meaningEn": "to say that you are unhappy about something",
+      "example": "My neighbours complain about the noise from the karaoke bar.",
+      "exampleVi": "Hàng xóm tôi hay phàn nàn về tiếng ồn từ quán karaoke.",
+      "synonyms": [
+        "grumble"
+      ]
+    },
+    {
+      "term": "insist",
+      "phonetic": "/ɪnˈsɪst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khăng khăng, nhất quyết",
+      "meaningEn": "to say firmly that something must happen or is true",
+      "example": "My grandmother always insists on paying for dinner.",
+      "exampleVi": "Bà tôi lúc nào cũng nhất quyết trả tiền bữa tối.",
+      "synonyms": []
+    },
+    {
+      "term": "admit",
+      "phonetic": "/ədˈmɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thừa nhận",
+      "meaningEn": "to agree that something bad is true, often unwillingly",
+      "example": "He admitted that he broke the window.",
+      "exampleVi": "Cậu ấy đã thừa nhận mình làm vỡ cửa kính.",
+      "synonyms": [
+        "confess"
+      ]
+    },
+    {
+      "term": "warn",
+      "phonetic": "/wɔːn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cảnh báo, nhắc nhở",
+      "meaningEn": "to tell someone about a possible danger",
+      "example": "My mother warned me about the slippery road.",
+      "exampleVi": "Mẹ đã nhắc tôi cẩn thận đường trơn.",
+      "synonyms": [
+        "alert"
+      ]
+    },
+    {
+      "term": "advise",
+      "phonetic": "/ədˈvaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "khuyên",
+      "meaningEn": "to tell someone what you think they should do",
+      "example": "The doctor advised me to drink more water.",
+      "exampleVi": "Bác sĩ khuyên tôi uống nhiều nước hơn.",
+      "synonyms": [
+        "recommend"
+      ]
+    },
+    {
+      "term": "convince",
+      "phonetic": "/kənˈvɪns/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thuyết phục, làm cho tin",
+      "meaningEn": "to make someone believe or agree with something",
+      "example": "I convinced my mum to let me stay out late tonight.",
+      "exampleVi": "Tôi đã thuyết phục được mẹ cho tối nay về muộn.",
+      "synonyms": [
+        "persuade"
+      ]
+    },
+    {
+      "term": "shout",
+      "phonetic": "/ʃaʊt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hét, la lớn",
+      "meaningEn": "to say something very loudly",
+      "example": "Please don't shout, the baby is sleeping.",
+      "exampleVi": "Đừng la to nhé, em bé đang ngủ.",
+      "synonyms": [
+        "yell"
+      ]
+    }
+  ]
+}

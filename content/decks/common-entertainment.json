@@ -1,0 +1,261 @@
+{
+  "slug": "common-entertainment",
+  "title": "Thông dụng: Phim, nhạc & sách",
+  "description": "Từ vựng thông dụng về phim ảnh, âm nhạc, sách và các chương trình giải trí bạn gặp hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Giải trí",
+  "emoji": "🎬",
+  "words": [
+    {
+      "term": "movie",
+      "phonetic": "/ˈmuːvi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bộ phim",
+      "meaningEn": "a story shown as moving pictures",
+      "example": "Let's watch a movie at home tonight.",
+      "exampleVi": "Tối nay mình xem phim ở nhà nhé.",
+      "synonyms": ["film"]
+    },
+    {
+      "term": "cinema",
+      "phonetic": "/ˈsɪnəmə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "rạp chiếu phim",
+      "meaningEn": "a building where people go to watch films",
+      "example": "The cinema is very crowded on Saturday nights.",
+      "exampleVi": "Rạp chiếu phim rất đông vào tối thứ Bảy.",
+      "synonyms": ["movie theater"]
+    },
+    {
+      "term": "watch",
+      "phonetic": "/wɒtʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xem, theo dõi",
+      "meaningEn": "to look at something for a period of time",
+      "example": "My parents watch the news every evening at seven.",
+      "exampleVi": "Bố mẹ tôi xem thời sự lúc bảy giờ mỗi tối.",
+      "synonyms": ["view"]
+    },
+    {
+      "term": "listen to",
+      "phonetic": "/ˈlɪsn tə/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nghe",
+      "meaningEn": "to pay attention to a sound or music",
+      "example": "I always listen to music on the bus.",
+      "exampleVi": "Tôi luôn nghe nhạc trên xe buýt.",
+      "synonyms": ["hear"]
+    },
+    {
+      "term": "music",
+      "phonetic": "/ˈmjuːzɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "âm nhạc",
+      "meaningEn": "sounds arranged in a pleasant way, often with singing",
+      "example": "What kind of music do you like?",
+      "exampleVi": "Bạn thích thể loại nhạc nào?",
+      "synonyms": []
+    },
+    {
+      "term": "song",
+      "phonetic": "/sɒŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài hát",
+      "meaningEn": "a short piece of music with words that you sing",
+      "example": "This song is playing everywhere at the moment.",
+      "exampleVi": "Dạo này bài hát này được mở ở khắp nơi.",
+      "synonyms": ["tune"]
+    },
+    {
+      "term": "singer",
+      "phonetic": "/ˈsɪŋə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ca sĩ",
+      "meaningEn": "a person who sings, especially as a job",
+      "example": "She wants to become a famous singer one day.",
+      "exampleVi": "Cô ấy muốn một ngày nào đó trở thành ca sĩ nổi tiếng.",
+      "synonyms": ["vocalist"]
+    },
+    {
+      "term": "band",
+      "phonetic": "/bænd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ban nhạc",
+      "meaningEn": "a group of people who play music together",
+      "example": "My cousin plays the drums in a rock band.",
+      "exampleVi": "Anh họ tôi chơi trống trong một ban nhạc rock.",
+      "synonyms": ["group"]
+    },
+    {
+      "term": "concert",
+      "phonetic": "/ˈkɒnsət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi hoà nhạc, đêm nhạc",
+      "meaningEn": "a live music performance",
+      "example": "We are going to a concert in Ho Chi Minh City next month.",
+      "exampleVi": "Tháng sau chúng tôi sẽ đi xem một đêm nhạc ở TP. Hồ Chí Minh.",
+      "synonyms": ["show", "gig"]
+    },
+    {
+      "term": "album",
+      "phonetic": "/ˈælbəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "album nhạc",
+      "meaningEn": "a collection of songs released together",
+      "example": "Her new album has twelve songs.",
+      "exampleVi": "Album mới của cô ấy có mười hai bài hát.",
+      "synonyms": ["record"]
+    },
+    {
+      "term": "lyrics",
+      "phonetic": "/ˈlɪrɪks/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời bài hát",
+      "meaningEn": "the words of a song",
+      "example": "I don't understand all the lyrics, but I love the melody.",
+      "exampleVi": "Tôi không hiểu hết lời bài hát nhưng rất thích giai điệu.",
+      "synonyms": ["words"]
+    },
+    {
+      "term": "fan",
+      "phonetic": "/fæn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người hâm mộ, fan",
+      "meaningEn": "a person who likes a singer, team or show very much",
+      "example": "Thousands of fans waited outside the stadium.",
+      "exampleVi": "Hàng nghìn người hâm mộ đã chờ bên ngoài sân vận động.",
+      "synonyms": ["supporter"]
+    },
+    {
+      "term": "actor",
+      "phonetic": "/ˈæktə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "diễn viên",
+      "meaningEn": "a person who performs in films, plays or TV shows",
+      "example": "He is my favourite actor in Vietnamese films.",
+      "exampleVi": "Anh ấy là diễn viên phim Việt mà tôi yêu thích nhất.",
+      "synonyms": ["performer"]
+    },
+    {
+      "term": "comedy",
+      "phonetic": "/ˈkɒmədi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phim hài, hài kịch",
+      "meaningEn": "a funny film, play or show",
+      "example": "We watched a comedy and laughed all evening.",
+      "exampleVi": "Chúng tôi xem một bộ phim hài và cười suốt buổi tối.",
+      "synonyms": []
+    },
+    {
+      "term": "horror",
+      "phonetic": "/ˈhɒrə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thể loại kinh dị",
+      "meaningEn": "a type of film or story that is meant to scare you",
+      "example": "My brother loves horror, but I am too scared to watch.",
+      "exampleVi": "Anh tôi mê phim kinh dị, còn tôi thì sợ không dám xem.",
+      "synonyms": []
+    },
+    {
+      "term": "cartoon",
+      "phonetic": "/kɑːˈtuːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phim hoạt hình",
+      "meaningEn": "a film made from drawings, often for children",
+      "example": "My son watches cartoons every morning before school.",
+      "exampleVi": "Con trai tôi xem hoạt hình mỗi sáng trước khi đi học.",
+      "synonyms": ["animation"]
+    },
+    {
+      "term": "series",
+      "phonetic": "/ˈsɪəriːz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phim bộ, loạt chương trình",
+      "meaningEn": "a set of TV shows about the same story or people",
+      "example": "I stayed up late to finish the whole series.",
+      "exampleVi": "Tôi thức khuya để xem hết cả bộ phim.",
+      "synonyms": ["show"]
+    },
+    {
+      "term": "episode",
+      "phonetic": "/ˈepɪsəʊd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tập (phim)",
+      "meaningEn": "one part of a TV series",
+      "example": "A new episode comes out every Friday night.",
+      "exampleVi": "Tối thứ Sáu nào cũng có tập mới.",
+      "synonyms": ["part"]
+    },
+    {
+      "term": "channel",
+      "phonetic": "/ˈtʃænl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kênh (truyền hình, YouTube)",
+      "meaningEn": "a TV station or an account that shares videos online",
+      "example": "He has a cooking channel on YouTube.",
+      "exampleVi": "Anh ấy có một kênh nấu ăn trên YouTube.",
+      "synonyms": ["station"]
+    },
+    {
+      "term": "programme",
+      "phonetic": "/ˈprəʊɡræm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chương trình (truyền hình, radio)",
+      "meaningEn": "a show on TV or radio",
+      "example": "This TV programme teaches children about animals.",
+      "exampleVi": "Chương trình truyền hình này dạy trẻ em về các loài động vật.",
+      "synonyms": ["show"]
+    },
+    {
+      "term": "stream",
+      "phonetic": "/striːm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xem/nghe trực tuyến, phát trực tiếp",
+      "meaningEn": "to watch or listen to something online without downloading it",
+      "example": "Most young people stream films on their phones now.",
+      "exampleVi": "Bây giờ phần lớn giới trẻ xem phim trực tuyến trên điện thoại.",
+      "synonyms": []
+    },
+    {
+      "term": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vé",
+      "meaningEn": "a piece of paper or code that lets you enter an event",
+      "example": "I booked two movie tickets online for tonight.",
+      "exampleVi": "Tôi đã đặt hai vé xem phim trên mạng cho tối nay.",
+      "synonyms": ["pass"]
+    },
+    {
+      "term": "novel",
+      "phonetic": "/ˈnɒvl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiểu thuyết",
+      "meaningEn": "a long written story about imaginary people and events",
+      "example": "She is reading a Japanese novel in Vietnamese.",
+      "exampleVi": "Cô ấy đang đọc một cuốn tiểu thuyết Nhật Bản dịch tiếng Việt.",
+      "synonyms": ["book", "fiction"]
+    },
+    {
+      "term": "author",
+      "phonetic": "/ˈɔːθə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tác giả",
+      "meaningEn": "a person who writes books",
+      "example": "Nguyen Nhat Anh is a popular author for young readers.",
+      "exampleVi": "Nguyễn Nhật Ánh là tác giả được độc giả trẻ yêu thích.",
+      "synonyms": ["writer"]
+    },
+    {
+      "term": "story",
+      "phonetic": "/ˈstɔːri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "câu chuyện, truyện",
+      "meaningEn": "a description of real or imaginary events",
+      "example": "My grandmother told us a funny story about her childhood.",
+      "exampleVi": "Bà kể cho chúng tôi nghe một câu chuyện vui thời thơ ấu của bà.",
+      "synonyms": ["tale"]
+    }
+  ]
+}

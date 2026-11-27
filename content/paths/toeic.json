@@ -6,7 +6,7 @@
   "levelFrom": "450",
   "levelTo": "900+",
   "emoji": "💼",
-  "order": 1,
+  "order": 2,
   "stages": [
     { "title": "Nền tảng công sở", "targetLevel": "TOEIC 450", "decks": ["toeic-office", "toeic-travel"] },
     { "title": "Giao tiếp doanh nghiệp", "targetLevel": "TOEIC 600", "decks": ["toeic-hr", "toeic-marketing"] },

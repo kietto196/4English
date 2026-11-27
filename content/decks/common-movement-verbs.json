@@ -1,0 +1,312 @@
+{
+  "slug": "common-movement-verbs",
+  "title": "Thông dụng: Động từ chuyển động",
+  "description": "Các động từ chỉ chuyển động và hành động cơ thể thường gặp nhất trong sinh hoạt hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Động từ",
+  "emoji": "🚶",
+  "words": [
+    {
+      "term": "walk",
+      "phonetic": "/wɔːk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đi bộ",
+      "meaningEn": "to move along on foot",
+      "example": "I walk to school with my friends every morning.",
+      "exampleVi": "Sáng nào tôi cũng đi bộ đến trường cùng các bạn.",
+      "synonyms": [
+        "stroll"
+      ]
+    },
+    {
+      "term": "run",
+      "phonetic": "/rʌn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chạy",
+      "meaningEn": "to move very fast on your legs",
+      "example": "My dad is running around the lake near our house.",
+      "exampleVi": "Bố tôi đang chạy bộ quanh hồ gần nhà.",
+      "synonyms": [
+        "jog",
+        "sprint"
+      ]
+    },
+    {
+      "term": "jump",
+      "phonetic": "/dʒʌmp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhảy, bật lên",
+      "meaningEn": "to push yourself up into the air with your legs",
+      "example": "The children jumped into the pool and laughed loudly.",
+      "exampleVi": "Bọn trẻ nhảy xuống hồ bơi và cười rất to.",
+      "synonyms": [
+        "leap",
+        "hop"
+      ]
+    },
+    {
+      "term": "climb",
+      "phonetic": "/klaɪm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "leo, trèo",
+      "meaningEn": "to go up something using your hands and feet",
+      "example": "We will climb Fansipan mountain next summer.",
+      "exampleVi": "Mùa hè tới chúng tôi sẽ leo núi Fansipan.",
+      "synonyms": [
+        "go up"
+      ]
+    },
+    {
+      "term": "push",
+      "phonetic": "/pʊʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đẩy",
+      "meaningEn": "to move something away from you using force",
+      "example": "Please push the door slowly because it is heavy.",
+      "exampleVi": "Hãy đẩy cửa từ từ vì nó nặng lắm.",
+      "synonyms": [
+        "press",
+        "shove"
+      ]
+    },
+    {
+      "term": "pull",
+      "phonetic": "/pʊl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kéo",
+      "meaningEn": "to move something towards you using force",
+      "example": "She pulled her suitcase through the busy airport.",
+      "exampleVi": "Cô ấy kéo vali đi qua sân bay đông đúc.",
+      "synonyms": [
+        "drag",
+        "tug"
+      ]
+    },
+    {
+      "term": "lift",
+      "phonetic": "/lɪft/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nâng lên, nhấc lên",
+      "meaningEn": "to move something up to a higher position",
+      "example": "Can you help me lift this box onto the table?",
+      "exampleVi": "Bạn giúp mình nhấc cái thùng này lên bàn được không?",
+      "synonyms": [
+        "raise",
+        "pick up"
+      ]
+    },
+    {
+      "term": "drop",
+      "phonetic": "/drɒp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm rơi, đánh rơi",
+      "meaningEn": "to let something fall by accident or on purpose",
+      "example": "Be careful not to drop your phone in the water.",
+      "exampleVi": "Cẩn thận đừng làm rơi điện thoại xuống nước nhé.",
+      "synonyms": [
+        "let fall"
+      ]
+    },
+    {
+      "term": "throw",
+      "phonetic": "/θrəʊ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ném, quăng",
+      "meaningEn": "to send something through the air with your hand",
+      "example": "The boy is throwing a ball to his dog in the park.",
+      "exampleVi": "Cậu bé đang ném bóng cho con chó trong công viên.",
+      "synonyms": [
+        "toss"
+      ]
+    },
+    {
+      "term": "catch",
+      "phonetic": "/kætʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bắt, chụp lấy, bắt kịp (xe)",
+      "meaningEn": "to take hold of something moving through the air",
+      "example": "I need to catch the bus at seven o'clock.",
+      "exampleVi": "Tôi cần bắt kịp chuyến xe buýt lúc bảy giờ.",
+      "synonyms": [
+        "grab"
+      ]
+    },
+    {
+      "term": "fall",
+      "phonetic": "/fɔːl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ngã, rơi xuống",
+      "meaningEn": "to drop down towards the ground",
+      "example": "Hold the railing so you don't fall on the wet stairs.",
+      "exampleVi": "Vịn tay vịn kẻo ngã trên cầu thang ướt nhé.",
+      "synonyms": [
+        "trip"
+      ]
+    },
+    {
+      "term": "slip",
+      "phonetic": "/slɪp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trượt chân, trượt ngã",
+      "meaningEn": "to slide by accident and almost fall",
+      "example": "Be careful, you might slip on the wet floor.",
+      "exampleVi": "Cẩn thận kẻo trượt chân trên sàn ướt nhé.",
+      "synonyms": [
+        "slide",
+        "trip"
+      ]
+    },
+    {
+      "term": "roll",
+      "phonetic": "/rəʊl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "lăn",
+      "meaningEn": "to move by turning over and over",
+      "example": "The ball rolled under the car and we couldn't reach it.",
+      "exampleVi": "Quả bóng lăn xuống gầm xe và chúng tôi không với tới được.",
+      "synonyms": []
+    },
+    {
+      "term": "fly",
+      "phonetic": "/flaɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bay, đi máy bay",
+      "meaningEn": "to move through the air, or to travel by plane",
+      "example": "We will fly from Hanoi to Da Nang on Friday.",
+      "exampleVi": "Thứ sáu chúng tôi sẽ bay từ Hà Nội vào Đà Nẵng.",
+      "synonyms": []
+    },
+    {
+      "term": "bend",
+      "phonetic": "/bend/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cúi, uốn cong",
+      "meaningEn": "to move your body so it is not straight",
+      "example": "Bend your knees when you pick up heavy things.",
+      "exampleVi": "Hãy khuỵu gối khi nhấc đồ nặng lên.",
+      "synonyms": [
+        "bow",
+        "lean"
+      ]
+    },
+    {
+      "term": "cross",
+      "phonetic": "/krɒs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "băng qua, đi qua (đường, sông)",
+      "meaningEn": "to go from one side of something to the other",
+      "example": "Look left and right before you cross the street.",
+      "exampleVi": "Nhìn trái nhìn phải trước khi qua đường nhé.",
+      "synonyms": [
+        "go across"
+      ]
+    },
+    {
+      "term": "step",
+      "phonetic": "/step/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bước, giẫm",
+      "meaningEn": "to lift your foot and put it down in a new place",
+      "example": "Please step back from the edge of the platform.",
+      "exampleVi": "Vui lòng lùi lại khỏi mép sân ga.",
+      "synonyms": [
+        "walk",
+        "tread"
+      ]
+    },
+    {
+      "term": "enter",
+      "phonetic": "/ˈentə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đi vào, bước vào",
+      "meaningEn": "to come or go into a place",
+      "example": "Please take off your shoes before you enter the house.",
+      "exampleVi": "Vui lòng cởi giày trước khi vào nhà.",
+      "synonyms": [
+        "go in",
+        "come in"
+      ]
+    },
+    {
+      "term": "leave",
+      "phonetic": "/liːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "rời đi, rời khỏi",
+      "meaningEn": "to go away from a place",
+      "example": "The train leaves the station at six thirty.",
+      "exampleVi": "Tàu rời ga lúc sáu giờ ba mươi.",
+      "synonyms": [
+        "depart",
+        "go away"
+      ]
+    },
+    {
+      "term": "return",
+      "phonetic": "/rɪˈtɜːn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trở về, quay lại, trả lại",
+      "meaningEn": "to come or go back to a place",
+      "example": "My parents returned home from the countryside last night.",
+      "exampleVi": "Bố mẹ tôi từ quê trở về nhà tối qua.",
+      "synonyms": [
+        "come back",
+        "go back"
+      ]
+    },
+    {
+      "term": "hurry",
+      "phonetic": "/ˈhʌri/",
+      "partOfSpeech": "verb",
+      "meaningVi": "vội vàng, đi nhanh",
+      "meaningEn": "to move or do things quickly because you have little time",
+      "example": "We hurried to the station because the train was leaving.",
+      "exampleVi": "Chúng tôi vội vã ra ga vì tàu sắp chạy.",
+      "synonyms": [
+        "rush"
+      ]
+    },
+    {
+      "term": "move",
+      "phonetic": "/muːv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "di chuyển, chuyển (nhà), dời",
+      "meaningEn": "to change position or go to a different place",
+      "example": "Can you move your bike so I can park here?",
+      "exampleVi": "Bạn dời xe đạp ra để mình đỗ xe ở đây được không?",
+      "synonyms": [
+        "shift"
+      ]
+    },
+    {
+      "term": "kick",
+      "phonetic": "/kɪk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đá",
+      "meaningEn": "to hit something with your foot",
+      "example": "He kicked the ball hard and scored a goal.",
+      "exampleVi": "Anh ấy sút bóng thật mạnh và ghi bàn.",
+      "synonyms": []
+    },
+    {
+      "term": "stand",
+      "phonetic": "/stænd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đứng",
+      "meaningEn": "to be on your feet in an upright position",
+      "example": "Many people are standing at the bus stop in the rain.",
+      "exampleVi": "Nhiều người đang đứng ở trạm xe buýt dưới mưa.",
+      "synonyms": []
+    },
+    {
+      "term": "sit",
+      "phonetic": "/sɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ngồi",
+      "meaningEn": "to rest your body on a chair or the ground",
+      "example": "Let's sit near the window so we can see the street.",
+      "exampleVi": "Mình ngồi gần cửa sổ để ngắm phố đi.",
+      "synonyms": []
+    }
+  ]
+}

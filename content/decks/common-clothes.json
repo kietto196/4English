@@ -1,0 +1,277 @@
+{
+  "slug": "common-clothes",
+  "title": "Thông dụng: Quần áo & phụ kiện",
+  "description": "Tên các loại quần áo, giày dép, phụ kiện và cách nói khi mặc hoặc cởi đồ hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Quần áo",
+  "emoji": "👕",
+  "words": [
+    {
+      "term": "shirt",
+      "phonetic": "/ʃɜːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "áo sơ mi",
+      "meaningEn": "a piece of clothing with a collar and buttons down the front",
+      "example": "He wears a white shirt to the office every day.",
+      "exampleVi": "Ngày nào anh ấy cũng mặc áo sơ mi trắng đi làm.",
+      "synonyms": []
+    },
+    {
+      "term": "T-shirt",
+      "phonetic": "/ˈtiː ʃɜːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "áo phông, áo thun",
+      "meaningEn": "a simple cotton top with short sleeves and no collar",
+      "example": "I usually wear a T-shirt and shorts at home.",
+      "exampleVi": "Ở nhà tôi thường mặc áo phông và quần đùi.",
+      "synonyms": [
+        "tee"
+      ]
+    },
+    {
+      "term": "trousers",
+      "phonetic": "/ˈtraʊzəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quần dài",
+      "meaningEn": "a piece of clothing that covers each leg separately",
+      "example": "These black trousers are too long for me.",
+      "exampleVi": "Chiếc quần dài màu đen này quá dài so với tôi.",
+      "synonyms": [
+        "pants"
+      ]
+    },
+    {
+      "term": "jeans",
+      "phonetic": "/dʒiːnz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quần bò, quần jean",
+      "meaningEn": "trousers made of strong blue cotton",
+      "example": "Most students wear jeans on the weekend.",
+      "exampleVi": "Hầu hết sinh viên mặc quần bò vào cuối tuần.",
+      "synonyms": []
+    },
+    {
+      "term": "skirt",
+      "phonetic": "/skɜːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chân váy",
+      "meaningEn": "a piece of clothing for women that hangs from the waist",
+      "example": "The school uniform for girls is a blue skirt.",
+      "exampleVi": "Đồng phục của nữ sinh là chân váy màu xanh.",
+      "synonyms": []
+    },
+    {
+      "term": "dress",
+      "phonetic": "/dres/",
+      "partOfSpeech": "noun",
+      "meaningVi": "váy liền, đầm",
+      "meaningEn": "a piece of clothing for women that covers the body and legs",
+      "example": "She is wearing a red dress to the wedding.",
+      "exampleVi": "Cô ấy mặc một chiếc váy đỏ đi đám cưới.",
+      "synonyms": []
+    },
+    {
+      "term": "jacket",
+      "phonetic": "/ˈdʒækɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "áo khoác (ngắn)",
+      "meaningEn": "a short coat",
+      "example": "Bring a jacket because it gets cold in the evening.",
+      "exampleVi": "Mang theo áo khoác vì buổi tối trời trở lạnh.",
+      "synonyms": []
+    },
+    {
+      "term": "coat",
+      "phonetic": "/kəʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "áo khoác dài, áo choàng",
+      "meaningEn": "a long warm piece of clothing worn over other clothes",
+      "example": "In Hanoi, you need a warm coat in January.",
+      "exampleVi": "Ở Hà Nội, tháng Một bạn cần một chiếc áo khoác ấm.",
+      "synonyms": []
+    },
+    {
+      "term": "sweater",
+      "phonetic": "/ˈswetə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "áo len",
+      "meaningEn": "a warm knitted top with long sleeves",
+      "example": "My mum knitted this sweater for me.",
+      "exampleVi": "Mẹ tôi đã đan chiếc áo len này cho tôi.",
+      "synonyms": [
+        "jumper",
+        "pullover"
+      ]
+    },
+    {
+      "term": "shorts",
+      "phonetic": "/ʃɔːts/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quần đùi, quần soóc",
+      "meaningEn": "short trousers that end above the knees",
+      "example": "It's so hot today, so I'm wearing shorts.",
+      "exampleVi": "Hôm nay nóng quá nên tôi mặc quần đùi.",
+      "synonyms": []
+    },
+    {
+      "term": "sock",
+      "phonetic": "/sɒk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tất, vớ",
+      "meaningEn": "a soft piece of clothing you wear on your foot inside a shoe",
+      "example": "I can only find one sock from this pair.",
+      "exampleVi": "Tôi chỉ tìm thấy một chiếc tất của đôi này.",
+      "synonyms": []
+    },
+    {
+      "term": "shoe",
+      "phonetic": "/ʃuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giày",
+      "meaningEn": "a strong covering for the foot",
+      "example": "Please take off your shoes before entering the house.",
+      "exampleVi": "Vui lòng cởi giày trước khi vào nhà.",
+      "synonyms": []
+    },
+    {
+      "term": "sandal",
+      "phonetic": "/ˈsændl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dép xăng-đan, dép quai hậu",
+      "meaningEn": "an open shoe held on the foot by straps",
+      "example": "Sandals are comfortable in the summer.",
+      "exampleVi": "Đi dép xăng-đan vào mùa hè rất thoải mái.",
+      "synonyms": []
+    },
+    {
+      "term": "hat",
+      "phonetic": "/hæt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mũ, nón",
+      "meaningEn": "something you wear on your head",
+      "example": "Farmers wear a conical hat to keep off the sun.",
+      "exampleVi": "Người nông dân đội nón lá để che nắng.",
+      "synonyms": []
+    },
+    {
+      "term": "scarf",
+      "phonetic": "/skɑːf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khăn quàng cổ",
+      "meaningEn": "a long piece of cloth worn around the neck",
+      "example": "She wraps a scarf around her neck when riding in winter.",
+      "exampleVi": "Cô ấy quàng khăn khi đi xe vào mùa đông.",
+      "synonyms": []
+    },
+    {
+      "term": "belt",
+      "phonetic": "/belt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thắt lưng, dây lưng",
+      "meaningEn": "a strip of leather or cloth worn around the waist",
+      "example": "These jeans are loose, so I need a belt.",
+      "exampleVi": "Chiếc quần bò này rộng nên tôi cần thắt lưng.",
+      "synonyms": []
+    },
+    {
+      "term": "tie",
+      "phonetic": "/taɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cà vạt",
+      "meaningEn": "a long narrow piece of cloth worn around the neck with a shirt",
+      "example": "My father wears a tie to important meetings.",
+      "exampleVi": "Bố tôi đeo cà vạt khi đi họp quan trọng.",
+      "synonyms": [
+        "necktie"
+      ]
+    },
+    {
+      "term": "boots",
+      "phonetic": "/buːts/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ủng, bốt",
+      "meaningEn": "strong shoes that cover the foot and part of the leg",
+      "example": "Wear rubber boots when the street is flooded.",
+      "exampleVi": "Hãy đi ủng cao su khi đường bị ngập.",
+      "synonyms": []
+    },
+    {
+      "term": "pocket",
+      "phonetic": "/ˈpɒkɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "túi (quần, áo)",
+      "meaningEn": "a small bag sewn into clothes to keep things in",
+      "example": "I always keep my phone in my front pocket.",
+      "exampleVi": "Tôi luôn để điện thoại ở túi trước.",
+      "synonyms": []
+    },
+    {
+      "term": "cap",
+      "phonetic": "/kæp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mũ lưỡi trai",
+      "meaningEn": "a soft hat with a hard curved part at the front",
+      "example": "He always wears a cap when he plays football.",
+      "exampleVi": "Anh ấy luôn đội mũ lưỡi trai khi đá bóng.",
+      "synonyms": []
+    },
+    {
+      "term": "wear",
+      "phonetic": "/weə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mặc, đội, đeo",
+      "meaningEn": "to have clothes, shoes or glasses on your body",
+      "example": "You should wear a mask on dusty days.",
+      "exampleVi": "Bạn nên đeo khẩu trang vào những ngày nhiều bụi.",
+      "synonyms": []
+    },
+    {
+      "term": "slippers",
+      "phonetic": "/ˈslɪpəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dép đi trong nhà",
+      "meaningEn": "soft, light shoes you wear indoors",
+      "example": "Guests can wear these slippers inside the house.",
+      "exampleVi": "Khách có thể đi đôi dép này trong nhà.",
+      "synonyms": []
+    },
+    {
+      "term": "clothes",
+      "phonetic": "/kləʊðz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quần áo",
+      "meaningEn": "the things people wear to cover their body",
+      "example": "I need to buy some new clothes for Tet.",
+      "exampleVi": "Tôi cần mua vài bộ quần áo mới để đón Tết.",
+      "synonyms": [
+        "clothing",
+        "outfit"
+      ]
+    },
+    {
+      "term": "take off",
+      "phonetic": "/ˌteɪk ˈɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cởi ra, tháo ra",
+      "meaningEn": "to remove a piece of clothing",
+      "example": "Take off your wet socks and dry your feet.",
+      "exampleVi": "Cởi đôi tất ướt ra và lau khô chân đi.",
+      "synonyms": [
+        "remove"
+      ]
+    },
+    {
+      "term": "pyjamas",
+      "phonetic": "/pəˈdʒɑːməz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồ ngủ, bộ pijama",
+      "meaningEn": "loose clothes that you wear in bed",
+      "example": "The kids are already in their pyjamas and ready for bed.",
+      "exampleVi": "Bọn trẻ đã mặc đồ ngủ và sẵn sàng đi ngủ.",
+      "synonyms": [
+        "nightclothes"
+      ]
+    }
+  ]
+}

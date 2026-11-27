@@ -1,0 +1,271 @@
+{
+  "slug": "common-animals",
+  "title": "Thông dụng: Động vật",
+  "description": "Tên các con vật quen thuộc nhất: thú cưng, vật nuôi trong nhà, động vật hoang dã và côn trùng.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Động vật",
+  "emoji": "🐶",
+  "words": [
+    {
+      "term": "animal",
+      "phonetic": "/ˈænɪml/",
+      "partOfSpeech": "noun",
+      "meaningVi": "động vật, con vật",
+      "meaningEn": "a living thing that can move, such as a dog or a bird",
+      "example": "My daughter loves books about animals.",
+      "exampleVi": "Con gái tôi rất thích sách về các con vật.",
+      "synonyms": [
+        "creature"
+      ]
+    },
+    {
+      "term": "pet",
+      "phonetic": "/pet/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thú cưng, vật nuôi",
+      "meaningEn": "an animal that you keep at home",
+      "example": "Do you have any pets at home?",
+      "exampleVi": "Ở nhà bạn có nuôi thú cưng không?",
+      "synonyms": []
+    },
+    {
+      "term": "dog",
+      "phonetic": "/dɒɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con chó",
+      "meaningEn": "a common pet animal that barks",
+      "example": "Our dog barks every time someone rings the bell.",
+      "exampleVi": "Lần nào có người bấm chuông, con chó nhà tôi cũng sủa.",
+      "synonyms": []
+    },
+    {
+      "term": "cat",
+      "phonetic": "/kæt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con mèo",
+      "meaningEn": "a small furry pet animal that says meow",
+      "example": "The cat is sleeping on the sofa again.",
+      "exampleVi": "Con mèo lại đang ngủ trên ghế sofa.",
+      "synonyms": []
+    },
+    {
+      "term": "feed",
+      "phonetic": "/fiːd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cho ăn",
+      "meaningEn": "to give food to a person or animal",
+      "example": "Can you feed the fish while I'm away?",
+      "exampleVi": "Bạn cho cá ăn giúp mình trong lúc mình đi vắng được không?",
+      "synonyms": []
+    },
+    {
+      "term": "bird",
+      "phonetic": "/bɜːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con chim",
+      "meaningEn": "an animal with feathers and wings that can usually fly",
+      "example": "I wake up to the sound of birds every morning.",
+      "exampleVi": "Sáng nào tôi cũng thức dậy với tiếng chim hót.",
+      "synonyms": []
+    },
+    {
+      "term": "fish",
+      "phonetic": "/fɪʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con cá",
+      "meaningEn": "an animal that lives and swims in water",
+      "example": "There are many colourful fish in the pond.",
+      "exampleVi": "Trong ao có rất nhiều cá đủ màu sắc.",
+      "synonyms": []
+    },
+    {
+      "term": "chicken",
+      "phonetic": "/ˈtʃɪkɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con gà",
+      "meaningEn": "a farm bird kept for its eggs and meat",
+      "example": "My grandma keeps chickens in her garden in the countryside.",
+      "exampleVi": "Bà tôi nuôi gà trong vườn ở quê.",
+      "synonyms": [
+        "hen"
+      ]
+    },
+    {
+      "term": "duck",
+      "phonetic": "/dʌk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con vịt",
+      "meaningEn": "a water bird with a wide flat beak",
+      "example": "The ducks are swimming in the rice field.",
+      "exampleVi": "Đàn vịt đang bơi trên ruộng lúa.",
+      "synonyms": []
+    },
+    {
+      "term": "pig",
+      "phonetic": "/pɪɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con lợn, con heo",
+      "meaningEn": "a fat pink or black farm animal with a short nose",
+      "example": "Many farmers in my village raise pigs.",
+      "exampleVi": "Nhiều nông dân ở làng tôi nuôi lợn.",
+      "synonyms": [
+        "hog"
+      ]
+    },
+    {
+      "term": "cow",
+      "phonetic": "/kaʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con bò (cái)",
+      "meaningEn": "a large farm animal kept for milk or meat",
+      "example": "The cows are eating grass near the road.",
+      "exampleVi": "Mấy con bò đang ăn cỏ gần đường.",
+      "synonyms": [
+        "cattle"
+      ]
+    },
+    {
+      "term": "buffalo",
+      "phonetic": "/ˈbʌfələʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con trâu",
+      "meaningEn": "a large animal like a cow, used for farm work in Asia",
+      "example": "A boy is riding a buffalo across the field.",
+      "exampleVi": "Một cậu bé đang cưỡi trâu băng qua cánh đồng.",
+      "synonyms": []
+    },
+    {
+      "term": "horse",
+      "phonetic": "/hɔːs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con ngựa",
+      "meaningEn": "a large animal that people ride",
+      "example": "Tourists can ride horses on the beach in Mui Ne.",
+      "exampleVi": "Du khách có thể cưỡi ngựa trên bãi biển ở Mũi Né.",
+      "synonyms": []
+    },
+    {
+      "term": "goat",
+      "phonetic": "/ɡəʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con dê",
+      "meaningEn": "an animal with horns that is good at climbing",
+      "example": "We saw goats climbing the rocks in Ninh Binh.",
+      "exampleVi": "Chúng tôi thấy những con dê leo núi đá ở Ninh Bình.",
+      "synonyms": []
+    },
+    {
+      "term": "rabbit",
+      "phonetic": "/ˈræbɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con thỏ",
+      "meaningEn": "a small animal with long ears that jumps",
+      "example": "My little sister wants a white rabbit for her birthday.",
+      "exampleVi": "Em gái tôi muốn được tặng một con thỏ trắng vào sinh nhật.",
+      "synonyms": [
+        "bunny"
+      ]
+    },
+    {
+      "term": "bee",
+      "phonetic": "/biː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con ong",
+      "meaningEn": "a flying insect that makes honey and can sting",
+      "example": "A bee is flying around my glass of juice.",
+      "exampleVi": "Có một con ong đang bay quanh cốc nước ép của tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "monkey",
+      "phonetic": "/ˈmʌŋki/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con khỉ",
+      "meaningEn": "a clever animal with a long tail that climbs trees",
+      "example": "Be careful, the monkeys on Son Tra might take your food.",
+      "exampleVi": "Cẩn thận nhé, khỉ ở Sơn Trà có thể giật đồ ăn của bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "elephant",
+      "phonetic": "/ˈelɪfənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con voi",
+      "meaningEn": "a very large grey animal with a long nose",
+      "example": "Elephants live in the forests of Dak Lak.",
+      "exampleVi": "Voi sống trong các khu rừng ở Đắk Lắk.",
+      "synonyms": []
+    },
+    {
+      "term": "tiger",
+      "phonetic": "/ˈtaɪɡə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con hổ, con cọp",
+      "meaningEn": "a large wild cat with orange fur and black stripes",
+      "example": "The children were excited to see a tiger at the zoo.",
+      "exampleVi": "Bọn trẻ rất háo hức khi thấy con hổ ở sở thú.",
+      "synonyms": []
+    },
+    {
+      "term": "bear",
+      "phonetic": "/beə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con gấu",
+      "meaningEn": "a large heavy wild animal with thick fur",
+      "example": "My son sleeps with a toy bear every night.",
+      "exampleVi": "Đêm nào con trai tôi cũng ôm gấu bông đi ngủ.",
+      "synonyms": []
+    },
+    {
+      "term": "snake",
+      "phonetic": "/sneɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con rắn",
+      "meaningEn": "a long thin animal with no legs",
+      "example": "Don't walk in the tall grass; there may be snakes.",
+      "exampleVi": "Đừng đi vào chỗ cỏ cao, có thể có rắn đấy.",
+      "synonyms": []
+    },
+    {
+      "term": "frog",
+      "phonetic": "/frɒɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con ếch",
+      "meaningEn": "a small green animal that lives near water and jumps",
+      "example": "After the rain, you can hear frogs all night.",
+      "exampleVi": "Sau cơn mưa, bạn có thể nghe tiếng ếch kêu suốt đêm.",
+      "synonyms": []
+    },
+    {
+      "term": "mosquito",
+      "phonetic": "/məˈskiːtəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con muỗi",
+      "meaningEn": "a small flying insect that bites people",
+      "example": "Close the window or the mosquitoes will come in.",
+      "exampleVi": "Đóng cửa sổ lại kẻo muỗi bay vào.",
+      "synonyms": []
+    },
+    {
+      "term": "ant",
+      "phonetic": "/ænt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con kiến",
+      "meaningEn": "a very small insect that lives in large groups",
+      "example": "There are ants all over the sugar jar!",
+      "exampleVi": "Kiến bò đầy hũ đường rồi!",
+      "synonyms": []
+    },
+    {
+      "term": "butterfly",
+      "phonetic": "/ˈbʌtəflaɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "con bướm",
+      "meaningEn": "an insect with large colourful wings",
+      "example": "Many butterflies fly around the flowers in spring.",
+      "exampleVi": "Mùa xuân có nhiều bướm bay quanh những bông hoa.",
+      "synonyms": []
+    }
+  ]
+}

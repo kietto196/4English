@@ -6,7 +6,7 @@
   "levelFrom": "5.0",
   "levelTo": "8.0+",
   "emoji": "🎓",
-  "order": 2,
+  "order": 3,
   "stages": [
     { "title": "Chủ đề quen thuộc", "targetLevel": "IELTS 5.0", "decks": ["ielts-education", "ielts-health"] },
     { "title": "Chủ đề xã hội", "targetLevel": "IELTS 6.5", "decks": ["ielts-environment", "ielts-technology", "ielts-urban"] },

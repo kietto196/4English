@@ -1,0 +1,276 @@
+{
+  "slug": "common-communication",
+  "title": "Thông dụng: Giao tiếp & liên lạc",
+  "description": "Các từ cơ bản để trò chuyện, gọi điện, nhắn tin và liên lạc với mọi người trong cuộc sống hằng ngày.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Giao tiếp",
+  "emoji": "💬",
+  "words": [
+    {
+      "term": "call",
+      "phonetic": "/kɔːl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gọi điện, gọi",
+      "meaningEn": "to phone someone",
+      "example": "I will call you when I get home.",
+      "exampleVi": "Về đến nhà mình sẽ gọi cho bạn.",
+      "synonyms": [
+        "phone",
+        "ring"
+      ]
+    },
+    {
+      "term": "message",
+      "phonetic": "/ˈmesɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tin nhắn, lời nhắn",
+      "meaningEn": "a short piece of written or spoken information",
+      "example": "I sent you a message this morning.",
+      "exampleVi": "Sáng nay mình đã gửi tin nhắn cho bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "speak",
+      "phonetic": "/spiːk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nói, nói chuyện",
+      "meaningEn": "to say words or use a language",
+      "example": "Could you speak more slowly, please?",
+      "exampleVi": "Bạn nói chậm hơn một chút được không?",
+      "synonyms": [
+        "talk"
+      ]
+    },
+    {
+      "term": "missed call",
+      "phonetic": "/ˌmɪst ˈkɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc gọi nhỡ",
+      "meaningEn": "a phone call that you did not answer",
+      "example": "I saw a missed call from my mum this morning.",
+      "exampleVi": "Sáng nay tôi thấy một cuộc gọi nhỡ của mẹ.",
+      "synonyms": []
+    },
+    {
+      "term": "conversation",
+      "phonetic": "/ˌkɒnvəˈseɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc trò chuyện, hội thoại",
+      "meaningEn": "a talk between two or more people",
+      "example": "I had a long conversation with my grandfather.",
+      "exampleVi": "Tôi đã có một cuộc trò chuyện dài với ông.",
+      "synonyms": [
+        "talk"
+      ]
+    },
+    {
+      "term": "voice",
+      "phonetic": "/vɔɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giọng nói",
+      "meaningEn": "the sound you make when you speak or sing",
+      "example": "Your voice sounds tired today.",
+      "exampleVi": "Hôm nay giọng bạn nghe có vẻ mệt.",
+      "synonyms": []
+    },
+    {
+      "term": "talk",
+      "phonetic": "/tɔːk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nói chuyện",
+      "meaningEn": "to speak to someone",
+      "example": "Can we talk about this after lunch?",
+      "exampleVi": "Mình nói chuyện này sau bữa trưa được không?",
+      "synonyms": [
+        "speak"
+      ]
+    },
+    {
+      "term": "tell",
+      "phonetic": "/tel/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kể, nói cho biết",
+      "meaningEn": "to give information to someone by speaking",
+      "example": "Please tell me if you need any help.",
+      "exampleVi": "Nếu cần giúp gì thì cứ nói với tôi nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "ask",
+      "phonetic": "/ɑːsk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hỏi, nhờ",
+      "meaningEn": "to say something to get an answer or help",
+      "example": "Don't be shy to ask the teacher questions.",
+      "exampleVi": "Đừng ngại hỏi thầy cô.",
+      "synonyms": []
+    },
+    {
+      "term": "answer",
+      "phonetic": "/ˈɑːnsə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trả lời, nghe (điện thoại)",
+      "meaningEn": "to reply to a question or pick up the phone",
+      "example": "Nobody answered the phone at the shop.",
+      "exampleVi": "Không ai nghe máy ở cửa hàng cả.",
+      "synonyms": [
+        "reply"
+      ]
+    },
+    {
+      "term": "phone number",
+      "phonetic": "/ˈfəʊn ˌnʌmbə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "số điện thoại",
+      "meaningEn": "the numbers you dial to call someone",
+      "example": "Can I have your phone number, please?",
+      "exampleVi": "Cho mình xin số điện thoại của bạn nhé?",
+      "synonyms": []
+    },
+    {
+      "term": "text",
+      "phonetic": "/tekst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhắn tin",
+      "meaningEn": "to send a written message by mobile phone",
+      "example": "Text me when you arrive at the airport.",
+      "exampleVi": "Đến sân bay thì nhắn tin cho mình nhé.",
+      "synonyms": [
+        "message"
+      ]
+    },
+    {
+      "term": "hang up",
+      "phonetic": "/ˌhæŋ ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cúp máy, gác máy",
+      "meaningEn": "to end a phone call",
+      "example": "Please don't hang up, I haven't finished yet.",
+      "exampleVi": "Đừng cúp máy, mình chưa nói xong mà.",
+      "synonyms": []
+    },
+    {
+      "term": "video call",
+      "phonetic": "/ˈvɪdiəʊ kɔːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc gọi video",
+      "meaningEn": "a phone call where you can see each other",
+      "example": "I make a video call to my parents every Sunday.",
+      "exampleVi": "Chủ nhật nào tôi cũng gọi video cho bố mẹ.",
+      "synonyms": []
+    },
+    {
+      "term": "pronounce",
+      "phonetic": "/prəˈnaʊns/",
+      "partOfSpeech": "verb",
+      "meaningVi": "phát âm",
+      "meaningEn": "to make the sound of a word",
+      "example": "How do you pronounce this word?",
+      "exampleVi": "Từ này phát âm thế nào vậy?",
+      "synonyms": []
+    },
+    {
+      "term": "repeat",
+      "phonetic": "/rɪˈpiːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhắc lại, lặp lại",
+      "meaningEn": "to say something again",
+      "example": "Could you repeat your name, please?",
+      "exampleVi": "Bạn nhắc lại tên giúp tôi được không?",
+      "synonyms": []
+    },
+    {
+      "term": "spell",
+      "phonetic": "/spel/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đánh vần",
+      "meaningEn": "to say or write the letters of a word in order",
+      "example": "Can you spell your last name for me?",
+      "exampleVi": "Bạn đánh vần họ của bạn giúp tôi nhé?",
+      "synonyms": []
+    },
+    {
+      "term": "accent",
+      "phonetic": "/ˈæksent/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giọng (vùng miền), chất giọng",
+      "meaningEn": "the way people from one place say words",
+      "example": "She speaks English with a British accent.",
+      "exampleVi": "Cô ấy nói tiếng Anh giọng Anh.",
+      "synonyms": []
+    },
+    {
+      "term": "say",
+      "phonetic": "/seɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nói",
+      "meaningEn": "to speak words",
+      "example": "What did the teacher say about the test?",
+      "exampleVi": "Cô giáo nói gì về bài kiểm tra vậy?",
+      "synonyms": []
+    },
+    {
+      "term": "voicemail",
+      "phonetic": "/ˈvɔɪsmeɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hộp thư thoại, tin nhắn thoại",
+      "meaningEn": "a recorded message left on a phone",
+      "example": "Please leave a voicemail if I don't answer.",
+      "exampleVi": "Nếu tôi không nghe máy, hãy để lại tin nhắn thoại nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "letter",
+      "phonetic": "/ˈletə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lá thư, bức thư",
+      "meaningEn": "a written message sent by post",
+      "example": "My grandmother still writes letters to her sister.",
+      "exampleVi": "Bà tôi vẫn viết thư cho em gái bà.",
+      "synonyms": []
+    },
+    {
+      "term": "email",
+      "phonetic": "/ˈiːmeɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thư điện tử, email",
+      "meaningEn": "a message sent from one computer or phone to another",
+      "example": "I'll send you the details by email.",
+      "exampleVi": "Tôi sẽ gửi chi tiết cho bạn qua email.",
+      "synonyms": []
+    },
+    {
+      "term": "language",
+      "phonetic": "/ˈlæŋɡwɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngôn ngữ, tiếng",
+      "meaningEn": "the system of words people use to speak and write",
+      "example": "How many languages can you speak?",
+      "exampleVi": "Bạn nói được bao nhiêu thứ tiếng?",
+      "synonyms": []
+    },
+    {
+      "term": "signal",
+      "phonetic": "/ˈsɪɡnəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sóng (điện thoại)",
+      "meaningEn": "the strength of the phone connection",
+      "example": "There is no signal in the mountains.",
+      "exampleVi": "Trên núi không có sóng điện thoại.",
+      "synonyms": [
+        "reception"
+      ]
+    },
+    {
+      "term": "contact",
+      "phonetic": "/ˈkɒntækt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "liên lạc, liên hệ",
+      "meaningEn": "to call, write to or message someone",
+      "example": "Please contact me if the order is late.",
+      "exampleVi": "Nếu đơn hàng đến trễ, vui lòng liên hệ tôi.",
+      "synonyms": []
+    }
+  ]
+}

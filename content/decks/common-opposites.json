@@ -1,0 +1,279 @@
+{
+  "slug": "common-opposites",
+  "title": "Thông dụng: Tính từ trái nghĩa",
+  "description": "Các cặp tính từ trái nghĩa dùng nhiều nhất hằng ngày như to/nhỏ, nặng/nhẹ, rẻ/đắt, sạch/bẩn.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Trái nghĩa",
+  "emoji": "⚖️",
+  "words": [
+    {
+      "term": "big",
+      "phonetic": "/bɪɡ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "to, lớn",
+      "meaningEn": "large in size",
+      "example": "Our new apartment has a big balcony with lots of plants.",
+      "exampleVi": "Căn hộ mới của chúng tôi có ban công rộng với rất nhiều cây.",
+      "synonyms": [
+        "large"
+      ]
+    },
+    {
+      "term": "small",
+      "phonetic": "/smɔːl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhỏ, bé",
+      "meaningEn": "not large in size",
+      "example": "This small café near my office sells great iced coffee.",
+      "exampleVi": "Quán cà phê nhỏ gần văn phòng tôi bán cà phê đá rất ngon.",
+      "synonyms": [
+        "little"
+      ]
+    },
+    {
+      "term": "heavy",
+      "phonetic": "/ˈhevi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nặng",
+      "meaningEn": "weighing a lot",
+      "example": "My school bag is too heavy with all these books.",
+      "exampleVi": "Cặp sách của tôi nặng quá vì có nhiều sách.",
+      "synonyms": []
+    },
+    {
+      "term": "light",
+      "phonetic": "/laɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhẹ",
+      "meaningEn": "not weighing much",
+      "example": "This jacket is light, so I can carry it easily.",
+      "exampleVi": "Chiếc áo khoác này nhẹ nên tôi mang theo dễ dàng.",
+      "synonyms": []
+    },
+    {
+      "term": "empty",
+      "phonetic": "/ˈempti/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "trống, rỗng",
+      "meaningEn": "with nothing or nobody inside",
+      "example": "The bus was almost empty on Sunday morning.",
+      "exampleVi": "Sáng Chủ nhật xe buýt gần như vắng tanh.",
+      "synonyms": []
+    },
+    {
+      "term": "high",
+      "phonetic": "/haɪ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cao",
+      "meaningEn": "far above the ground; large in amount",
+      "example": "Prices are very high in the city centre.",
+      "exampleVi": "Giá cả ở trung tâm thành phố rất cao.",
+      "synonyms": []
+    },
+    {
+      "term": "low",
+      "phonetic": "/ləʊ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thấp",
+      "meaningEn": "not high; small in amount",
+      "example": "The fence is low, so the dog can jump over it.",
+      "exampleVi": "Hàng rào thấp nên con chó nhảy qua được.",
+      "synonyms": []
+    },
+    {
+      "term": "loud",
+      "phonetic": "/laʊd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "to, ồn ào",
+      "meaningEn": "making a lot of noise",
+      "example": "The karaoke next door is too loud tonight.",
+      "exampleVi": "Tối nay nhà bên hát karaoke ồn quá.",
+      "synonyms": [
+        "noisy"
+      ]
+    },
+    {
+      "term": "quiet",
+      "phonetic": "/ˈkwaɪət/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "yên tĩnh, im lặng",
+      "meaningEn": "making little or no noise",
+      "example": "The library is quiet, so I study there after class.",
+      "exampleVi": "Thư viện yên tĩnh nên tôi học ở đó sau giờ học.",
+      "synonyms": [
+        "silent"
+      ]
+    },
+    {
+      "term": "old",
+      "phonetic": "/əʊld/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cũ, già",
+      "meaningEn": "having lived or existed for a long time",
+      "example": "My father still rides his old Honda Cub to work.",
+      "exampleVi": "Bố tôi vẫn đi chiếc Honda Cub cũ đi làm.",
+      "synonyms": []
+    },
+    {
+      "term": "dirty",
+      "phonetic": "/ˈdɜːti/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bẩn",
+      "meaningEn": "not clean",
+      "example": "My white shoes are dirty after the football match.",
+      "exampleVi": "Đôi giày trắng của tôi bẩn hết sau trận bóng.",
+      "synonyms": []
+    },
+    {
+      "term": "fast",
+      "phonetic": "/fɑːst/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhanh",
+      "meaningEn": "moving or happening quickly",
+      "example": "The fast train takes only two hours to get there.",
+      "exampleVi": "Tàu nhanh chỉ mất hai tiếng để tới đó.",
+      "synonyms": [
+        "quick"
+      ]
+    },
+    {
+      "term": "slow",
+      "phonetic": "/sləʊ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chậm",
+      "meaningEn": "not moving or happening quickly",
+      "example": "The internet is very slow in this coffee shop.",
+      "exampleVi": "Mạng ở quán cà phê này rất chậm.",
+      "synonyms": []
+    },
+    {
+      "term": "easy",
+      "phonetic": "/ˈiːzi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dễ",
+      "meaningEn": "not difficult",
+      "example": "The first English test was easy for most students.",
+      "exampleVi": "Bài kiểm tra tiếng Anh đầu tiên khá dễ với hầu hết học sinh.",
+      "synonyms": [
+        "simple"
+      ]
+    },
+    {
+      "term": "difficult",
+      "phonetic": "/ˈdɪfɪkəlt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khó",
+      "meaningEn": "not easy to do or understand",
+      "example": "It is difficult to find parking in the city centre.",
+      "exampleVi": "Tìm chỗ đỗ xe ở trung tâm thành phố rất khó.",
+      "synonyms": [
+        "hard"
+      ]
+    },
+    {
+      "term": "strong",
+      "phonetic": "/strɒŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "khoẻ, mạnh, đậm",
+      "meaningEn": "having a lot of power or force",
+      "example": "My grandfather is still strong enough to work in the garden.",
+      "exampleVi": "Ông tôi vẫn đủ khoẻ để làm vườn.",
+      "synonyms": []
+    },
+    {
+      "term": "weak",
+      "phonetic": "/wiːk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "yếu",
+      "meaningEn": "not having much power or energy",
+      "example": "I felt weak after being sick for three days.",
+      "exampleVi": "Tôi thấy người yếu hẳn sau ba ngày ốm.",
+      "synonyms": []
+    },
+    {
+      "term": "thick",
+      "phonetic": "/θɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dày",
+      "meaningEn": "large in distance between two sides",
+      "example": "She bought a thick blanket for the cold winter in Hanoi.",
+      "exampleVi": "Cô ấy mua một chiếc chăn dày cho mùa đông lạnh ở Hà Nội.",
+      "synonyms": []
+    },
+    {
+      "term": "thin",
+      "phonetic": "/θɪn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mỏng, gầy",
+      "meaningEn": "small in distance between two sides; not fat",
+      "example": "This new phone is very thin and easy to hold.",
+      "exampleVi": "Chiếc điện thoại mới này rất mỏng và dễ cầm.",
+      "synonyms": []
+    },
+    {
+      "term": "long",
+      "phonetic": "/lɒŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dài",
+      "meaningEn": "measuring a great distance or time",
+      "example": "We waited in a long queue to buy movie tickets.",
+      "exampleVi": "Chúng tôi xếp hàng dài để mua vé xem phim.",
+      "synonyms": []
+    },
+    {
+      "term": "short",
+      "phonetic": "/ʃɔːt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngắn, thấp",
+      "meaningEn": "small in length, height or time",
+      "example": "My hair is short because the weather is so hot.",
+      "exampleVi": "Tóc tôi để ngắn vì trời nóng quá.",
+      "synonyms": []
+    },
+    {
+      "term": "safe",
+      "phonetic": "/seɪf/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "an toàn",
+      "meaningEn": "not in danger",
+      "example": "Always wear a helmet to stay safe on your motorbike.",
+      "exampleVi": "Luôn đội mũ bảo hiểm để an toàn khi đi xe máy.",
+      "synonyms": []
+    },
+    {
+      "term": "dangerous",
+      "phonetic": "/ˈdeɪndʒərəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nguy hiểm",
+      "meaningEn": "likely to cause harm",
+      "example": "Crossing the road here is dangerous during rush hour.",
+      "exampleVi": "Băng qua đường ở đây vào giờ cao điểm rất nguy hiểm.",
+      "synonyms": [
+        "risky"
+      ]
+    },
+    {
+      "term": "rich",
+      "phonetic": "/rɪtʃ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "giàu",
+      "meaningEn": "having a lot of money",
+      "example": "He dreams of becoming rich and buying a house for his parents.",
+      "exampleVi": "Anh ấy mơ trở nên giàu có và mua nhà cho bố mẹ.",
+      "synonyms": [
+        "wealthy"
+      ]
+    },
+    {
+      "term": "poor",
+      "phonetic": "/pɔː/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nghèo, kém",
+      "meaningEn": "having very little money",
+      "example": "Many poor families in the countryside need help with school fees.",
+      "exampleVi": "Nhiều gia đình nghèo ở nông thôn cần được hỗ trợ học phí.",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "slug": "common-personal-care",
+  "title": "Thông dụng: Vệ sinh cá nhân",
+  "description": "Đồ dùng và hoạt động vệ sinh cá nhân hằng ngày: đánh răng, sữa tắm, dầu xả, kem chống nắng, cạo râu, lau mặt…",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Vệ sinh",
+  "emoji": "🪥",
+  "words": [
+    {
+      "term": "brush your teeth",
+      "phonetic": "/ˌbrʌʃ jə ˈtiːθ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "đánh răng",
+      "meaningEn": "to clean your teeth with a toothbrush",
+      "example": "Remember to brush your teeth before bed.",
+      "exampleVi": "Nhớ đánh răng trước khi đi ngủ nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "floss",
+      "phonetic": "/flɒs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "dùng chỉ nha khoa",
+      "meaningEn": "to clean between your teeth with a special thread",
+      "example": "The dentist told me to floss every night.",
+      "exampleVi": "Nha sĩ dặn tôi dùng chỉ nha khoa mỗi tối.",
+      "synonyms": []
+    },
+    {
+      "term": "shower gel",
+      "phonetic": "/ˈʃaʊə dʒel/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sữa tắm",
+      "meaningEn": "liquid soap for washing your body in the shower",
+      "example": "This shower gel smells of coconut.",
+      "exampleVi": "Sữa tắm này có mùi dừa.",
+      "synonyms": [
+        "body wash"
+      ]
+    },
+    {
+      "term": "hand sanitiser",
+      "phonetic": "/ˈhænd ˌsænɪtaɪzə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nước rửa tay khô",
+      "meaningEn": "a liquid or gel that kills germs on your hands without water",
+      "example": "There is a bottle of hand sanitiser at the shop door.",
+      "exampleVi": "Có một chai nước rửa tay khô ở cửa cửa hàng.",
+      "synonyms": []
+    },
+    {
+      "term": "conditioner",
+      "phonetic": "/kənˈdɪʃənə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dầu xả",
+      "meaningEn": "a liquid you put on your hair after washing to make it soft",
+      "example": "Use conditioner to keep your long hair soft.",
+      "exampleVi": "Dùng dầu xả để giữ mái tóc dài mềm mượt.",
+      "synonyms": []
+    },
+    {
+      "term": "hairbrush",
+      "phonetic": "/ˈheəbrʌʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lược chải tóc (loại bàn chải)",
+      "meaningEn": "a brush for making your hair tidy",
+      "example": "My hairbrush is full of hair, so I need to clean it.",
+      "exampleVi": "Lược chải tóc của tôi dính đầy tóc, phải làm sạch thôi.",
+      "synonyms": []
+    },
+    {
+      "term": "wash",
+      "phonetic": "/wɒʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "rửa, gội, giặt",
+      "meaningEn": "to clean something with water and usually soap",
+      "example": "I wash my hair every other day.",
+      "exampleVi": "Tôi gội đầu cách ngày một lần.",
+      "synonyms": [
+        "clean",
+        "rinse"
+      ]
+    },
+    {
+      "term": "perfume",
+      "phonetic": "/ˈpɜːfjuːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nước hoa",
+      "meaningEn": "a liquid with a nice smell that you put on your skin",
+      "example": "She puts on a little perfume before going out.",
+      "exampleVi": "Cô ấy xịt một chút nước hoa trước khi ra ngoài.",
+      "synonyms": [
+        "fragrance",
+        "scent"
+      ]
+    },
+    {
+      "term": "razor",
+      "phonetic": "/ˈreɪzə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dao cạo",
+      "meaningEn": "a tool with a sharp blade used for shaving",
+      "example": "Don't share your razor with other people.",
+      "exampleVi": "Đừng dùng chung dao cạo với người khác.",
+      "synonyms": []
+    },
+    {
+      "term": "shave",
+      "phonetic": "/ʃeɪv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "cạo (râu, lông)",
+      "meaningEn": "to cut hair off your face or body with a razor",
+      "example": "My dad shaves every morning before work.",
+      "exampleVi": "Sáng nào bố tôi cũng cạo râu trước khi đi làm.",
+      "synonyms": []
+    },
+    {
+      "term": "cotton bud",
+      "phonetic": "/ˌkɒtn ˈbʌd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tăm bông",
+      "meaningEn": "a small stick with cotton on each end, used for cleaning",
+      "example": "Don't push a cotton bud deep into your ear.",
+      "exampleVi": "Đừng đẩy tăm bông sâu vào trong tai.",
+      "synonyms": []
+    },
+    {
+      "term": "toilet paper",
+      "phonetic": "/ˈtɔɪlət ˌpeɪpə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giấy vệ sinh",
+      "meaningEn": "thin soft paper used in the toilet",
+      "example": "There is no toilet paper left in the bathroom.",
+      "exampleVi": "Trong phòng tắm hết giấy vệ sinh rồi.",
+      "synonyms": []
+    },
+    {
+      "term": "deodorant",
+      "phonetic": "/diˈəʊdərənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lăn khử mùi",
+      "meaningEn": "a product you put under your arms to stop bad smells",
+      "example": "In hot weather, I use deodorant every day.",
+      "exampleVi": "Khi trời nóng, ngày nào tôi cũng dùng lăn khử mùi.",
+      "synonyms": []
+    },
+    {
+      "term": "sunscreen",
+      "phonetic": "/ˈsʌnskriːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kem chống nắng",
+      "meaningEn": "a cream that protects your skin from the sun",
+      "example": "Put on sunscreen before you ride to school.",
+      "exampleVi": "Bôi kem chống nắng trước khi đạp xe đến trường.",
+      "synonyms": [
+        "sunblock"
+      ]
+    },
+    {
+      "term": "lotion",
+      "phonetic": "/ˈləʊʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kem dưỡng da, sữa dưỡng thể",
+      "meaningEn": "a liquid cream you put on your skin to keep it soft",
+      "example": "My skin is dry, so I use body lotion.",
+      "exampleVi": "Da tôi bị khô nên tôi dùng sữa dưỡng thể.",
+      "synonyms": [
+        "moisturiser"
+      ]
+    },
+    {
+      "term": "hairdryer",
+      "phonetic": "/ˈheədraɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy sấy tóc",
+      "meaningEn": "an electric machine that blows hot air to dry your hair",
+      "example": "The hairdryer in the hotel room is broken.",
+      "exampleVi": "Máy sấy tóc trong phòng khách sạn bị hỏng.",
+      "synonyms": []
+    },
+    {
+      "term": "rinse",
+      "phonetic": "/rɪns/",
+      "partOfSpeech": "verb",
+      "meaningVi": "súc, xả, tráng (bằng nước)",
+      "meaningEn": "to wash something quickly with clean water to remove soap",
+      "example": "Rinse your mouth with water after brushing.",
+      "exampleVi": "Súc miệng bằng nước sau khi đánh răng.",
+      "synonyms": []
+    },
+    {
+      "term": "wipe",
+      "phonetic": "/waɪp/",
+      "partOfSpeech": "verb",
+      "meaningVi": "lau, chùi",
+      "meaningEn": "to clean or dry something with a cloth or paper",
+      "example": "Wipe your face with a clean towel.",
+      "exampleVi": "Lau mặt bằng một chiếc khăn sạch.",
+      "synonyms": []
+    },
+    {
+      "term": "nail clippers",
+      "phonetic": "/ˈneɪl ˌklɪpəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cái bấm móng tay",
+      "meaningEn": "a small tool for cutting your nails",
+      "example": "Where are the nail clippers? My nails are too long.",
+      "exampleVi": "Cái bấm móng tay đâu rồi? Móng tay tôi dài quá.",
+      "synonyms": []
+    },
+    {
+      "term": "hygiene",
+      "phonetic": "/ˈhaɪdʒiːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vệ sinh",
+      "meaningEn": "keeping yourself and things around you clean to stay healthy",
+      "example": "Good hygiene helps children avoid many illnesses.",
+      "exampleVi": "Giữ vệ sinh tốt giúp trẻ tránh được nhiều bệnh.",
+      "synonyms": []
+    },
+    {
+      "term": "bath",
+      "phonetic": "/bɑːθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc tắm (trong bồn), bồn tắm",
+      "meaningEn": "washing your body by sitting in a container of water",
+      "example": "My little brother has a bath every evening.",
+      "exampleVi": "Em trai tôi tắm vào mỗi buổi tối.",
+      "synonyms": []
+    },
+    {
+      "term": "mouthwash",
+      "phonetic": "/ˈmaʊθwɒʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nước súc miệng",
+      "meaningEn": "a liquid used to clean your mouth and make your breath fresh",
+      "example": "I use mouthwash after eating garlic.",
+      "exampleVi": "Tôi dùng nước súc miệng sau khi ăn tỏi.",
+      "synonyms": []
+    },
+    {
+      "term": "sweat",
+      "phonetic": "/swet/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đổ mồ hôi",
+      "meaningEn": "to produce liquid on your skin when you are hot",
+      "example": "I sweat a lot when I ride in the midday sun.",
+      "exampleVi": "Tôi đổ mồ hôi nhiều khi đi xe dưới nắng trưa.",
+      "synonyms": []
+    },
+    {
+      "term": "lip balm",
+      "phonetic": "/ˈlɪp bɑːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "son dưỡng môi",
+      "meaningEn": "a cream you put on your lips to stop them getting dry",
+      "example": "My lips are dry in winter, so I carry lip balm.",
+      "exampleVi": "Môi tôi khô vào mùa đông nên tôi mang theo son dưỡng.",
+      "synonyms": []
+    },
+    {
+      "term": "clean",
+      "phonetic": "/kliːn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "sạch, sạch sẽ",
+      "meaningEn": "not dirty",
+      "example": "Always use a clean cloth for your face.",
+      "exampleVi": "Luôn dùng khăn sạch để lau mặt.",
+      "synonyms": [
+        "spotless"
+      ]
+    }
+  ]
+}

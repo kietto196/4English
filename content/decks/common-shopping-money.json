@@ -1,0 +1,276 @@
+{
+  "slug": "common-shopping-money",
+  "title": "Thông dụng: Mua sắm & tiền bạc",
+  "description": "Từ vựng dùng khi đi chợ, vào cửa hàng và trả tiền: giá cả, rẻ, đắt, tiền lẻ, hoá đơn, thử đồ, xếp hàng.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Mua sắm",
+  "emoji": "🛒",
+  "words": [
+    {
+      "term": "money",
+      "phonetic": "/ˈmʌni/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền",
+      "meaningEn": "coins and paper notes used to buy things",
+      "example": "I don't have enough money for a new phone.",
+      "exampleVi": "Tôi không đủ tiền mua điện thoại mới.",
+      "synonyms": []
+    },
+    {
+      "term": "price",
+      "phonetic": "/praɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giá, giá cả",
+      "meaningEn": "the amount of money you must pay for something",
+      "example": "The price of rice is going up again.",
+      "exampleVi": "Giá gạo lại đang tăng.",
+      "synonyms": []
+    },
+    {
+      "term": "cheap",
+      "phonetic": "/tʃiːp/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "rẻ",
+      "meaningEn": "costing little money",
+      "example": "Street food in Vietnam is cheap and tasty.",
+      "exampleVi": "Đồ ăn đường phố ở Việt Nam rẻ mà ngon.",
+      "synonyms": [
+        "inexpensive"
+      ]
+    },
+    {
+      "term": "expensive",
+      "phonetic": "/ɪkˈspensɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đắt, đắt tiền",
+      "meaningEn": "costing a lot of money",
+      "example": "This jacket is nice, but it's too expensive.",
+      "exampleVi": "Cái áo khoác này đẹp nhưng đắt quá.",
+      "synonyms": [
+        "costly",
+        "pricey"
+      ]
+    },
+    {
+      "term": "buy",
+      "phonetic": "/baɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mua",
+      "meaningEn": "to get something by paying money for it",
+      "example": "I will buy some fruit at the market.",
+      "exampleVi": "Tôi sẽ mua ít hoa quả ở chợ.",
+      "synonyms": [
+        "purchase"
+      ]
+    },
+    {
+      "term": "sell",
+      "phonetic": "/sel/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bán",
+      "meaningEn": "to give something to someone in exchange for money",
+      "example": "That shop sells cheap school bags.",
+      "exampleVi": "Cửa hàng đó bán cặp sách giá rẻ.",
+      "synonyms": []
+    },
+    {
+      "term": "pay",
+      "phonetic": "/peɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trả tiền, thanh toán",
+      "meaningEn": "to give money for something you buy",
+      "example": "Can I pay by card?",
+      "exampleVi": "Tôi trả bằng thẻ được không?",
+      "synonyms": []
+    },
+    {
+      "term": "cash",
+      "phonetic": "/kæʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền mặt",
+      "meaningEn": "money in coins and notes, not cards",
+      "example": "Many small shops only accept cash.",
+      "exampleVi": "Nhiều cửa hàng nhỏ chỉ nhận tiền mặt.",
+      "synonyms": []
+    },
+    {
+      "term": "change",
+      "phonetic": "/tʃeɪndʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền thừa, tiền lẻ",
+      "meaningEn": "money you get back when you pay more than the price; small coins and notes",
+      "example": "Here's your change, thank you!",
+      "exampleVi": "Tiền thừa của bạn đây, cảm ơn nhé!",
+      "synonyms": []
+    },
+    {
+      "term": "coin",
+      "phonetic": "/kɔɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồng xu",
+      "meaningEn": "a small round piece of metal used as money",
+      "example": "He keeps his coins in a small box.",
+      "exampleVi": "Anh ấy cất mấy đồng xu trong một cái hộp nhỏ.",
+      "synonyms": []
+    },
+    {
+      "term": "receipt",
+      "phonetic": "/rɪˈsiːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoá đơn, biên lai",
+      "meaningEn": "a piece of paper that shows you have paid for something",
+      "example": "Keep the receipt in case you want to return it.",
+      "exampleVi": "Hãy giữ hoá đơn phòng khi bạn muốn trả lại hàng.",
+      "synonyms": []
+    },
+    {
+      "term": "cash machine",
+      "phonetic": "/ˈkæʃ məʃiːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy rút tiền, cây ATM",
+      "meaningEn": "a machine in the street where you can take money from your bank account",
+      "example": "Is there a cash machine near the hotel?",
+      "exampleVi": "Gần khách sạn có cây rút tiền nào không?",
+      "synonyms": [
+        "ATM"
+      ]
+    },
+    {
+      "term": "credit card",
+      "phonetic": "/ˈkredɪt kɑːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thẻ tín dụng",
+      "meaningEn": "a plastic card that lets you buy things and pay later",
+      "example": "The hotel asked for my credit card.",
+      "exampleVi": "Khách sạn yêu cầu thẻ tín dụng của tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "cashier",
+      "phonetic": "/kæˈʃɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thu ngân",
+      "meaningEn": "a person whose job is to take money in a shop",
+      "example": "The cashier put everything into a bag for me.",
+      "exampleVi": "Cô thu ngân bỏ hết đồ vào túi giúp tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "worth",
+      "phonetic": "/wɜːθ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đáng giá, có giá trị",
+      "meaningEn": "having a particular value in money; good enough to deserve something",
+      "example": "This old watch is worth a lot of money.",
+      "exampleVi": "Chiếc đồng hồ cũ này đáng giá rất nhiều tiền.",
+      "synonyms": []
+    },
+    {
+      "term": "afford",
+      "phonetic": "/əˈfɔːd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đủ tiền (mua, chi trả)",
+      "meaningEn": "to have enough money to pay for something",
+      "example": "We can't afford a new car this year.",
+      "exampleVi": "Năm nay chúng tôi không đủ tiền mua xe mới.",
+      "synonyms": []
+    },
+    {
+      "term": "sale",
+      "phonetic": "/seɪl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đợt giảm giá, sự bán",
+      "meaningEn": "a time when a shop sells things at lower prices",
+      "example": "Everything in this store is half price in the sale.",
+      "exampleVi": "Mọi thứ trong cửa hàng này đều giảm nửa giá trong đợt sale.",
+      "synonyms": []
+    },
+    {
+      "term": "price tag",
+      "phonetic": "/ˈpraɪs tæɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhãn giá, thẻ ghi giá",
+      "meaningEn": "a small label on a product that shows its price",
+      "example": "Check the price tag before you go to the checkout.",
+      "exampleVi": "Xem nhãn giá trước khi ra quầy thanh toán nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "checkout",
+      "phonetic": "/ˈtʃekaʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quầy thanh toán",
+      "meaningEn": "the place in a shop where you pay for things",
+      "example": "There is a long queue at the checkout tonight.",
+      "exampleVi": "Tối nay quầy thanh toán có một hàng dài.",
+      "synonyms": [
+        "till"
+      ]
+    },
+    {
+      "term": "queue",
+      "phonetic": "/kjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hàng (người xếp hàng)",
+      "meaningEn": "a line of people waiting for something",
+      "example": "We waited in a long queue to buy movie tickets.",
+      "exampleVi": "Chúng tôi xếp hàng dài để mua vé xem phim.",
+      "synonyms": [
+        "line"
+      ]
+    },
+    {
+      "term": "spend",
+      "phonetic": "/spend/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tiêu (tiền), dành (thời gian)",
+      "meaningEn": "to use money to buy things",
+      "example": "Students often spend too much money on snacks.",
+      "exampleVi": "Học sinh thường tiêu quá nhiều tiền vào đồ ăn vặt.",
+      "synonyms": []
+    },
+    {
+      "term": "save",
+      "phonetic": "/seɪv/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tiết kiệm, để dành",
+      "meaningEn": "to keep money so you can use it later",
+      "example": "I'm saving money to buy a laptop.",
+      "exampleVi": "Tôi đang để dành tiền mua máy tính xách tay.",
+      "synonyms": []
+    },
+    {
+      "term": "cost",
+      "phonetic": "/kɒst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "có giá, tốn",
+      "meaningEn": "to have a particular price",
+      "example": "How much does this bowl of pho cost?",
+      "exampleVi": "Bát phở này giá bao nhiêu?",
+      "synonyms": []
+    },
+    {
+      "term": "bargain",
+      "phonetic": "/ˈbɑːɡən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "món hời, hàng giá hời",
+      "meaningEn": "something you buy for less than its usual price",
+      "example": "These sandals were only fifty thousand dong, a real bargain!",
+      "exampleVi": "Đôi dép này chỉ năm mươi nghìn đồng, đúng là món hời!",
+      "synonyms": [
+        "good deal"
+      ]
+    },
+    {
+      "term": "shopping bag",
+      "phonetic": "/ˈʃɒpɪŋ bæɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "túi đi chợ, túi mua sắm",
+      "meaningEn": "a bag for carrying things you buy",
+      "example": "Bring a shopping bag to use less plastic.",
+      "exampleVi": "Hãy mang theo túi đi chợ để dùng ít nhựa hơn.",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "slug": "common-work-office",
+  "title": "Thông dụng: Công việc hằng ngày",
+  "description": "Từ vựng thường gặp khi nói về công việc hằng ngày: sếp, đồng nghiệp, giờ làm, lương, nghỉ phép và nhiệm vụ.",
+  "category": "COMMON_3000",
+  "level": "B1",
+  "topic": "Công việc",
+  "emoji": "💼",
+  "words": [
+    {
+      "term": "boss",
+      "phonetic": "/bɒs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sếp, ông chủ",
+      "meaningEn": "the person in charge of you at work",
+      "example": "My boss lets us leave early on Fridays.",
+      "exampleVi": "Sếp cho chúng tôi về sớm vào thứ Sáu.",
+      "synonyms": [
+        "manager"
+      ]
+    },
+    {
+      "term": "busy",
+      "phonetic": "/ˈbɪzi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bận, bận rộn",
+      "meaningEn": "having a lot of things to do",
+      "example": "I'm too busy to have lunch today.",
+      "exampleVi": "Hôm nay tôi bận quá không ăn trưa được.",
+      "synonyms": [
+        "occupied"
+      ]
+    },
+    {
+      "term": "finish",
+      "phonetic": "/ˈfɪnɪʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hoàn thành, kết thúc",
+      "meaningEn": "to complete something or come to an end",
+      "example": "I usually finish work at half past five.",
+      "exampleVi": "Tôi thường tan làm lúc năm rưỡi.",
+      "synonyms": [
+        "complete",
+        "end"
+      ]
+    },
+    {
+      "term": "meeting room",
+      "phonetic": "/ˈmiːtɪŋ ruːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng họp",
+      "meaningEn": "a room where people meet to discuss work",
+      "example": "Everyone is waiting in the meeting room.",
+      "exampleVi": "Mọi người đang chờ trong phòng họp.",
+      "synonyms": []
+    },
+    {
+      "term": "office",
+      "phonetic": "/ˈɒfɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "văn phòng",
+      "meaningEn": "a room or building where people work at desks",
+      "example": "Our office is near Hoan Kiem Lake.",
+      "exampleVi": "Văn phòng chúng tôi ở gần hồ Hoàn Kiếm.",
+      "synonyms": []
+    },
+    {
+      "term": "staff",
+      "phonetic": "/stɑːf/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân viên (nói chung)",
+      "meaningEn": "all the people who work for a company",
+      "example": "The shop has ten staff on weekends.",
+      "exampleVi": "Cửa hàng có mười nhân viên vào cuối tuần.",
+      "synonyms": [
+        "employees"
+      ]
+    },
+    {
+      "term": "manager",
+      "phonetic": "/ˈmænɪdʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quản lý, trưởng phòng",
+      "meaningEn": "a person who controls a team or business",
+      "example": "Please ask the manager about your day off.",
+      "exampleVi": "Hãy hỏi quản lý về ngày nghỉ của bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "overtime",
+      "phonetic": "/ˈəʊvətaɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giờ làm thêm, tăng ca",
+      "meaningEn": "extra time worked after normal hours",
+      "example": "He often does overtime before Tet.",
+      "exampleVi": "Anh ấy thường tăng ca trước Tết.",
+      "synonyms": []
+    },
+    {
+      "term": "working hours",
+      "phonetic": "/ˈwɜːkɪŋ ˌaʊəz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giờ làm việc",
+      "meaningEn": "the time of day when you are at work",
+      "example": "Our working hours are from eight to five.",
+      "exampleVi": "Giờ làm việc của chúng tôi là từ tám giờ đến năm giờ.",
+      "synonyms": []
+    },
+    {
+      "term": "lunch break",
+      "phonetic": "/ˈlʌntʃ breɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giờ nghỉ trưa",
+      "meaningEn": "a short rest from work to eat lunch",
+      "example": "We have a one-hour lunch break at noon.",
+      "exampleVi": "Chúng tôi được nghỉ trưa một tiếng vào buổi trưa.",
+      "synonyms": []
+    },
+    {
+      "term": "earn",
+      "phonetic": "/ɜːn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kiếm (tiền)",
+      "meaningEn": "to get money for the work you do",
+      "example": "She earns extra money by teaching English online.",
+      "exampleVi": "Cô ấy kiếm thêm tiền bằng cách dạy tiếng Anh trực tuyến.",
+      "synonyms": [
+        "make"
+      ]
+    },
+    {
+      "term": "wage",
+      "phonetic": "/weɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền công, lương (theo giờ, tuần)",
+      "meaningEn": "money paid for work, usually by the hour or week",
+      "example": "The factory raised workers' wages this year.",
+      "exampleVi": "Năm nay nhà máy đã tăng lương cho công nhân.",
+      "synonyms": [
+        "pay"
+      ]
+    },
+    {
+      "term": "employee",
+      "phonetic": "/ɪmˈplɔɪiː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân viên, người làm thuê",
+      "meaningEn": "a person who is paid to work for a company",
+      "example": "Every employee gets a bonus at the end of the year.",
+      "exampleVi": "Mỗi nhân viên đều được thưởng cuối năm.",
+      "synonyms": [
+        "worker"
+      ]
+    },
+    {
+      "term": "department",
+      "phonetic": "/dɪˈpɑːtmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng, ban (trong công ty)",
+      "meaningEn": "a part of a company that does one kind of work",
+      "example": "She works in the sales department.",
+      "exampleVi": "Cô ấy làm ở phòng kinh doanh.",
+      "synonyms": [
+        "section"
+      ]
+    },
+    {
+      "term": "task",
+      "phonetic": "/tɑːsk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhiệm vụ, việc cần làm",
+      "meaningEn": "a piece of work that you must do",
+      "example": "My first task each day is checking emails.",
+      "exampleVi": "Việc đầu tiên mỗi ngày của tôi là kiểm tra email.",
+      "synonyms": [
+        "job",
+        "duty"
+      ]
+    },
+    {
+      "term": "report",
+      "phonetic": "/rɪˈpɔːt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "báo cáo",
+      "meaningEn": "a written document that gives information about something",
+      "example": "I have to write a report for my boss.",
+      "exampleVi": "Tôi phải viết một bản báo cáo cho sếp.",
+      "synonyms": []
+    },
+    {
+      "term": "project",
+      "phonetic": "/ˈprɒdʒekt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dự án",
+      "meaningEn": "a planned piece of work with a clear goal",
+      "example": "We are working on a big project this month.",
+      "exampleVi": "Tháng này chúng tôi đang làm một dự án lớn.",
+      "synonyms": []
+    },
+    {
+      "term": "workplace",
+      "phonetic": "/ˈwɜːkpleɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nơi làm việc",
+      "meaningEn": "the place where you work",
+      "example": "Smoking is not allowed in the workplace.",
+      "exampleVi": "Không được hút thuốc ở nơi làm việc.",
+      "synonyms": []
+    },
+    {
+      "term": "company",
+      "phonetic": "/ˈkʌmpəni/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công ty",
+      "meaningEn": "a business that sells goods or services",
+      "example": "He works for a small company in District 1.",
+      "exampleVi": "Anh ấy làm cho một công ty nhỏ ở Quận 1.",
+      "synonyms": [
+        "firm",
+        "business"
+      ]
+    },
+    {
+      "term": "hard-working",
+      "phonetic": "/ˌhɑːdˈwɜːkɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chăm chỉ, siêng năng",
+      "meaningEn": "putting a lot of effort into work",
+      "example": "Lan is the most hard-working person in our team.",
+      "exampleVi": "Lan là người chăm chỉ nhất nhóm chúng tôi.",
+      "synonyms": [
+        "diligent"
+      ]
+    },
+    {
+      "term": "retire",
+      "phonetic": "/rɪˈtaɪə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nghỉ hưu",
+      "meaningEn": "to stop working because of age",
+      "example": "My father will retire next year at sixty.",
+      "exampleVi": "Năm sau bố tôi sẽ nghỉ hưu ở tuổi sáu mươi.",
+      "synonyms": []
+    },
+    {
+      "term": "unemployed",
+      "phonetic": "/ˌʌnɪmˈplɔɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thất nghiệp",
+      "meaningEn": "without a paid job",
+      "example": "He was unemployed for three months last year.",
+      "exampleVi": "Năm ngoái anh ấy thất nghiệp ba tháng.",
+      "synonyms": [
+        "jobless"
+      ]
+    },
+    {
+      "term": "part-time",
+      "phonetic": "/ˌpɑːtˈtaɪm/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bán thời gian",
+      "meaningEn": "working only some hours of the day or week",
+      "example": "Many students have part-time jobs in cafés.",
+      "exampleVi": "Nhiều sinh viên làm bán thời gian ở quán cà phê.",
+      "synonyms": []
+    },
+    {
+      "term": "quit",
+      "phonetic": "/kwɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nghỉ việc, bỏ (việc)",
+      "meaningEn": "to leave your job",
+      "example": "She wants to quit her job and open a shop.",
+      "exampleVi": "Cô ấy muốn nghỉ việc để mở cửa hàng.",
+      "synonyms": [
+        "leave"
+      ]
+    },
+    {
+      "term": "print",
+      "phonetic": "/prɪnt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "in (tài liệu)",
+      "meaningEn": "to put words or pictures on paper using a machine",
+      "example": "Can you print this document for me?",
+      "exampleVi": "Bạn in giúp tôi tài liệu này được không?",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "slug": "common-weather",
+  "title": "Thông dụng: Thời tiết",
+  "description": "Những từ cơ bản để nói về thời tiết hằng ngày: mưa, nắng, nhiều mây, gió, bão, nhiệt độ, nóng, lạnh.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Thời tiết",
+  "emoji": "🌦️",
+  "words": [
+    {
+      "term": "weather",
+      "phonetic": "/ˈweðə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời tiết",
+      "meaningEn": "the state of the air outside, such as hot, cold, wet or windy",
+      "example": "What's the weather like in Hanoi today?",
+      "exampleVi": "Hôm nay thời tiết ở Hà Nội thế nào?",
+      "synonyms": []
+    },
+    {
+      "term": "rain",
+      "phonetic": "/reɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mưa",
+      "meaningEn": "water that falls from clouds in drops",
+      "example": "Take an umbrella because the rain is very heavy today.",
+      "exampleVi": "Mang theo ô nhé vì hôm nay mưa rất to.",
+      "synonyms": []
+    },
+    {
+      "term": "sunny",
+      "phonetic": "/ˈsʌni/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nắng, có nắng",
+      "meaningEn": "with a lot of bright light from the sun",
+      "example": "It's sunny today, so let's go to the park.",
+      "exampleVi": "Hôm nay trời nắng, mình ra công viên đi.",
+      "synonyms": [
+        "bright"
+      ]
+    },
+    {
+      "term": "cloudy",
+      "phonetic": "/ˈklaʊdi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhiều mây, âm u",
+      "meaningEn": "with a lot of clouds in the sky",
+      "example": "It's cloudy, but I don't think it will rain.",
+      "exampleVi": "Trời nhiều mây nhưng tôi nghĩ sẽ không mưa đâu.",
+      "synonyms": [
+        "overcast"
+      ]
+    },
+    {
+      "term": "wind",
+      "phonetic": "/wɪnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gió",
+      "meaningEn": "air that moves quickly outside",
+      "example": "The wind is very strong near the sea.",
+      "exampleVi": "Gió rất mạnh ở gần biển.",
+      "synonyms": [
+        "breeze"
+      ]
+    },
+    {
+      "term": "storm",
+      "phonetic": "/stɔːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bão, giông",
+      "meaningEn": "very bad weather with strong wind and heavy rain",
+      "example": "Schools are closed because of the storm.",
+      "exampleVi": "Các trường học đóng cửa vì bão.",
+      "synonyms": []
+    },
+    {
+      "term": "temperature",
+      "phonetic": "/ˈtemprətʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhiệt độ",
+      "meaningEn": "how hot or cold something is",
+      "example": "The temperature in Saigon is often over thirty degrees.",
+      "exampleVi": "Nhiệt độ ở Sài Gòn thường trên ba mươi độ.",
+      "synonyms": []
+    },
+    {
+      "term": "hot",
+      "phonetic": "/hɒt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nóng",
+      "meaningEn": "having a high temperature",
+      "example": "It's too hot to go out at noon.",
+      "exampleVi": "Trời nóng quá, buổi trưa không ra ngoài được.",
+      "synonyms": []
+    },
+    {
+      "term": "freezing",
+      "phonetic": "/ˈfriːzɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lạnh cóng, rét buốt",
+      "meaningEn": "extremely cold",
+      "example": "It's freezing outside, so wear your gloves.",
+      "exampleVi": "Ngoài trời rét buốt, nhớ đeo găng tay nhé.",
+      "synonyms": [
+        "icy"
+      ]
+    },
+    {
+      "term": "warm",
+      "phonetic": "/wɔːm/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ấm, ấm áp",
+      "meaningEn": "a little hot, in a pleasant way",
+      "example": "Wear a warm jacket tonight.",
+      "exampleVi": "Tối nay hãy mặc áo khoác ấm nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "cool",
+      "phonetic": "/kuːl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mát, mát mẻ",
+      "meaningEn": "a little cold, in a pleasant way",
+      "example": "Da Lat is cool all year round.",
+      "exampleVi": "Đà Lạt mát mẻ quanh năm.",
+      "synonyms": []
+    },
+    {
+      "term": "snow",
+      "phonetic": "/snəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tuyết",
+      "meaningEn": "soft white pieces of frozen water that fall from the sky",
+      "example": "Sometimes there is snow in Sapa in winter.",
+      "exampleVi": "Thỉnh thoảng Sa Pa có tuyết vào mùa đông.",
+      "synonyms": []
+    },
+    {
+      "term": "foggy",
+      "phonetic": "/ˈfɒɡi/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có sương mù",
+      "meaningEn": "with thick cloud near the ground that makes it hard to see",
+      "example": "Drive slowly, it's very foggy this morning.",
+      "exampleVi": "Lái xe chậm thôi, sáng nay sương mù dày lắm.",
+      "synonyms": [
+        "misty"
+      ]
+    },
+    {
+      "term": "wet",
+      "phonetic": "/wet/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ướt, ẩm ướt, có mưa",
+      "meaningEn": "covered with water; rainy",
+      "example": "My shoes are wet because I walked in the rain.",
+      "exampleVi": "Giày tôi bị ướt vì tôi đi dưới mưa.",
+      "synonyms": []
+    },
+    {
+      "term": "rainy",
+      "phonetic": "/ˈreɪni/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có mưa, mưa nhiều",
+      "meaningEn": "with a lot of rain",
+      "example": "It's a rainy day, so let's stay at home.",
+      "exampleVi": "Hôm nay trời mưa, mình ở nhà thôi.",
+      "synonyms": []
+    },
+    {
+      "term": "raincoat",
+      "phonetic": "/ˈreɪnkəʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "áo mưa",
+      "meaningEn": "a coat that keeps you dry in the rain",
+      "example": "Put on your raincoat before you ride home.",
+      "exampleVi": "Mặc áo mưa vào trước khi đi xe về nhà nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "thunder",
+      "phonetic": "/ˈθʌndə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sấm, tiếng sấm",
+      "meaningEn": "the loud noise you hear in a storm",
+      "example": "My dog is afraid of thunder.",
+      "exampleVi": "Con chó nhà tôi sợ tiếng sấm.",
+      "synonyms": []
+    },
+    {
+      "term": "lightning",
+      "phonetic": "/ˈlaɪtnɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tia chớp, sét",
+      "meaningEn": "a bright flash of light in the sky during a storm",
+      "example": "Stay inside when there is lightning.",
+      "exampleVi": "Hãy ở trong nhà khi có sấm chớp.",
+      "synonyms": []
+    },
+    {
+      "term": "humid",
+      "phonetic": "/ˈhjuːmɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ẩm, oi ẩm (nồm)",
+      "meaningEn": "with a lot of water in the air, so it feels hot and sticky",
+      "example": "In spring, the air in Hanoi is very humid.",
+      "exampleVi": "Vào mùa xuân, không khí ở Hà Nội rất nồm ẩm.",
+      "synonyms": [
+        "muggy"
+      ]
+    },
+    {
+      "term": "cloud",
+      "phonetic": "/klaʊd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mây, đám mây",
+      "meaningEn": "a white or grey mass in the sky made of small water drops",
+      "example": "There isn't a cloud in the sky today.",
+      "exampleVi": "Hôm nay trời không một gợn mây.",
+      "synonyms": []
+    },
+    {
+      "term": "sun",
+      "phonetic": "/sʌn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mặt trời, ánh nắng",
+      "meaningEn": "the star that gives the earth light and heat",
+      "example": "Don't stay in the sun for too long.",
+      "exampleVi": "Đừng đứng dưới nắng quá lâu.",
+      "synonyms": []
+    },
+    {
+      "term": "season",
+      "phonetic": "/ˈsiːzn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mùa",
+      "meaningEn": "one of the parts of the year, such as summer or winter",
+      "example": "The rainy season in Ho Chi Minh City starts in May.",
+      "exampleVi": "Mùa mưa ở TP. Hồ Chí Minh bắt đầu vào tháng Năm.",
+      "synonyms": []
+    },
+    {
+      "term": "sunshine",
+      "phonetic": "/ˈsʌnʃaɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ánh nắng",
+      "meaningEn": "the light and heat from the sun",
+      "example": "The children are playing in the warm sunshine.",
+      "exampleVi": "Bọn trẻ đang chơi đùa dưới nắng ấm.",
+      "synonyms": []
+    },
+    {
+      "term": "flood",
+      "phonetic": "/flʌd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lũ, lụt",
+      "meaningEn": "a lot of water that covers land that is usually dry",
+      "example": "Heavy rain caused a flood in the central provinces.",
+      "exampleVi": "Mưa lớn gây ra lũ lụt ở các tỉnh miền Trung.",
+      "synonyms": []
+    },
+    {
+      "term": "weather forecast",
+      "phonetic": "/ˈweðə fɔːkɑːst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dự báo thời tiết",
+      "meaningEn": "a report about what the weather will be like",
+      "example": "The weather forecast says it will rain tomorrow.",
+      "exampleVi": "Dự báo thời tiết nói ngày mai trời sẽ mưa.",
+      "synonyms": []
+    }
+  ]
+}

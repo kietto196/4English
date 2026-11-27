@@ -1,0 +1,280 @@
+{
+  "slug": "common-devices",
+  "title": "Thông dụng: Thiết bị điện tử",
+  "description": "Từ vựng về điện thoại, máy tính và các thiết bị điện dùng hằng ngày trong nhà.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Thiết bị",
+  "emoji": "📱",
+  "words": [
+    {
+      "term": "phone",
+      "phonetic": "/fəʊn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điện thoại",
+      "meaningEn": "a device you use to call or send messages to people",
+      "example": "Please put your phone on silent during class.",
+      "exampleVi": "Hãy để điện thoại ở chế độ im lặng trong giờ học.",
+      "synonyms": [
+        "mobile",
+        "cell phone"
+      ]
+    },
+    {
+      "term": "charger",
+      "phonetic": "/ˈtʃɑːdʒə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cục sạc, bộ sạc",
+      "meaningEn": "a device that puts electricity into a battery",
+      "example": "Can I borrow your charger? My phone is almost dead.",
+      "exampleVi": "Cho mình mượn cục sạc được không? Điện thoại mình sắp hết pin.",
+      "synonyms": []
+    },
+    {
+      "term": "charge",
+      "phonetic": "/tʃɑːdʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "sạc (pin)",
+      "meaningEn": "to put electricity into a battery",
+      "example": "I charge my phone every night before bed.",
+      "exampleVi": "Tối nào tôi cũng sạc điện thoại trước khi đi ngủ.",
+      "synonyms": []
+    },
+    {
+      "term": "power bank",
+      "phonetic": "/ˈpaʊə bæŋk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sạc dự phòng",
+      "meaningEn": "a small portable battery for charging phones",
+      "example": "Bring a power bank on the long bus trip.",
+      "exampleVi": "Mang theo sạc dự phòng cho chuyến xe khách dài nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "screen",
+      "phonetic": "/skriːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "màn hình",
+      "meaningEn": "the flat surface on a device where you see pictures or words",
+      "example": "I dropped my phone and cracked the screen.",
+      "exampleVi": "Tôi làm rơi điện thoại và vỡ màn hình.",
+      "synonyms": []
+    },
+    {
+      "term": "laptop",
+      "phonetic": "/ˈlæptɒp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy tính xách tay",
+      "meaningEn": "a small computer that you can carry",
+      "example": "She takes her laptop to the coffee shop to study.",
+      "exampleVi": "Cô ấy mang laptop ra quán cà phê để học.",
+      "synonyms": [
+        "notebook"
+      ]
+    },
+    {
+      "term": "tablet",
+      "phonetic": "/ˈtæblət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy tính bảng",
+      "meaningEn": "a flat computer with a touch screen",
+      "example": "My son watches cartoons on the tablet.",
+      "exampleVi": "Con trai tôi xem hoạt hình trên máy tính bảng.",
+      "synonyms": []
+    },
+    {
+      "term": "keyboard",
+      "phonetic": "/ˈkiːbɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bàn phím",
+      "meaningEn": "the set of keys you press to type on a computer",
+      "example": "This keyboard is too loud when I type at night.",
+      "exampleVi": "Cái bàn phím này gõ đêm ồn quá.",
+      "synonyms": []
+    },
+    {
+      "term": "mouse",
+      "phonetic": "/maʊs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuột (máy tính)",
+      "meaningEn": "a small device you move by hand to control a computer",
+      "example": "My mouse doesn't work because the battery is dead.",
+      "exampleVi": "Chuột của tôi không chạy vì hết pin.",
+      "synonyms": []
+    },
+    {
+      "term": "printer",
+      "phonetic": "/ˈprɪntə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy in",
+      "meaningEn": "a machine that puts words and pictures from a computer onto paper",
+      "example": "The printer in our office is out of paper.",
+      "exampleVi": "Máy in ở văn phòng hết giấy rồi.",
+      "synonyms": []
+    },
+    {
+      "term": "headphones",
+      "phonetic": "/ˈhedfəʊnz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tai nghe",
+      "meaningEn": "a device you wear over your ears to listen to sound",
+      "example": "I wear headphones to listen to music on the bus.",
+      "exampleVi": "Tôi đeo tai nghe nghe nhạc trên xe buýt.",
+      "synonyms": [
+        "earphones"
+      ]
+    },
+    {
+      "term": "speaker",
+      "phonetic": "/ˈspiːkə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "loa",
+      "meaningEn": "a device that makes sound louder",
+      "example": "Turn down the speaker, the baby is sleeping.",
+      "exampleVi": "Vặn nhỏ loa đi, em bé đang ngủ.",
+      "synonyms": []
+    },
+    {
+      "term": "socket",
+      "phonetic": "/ˈsɒkɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ổ cắm điện",
+      "meaningEn": "a place in a wall where you connect a plug to get electricity",
+      "example": "There is only one socket next to my bed.",
+      "exampleVi": "Cạnh giường tôi chỉ có một ổ cắm điện.",
+      "synonyms": [
+        "power point",
+        "outlet"
+      ]
+    },
+    {
+      "term": "television",
+      "phonetic": "/ˈtelɪvɪʒn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ti vi, truyền hình",
+      "meaningEn": "a device with a screen for watching programmes",
+      "example": "My grandparents watch the news on television every evening.",
+      "exampleVi": "Ông bà tôi xem thời sự trên ti vi mỗi tối.",
+      "synonyms": [
+        "TV"
+      ]
+    },
+    {
+      "term": "remote control",
+      "phonetic": "/rɪˌməʊt kənˈtrəʊl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điều khiển từ xa",
+      "meaningEn": "a small device for controlling a TV or machine from a distance",
+      "example": "Where is the remote control? I want to change the channel.",
+      "exampleVi": "Cái điều khiển đâu rồi? Mình muốn chuyển kênh.",
+      "synonyms": [
+        "remote"
+      ]
+    },
+    {
+      "term": "vacuum cleaner",
+      "phonetic": "/ˈvækjuːm kliːnə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy hút bụi",
+      "meaningEn": "an electric machine that cleans floors by sucking up dirt",
+      "example": "We use the vacuum cleaner to clean the carpet.",
+      "exampleVi": "Chúng tôi dùng máy hút bụi để làm sạch thảm.",
+      "synonyms": [
+        "hoover"
+      ]
+    },
+    {
+      "term": "air conditioner",
+      "phonetic": "/ˈeə kəndɪʃənə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy điều hoà",
+      "meaningEn": "a machine that makes the air in a room cool",
+      "example": "We only use the air conditioner on very hot days.",
+      "exampleVi": "Nhà tôi chỉ bật điều hoà vào những ngày rất nóng.",
+      "synonyms": []
+    },
+    {
+      "term": "washing machine",
+      "phonetic": "/ˈwɒʃɪŋ məʃiːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy giặt",
+      "meaningEn": "a machine for washing clothes",
+      "example": "Put your dirty clothes in the washing machine.",
+      "exampleVi": "Bỏ quần áo bẩn vào máy giặt đi.",
+      "synonyms": []
+    },
+    {
+      "term": "rice cooker",
+      "phonetic": "/ˈraɪs kʊkə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nồi cơm điện",
+      "meaningEn": "an electric pot for cooking rice",
+      "example": "Almost every Vietnamese family has a rice cooker.",
+      "exampleVi": "Hầu như gia đình Việt nào cũng có nồi cơm điện.",
+      "synonyms": []
+    },
+    {
+      "term": "hair dryer",
+      "phonetic": "/ˈheə draɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "máy sấy tóc",
+      "meaningEn": "an electric device that blows hot air to dry your hair",
+      "example": "She uses a hair dryer after washing her hair.",
+      "exampleVi": "Cô ấy dùng máy sấy tóc sau khi gội đầu.",
+      "synonyms": []
+    },
+    {
+      "term": "plug in",
+      "phonetic": "/plʌɡ ˈɪn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cắm điện",
+      "meaningEn": "to connect a machine to the electricity supply",
+      "example": "Did you plug in the rice cooker?",
+      "exampleVi": "Con đã cắm điện nồi cơm chưa?",
+      "synonyms": []
+    },
+    {
+      "term": "button",
+      "phonetic": "/ˈbʌtn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nút, nút bấm",
+      "meaningEn": "a small part of a machine that you press to make it work",
+      "example": "Press the red button to start the machine.",
+      "exampleVi": "Bấm nút đỏ để khởi động máy.",
+      "synonyms": []
+    },
+    {
+      "term": "cable",
+      "phonetic": "/ˈkeɪbl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "dây cáp, dây điện",
+      "meaningEn": "a wire covered in plastic that carries electricity or signals",
+      "example": "This cable is too short to reach the socket.",
+      "exampleVi": "Sợi dây này ngắn quá, không với tới ổ cắm.",
+      "synonyms": [
+        "cord",
+        "wire"
+      ]
+    },
+    {
+      "term": "volume",
+      "phonetic": "/ˈvɒljuːm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "âm lượng",
+      "meaningEn": "how loud a sound is on a TV, phone or radio",
+      "example": "Can you turn the volume down a little?",
+      "exampleVi": "Bạn vặn nhỏ âm lượng một chút được không?",
+      "synonyms": []
+    },
+    {
+      "term": "unplug",
+      "phonetic": "/ʌnˈplʌɡ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "rút phích cắm, rút điện",
+      "meaningEn": "to disconnect a machine from the electricity supply",
+      "example": "Unplug the TV before you leave for a long trip.",
+      "exampleVi": "Rút điện ti vi trước khi đi xa lâu ngày.",
+      "synonyms": []
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "slug": "common-calendar",
+  "title": "Thông dụng: Thứ, ngày & tháng",
+  "description": "Các thứ trong tuần, mười hai tháng và những từ chỉ ngày tháng thường gặp khi hẹn lịch và nói về thời gian.",
+  "category": "COMMON_3000",
+  "level": "A1",
+  "topic": "Lịch",
+  "emoji": "📅",
+  "words": [
+    {
+      "term": "Monday",
+      "phonetic": "/ˈmʌndeɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thứ Hai",
+      "meaningEn": "the day after Sunday",
+      "example": "The new school year starts on Monday.",
+      "exampleVi": "Năm học mới bắt đầu vào thứ Hai.",
+      "synonyms": []
+    },
+    {
+      "term": "Tuesday",
+      "phonetic": "/ˈtjuːzdeɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thứ Ba",
+      "meaningEn": "the day after Monday",
+      "example": "I have an English class every Tuesday evening.",
+      "exampleVi": "Tối thứ Ba nào tôi cũng có lớp tiếng Anh.",
+      "synonyms": []
+    },
+    {
+      "term": "Wednesday",
+      "phonetic": "/ˈwenzdeɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thứ Tư",
+      "meaningEn": "the day after Tuesday",
+      "example": "The dentist can see you on Wednesday morning.",
+      "exampleVi": "Nha sĩ có thể khám cho bạn vào sáng thứ Tư.",
+      "synonyms": []
+    },
+    {
+      "term": "Thursday",
+      "phonetic": "/ˈθɜːzdeɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thứ Năm",
+      "meaningEn": "the day after Wednesday",
+      "example": "Our team meeting is on Thursday afternoon.",
+      "exampleVi": "Cuộc họp nhóm của chúng tôi vào chiều thứ Năm.",
+      "synonyms": []
+    },
+    {
+      "term": "Friday",
+      "phonetic": "/ˈfraɪdeɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thứ Sáu",
+      "meaningEn": "the day after Thursday",
+      "example": "We often eat hotpot together on Friday night.",
+      "exampleVi": "Tối thứ Sáu chúng tôi hay ăn lẩu cùng nhau.",
+      "synonyms": []
+    },
+    {
+      "term": "Saturday",
+      "phonetic": "/ˈsætədeɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thứ Bảy",
+      "meaningEn": "the day after Friday",
+      "example": "Are you free to go to the cinema on Saturday?",
+      "exampleVi": "Thứ Bảy bạn có rảnh đi xem phim không?",
+      "synonyms": []
+    },
+    {
+      "term": "Sunday",
+      "phonetic": "/ˈsʌndeɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Chủ nhật",
+      "meaningEn": "the day after Saturday",
+      "example": "My family visits my grandparents every Sunday.",
+      "exampleVi": "Chủ nhật nào gia đình tôi cũng về thăm ông bà.",
+      "synonyms": []
+    },
+    {
+      "term": "January",
+      "phonetic": "/ˈdʒænjuəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Một",
+      "meaningEn": "the first month of the year",
+      "example": "The weather in Hanoi is cold in January.",
+      "exampleVi": "Thời tiết Hà Nội lạnh vào tháng Một.",
+      "synonyms": []
+    },
+    {
+      "term": "February",
+      "phonetic": "/ˈfebruəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Hai",
+      "meaningEn": "the second month of the year",
+      "example": "Tet often falls in late January or February.",
+      "exampleVi": "Tết thường rơi vào cuối tháng Một hoặc tháng Hai.",
+      "synonyms": []
+    },
+    {
+      "term": "March",
+      "phonetic": "/mɑːtʃ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Ba",
+      "meaningEn": "the third month of the year",
+      "example": "We celebrate International Women's Day in March.",
+      "exampleVi": "Chúng ta kỷ niệm Ngày Quốc tế Phụ nữ vào tháng Ba.",
+      "synonyms": []
+    },
+    {
+      "term": "April",
+      "phonetic": "/ˈeɪprəl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Tư",
+      "meaningEn": "the fourth month of the year",
+      "example": "My sister is getting married in April.",
+      "exampleVi": "Chị tôi sẽ cưới vào tháng Tư.",
+      "synonyms": []
+    },
+    {
+      "term": "today",
+      "phonetic": "/təˈdeɪ/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "hôm nay",
+      "meaningEn": "on this day",
+      "example": "What are you doing today after work?",
+      "exampleVi": "Hôm nay tan làm bạn định làm gì?",
+      "synonyms": []
+    },
+    {
+      "term": "tomorrow",
+      "phonetic": "/təˈmɒrəʊ/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ngày mai",
+      "meaningEn": "on the day after today",
+      "example": "I will call you tomorrow morning.",
+      "exampleVi": "Sáng mai tôi sẽ gọi cho bạn.",
+      "synonyms": []
+    },
+    {
+      "term": "week",
+      "phonetic": "/wiːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tuần",
+      "meaningEn": "a period of seven days",
+      "example": "I go to the gym three times a week.",
+      "exampleVi": "Tôi đi tập gym ba lần một tuần.",
+      "synonyms": []
+    },
+    {
+      "term": "month",
+      "phonetic": "/mʌnθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng",
+      "meaningEn": "one of the twelve parts of a year",
+      "example": "We pay the electricity bill at the end of each month.",
+      "exampleVi": "Chúng tôi trả tiền điện vào cuối mỗi tháng.",
+      "synonyms": []
+    },
+    {
+      "term": "year",
+      "phonetic": "/jɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "năm",
+      "meaningEn": "a period of twelve months",
+      "example": "My brother is in his final year at university.",
+      "exampleVi": "Anh tôi đang học năm cuối đại học.",
+      "synonyms": []
+    },
+    {
+      "term": "May",
+      "phonetic": "/meɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Năm",
+      "meaningEn": "the fifth month of the year",
+      "example": "Many students have their final exams in May.",
+      "exampleVi": "Nhiều học sinh thi cuối kỳ vào tháng Năm.",
+      "synonyms": []
+    },
+    {
+      "term": "calendar",
+      "phonetic": "/ˈkælɪndə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lịch",
+      "meaningEn": "a page or chart that shows the days, weeks and months of a year",
+      "example": "My mum writes family birthdays on the kitchen calendar.",
+      "exampleVi": "Mẹ tôi ghi ngày sinh nhật của cả nhà lên tờ lịch trong bếp.",
+      "synonyms": []
+    },
+    {
+      "term": "June",
+      "phonetic": "/dʒuːn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Sáu",
+      "meaningEn": "the sixth month of the year",
+      "example": "The high school graduation exam is usually in June.",
+      "exampleVi": "Kỳ thi tốt nghiệp THPT thường diễn ra vào tháng Sáu.",
+      "synonyms": []
+    },
+    {
+      "term": "July",
+      "phonetic": "/dʒuˈlaɪ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Bảy",
+      "meaningEn": "the seventh month of the year",
+      "example": "Our family goes to the beach every July.",
+      "exampleVi": "Tháng Bảy năm nào gia đình tôi cũng đi biển.",
+      "synonyms": []
+    },
+    {
+      "term": "August",
+      "phonetic": "/ˈɔːɡəst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Tám",
+      "meaningEn": "the eighth month of the year",
+      "example": "It rains a lot in Ho Chi Minh City in August.",
+      "exampleVi": "Tháng Tám ở Thành phố Hồ Chí Minh mưa nhiều.",
+      "synonyms": []
+    },
+    {
+      "term": "September",
+      "phonetic": "/sepˈtembə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Chín",
+      "meaningEn": "the ninth month of the year",
+      "example": "The new school year begins in September.",
+      "exampleVi": "Năm học mới bắt đầu vào tháng Chín.",
+      "synonyms": []
+    },
+    {
+      "term": "October",
+      "phonetic": "/ɒkˈtəʊbə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Mười",
+      "meaningEn": "the tenth month of the year",
+      "example": "My parents' wedding anniversary is in October.",
+      "exampleVi": "Kỷ niệm ngày cưới của bố mẹ tôi là vào tháng Mười.",
+      "synonyms": []
+    },
+    {
+      "term": "November",
+      "phonetic": "/nəʊˈvembə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Mười Một",
+      "meaningEn": "the eleventh month of the year",
+      "example": "Students give flowers to their teachers in November.",
+      "exampleVi": "Học sinh tặng hoa cho thầy cô vào tháng Mười Một.",
+      "synonyms": []
+    },
+    {
+      "term": "December",
+      "phonetic": "/dɪˈsembə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tháng Mười Hai",
+      "meaningEn": "the twelfth month of the year",
+      "example": "The shopping malls are full of lights in December.",
+      "exampleVi": "Các trung tâm thương mại đầy đèn trang trí vào tháng Mười Hai.",
+      "synonyms": []
+    }
+  ]
+}

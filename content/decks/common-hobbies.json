@@ -1,0 +1,261 @@
+{
+  "slug": "common-hobbies",
+  "title": "Thông dụng: Sở thích & thời gian rảnh",
+  "description": "Những từ thông dụng nhất để nói về sở thích, hoạt động giải trí và cách bạn dùng thời gian rảnh mỗi ngày.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Sở thích",
+  "emoji": "🎸",
+  "words": [
+    {
+      "term": "hobby",
+      "phonetic": "/ˈhɒbi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sở thích",
+      "meaningEn": "an activity you enjoy doing in your free time",
+      "example": "My favourite hobby is reading comics on Sunday mornings.",
+      "exampleVi": "Sở thích yêu thích của tôi là đọc truyện tranh vào sáng Chủ nhật.",
+      "synonyms": ["pastime", "interest"]
+    },
+    {
+      "term": "free time",
+      "phonetic": "/ˌfriː ˈtaɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời gian rảnh",
+      "meaningEn": "time when you are not working or studying",
+      "example": "What do you usually do in your free time?",
+      "exampleVi": "Lúc rảnh bạn thường làm gì?",
+      "synonyms": ["spare time", "leisure"]
+    },
+    {
+      "term": "relax",
+      "phonetic": "/rɪˈlæks/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thư giãn, nghỉ ngơi",
+      "meaningEn": "to rest and feel calm",
+      "example": "After work, I like to relax with a cup of tea.",
+      "exampleVi": "Sau giờ làm, tôi thích thư giãn với một tách trà.",
+      "synonyms": ["unwind", "rest"]
+    },
+    {
+      "term": "enjoy",
+      "phonetic": "/ɪnˈdʒɔɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thích, tận hưởng",
+      "meaningEn": "to get pleasure from something",
+      "example": "My dad really enjoys watching football on TV.",
+      "exampleVi": "Bố tôi rất thích xem bóng đá trên TV.",
+      "synonyms": ["like", "love"]
+    },
+    {
+      "term": "interested in",
+      "phonetic": "/ˈɪntrəstɪd ɪn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "quan tâm đến, có hứng thú với",
+      "meaningEn": "wanting to know or learn more about something",
+      "example": "My sister is very interested in Korean music.",
+      "exampleVi": "Em gái tôi rất thích nhạc Hàn Quốc.",
+      "synonyms": ["keen on", "into"]
+    },
+    {
+      "term": "take up",
+      "phonetic": "/ˌteɪk ˈʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "bắt đầu (một sở thích, môn thể thao)",
+      "meaningEn": "to start doing a new activity",
+      "example": "I want to take up yoga this summer.",
+      "exampleVi": "Tôi muốn bắt đầu tập yoga vào mùa hè này.",
+      "synonyms": ["start", "begin"]
+    },
+    {
+      "term": "practise",
+      "phonetic": "/ˈpræktɪs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "luyện tập, tập",
+      "meaningEn": "to do something again and again to get better at it",
+      "example": "She practises the piano for an hour every evening.",
+      "exampleVi": "Mỗi tối cô ấy tập đàn piano một tiếng.",
+      "synonyms": ["train", "rehearse"]
+    },
+    {
+      "term": "collect",
+      "phonetic": "/kəˈlekt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "sưu tầm, thu thập",
+      "meaningEn": "to get and keep things of the same type as a hobby",
+      "example": "My grandfather collects old coins and stamps.",
+      "exampleVi": "Ông tôi sưu tầm tiền xu và tem cũ.",
+      "synonyms": ["gather"]
+    },
+    {
+      "term": "guitar",
+      "phonetic": "/ɡɪˈtɑː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đàn ghi-ta",
+      "meaningEn": "a musical instrument with six strings",
+      "example": "He plays the guitar and sings at the café on Fridays.",
+      "exampleVi": "Anh ấy chơi ghi-ta và hát ở quán cà phê vào các tối thứ Sáu.",
+      "synonyms": []
+    },
+    {
+      "term": "piano",
+      "phonetic": "/piˈænəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đàn piano, dương cầm",
+      "meaningEn": "a large musical instrument with black and white keys",
+      "example": "My little brother is learning to play the piano.",
+      "exampleVi": "Em trai tôi đang học chơi đàn piano.",
+      "synonyms": []
+    },
+    {
+      "term": "drawing",
+      "phonetic": "/ˈdrɔːɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "việc vẽ (bằng bút chì, bút mực), bức vẽ",
+      "meaningEn": "the activity of making pictures with a pencil or pen",
+      "example": "Drawing helps me forget about stress after school.",
+      "exampleVi": "Vẽ giúp tôi quên đi căng thẳng sau giờ học.",
+      "synonyms": ["sketching"]
+    },
+    {
+      "term": "painting",
+      "phonetic": "/ˈpeɪntɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hội hoạ, việc vẽ tranh màu, bức tranh",
+      "meaningEn": "the activity of making pictures with paint",
+      "example": "She spends her weekends on painting and photography.",
+      "exampleVi": "Cô ấy dành cuối tuần cho vẽ tranh và chụp ảnh.",
+      "synonyms": ["artwork"]
+    },
+    {
+      "term": "photography",
+      "phonetic": "/fəˈtɒɡrəfi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhiếp ảnh, việc chụp ảnh",
+      "meaningEn": "the activity of taking photos",
+      "example": "He became interested in photography after a trip to Sa Pa.",
+      "exampleVi": "Anh ấy bắt đầu mê chụp ảnh sau một chuyến đi Sa Pa.",
+      "synonyms": []
+    },
+    {
+      "term": "camping",
+      "phonetic": "/ˈkæmpɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cắm trại",
+      "meaningEn": "sleeping outdoors in a tent for fun",
+      "example": "We often go camping by the lake in summer.",
+      "exampleVi": "Mùa hè chúng tôi thường đi cắm trại bên hồ.",
+      "synonyms": []
+    },
+    {
+      "term": "hiking",
+      "phonetic": "/ˈhaɪkɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đi bộ đường dài, leo núi",
+      "meaningEn": "walking a long way in the countryside or mountains",
+      "example": "Hiking in Ba Vi is a great way to spend a Sunday.",
+      "exampleVi": "Đi bộ leo núi ở Ba Vì là cách tuyệt vời để tận hưởng ngày Chủ nhật.",
+      "synonyms": ["trekking"]
+    },
+    {
+      "term": "fishing",
+      "phonetic": "/ˈfɪʃɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "câu cá",
+      "meaningEn": "the activity of catching fish",
+      "example": "My uncle goes fishing at the river every weekend.",
+      "exampleVi": "Chú tôi đi câu cá ở sông mỗi cuối tuần.",
+      "synonyms": []
+    },
+    {
+      "term": "gardening",
+      "phonetic": "/ˈɡɑːdnɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "làm vườn",
+      "meaningEn": "the activity of growing plants and flowers",
+      "example": "My mum loves gardening on the balcony.",
+      "exampleVi": "Mẹ tôi rất thích trồng cây ngoài ban công.",
+      "synonyms": []
+    },
+    {
+      "term": "cycling",
+      "phonetic": "/ˈsaɪklɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đạp xe",
+      "meaningEn": "the activity of riding a bicycle",
+      "example": "Cycling around West Lake in the morning is very popular.",
+      "exampleVi": "Đạp xe quanh Hồ Tây vào buổi sáng rất được ưa chuộng.",
+      "synonyms": ["biking"]
+    },
+    {
+      "term": "jog",
+      "phonetic": "/dʒɒɡ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chạy bộ (chậm, để tập thể dục)",
+      "meaningEn": "to run slowly for exercise",
+      "example": "I jog in the park before going to work.",
+      "exampleVi": "Tôi chạy bộ trong công viên trước khi đi làm.",
+      "synonyms": ["run"]
+    },
+    {
+      "term": "swim",
+      "phonetic": "/swɪm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bơi",
+      "meaningEn": "to move through water using your arms and legs",
+      "example": "The children swim at the local pool every Saturday.",
+      "exampleVi": "Bọn trẻ bơi ở bể bơi gần nhà mỗi thứ Bảy.",
+      "synonyms": []
+    },
+    {
+      "term": "dance",
+      "phonetic": "/dɑːns/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhảy, khiêu vũ",
+      "meaningEn": "to move your body to music",
+      "example": "Many older women dance in the park in the evening.",
+      "exampleVi": "Nhiều cô bác nhảy dân vũ trong công viên vào buổi tối.",
+      "synonyms": []
+    },
+    {
+      "term": "chess",
+      "phonetic": "/tʃes/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cờ vua",
+      "meaningEn": "a board game for two players with kings, queens and other pieces",
+      "example": "My grandpa and I play chess after dinner.",
+      "exampleVi": "Ông và tôi chơi cờ vua sau bữa tối.",
+      "synonyms": []
+    },
+    {
+      "term": "board game",
+      "phonetic": "/ˈbɔːd ɡeɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trò chơi cờ bàn, board game",
+      "meaningEn": "a game played on a board, often with dice or cards",
+      "example": "We play a board game together when it rains.",
+      "exampleVi": "Trời mưa thì cả nhà cùng chơi board game.",
+      "synonyms": []
+    },
+    {
+      "term": "puzzle",
+      "phonetic": "/ˈpʌzl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trò chơi giải đố, tranh ghép",
+      "meaningEn": "a game or picture you have to solve or put together",
+      "example": "She finished a 1,000-piece puzzle last weekend.",
+      "exampleVi": "Cuối tuần trước cô ấy đã ghép xong bức tranh 1.000 mảnh.",
+      "synonyms": ["jigsaw"]
+    },
+    {
+      "term": "club",
+      "phonetic": "/klʌb/",
+      "partOfSpeech": "noun",
+      "meaningVi": "câu lạc bộ",
+      "meaningEn": "a group of people who meet to do an activity together",
+      "example": "He joined the English club at his university.",
+      "exampleVi": "Anh ấy đã tham gia câu lạc bộ tiếng Anh ở trường đại học.",
+      "synonyms": ["society", "group"]
+    }
+  ]
+}

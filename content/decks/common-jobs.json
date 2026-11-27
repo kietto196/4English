@@ -1,0 +1,278 @@
+{
+  "slug": "common-jobs",
+  "title": "Thông dụng: Nghề nghiệp",
+  "description": "Tên các nghề nghiệp phổ biến nhất trong cuộc sống hằng ngày, giúp bạn giới thiệu công việc của mình và người khác.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Nghề nghiệp",
+  "emoji": "👩‍🔧",
+  "words": [
+    {
+      "term": "vet",
+      "phonetic": "/vet/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bác sĩ thú y",
+      "meaningEn": "a doctor who treats animals",
+      "example": "We took our sick dog to the vet.",
+      "exampleVi": "Chúng tôi đưa con chó bị ốm đến bác sĩ thú y.",
+      "synonyms": [
+        "veterinarian"
+      ]
+    },
+    {
+      "term": "teacher",
+      "phonetic": "/ˈtiːtʃə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giáo viên, thầy cô",
+      "meaningEn": "a person whose job is to teach",
+      "example": "My mother is a primary school teacher.",
+      "exampleVi": "Mẹ tôi là giáo viên tiểu học.",
+      "synonyms": []
+    },
+    {
+      "term": "photographer",
+      "phonetic": "/fəˈtɒɡrəfə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhiếp ảnh gia, thợ chụp ảnh",
+      "meaningEn": "a person who takes photos as a job",
+      "example": "We hired a photographer for our wedding.",
+      "exampleVi": "Chúng tôi thuê thợ chụp ảnh cho đám cưới.",
+      "synonyms": []
+    },
+    {
+      "term": "farmer",
+      "phonetic": "/ˈfɑːmə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nông dân",
+      "meaningEn": "a person who grows crops or keeps animals",
+      "example": "The farmers are busy with the rice harvest.",
+      "exampleVi": "Bà con nông dân đang bận rộn thu hoạch lúa.",
+      "synonyms": []
+    },
+    {
+      "term": "receptionist",
+      "phonetic": "/rɪˈsepʃənɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lễ tân",
+      "meaningEn": "a person who welcomes visitors at a hotel or office",
+      "example": "The receptionist gave us the room key.",
+      "exampleVi": "Cô lễ tân đưa chìa khoá phòng cho chúng tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "tailor",
+      "phonetic": "/ˈteɪlə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thợ may",
+      "meaningEn": "a person who makes or repairs clothes",
+      "example": "The tailor in Hoi An made my dress in one day.",
+      "exampleVi": "Thợ may ở Hội An may xong chiếc váy cho tôi trong một ngày.",
+      "synonyms": []
+    },
+    {
+      "term": "engineer",
+      "phonetic": "/ˌendʒɪˈnɪə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỹ sư",
+      "meaningEn": "a person who designs or builds machines, roads or systems",
+      "example": "My uncle works as an engineer in Da Nang.",
+      "exampleVi": "Chú tôi làm kỹ sư ở Đà Nẵng.",
+      "synonyms": []
+    },
+    {
+      "term": "police officer",
+      "phonetic": "/pəˈliːs ˌɒfɪsə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cảnh sát, công an",
+      "meaningEn": "a member of the police",
+      "example": "A police officer showed us the way to the station.",
+      "exampleVi": "Một anh cảnh sát đã chỉ đường cho chúng tôi đến nhà ga.",
+      "synonyms": [
+        "policeman"
+      ]
+    },
+    {
+      "term": "waiter",
+      "phonetic": "/ˈweɪtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bồi bàn, phục vụ (nam)",
+      "meaningEn": "a person who serves food in a restaurant",
+      "example": "The waiter brought us two glasses of iced tea.",
+      "exampleVi": "Anh phục vụ mang cho chúng tôi hai ly trà đá.",
+      "synonyms": []
+    },
+    {
+      "term": "baker",
+      "phonetic": "/ˈbeɪkə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thợ làm bánh",
+      "meaningEn": "a person who makes and sells bread and cakes",
+      "example": "The baker starts making bread at four in the morning.",
+      "exampleVi": "Thợ làm bánh bắt đầu làm bánh mì từ bốn giờ sáng.",
+      "synonyms": []
+    },
+    {
+      "term": "shopkeeper",
+      "phonetic": "/ˈʃɒpkiːpə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chủ cửa hàng, chủ tiệm",
+      "meaningEn": "a person who owns or runs a small shop",
+      "example": "The shopkeeper gave me a small discount.",
+      "exampleVi": "Chủ tiệm đã bớt cho tôi một chút.",
+      "synonyms": []
+    },
+    {
+      "term": "pilot",
+      "phonetic": "/ˈpaɪlət/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phi công",
+      "meaningEn": "a person who flies a plane",
+      "example": "He dreams of becoming a pilot one day.",
+      "exampleVi": "Cậu ấy mơ một ngày trở thành phi công.",
+      "synonyms": []
+    },
+    {
+      "term": "postman",
+      "phonetic": "/ˈpəʊstmən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người đưa thư",
+      "meaningEn": "a person who delivers letters and parcels",
+      "example": "The postman comes to our street every morning.",
+      "exampleVi": "Người đưa thư đến phố chúng tôi mỗi sáng.",
+      "synonyms": [
+        "mail carrier"
+      ]
+    },
+    {
+      "term": "firefighter",
+      "phonetic": "/ˈfaɪəfaɪtə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lính cứu hoả",
+      "meaningEn": "a person whose job is to put out fires",
+      "example": "Firefighters arrived quickly and saved the house.",
+      "exampleVi": "Lính cứu hoả đến nhanh và cứu được ngôi nhà.",
+      "synonyms": [
+        "fireman"
+      ]
+    },
+    {
+      "term": "mechanic",
+      "phonetic": "/məˈkænɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thợ sửa xe, thợ máy",
+      "meaningEn": "a person who repairs cars and machines",
+      "example": "The mechanic is fixing my motorbike now.",
+      "exampleVi": "Anh thợ đang sửa xe máy cho tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "lawyer",
+      "phonetic": "/ˈlɔːjə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "luật sư",
+      "meaningEn": "a person who gives legal advice and works in courts",
+      "example": "You should talk to a lawyer before you sign.",
+      "exampleVi": "Bạn nên hỏi luật sư trước khi ký.",
+      "synonyms": []
+    },
+    {
+      "term": "journalist",
+      "phonetic": "/ˈdʒɜːnəlɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà báo, phóng viên",
+      "meaningEn": "a person who writes news for newspapers or TV",
+      "example": "The journalist is writing about the flood.",
+      "exampleVi": "Nhà báo đang viết bài về trận lũ.",
+      "synonyms": [
+        "reporter"
+      ]
+    },
+    {
+      "term": "hairdresser",
+      "phonetic": "/ˈheədresə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thợ làm tóc",
+      "meaningEn": "a person who cuts and styles hair",
+      "example": "My hairdresser always gives me good advice.",
+      "exampleVi": "Thợ làm tóc của tôi luôn cho tôi lời khuyên hay.",
+      "synonyms": [
+        "barber"
+      ]
+    },
+    {
+      "term": "builder",
+      "phonetic": "/ˈbɪldə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thợ xây",
+      "meaningEn": "a person who builds houses and buildings",
+      "example": "The builders start work at seven every morning.",
+      "exampleVi": "Thợ xây bắt đầu làm việc lúc bảy giờ mỗi sáng.",
+      "synonyms": []
+    },
+    {
+      "term": "cleaner",
+      "phonetic": "/ˈkliːnə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người dọn dẹp, lao công",
+      "meaningEn": "a person whose job is to clean places",
+      "example": "The cleaner comes to our office every evening.",
+      "exampleVi": "Cô lao công đến dọn văn phòng chúng tôi mỗi tối.",
+      "synonyms": []
+    },
+    {
+      "term": "security guard",
+      "phonetic": "/sɪˈkjʊərəti ɡɑːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bảo vệ",
+      "meaningEn": "a person whose job is to protect a building",
+      "example": "The security guard asked to see my card.",
+      "exampleVi": "Anh bảo vệ yêu cầu xem thẻ của tôi.",
+      "synonyms": [
+        "guard"
+      ]
+    },
+    {
+      "term": "job",
+      "phonetic": "/dʒɒb/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công việc, nghề",
+      "meaningEn": "the work you do to earn money",
+      "example": "She has a new job at a bank.",
+      "exampleVi": "Cô ấy có công việc mới ở ngân hàng.",
+      "synonyms": [
+        "work",
+        "occupation"
+      ]
+    },
+    {
+      "term": "worker",
+      "phonetic": "/ˈwɜːkə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công nhân, người lao động",
+      "meaningEn": "a person who works, especially with their hands",
+      "example": "Thousands of workers go home for Tet.",
+      "exampleVi": "Hàng nghìn công nhân về quê ăn Tết.",
+      "synonyms": []
+    },
+    {
+      "term": "fisherman",
+      "phonetic": "/ˈfɪʃəmən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngư dân",
+      "meaningEn": "a person who catches fish as a job",
+      "example": "The fisherman sells fresh fish at the market.",
+      "exampleVi": "Người ngư dân bán cá tươi ở chợ.",
+      "synonyms": []
+    },
+    {
+      "term": "electrician",
+      "phonetic": "/ɪˌlekˈtrɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thợ điện",
+      "meaningEn": "a person who fixes electrical wires and equipment",
+      "example": "We need an electrician to fix the lights.",
+      "exampleVi": "Chúng ta cần thợ điện đến sửa đèn.",
+      "synonyms": []
+    }
+  ]
+}

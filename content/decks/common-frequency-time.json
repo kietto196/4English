@@ -1,0 +1,283 @@
+{
+  "slug": "common-frequency-time",
+  "title": "Thông dụng: Tần suất & thời điểm",
+  "description": "Trạng từ và cụm từ chỉ mức độ thường xuyên và thời điểm như luôn luôn, thỉnh thoảng, hiếm khi, gần đây, cách đây.",
+  "category": "COMMON_3000",
+  "level": "A2",
+  "topic": "Tần suất",
+  "emoji": "⏰",
+  "words": [
+    {
+      "term": "always",
+      "phonetic": "/ˈɔːlweɪz/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "luôn luôn",
+      "meaningEn": "every time; at all times",
+      "example": "I always drink a cup of coffee before work.",
+      "exampleVi": "Tôi luôn uống một cốc cà phê trước khi đi làm.",
+      "synonyms": []
+    },
+    {
+      "term": "normally",
+      "phonetic": "/ˈnɔːməli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thường thường, bình thường",
+      "meaningEn": "in most cases; as usual",
+      "example": "We normally have dinner together at seven.",
+      "exampleVi": "Nhà tôi thường ăn tối cùng nhau lúc bảy giờ.",
+      "synonyms": []
+    },
+    {
+      "term": "often",
+      "phonetic": "/ˈɒfn/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thường, hay",
+      "meaningEn": "many times",
+      "example": "How often do you visit your hometown?",
+      "exampleVi": "Bạn có hay về quê không?",
+      "synonyms": [
+        "frequently"
+      ]
+    },
+    {
+      "term": "occasionally",
+      "phonetic": "/əˈkeɪʒnəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thỉnh thoảng, đôi khi",
+      "meaningEn": "not often, but sometimes",
+      "example": "I occasionally take the bus instead of riding my motorbike.",
+      "exampleVi": "Thỉnh thoảng tôi đi xe buýt thay vì đi xe máy.",
+      "synonyms": []
+    },
+    {
+      "term": "rarely",
+      "phonetic": "/ˈreəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "hiếm khi",
+      "meaningEn": "not often",
+      "example": "My father rarely eats fast food.",
+      "exampleVi": "Bố tôi hiếm khi ăn đồ ăn nhanh.",
+      "synonyms": [
+        "seldom"
+      ]
+    },
+    {
+      "term": "never",
+      "phonetic": "/ˈnevə/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "không bao giờ",
+      "meaningEn": "at no time",
+      "example": "I never use my phone while driving.",
+      "exampleVi": "Tôi không bao giờ dùng điện thoại khi lái xe.",
+      "synonyms": []
+    },
+    {
+      "term": "hardly ever",
+      "phonetic": "/ˌhɑːdli ˈevə/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "hầu như không bao giờ",
+      "meaningEn": "almost never",
+      "example": "It hardly ever snows in Vietnam.",
+      "exampleVi": "Ở Việt Nam hầu như không bao giờ có tuyết.",
+      "synonyms": [
+        "almost never"
+      ]
+    },
+    {
+      "term": "ago",
+      "phonetic": "/əˈɡəʊ/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "cách đây, trước đây",
+      "meaningEn": "before now",
+      "example": "I moved to Saigon five years ago.",
+      "exampleVi": "Tôi chuyển vào Sài Gòn cách đây năm năm.",
+      "synonyms": []
+    },
+    {
+      "term": "seldom",
+      "phonetic": "/ˈseldəm/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "hiếm khi, ít khi",
+      "meaningEn": "not often",
+      "example": "My grandparents seldom leave their small town.",
+      "exampleVi": "Ông bà tôi ít khi rời khỏi thị trấn nhỏ của mình.",
+      "synonyms": [
+        "rarely"
+      ]
+    },
+    {
+      "term": "frequently",
+      "phonetic": "/ˈfriːkwəntli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "thường xuyên",
+      "meaningEn": "very often",
+      "example": "Power cuts happen frequently in my village in summer.",
+      "exampleVi": "Mùa hè làng tôi bị mất điện thường xuyên.",
+      "synonyms": [
+        "often"
+      ]
+    },
+    {
+      "term": "yet",
+      "phonetic": "/jet/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "chưa, đã... chưa",
+      "meaningEn": "until now (in negatives and questions)",
+      "example": "I haven't finished my homework yet.",
+      "exampleVi": "Tôi vẫn chưa làm xong bài tập.",
+      "synonyms": []
+    },
+    {
+      "term": "once",
+      "phonetic": "/wʌns/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "một lần, đã từng",
+      "meaningEn": "one time",
+      "example": "I go swimming once a week.",
+      "exampleVi": "Tôi đi bơi mỗi tuần một lần.",
+      "synonyms": []
+    },
+    {
+      "term": "twice",
+      "phonetic": "/twaɪs/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "hai lần",
+      "meaningEn": "two times",
+      "example": "She calls her parents twice a day.",
+      "exampleVi": "Cô ấy gọi cho bố mẹ mỗi ngày hai lần.",
+      "synonyms": []
+    },
+    {
+      "term": "daily",
+      "phonetic": "/ˈdeɪli/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hằng ngày",
+      "meaningEn": "happening every day",
+      "example": "Exercise is part of my daily routine.",
+      "exampleVi": "Tập thể dục là một phần thói quen hằng ngày của tôi.",
+      "synonyms": []
+    },
+    {
+      "term": "weekly",
+      "phonetic": "/ˈwiːkli/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hằng tuần",
+      "meaningEn": "happening every week",
+      "example": "Our team has a weekly meeting on Monday morning.",
+      "exampleVi": "Nhóm chúng tôi họp hằng tuần vào sáng thứ Hai.",
+      "synonyms": []
+    },
+    {
+      "term": "every day",
+      "phonetic": "/ˌevri ˈdeɪ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "mỗi ngày",
+      "meaningEn": "on each day",
+      "example": "I practise English for twenty minutes every day.",
+      "exampleVi": "Mỗi ngày tôi luyện tiếng Anh hai mươi phút.",
+      "synonyms": []
+    },
+    {
+      "term": "nowadays",
+      "phonetic": "/ˈnaʊədeɪz/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ngày nay, dạo này",
+      "meaningEn": "at the present time",
+      "example": "Most people pay by phone nowadays.",
+      "exampleVi": "Ngày nay hầu hết mọi người thanh toán bằng điện thoại.",
+      "synonyms": [
+        "these days"
+      ]
+    },
+    {
+      "term": "eventually",
+      "phonetic": "/ɪˈventʃuəli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "cuối cùng, rốt cuộc",
+      "meaningEn": "in the end, after a long time",
+      "example": "After many tries, she eventually passed the IELTS exam.",
+      "exampleVi": "Sau nhiều lần thử, rốt cuộc cô ấy cũng thi đỗ IELTS.",
+      "synonyms": [
+        "in the end"
+      ]
+    },
+    {
+      "term": "right now",
+      "phonetic": "/ˌraɪt ˈnaʊ/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "ngay bây giờ",
+      "meaningEn": "at this exact moment; at once",
+      "example": "I'm in a meeting right now, so I can't talk.",
+      "exampleVi": "Bây giờ tôi đang họp nên không nói chuyện được.",
+      "synonyms": [
+        "at the moment"
+      ]
+    },
+    {
+      "term": "later",
+      "phonetic": "/ˈleɪtə/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "sau, lát nữa",
+      "meaningEn": "at a time after now",
+      "example": "I'm busy now, so I'll call you later.",
+      "exampleVi": "Giờ tôi đang bận, lát nữa tôi gọi lại nhé.",
+      "synonyms": []
+    },
+    {
+      "term": "again",
+      "phonetic": "/əˈɡen/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "lại, lần nữa",
+      "meaningEn": "one more time",
+      "example": "Could you say that again, please?",
+      "exampleVi": "Bạn nói lại lần nữa được không?",
+      "synonyms": []
+    },
+    {
+      "term": "ever",
+      "phonetic": "/ˈevə/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "từng, bao giờ",
+      "meaningEn": "at any time",
+      "example": "Have you ever tried durian?",
+      "exampleVi": "Bạn đã bao giờ ăn thử sầu riêng chưa?",
+      "synonyms": []
+    },
+    {
+      "term": "lately",
+      "phonetic": "/ˈleɪtli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "dạo này, gần đây",
+      "meaningEn": "in the recent past",
+      "example": "I have been very tired lately.",
+      "exampleVi": "Dạo này tôi rất mệt.",
+      "synonyms": [
+        "these days"
+      ]
+    },
+    {
+      "term": "at the moment",
+      "phonetic": "/ət ðə ˈməʊmənt/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "lúc này, hiện giờ",
+      "meaningEn": "now",
+      "example": "My mother is cooking at the moment.",
+      "exampleVi": "Lúc này mẹ tôi đang nấu ăn.",
+      "synonyms": [
+        "right now"
+      ]
+    },
+    {
+      "term": "from time to time",
+      "phonetic": "/frəm ˌtaɪm tə ˈtaɪm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "thỉnh thoảng, đôi lúc",
+      "meaningEn": "sometimes but not regularly",
+      "example": "We eat out from time to time.",
+      "exampleVi": "Thỉnh thoảng nhà tôi đi ăn ngoài.",
+      "synonyms": [
+        "now and then"
+      ]
+    }
+  ]
+}
