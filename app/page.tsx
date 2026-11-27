@@ -30,7 +30,8 @@ export default async function LandingPage() {
         <section className="mx-auto grid max-w-6xl items-center gap-6 px-4 pt-6 pb-10 md:grid-cols-[1fr_1.1fr] md:px-8 md:pt-12">
           <div className="order-2 text-center md:order-1 md:text-left">
             <h1 className="text-4xl font-bold tracking-tight text-balance text-white md:text-5xl lg:text-6xl">
-              {vi.landing.heroTitleLead} <span className="text-cosmic whitespace-nowrap">{vi.landing.heroTitleAccent}</span>
+              {vi.landing.heroTitleLead}{" "}
+              <span className="text-cosmic whitespace-nowrap">{vi.landing.heroTitleAccent}</span>
               {vi.landing.heroTitleTail}
             </h1>
             <p className="mx-auto mt-5 max-w-xl text-lg text-pretty text-slate-300 md:mx-0">
