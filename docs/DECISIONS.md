@@ -45,3 +45,18 @@ Ghi lại những chỗ AGENTS.md chưa nói rõ hoặc phải điều chỉnh t
 | 27 | Thao tác trên từ (sao, tạm ẩn, đặt lại) tạo `CardProgress` ở trạng thái NEW nếu chưa có. | Không cần bảng riêng. |
 | 28 | Các nút Học/Ôn/Luyện tập/Chơi game đã trỏ đúng route; trang đích hiện "Sắp ra mắt" tới giai đoạn 3–4/8. | Mục 3. |
 | 29 | Local: `prisma dev` cần `SHADOW_DATABASE_URL` (cổng 51215) cho `migrate dev`. Prisma 7 không tự chạy `generate` sau migrate → chạy `npx prisma generate`. | Ghi chú môi trường dev. |
+
+## Điều chỉnh theo yêu cầu (27/11/2026, lần 2) — làm sớm SRS, phiên học và luyện tập
+
+| # | Quyết định | Lý do |
+|---|---|---|
+| 30 | Làm luôn phần của giai đoạn 3–4 (SRS, Flashcard, Ôn tập, Học từ mới, 6 chế độ luyện tập + Trộn ngẫu nhiên) theo yêu cầu người dùng. | Người dùng cần chơi được ngay khi bấm "Học từ mới". |
+| 31 | Thêm trang **/practice** (Luyện tập): chọn bộ từ, bộ lọc (tất cả / chưa học / đang học / đến hạn / từ khó / gắn sao / đã thuộc), thứ tự, số lượng → lưới thẻ dạng bài có màu. Mục "Luyện tập" trên thanh bên; nút "Học" ở thanh dưới mobile trỏ tới đây. | Theo ảnh tham khảo người dùng gửi (chỉ lấy ý tưởng bố cục). **Không làm "xu"/điểm thưởng** vì nằm ngoài phạm vi (mục 1). |
+| 32 | Màn học dùng route group `(focus)`: không thanh bên, chỉ thanh tiến độ + nút thoát. Ôn tập: `/review` (chọn dạng bài) → `/review/play`. | Mục 10. |
+| 33 | Phiên **Học từ mới**: làm quen từng từ → 1 lượt nối từ (≥ 4 từ) → mỗi từ phải đúng 2 lần (lần 1 nhận biết EN→VI, lần 2 nhớ lại: gõ / nghe / điền / VI→EN); sai thì về cuối hàng. Mỗi câu gọi `schedule()` nên 2 lần "Nhớ" = tốt nghiệp (ôn lại sau 1 ngày). | Mục 6.4 + 5. |
+| 34 | Luyện tập tự do dùng `applyPracticeResult`: thẻ chưa đến hạn trả lời đúng thì giữ nguyên lịch, sai thì tính là quên. Ôn tập và học mới dùng `schedule` đầy đủ. Trò chơi không đụng thẻ NEW. | Tránh "bơm" interval khi luyện ngoài lịch. |
+| 35 | Ôn tập/luyện tập: câu sai được gặp lại 1 lần ở cuối phiên. | Giống Anki relearning trong phiên. |
+| 36 | Giọng đọc: tự chọn giọng **nữ, en-US, chất lượng cao nhất** có trên thiết bị (Microsoft Aria/Jenny Natural, Google US English, Samantha/Ava…), loại giọng nam/giọng "vui". Nút **🔊 %** cho chọn giọng + tốc độ, lưu trên thiết bị (localStorage). | Người dùng thấy giọng cũ khó nghe. Giọng phụ thuộc trình duyệt/hệ điều hành nên lưu theo thiết bị. |
+| 37 | Thêm 40 bộ "Thông dụng" × 25 từ (~1000 từ) → tổng **65 bộ, 1500 từ**. Lộ trình "Từ vựng thông dụng hằng ngày" xếp đầu, 5 chặng A1 → B1. | Người dùng muốn nhiều từ hằng ngày. |
+| 38 | Bộ máy phiên học là class thuần `StudyEngine` (lib/practice/session.ts, có test) giữ trong `useState`; không dùng Zustand. | Đơn giản, test được, tuân thủ luật React Compiler. |
+| 39 | `npm audit` báo 3 lỗ hổng ở gói `effect` do **Prisma CLI** dùng (chỉ chạy lúc build/migrate, không có trong mã chạy trên web). Bản sửa duy nhất là hạ xuống Prisma 6 → giữ nguyên, theo dõi bản cập nhật Prisma 7. | Đánh giá rủi ro thấp. |

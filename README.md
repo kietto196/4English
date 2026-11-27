@@ -2,7 +2,7 @@
 
 Web app học từ vựng bằng flashcard và lặp lại ngắt quãng (SRS), nhiều chế độ luyện tập, trò chơi, lộ trình theo kỳ thi và phần ngữ pháp.
 
-> Trạng thái: **Giai đoạn 2 — Nội dung & thư viện** (25 bộ từ, 4 lộ trình, thư viện, chi tiết bộ từ, phát âm, tìm kiếm). Xem kế hoạch đầy đủ trong [AGENTS.md](AGENTS.md) và các quyết định kỹ thuật trong [docs/DECISIONS.md](docs/DECISIONS.md).
+> Trạng thái: giai đoạn 1–4 — 65 bộ từ (1500 từ), 4 lộ trình, thư viện, tìm kiếm, phát âm, **SRS**, phiên **Học từ mới**, **Ôn tập**, trang **Luyện tập** với 7 dạng bài. Xem kế hoạch đầy đủ trong [AGENTS.md](AGENTS.md) và các quyết định kỹ thuật trong [docs/DECISIONS.md](docs/DECISIONS.md).
 
 ## Công nghệ
 
@@ -97,6 +97,7 @@ npm run import:deck -- tu-vung.csv --title "TOEIC: Ngân hàng" --category TOEIC
 app/
   (auth)/         trang đăng nhập, đăng ký
   (app)/          khu vực đã đăng nhập (sidebar + thanh dưới mobile)
+  (focus)/        màn học tập trung: /learn, /practice/[deck], /review/play
   api/auth/       route handler của Auth.js
 components/
   ui/             component shadcn/ui
@@ -106,6 +107,8 @@ lib/
   i18n/vi.ts      toàn bộ chữ trên giao diện
   auth/           session (requireUser), server actions đăng nhập
   content/        schema + kiểm tra + đồng bộ nội dung vào DB
+  srs.ts          thuật toán lặp lại ngắt quãng (hàm thuần + test)
+  practice/       logic phiên học: chấm đáp án, tạo câu hỏi, StudyEngine
   data/           truy vấn đọc (Server Components)
   actions/        server actions (ghi dữ liệu)
   tts/            phát âm (Web Speech API + dictionaryapi.dev)
